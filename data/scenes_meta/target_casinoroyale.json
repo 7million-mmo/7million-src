@@ -1,0 +1,72 @@
+{
+  "sector_id": 100089,
+  "scene_name": "target_casinoroyale",
+  "category": "target",
+  "display_name": "Casinoroyale",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60008900,
+      "name": "Wayne 'Fanboy' Beavis",
+      "stable_id": 7383,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 223.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1049,
+        "skin": 812,
+        "hair": 1244,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60008901,
+      "name": "Wendel 'Bud' Black P.I",
+      "stable_id": 7384,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2008901
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 317.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1005,
+        "skin": 815,
+        "hair": 1573,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2008901,
+      "stable_id": 33113,
+      "title": "Wendel 'Bud' Black P.I has a score to settle",
+      "description": "Hit the target at target_casinoroyale.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100176,
+  "scene_name": "pub_ce",
+  "category": "pub",
+  "display_name": "Ce",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60017600,
+      "name": "Stick-up Castro",
+      "stable_id": 7377,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017600
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 110.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1054,
+        "skin": 811,
+        "hair": 1516,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60017601,
+      "name": "Tyler Urban",
+      "stable_id": 7379,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017601
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 96.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 997,
+        "skin": 807,
+        "hair": 1528,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60017602,
+      "name": "Vera Bernbaum",
+      "stable_id": 7380,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -0.61,
+      "y": -1.13,
+      "h": 52.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 935,
+        "skin": 757,
+        "hair": 1392,
+        "shirt_id": 2493,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017600,
+      "stable_id": 33113,
+      "title": "Stick-up Castro owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2017601,
+      "stable_id": 33113,
+      "title": "Tyler Urban owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1060797
+  ]
+}

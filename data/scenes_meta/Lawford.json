@@ -1,0 +1,91 @@
+{
+  "sector_id": 100131,
+  "scene_name": "Lawford",
+  "category": "misc",
+  "display_name": "Lawford",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60013100,
+      "name": "Belle Stimato HK",
+      "stable_id": 33238,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2013100
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 208.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 975,
+        "skin": 812,
+        "hair": 525,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2013100,
+      "stable_id": 33113,
+      "title": "Lend Belle Stimato HK a hand",
+      "description": "Help out near Lawford.",
+      "faction": "lawford",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    183976,
+    190393,
+    190527,
+    190540,
+    287973,
+    287984,
+    287988,
+    288001,
+    288007,
+    288012,
+    288013,
+    626755,
+    730505,
+    801582,
+    801605,
+    820149,
+    822506,
+    848721,
+    850096,
+    878934,
+    1110843,
+    1147252,
+    1147260,
+    1147324,
+    1147328,
+    1157488,
+    1203245,
+    1227993,
+    1352245,
+    1597215,
+    1775659,
+    2308397,
+    2308398,
+    2333221,
+    2650135,
+    2780335,
+    2780605,
+    2780607,
+    2782812
+  ]
+}

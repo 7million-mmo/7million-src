@@ -1,0 +1,77 @@
+{
+  "sector_id": 100209,
+  "scene_name": "target_operahouse_sj",
+  "category": "target",
+  "display_name": "Operahouse Sj",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60020900,
+      "name": "Code Buccaneer (Dockside Dog)",
+      "stable_id": 54801,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 113.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1058,
+        "skin": 808,
+        "hair": 1569,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60020901,
+      "name": "Lazaretto Hax (Dockside Dog)",
+      "stable_id": 54806,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020901
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 162.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1045,
+        "skin": 812,
+        "hair": 1558,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020901,
+      "stable_id": 33113,
+      "title": "Lazaretto Hax (Dockside Dog) has a score to settle",
+      "description": "Hit the target at target_operahouse_sj.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    564084,
+    564085,
+    2210999,
+    2211000
+  ]
+}

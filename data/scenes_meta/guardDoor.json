@@ -1,0 +1,51 @@
+{
+  "sector_id": 100284,
+  "scene_name": "guardDoor",
+  "category": "misc",
+  "display_name": "Guarddoor",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60028400,
+      "name": "Bruno 'Bambino' Leone",
+      "stable_id": 25859,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028400
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 256.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 962,
+        "skin": 809,
+        "hair": 1521,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028400,
+      "stable_id": 33113,
+      "title": "Lend Bruno 'Bambino' Leone a hand",
+      "description": "Help out near guardDoor.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

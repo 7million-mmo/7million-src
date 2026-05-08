@@ -1,0 +1,75 @@
+{
+  "sector_id": 100052,
+  "scene_name": "target_musicpalace_le",
+  "category": "target",
+  "display_name": "Musicpalace Le",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60005200,
+      "name": "Enrica Baritone HQ",
+      "stable_id": 51849,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2005200
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 80.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1012,
+        "skin": 812,
+        "hair": 519,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60005201,
+      "name": "Donna Generosa HQ",
+      "stable_id": 51855,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 358.1,
+      "appearance": {
+        "body_type": 3,
+        "face": 886,
+        "skin": 757,
+        "hair": 1318,
+        "shirt_id": 2493,
+        "legs_id": 2490,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2005200,
+      "stable_id": 33113,
+      "title": "Enrica Baritone HQ has a score to settle",
+      "description": "Hit the target at target_musicpalace_le.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040991,
+    1486366
+  ]
+}

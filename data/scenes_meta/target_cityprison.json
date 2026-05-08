@@ -1,0 +1,74 @@
+{
+  "sector_id": 100125,
+  "scene_name": "target_cityprison",
+  "category": "target",
+  "display_name": "Cityprison",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60012500,
+      "name": "Movie Director C",
+      "stable_id": 30562,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 66.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1022,
+        "skin": 812,
+        "hair": 1567,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60012501,
+      "name": "Daring Dan's Female Minder",
+      "stable_id": 30573,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2012501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 153.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1004,
+        "skin": 811,
+        "hair": 1552,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2012501,
+      "stable_id": 33113,
+      "title": "Daring Dan's Female Minder has a score to settle",
+      "description": "Hit the target at target_cityprison.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    310415
+  ]
+}

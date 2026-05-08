@@ -1,0 +1,74 @@
+{
+  "sector_id": 100173,
+  "scene_name": "target_flowershop_cg",
+  "category": "target",
+  "display_name": "Flowershop Cg",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60017300,
+      "name": "Female Health&Safety Inspector",
+      "stable_id": 34497,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017300
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 129.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 981,
+        "skin": 812,
+        "hair": 1329,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60017301,
+      "name": "Pearse 'Bigmouth' Finegan Stimato HK",
+      "stable_id": 34572,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 172.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1061,
+        "skin": 811,
+        "hair": 1560,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017300,
+      "stable_id": 33113,
+      "title": "Female Health&Safety Inspector has a score to settle",
+      "description": "Hit the target at target_flowershop_cg.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040341
+  ]
+}

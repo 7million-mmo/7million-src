@@ -1,0 +1,113 @@
+{
+  "sector_id": 100263,
+  "scene_name": "pub_cj",
+  "category": "pub",
+  "display_name": "Cj",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60026300,
+      "name": "Orabella 'Odds' Docente SM",
+      "stable_id": 50815,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 76.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1013,
+        "skin": 807,
+        "hair": 1539,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60026301,
+      "name": "Orabella 'Odds' Docente SN",
+      "stable_id": 50816,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026301
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 203.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 809,
+        "hair": 499,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60026302,
+      "name": "Questgiver D",
+      "stable_id": 51010,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026302
+      ],
+      "x": -4.48,
+      "y": -3.02,
+      "h": 269.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 807,
+        "hair": 477,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2026301,
+      "stable_id": 33113,
+      "title": "Orabella 'Odds' Docente SN owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2026302,
+      "stable_id": 33113,
+      "title": "Questgiver D owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1999901
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100251,
+  "scene_name": "pub_sc",
+  "category": "pub",
+  "display_name": "Sc",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60025100,
+      "name": "Shane 'No-Tooth' McGowan",
+      "stable_id": 1357,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025100
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 137.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 987,
+        "skin": 813,
+        "hair": 1419,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60025101,
+      "name": "Sailor O Donell",
+      "stable_id": 1358,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025101
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 224.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 811,
+        "hair": 521,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60025102,
+      "name": "Janie 'Rotten'",
+      "stable_id": 1948,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -1.95,
+      "y": 0.13,
+      "h": 18.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 848,
+        "skin": 754,
+        "hair": 1393,
+        "shirt_id": 2382,
+        "legs_id": 2383,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2025100,
+      "stable_id": 33113,
+      "title": "Shane 'No-Tooth' McGowan owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2025101,
+      "stable_id": 33113,
+      "title": "Sailor O Donell owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819510
+  ]
+}

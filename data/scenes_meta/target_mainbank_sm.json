@@ -1,0 +1,74 @@
+{
+  "sector_id": 100069,
+  "scene_name": "target_mainbank_sm",
+  "category": "target",
+  "display_name": "Mainbank Sm",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60006900,
+      "name": "Gunner Scuttle (Duplicate for testworld)",
+      "stable_id": 54679,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2006900
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 102.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 749,
+        "skin": 807,
+        "hair": 1315,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60006901,
+      "name": "Moby Pick (Dockside Dog)",
+      "stable_id": 54796,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 40.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 817,
+        "hair": 1516,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2006900,
+      "stable_id": 33113,
+      "title": "Gunner Scuttle (Duplicate for testworld) has a score to settle",
+      "description": "Hit the target at target_mainbank_sm.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643767
+  ]
+}

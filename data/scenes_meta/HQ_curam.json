@@ -1,0 +1,53 @@
+{
+  "sector_id": 100315,
+  "scene_name": "HQ_curam",
+  "category": "misc",
+  "display_name": "Hq Curam",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60031500,
+      "name": "Samuel 'Big Sammy' Balboa",
+      "stable_id": 25817,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2031500
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 330.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1014,
+        "skin": 813,
+        "hair": 1516,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2031500,
+      "stable_id": 33113,
+      "title": "Lend Samuel 'Big Sammy' Balboa a hand",
+      "description": "Help out near HQ_curam.",
+      "faction": "curam",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2714780
+  ]
+}

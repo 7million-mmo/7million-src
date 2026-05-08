@@ -1,0 +1,74 @@
+{
+  "sector_id": 100051,
+  "scene_name": "target_diner_lc",
+  "category": "target",
+  "display_name": "Diner Lc",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60005100,
+      "name": "Sister Diolaim CL",
+      "stable_id": 50796,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 57.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 994,
+        "skin": 817,
+        "hair": 1571,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60005101,
+      "name": "Sister Diolaim CM",
+      "stable_id": 50797,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2005101
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 153.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1035,
+        "skin": 815,
+        "hair": 1566,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2005101,
+      "stable_id": 33113,
+      "title": "Sister Diolaim CM has a score to settle",
+      "description": "Hit the target at target_diner_lc.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    775783
+  ]
+}

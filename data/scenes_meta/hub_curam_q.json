@@ -1,0 +1,118 @@
+{
+  "sector_id": 100304,
+  "scene_name": "hub_curam_q",
+  "category": "hub",
+  "display_name": "Curam Q",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60030400,
+      "name": "Gamona Lady S",
+      "stable_id": 27930,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2030400
+      ],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 243.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1065,
+        "skin": 814,
+        "hair": 1544,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60030401,
+      "name": "Gamona Lady C",
+      "stable_id": 27931,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 189.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 966,
+        "skin": 815,
+        "hair": 1536,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60030402,
+      "name": "Benedetta 'Black Betty' D'Alimonte",
+      "stable_id": 27950,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2030402
+      ],
+      "x": 11.78,
+      "y": 6.4,
+      "h": 354.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1021,
+        "skin": 813,
+        "hair": 499,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2030400,
+      "stable_id": 33113,
+      "title": "Help Gamona Lady S clear the corner",
+      "description": "Run an errand at hub_curam_q.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2030402,
+      "stable_id": 33113,
+      "title": "Help Benedetta 'Black Betty' D'Alimonte clear the corner",
+      "description": "Run an errand at hub_curam_q.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2484787,
+    2649000,
+    2649001,
+    2713729,
+    2713731,
+    2717463
+  ]
+}

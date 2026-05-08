@@ -1,0 +1,55 @@
+{
+  "sector_id": 1,
+  "scene_name": "Irish",
+  "category": "misc",
+  "display_name": "Irish",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 50000100,
+      "name": "Romeo Maguire",
+      "stable_id": 1345,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        -7999900
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 317.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1038,
+        "skin": 811,
+        "hair": 1137,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": -7999900,
+      "stable_id": 33113,
+      "title": "Lend Romeo Maguire a hand",
+      "description": "Help out near Irish.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    188345,
+    312507,
+    712081
+  ]
+}

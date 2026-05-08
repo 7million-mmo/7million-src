@@ -1,0 +1,51 @@
+{
+  "sector_id": 100028,
+  "scene_name": "export",
+  "category": "misc",
+  "display_name": "Export",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60002800,
+      "name": "Britney Smears",
+      "stable_id": 1320,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2002800
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 256.9,
+      "appearance": {
+        "body_type": 3,
+        "face": 949,
+        "skin": 756,
+        "hair": 1318,
+        "shirt_id": 2493,
+        "legs_id": 2490,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2002800,
+      "stable_id": 33113,
+      "title": "Lend Britney Smears a hand",
+      "description": "Help out near export.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

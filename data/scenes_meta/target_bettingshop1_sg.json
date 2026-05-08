@@ -1,0 +1,75 @@
+{
+  "sector_id": 100238,
+  "scene_name": "target_bettingshop1_sg",
+  "category": "target",
+  "display_name": "Bettingshop1 Sg",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60023800,
+      "name": "Barkeeper SM",
+      "stable_id": 50809,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 266.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 814,
+        "hair": 1580,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60023801,
+      "name": "Barkeeper SN",
+      "stable_id": 50810,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2023801
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 354.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1005,
+        "skin": 815,
+        "hair": 488,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023801,
+      "stable_id": 33113,
+      "title": "Barkeeper SN has a score to settle",
+      "description": "Hit the target at target_bettingshop1_sg.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819960,
+    1819961
+  ]
+}

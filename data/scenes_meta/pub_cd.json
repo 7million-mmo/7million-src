@@ -1,0 +1,113 @@
+{
+  "sector_id": 100170,
+  "scene_name": "pub_cd",
+  "category": "pub",
+  "display_name": "Cd",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60017000,
+      "name": "Peace-Cop Betty",
+      "stable_id": 51555,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 296.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1011,
+        "skin": 813,
+        "hair": 1572,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60017001,
+      "name": "Liam 'Chief' Kelly HQ",
+      "stable_id": 51827,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017001
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 131.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1029,
+        "skin": 817,
+        "hair": 1246,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60017002,
+      "name": "Maureen 'Ice Queen' Maher HQ",
+      "stable_id": 51829,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2017002
+      ],
+      "x": -2.95,
+      "y": -4.66,
+      "h": 178.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 876,
+        "skin": 759,
+        "hair": 1500,
+        "shirt_id": 2446,
+        "legs_id": 2383,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017001,
+      "stable_id": 33113,
+      "title": "Liam 'Chief' Kelly HQ owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2017002,
+      "stable_id": 33113,
+      "title": "Maureen 'Ice Queen' Maher HQ owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    865074
+  ]
+}

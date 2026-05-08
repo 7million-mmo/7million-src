@@ -1,0 +1,74 @@
+{
+  "sector_id": 100269,
+  "scene_name": "target_grandhotel02_si",
+  "category": "target",
+  "display_name": "Grandhotel02 Si",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60026900,
+      "name": "Trainer LM",
+      "stable_id": 50806,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026900
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 315.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 749,
+        "skin": 813,
+        "hair": 1579,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60026901,
+      "name": "Trainer LN",
+      "stable_id": 50807,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 80.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1040,
+        "skin": 809,
+        "hair": 1420,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2026900,
+      "stable_id": 33113,
+      "title": "Trainer LM has a score to settle",
+      "description": "Hit the target at target_grandhotel02_si.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2303790
+  ]
+}

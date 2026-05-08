@@ -1,0 +1,74 @@
+{
+  "sector_id": 100221,
+  "scene_name": "target_junkshop_ld",
+  "category": "target",
+  "display_name": "Junkshop Ld",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60022100,
+      "name": "Christine 'Chrissy' Lawford",
+      "stable_id": 48688,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2022100
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 52.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 970,
+        "skin": 808,
+        "hair": 1247,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60022101,
+      "name": "Dante Pacini",
+      "stable_id": 48689,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 281.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 998,
+        "skin": 813,
+        "hair": 1428,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2022100,
+      "stable_id": 33113,
+      "title": "Christine 'Chrissy' Lawford has a score to settle",
+      "description": "Hit the target at target_junkshop_ld.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1632924
+  ]
+}

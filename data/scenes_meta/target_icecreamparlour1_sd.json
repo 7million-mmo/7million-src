@@ -1,0 +1,74 @@
+{
+  "sector_id": 100196,
+  "scene_name": "target_icecreamparlour1_sd",
+  "category": "target",
+  "display_name": "Icecreamparlour1 Sd",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60019600,
+      "name": "Fiona 'Moonshine' McCarthy",
+      "stable_id": 7320,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 304.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 864,
+        "skin": 756,
+        "hair": 1484,
+        "shirt_id": 2446,
+        "legs_id": 2490,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60019601,
+      "name": "Fran 'Frankie' Skinner",
+      "stable_id": 7321,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2019601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 150.8,
+      "appearance": {
+        "body_type": 3,
+        "face": 925,
+        "skin": 756,
+        "hair": 1132,
+        "shirt_id": 2464,
+        "legs_id": 2490,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2019601,
+      "stable_id": 33113,
+      "title": "Fran 'Frankie' Skinner has a score to settle",
+      "description": "Hit the target at target_icecreamparlour1_sd.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819515
+  ]
+}

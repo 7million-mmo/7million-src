@@ -1,0 +1,75 @@
+{
+  "sector_id": 100147,
+  "scene_name": "target_locksmith_cf",
+  "category": "target",
+  "display_name": "Locksmith Cf",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60014700,
+      "name": "Conor (abcd)",
+      "stable_id": 55006,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2014700
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 167.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 975,
+        "skin": 807,
+        "hair": 1566,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60014701,
+      "name": "Cathy (abcd)",
+      "stable_id": 55007,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 4.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 749,
+        "skin": 814,
+        "hair": 1565,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2014700,
+      "stable_id": 33113,
+      "title": "Conor (abcd) has a score to settle",
+      "description": "Hit the target at target_locksmith_cf.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040014,
+    1040015
+  ]
+}

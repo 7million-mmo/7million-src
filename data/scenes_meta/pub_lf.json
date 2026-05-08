@@ -1,0 +1,113 @@
+{
+  "sector_id": 100188,
+  "scene_name": "pub_lf",
+  "category": "pub",
+  "display_name": "Lf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60018800,
+      "name": "Stinger Bell",
+      "stable_id": 1323,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018800
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 325.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1071,
+        "skin": 809,
+        "hair": 434,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60018801,
+      "name": "Natalie 'Sugar' Coleman Lawford ABCD",
+      "stable_id": 1324,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2018801
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 235.7,
+      "appearance": {
+        "body_type": 3,
+        "face": 944,
+        "skin": 755,
+        "hair": 1514,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60018802,
+      "name": "Lauren Ralph",
+      "stable_id": 1325,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -2.09,
+      "y": -5.79,
+      "h": 161.9,
+      "appearance": {
+        "body_type": 3,
+        "face": 855,
+        "skin": 760,
+        "hair": 1457,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018800,
+      "stable_id": 33113,
+      "title": "Stinger Bell owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2018801,
+      "stable_id": 33113,
+      "title": "Natalie 'Sugar' Coleman Lawford ABCD owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1091463
+  ]
+}

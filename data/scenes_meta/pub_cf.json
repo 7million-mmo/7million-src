@@ -1,0 +1,113 @@
+{
+  "sector_id": 100178,
+  "scene_name": "pub_cf",
+  "category": "pub",
+  "display_name": "Cf",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60017800,
+      "name": "Bobo's Manager",
+      "stable_id": 18627,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 17.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 989,
+        "skin": 809,
+        "hair": 457,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60017801,
+      "name": "Matt 'Bard' Simpson Curam IJ",
+      "stable_id": 18628,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017801
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 32.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 988,
+        "skin": 809,
+        "hair": 1535,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60017802,
+      "name": "Wave's Driver",
+      "stable_id": 18647,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017802
+      ],
+      "x": -6.04,
+      "y": -1.84,
+      "h": 290.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1014,
+        "skin": 809,
+        "hair": 1562,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017801,
+      "stable_id": 33113,
+      "title": "Matt 'Bard' Simpson Curam IJ owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2017802,
+      "stable_id": 33113,
+      "title": "Wave's Driver owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1060796
+  ]
+}

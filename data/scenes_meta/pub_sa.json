@@ -1,0 +1,113 @@
+{
+  "sector_id": 100250,
+  "scene_name": "pub_sa",
+  "category": "pub",
+  "display_name": "Sa",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60025000,
+      "name": "Joey 'Fingers' Arakas",
+      "stable_id": 1321,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025000
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 170.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1030,
+        "skin": 817,
+        "hair": 451,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60025001,
+      "name": "Gilda Vamp",
+      "stable_id": 1322,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 253.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 926,
+        "skin": 759,
+        "hair": 1467,
+        "shirt_id": 2446,
+        "legs_id": 2368,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60025002,
+      "name": "Stinger Bell",
+      "stable_id": 1323,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025002
+      ],
+      "x": -1.23,
+      "y": -0.64,
+      "h": 36.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1039,
+        "skin": 809,
+        "hair": 1551,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2025000,
+      "stable_id": 33113,
+      "title": "Joey 'Fingers' Arakas owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2025002,
+      "stable_id": 33113,
+      "title": "Stinger Bell owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819501
+  ]
+}

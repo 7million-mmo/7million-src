@@ -1,0 +1,74 @@
+{
+  "sector_id": 100319,
+  "scene_name": "target_cityprison_core",
+  "category": "target",
+  "display_name": "Cityprison Core",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60031900,
+      "name": "Rosie 'Tapster' O'Connell",
+      "stable_id": 1337,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2031900
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 193.2,
+      "appearance": {
+        "body_type": 3,
+        "face": 852,
+        "skin": 758,
+        "hair": 1389,
+        "shirt_id": 2446,
+        "legs_id": 2383,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60031901,
+      "name": "Declan 'Legs' Murphy",
+      "stable_id": 1339,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 154.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 973,
+        "skin": 812,
+        "hair": 459,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2031900,
+      "stable_id": 33113,
+      "title": "Rosie 'Tapster' O'Connell has a score to settle",
+      "description": "Hit the target at target_cityprison_core.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2714509
+  ]
+}

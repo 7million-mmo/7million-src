@@ -1,0 +1,122 @@
+{
+  "sector_id": 100322,
+  "scene_name": "hub_dockside",
+  "category": "hub",
+  "display_name": "Dockside",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60032200,
+      "name": "Pasquale 'Junior' Verretti Operahouse",
+      "stable_id": 33958,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032200
+      ],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 150.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 972,
+        "skin": 817,
+        "hair": 1375,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60032201,
+      "name": "Male Health&Safety Inspector",
+      "stable_id": 34306,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032201
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 203.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1061,
+        "skin": 815,
+        "hair": 1522,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60032202,
+      "name": "Female Health&Safety Inspector",
+      "stable_id": 34497,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 13.07,
+      "y": 2.18,
+      "h": 149.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1045,
+        "skin": 809,
+        "hair": 1141,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2032200,
+      "stable_id": 33113,
+      "title": "Help Pasquale 'Junior' Verretti Operahouse clear the corner",
+      "description": "Run an errand at hub_dockside.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2032201,
+      "stable_id": 33113,
+      "title": "Help Male Health&Safety Inspector clear the corner",
+      "description": "Run an errand at hub_dockside.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2778036,
+    2778037,
+    2778067,
+    2778068,
+    2778084,
+    2778085,
+    2778087,
+    2778228,
+    2780609,
+    2780612
+  ]
+}

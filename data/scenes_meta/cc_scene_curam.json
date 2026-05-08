@@ -1,0 +1,213 @@
+{
+  "sector_id": 100105,
+  "scene_name": "cc_scene_curam",
+  "category": "district",
+  "display_name": "Curam",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60010500,
+      "name": "McKensie's Sacked Locksmith",
+      "stable_id": 48697,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2010500
+      ],
+      "x": 0.0,
+      "y": 18.0,
+      "h": 11.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1031,
+        "skin": 814,
+        "hair": 1137,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60010501,
+      "name": "Mr. Smith LMN",
+      "stable_id": 48698,
+      "role": "vendor",
+      "title_stable_id": 5,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 22.0,
+      "y": -10.0,
+      "h": 66.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1045,
+        "skin": 817,
+        "hair": 1560,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60010502,
+      "name": "Ms. Smith LMN",
+      "stable_id": 48699,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2010502
+      ],
+      "x": -22.0,
+      "y": -10.0,
+      "h": 298.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 882,
+        "skin": 757,
+        "hair": 1511,
+        "shirt_id": 2446,
+        "legs_id": 2490,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60010503,
+      "name": "Neil Strong",
+      "stable_id": 48700,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": -22.0,
+      "h": 321.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 959,
+        "skin": 808,
+        "hair": 1567,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60010504,
+      "name": "Stiletto' Spillane",
+      "stable_id": 48701,
+      "role": "vendor",
+      "title_stable_id": 2,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.32,
+      "y": 17.29,
+      "h": 258.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1034,
+        "skin": 808,
+        "hair": 1314,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60010505,
+      "name": "Tamara Crown",
+      "stable_id": 48702,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2010505
+      ],
+      "x": 24.05,
+      "y": -12.32,
+      "h": 138.6,
+      "appearance": {
+        "body_type": 3,
+        "face": 912,
+        "skin": 758,
+        "hair": 1132,
+        "shirt_id": 2369,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60010506,
+      "name": "Tiziano 'Tiny Tim' Mazzanti",
+      "stable_id": 48703,
+      "role": "vendor",
+      "title_stable_id": 1,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -24.39,
+      "y": -9.99,
+      "h": 270.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 970,
+        "skin": 809,
+        "hair": 1533,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2010500,
+      "stable_id": 33113,
+      "title": "McKensie's Sacked Locksmith needs eyes on the streets",
+      "description": "Patrol cc_scene_curam and report any trouble.",
+      "faction": "curam",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2010502,
+      "stable_id": 33113,
+      "title": "Ms. Smith LMN needs eyes on the streets",
+      "description": "Patrol cc_scene_curam and report any trouble.",
+      "faction": "curam",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2010505,
+      "stable_id": 33113,
+      "title": "Tamara Crown needs eyes on the streets",
+      "description": "Patrol cc_scene_curam and report any trouble.",
+      "faction": "curam",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

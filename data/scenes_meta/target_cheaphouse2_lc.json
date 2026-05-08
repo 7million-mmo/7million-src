@@ -1,0 +1,74 @@
+{
+  "sector_id": 100157,
+  "scene_name": "target_cheaphouse2_lc",
+  "category": "target",
+  "display_name": "Cheaphouse2 Lc",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60015700,
+      "name": "Cahal 'Birdy' MacKenna",
+      "stable_id": 33240,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2015700
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 305.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 997,
+        "skin": 816,
+        "hair": 1420,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60015701,
+      "name": "Enrica Baritone",
+      "stable_id": 33241,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 113.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1020,
+        "skin": 813,
+        "hair": 1559,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2015700,
+      "stable_id": 33113,
+      "title": "Cahal 'Birdy' MacKenna has a score to settle",
+      "description": "Hit the target at target_cheaphouse2_lc.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    822831
+  ]
+}

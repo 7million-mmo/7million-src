@@ -1,0 +1,74 @@
+{
+  "sector_id": 100216,
+  "scene_name": "target_condo1_li",
+  "category": "target",
+  "display_name": "Condo1 Li",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60021600,
+      "name": "Mulan Rouge",
+      "stable_id": 25812,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 118.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1050,
+        "skin": 813,
+        "hair": 1547,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60021601,
+      "name": "Olivia 'Kisses' Fidanza",
+      "stable_id": 25813,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2021601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 324.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 812,
+        "hair": 1138,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2021601,
+      "stable_id": 33113,
+      "title": "Olivia 'Kisses' Fidanza has a score to settle",
+      "description": "Hit the target at target_condo1_li.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1998382
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100118,
+  "scene_name": "pub_lb",
+  "category": "pub",
+  "display_name": "Lb",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60011800,
+      "name": "",
+      "stable_id": 28062,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 77.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1043,
+        "skin": 814,
+        "hair": 1556,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60011801,
+      "name": "Biels Nohr",
+      "stable_id": 29196,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011801
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 270.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 809,
+        "hair": 1548,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60011802,
+      "name": "Bill Jobs",
+      "stable_id": 29197,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011802
+      ],
+      "x": -2.58,
+      "y": 0.39,
+      "h": 7.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 978,
+        "skin": 808,
+        "hair": 498,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2011801,
+      "stable_id": 33113,
+      "title": "Biels Nohr owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2011802,
+      "stable_id": 33113,
+      "title": "Bill Jobs owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    539261
+  ]
+}

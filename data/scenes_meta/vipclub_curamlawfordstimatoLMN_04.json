@@ -1,0 +1,93 @@
+{
+  "sector_id": 100341,
+  "scene_name": "vipclub_curamlawfordstimatoLMN_04",
+  "category": "vipclub",
+  "display_name": "Curamlawfordstimatolmn 04",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60034100,
+      "name": "Donna Generosa HQ",
+      "stable_id": 51855,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 11.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 907,
+        "skin": 754,
+        "hair": 1493,
+        "shirt_id": 2382,
+        "legs_id": 2447,
+        "shoes_id": 2371
+      }
+    },
+    {
+      "oid": 60034101,
+      "name": "Orabella 'Odds' Docente HQ",
+      "stable_id": 51856,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 312.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 969,
+        "skin": 817,
+        "hair": 1537,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60034102,
+      "name": "Dante Pacini HQ",
+      "stable_id": 51857,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034102
+      ],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 63.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 995,
+        "skin": 812,
+        "hair": 1567,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034102,
+      "stable_id": 33113,
+      "title": "Dante Pacini HQ has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "curam",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

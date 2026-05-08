@@ -1,0 +1,74 @@
+{
+  "sector_id": 100040,
+  "scene_name": "target_bowlingalley_la",
+  "category": "target",
+  "display_name": "Bowlingalley La",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60004000,
+      "name": "Cyndy Hugs",
+      "stable_id": 7300,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2004000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 193.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 948,
+        "skin": 755,
+        "hair": 1425,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60004001,
+      "name": "DJ Beastie",
+      "stable_id": 7301,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 104.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 993,
+        "skin": 815,
+        "hair": 1375,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2004000,
+      "stable_id": 33113,
+      "title": "Cyndy Hugs has a score to settle",
+      "description": "Hit the target at target_bowlingalley_la.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    539262
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sector_id": 100002,
+  "scene_name": "Minimarket",
+  "category": "misc",
+  "display_name": "Minimarket",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60000200,
+      "name": "Simenon Tubbs",
+      "stable_id": 15842,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2000200
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 100.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1050,
+        "skin": 809,
+        "hair": 1421,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2000200,
+      "stable_id": 33113,
+      "title": "Lend Simenon Tubbs a hand",
+      "description": "Help out near Minimarket.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    712082
+  ]
+}

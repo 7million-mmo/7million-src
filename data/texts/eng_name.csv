@@ -1,0 +1,1428 @@
+2;Tamara;Tamara
+3;Spike;Spike
+4;Tom;Tom
+5;Jerry;Jerry
+6;Clothes Vendor;Clothes Vendor
+8;Terry;Terry
+9;Jenny;Jenny
+11;Gugh Hrant;Gugh Hrant
+12;Bag Vendor;Bag Vendor
+13;test_level_waypoints___npc01;Jessica
+14;Suzie;Suzie
+15;Tools Vendor;Tools Vendor
+543;MiniGameNPC;MiniGameNPC
+1013;MaxTestGuard;MaxTestGuard
+1037;Trailer_Cowboy;Trailer_Cowboy
+1046;Trailer_BlackSkirt;Trailer_BlackSkirt
+1047;Trailer_Dress_Sport;Trailer_Dress_Sport
+1061;Trailer_Male_Cowboy;Trailer_Male_Cowboy
+1062;Trailer_Male_Sports;Trailer_Male_Sports
+1063;Trailer_Male_Smoking;Trailer_Male_Smoking
+1070;Trailer_Male_naked;Trailer_Male_naked
+1072;Maria;Maria
+1073;Trailer_Dancer_2;Trailer Dancer
+1074;Trailer_Dancer_3;Trailer Dancer
+1075;Trailer_Dancer_4;Trailer Dancer
+1076;Trailer_Dancer_5;Trailer Dancer
+1077;Trailer_Dancer_6;Trailer Dancer
+1078;Trailer_Dancer_7;Trailer Dancer
+1079;Trailer_Dancer_8;Trailer Dancer
+1171;Trailer_Dancer_6 (Copy);Trailer Dancer
+1172;Trailer_Dancer_1 (Copy);Trailer Dancer
+1173;Trailer_Dancer_4 (Copy);Trailer Dancer
+1174;Trailer_Dancer_2 (Copy);Trailer Dancer
+1175;Trailer_Dancer_8 (Copy);Trailer Dancer
+1176;Trailer_Dancer_5 (Copy);Trailer Dancer
+1177;Trailer_Dancer_3 (Copy);Trailer Dancer
+1178;Trailer_Dancer_7 (Copy);Trailer Dancer
+1312;[L] Mr. Smith;Mr. Smith
+1313;[L] Lilly Felon;Lilly Felon
+1314;[L] Barton Pink;Barton Pink
+1316;[L] Peter 'Junior' McClusky;Peter 'Junior' McClusky
+1317;[L] Emily 'Einstein' DeChapelle;Emily 'Einstein' DeChapelle
+1318;[L] Archibald Loach;Archibald Loach
+1319;[L] Dave 'Pics' Koslowski;Dave 'Pics' Koslowski
+1320;[L] Britney Smears;Britney Smears
+1321;[L] Joey 'Fingers' Arakas;Joey 'Fingers' Arakas
+1322;[L] Gilda Vamp;Gilda Vamp
+1323;[L] Stinger Bell;Stinger Bell
+1324;[L] Natalie 'Sugar' Coleman Lawford ABCD;Natalie 'Sugar' Coleman
+1325;[L] Lauren Ralph;Lauren Ralph
+1326;[L] Oma 'Magpie' Little;Oma 'Magpie' Little
+1327;[L] Danielle 'Dusty' Springfield;Danielle 'Dusty' Springfield
+1328;[L] Elliot 'Shuffles' Silva;Elliot 'Shuffles' Silva
+1329;[L] Frank 'Craps' Castle;Frank 'Craps' Castle
+1330;[L] Maria Lopez;Maria Lopez
+1331;[L] Jane Galliano;Jane Galliano
+1332;[L] Will 'Eightball' Jackson;Will 'Eightball' Jackson
+1333;[C] Kim 'Pixie' Gallagher Curam ABCD;Kim 'Pixie' Gallagher
+1334;[C] Seamus 'James' Joyce;Seamus 'James' Joyce
+1335;[C] Wheezer Quinn;Wheezer Quinn
+1336;[C] Padraig 'Scotty' McDougal;Padraig 'Scotty' McDougal
+1337;[C] Rosie 'Tapster' O'Connell;Rosie 'Tapster' O'Connell
+1339;[C] Declan 'Legs' Murphy;Declan 'Legs' Murphy
+1340;[C] Barry 'Bruiser' Collins;Barry 'Bruiser' Collins
+1342;[C] Mary 'Money' McLaren;Mary 'Money' McLaren
+1343;[C] Susie 'Vicious';Susie 'Vicious'
+1344;[C] Reggie Gray;Reggie Gray
+1345;[C] Romeo Maguire;Romeo Maguire
+1346;[C] Juliet Coogan;Juliet Coogan
+1348;[C] Moira 'Blackfingers' Quinn;Moira 'Blackfingers' Quinn
+1349;[C] Ronnie Gray;Ronnie Gray
+1350;[C] Albert 'Bumblebore';Albert 'Bumblebore'
+1351;[C] Dogbreath' Daisy;Dogbreath' Daisy
+1352;[C] Red O'Dare;Red O'Dare
+1353;[C] 'Sailor' O'Malley;'Sailor' O'Malley
+1354;[C] Lucky Eddie;Lucky Eddie
+1356;[C] Shirley 'Reborn' McLane;Shirley 'Reborn' McLane
+1357;[C] Shane 'No-Tooth' McGowan;Shane 'No-Tooth' McGowan
+1358;[C] Sailor O Donell;Sailor O Donell
+1682;[L] Bodyguard;Bodyguard
+1694;guard;Guard
+1948;[C] Janie 'Rotten';Janie 'Rotten'
+3012;guard_warehouse;Guard
+3015;Screenshot_Char F01;Screenshot_Char F01
+3016;Screenshot_Char M01;Screenshot_Char M01
+3017;Screenshot_Char F02;Screenshot_Char F02
+3018;Screenshot_Char F03;Screenshot_Char F03
+3019;Screenshot_Char M02;Screenshot_Char M02
+3020;Screenshot_Char M03;Screenshot_Char M03
+3021;Screenshot_Char M04;Screenshot_Char M04
+3022;Screenshot_Char F04;Screenshot_Char F04
+3023;Screenshot_Char F05;Screenshot_Char F05
+3024;Screenshot_Char F06;Screenshot_Char F06
+3025;Screenshot_Char M05;Screenshot_Char M05
+3027;Screenshot_Char M06;Screenshot_Char M06
+3144;[ScriptingTest]Guard;[ScriptingTest]Guard
+3170;[ScriptingTest]Broadcaster;[ScriptingTest]Broadcaster
+3211;[ScriptingTest]Stash;[ScriptingTest]Stash
+3250;PrisonGuard_01;Prison Guard
+3257;PrisonGuard_02;Prison Guard
+3265;PrisonGuard_03;Prison Guard
+3266;PrisonGuard_04;Prison Guard
+3267;PrisonGuard_05;Prison Guard
+3274;PrisonGuest_01;Prison Guest
+3275;PrisonGuest_02;Prison Guest
+3301;PrisonGuest_03;Prison Guest
+3302;PrisonGuard_06;Prison Guard
+3303;PrisonGuard_07;Prison Guard
+3360;PrisonGuard_08;Prison Guard
+3366;Screenshot_Char "Sailor" O"Malley;Screenshot_Char "Sailor" O"Malley
+3367;Screenshot_Char Bigmouth" Finegan;Screenshot_Char Bigmouth" Finegan
+3368;Screenshot_Char Brown Eyed" Jill;Screenshot_Char Brown Eyed" Jill
+3369;Screenshot_Char Bull"s Agent;Screenshot_Char Bull"s Agent
+3370;Screenshot_Char Dogbreath" Daisy;Screenshot_Char Dogbreath" Daisy
+3371;Screenshot_Char Janie "Rotten";Screenshot_Char Janie "Rotten"
+3372;Screenshot_Char Juliet Coogan;Screenshot_Char Juliet Coogan
+3373;Screenshot_Char Lucky Eddie;Screenshot_Char Lucky Eddie
+3374;Screenshot_Char Mary "Money" McLaren;Screenshot_Char Mary "Money" McLaren
+3375;Screenshot_Char Moira "Blackfingers";Screenshot_Char Moira "Blackfingers"
+3376;Screenshot_Char Moonshine"s Agent;Screenshot_Char Moonshine"s Agent
+3377;Screenshot_Char Padraig "Scotty" McDougal;Screenshot_Char Padraig "Scotty" McDougal
+3378;Screenshot_Char Red O"Dare;Screenshot_Char Red O"Dare
+3379;Screenshot_Char Reggie Gray;Screenshot_Char Reggie Gray
+3380;Screenshot_Char Romeo Maguire;Screenshot_Char Romeo Maguire
+3381;Screenshot_Char Ronnie Gray;Screenshot_Char Ronnie Gray
+3382;Screenshot_Char Susie "Vicious";Screenshot_Char Susie "Vicious"
+3383;Screenshot_Char Wheezer Quinn;Screenshot_Char Wheezer Quinn
+3384;Screenshot_Char Barton Pink;Screenshot_Char Barton Pink
+3385;Screenshot_Char Dave "Pics" Koslowski;Screenshot_Char Dave "Pics" Koslowski
+3572;[G]_flowershop_plus_security_01;Guard
+3599;[G]_flowershop_plus_security_02;Guard
+3631;[G]_tinplantD_guard_01;Guard
+3632;[G]_tinplantD_worker_01;Guard
+3633;[G]_tinplantD_worker_02;Guard
+3634;[G]_tinplantD_worker_03;Guard
+3635;[G]_tinplantD_worker_04;Guard
+3713;[G]_locksmith_security_01;Guard
+3731;citylibrary01_cl_guard_01;Guard
+3732;citylibrary01_cl_guard_02;Guard
+3733;citylibrary01_cl_guard_03;Guard
+3734;citylibrary01_cl_guard_04;Guard
+3735;citylibrary01_cl_guard_05;Guard
+3736;citylibrary01_cl_guard_06;Guard
+4086;[G]_locksmith_f_security_01;Guard
+4292;[G]_motel_receptionist_01;Receptionist
+4333;[G]_boxingclub_ci_guard_01;Guard
+4337;[G]_motel_cleaner_01;Cleaning Man
+4390;[G]_apart4D_resident_01;Resident
+4494;[G]_diner_chef_01;Diner Chef
+4495;[G]_diner_chef_02;Diner Chef
+4692;[G]_cheaphotelLF_security_01;Guard
+4731;[G]_multiplex_security_01;Guard
+4743;[G]_multiplex_security_02;Guard
+4744;[G]_multiplex_security_03;Guard
+5066;[G]_casino_guard_02;Security Guard
+5067;[G]_casino_guard_01;Security Guard
+5068;[G]_casino_guard_03;Security Guard
+5069;[G]_casino_guard_04;Security Guard
+5070;[G]_casino_guard_05;Security Guard
+5072;[N]_casino_croupier_01;Croupier
+5075;[N]_casino_croupier_04;Croupier
+5076;[N]_casino_croupier_06;Croupier
+5077;[N]_casino_croupier_05;Croupier
+5078;[N]_casino_femalepatron_02;Casino Guest
+5079;[N]_casino_femalepatron_01;Casino Guest
+5080;[N]_casino_femalepatron_03;Casino Guest
+5081;[N]_casino_malepatron_01;Casino Guest
+5082;[N]_casino_malepatron_03;Casino Guest
+5083;[N]_casino_malepatron_02;Casino Guest
+5417;[G]_cheaphouse2_lb_resident_02;Resident
+5418;[G]_cheaphouse_3_resident_01;Resident
+5429;[G]_market_guard_01;Guard
+5430;[G]_market_guard_02;Guard
+5431;[G]_market_guard_01;Guard
+5432;[G]_market_guard_02;Guard
+5433;[G]_market_guard_05;Guard
+5434;[G]_market_guard_03;Guard
+5435;[G]_market_guard_07;Guard
+5444;[G]_boxCGuard01;Guard
+5636;MiniGameItemVendor;MiniGameVendor
+5753;[G]_musicworkshop_plus_owner_01;Security
+5762;[G]_musicworkshop_plus_craftsman_01;Security
+5805;[G]_freight2D_guard_01;Guard
+5996;[L] Hooker Harris;Hooker Harris
+6054;[G]_musicworkshop_security_01;Security
+6055;[G]_musicworkshop_security_02;Security
+6407;[G]_tanning_cleaner_01;Cleaning Staff
+7288;[L] 'Handsome' Johnny Hansen;'Handsome' Johnny Hansen
+7289;[L] Alexandria 'Lex' Sharif;Alexandria 'Lex' Sharif
+7290;[C] Alfred 'Dusty' Babbington;Alfred 'Dusty' Babbington
+7293;[L] Bernie Apple;Bernie Apple
+7294;[C] Siobhan 'Boots' Wallace;Siobhan 'Boots' Wallace
+7295;[C] Butch Cagney;Butch Cagney
+7296;[S] Cahal 'Birdy' MacKenna;Cahal 'Birdy' MacKenna
+7297;[L] Cash Guevera;Cash Guevera
+7298;[L] Cian Mulligan;Cian Mulligan
+7299;[C] Cuthbert 'Fossil' Darling;Cuthbert 'Fossil' Darling
+7300;[L] Cyndy Hugs;Cyndy Hugs
+7301;[L] DJ Beastie;DJ Beastie
+7302;[L] Daniel 'Danny Boy' Gardner;Daniel 'Danny Boy' Gardner
+7305;[L] David Stone;David Stone
+7307;[C] Derek 'Buster' Mulholland;Derek 'Buster' Mulholland
+7308;[L] Dice the Bounty Hunter;Dice the Bounty Hunter
+7309;[C] Dick Branston;Dick Branston
+7310;[C] Dirty' Dan Rogers;Dirty' Dan Rogers
+7311;[C] Donald 'Doc' O'Keefe;Donald 'Doc' O'Keefe
+7312;[L] Donna Versacio;Donna Versacio
+7313;[C] Double 'Barrel' Barry;Double 'Barrel' Barry
+7314;[C] Dwayne Hudsucker;Dwayne Hudsucker
+7315;[L] Eddie Moran;Eddie Moran
+7317;[L] Erika 'Flash' Corley;Erika 'Flash' Corley
+7318;[C] Eva 'Eyes' Marceau;Eva 'Eyes' Marceau
+7319;[C] Fighting' Joe Callahan;Fighting' Joe Callahan
+7320;[C] Fiona 'Moonshine' McCarthy;Fiona 'Moonshine' McCarthy
+7321;[C] Fran 'Frankie' Skinner;Fran 'Frankie' Skinner
+7322;[L] Gentleman' George Martin;Gentleman' George Martin
+7323;[L] Harvey 'Sleazy' Stern;Harvey 'Sleazy' Stern
+7324;[L] Jane Charity;Jane Charity
+7325;[L] Jean Claude Van Hamme;Jean Claude Van Hamme
+7326;[L] Jerry Lyndgard;Jerry Lyndgard
+7327;[C] Jim Doyle;Jim Doyle
+7328;[C] Jimmy Pigeon;Jimmy Pigeon
+7329;[C] Joey Hammer;Joey Hammer
+7330;[L] Jolina 'Angel' Gardner;Jolina 'Angel' Gardner
+7331;[C] Jonny Nail;Jonny Nail
+7332;[L] Lucien Fox;Lucien Fox
+7333;[L] Lucy Woo;Lucy Woo
+7334;[C] Lump' Adams;Lump' Adams
+7335;[C] Lynda Lohan;Lynda Lohan
+7336;[C] Maggie Swank;Maggie Swank
+7337;[S] Mario Mullet;Mario Mullet
+7338;[S] Martin 'Bull' O'Connor;Martin 'Bull' O'Connor
+7339;[C] Marvin 'Goon' O'Reilly;Marvin 'Goon' O'Reilly
+7341;[C] Maureen 'Ice Queen' Maher;Maureen 'Ice Queen' Maher
+7342;[C] Maurice Grimm;Maurice Grimm
+7343;[C] Mean Fiddler;Mean Fiddler
+7344;[C] Megan 'Goth' Mansen;Megan 'Goth' Mansen
+7345;[L] Mel Mariachi;Mel Mariachi
+7346;[L] Member 39;Member 39
+7347;[L] Member 6;Member 6
+7348;[L] Member 8;Member 8
+7349;[C] Michael 'Dark' Knight;Michael 'Dark' Knight
+7350;[C] Michael 'Professor' MacCain;Michael 'Professor' MacCain
+7351;[L] Ms. Smith;Ms. Smith
+7352;[L] Neil Strong;Neil Strong
+7353;[C] Nick Greer;Nick Greer
+7354;[L] Nicola 'Cheats' Leeson;Nicola 'Cheats' Leeson
+7355;[S] Olive Baroni;Olive Baroni
+7357;[S] Paper' Mario Patrone;Paper' Mario Patrone
+7358;[C] Patrick 'Black Paddy' Mulligan;Patrick 'Black Paddy' Mulligan
+7359;[C] Patrick 'Brickwall' Boyle;Patrick 'Brickwall' Boyle
+7360;[C] Patrick 'Weepy' Willow;Patrick 'Weepy' Willow
+7361;[C] Pearse 'Bigmouth' Finegan Curam ABCD;Pearse 'Bigmouth' Finegan
+7362;[C] Penelope Braithwaite;Penelope Braithwaite
+7363;[L] Peter 'Viking' Skiild;Peter 'Viking' Skiild
+7364;[L] Pip Marlowe;Pip Marlowe
+7365;[L] Porter 'Southpaw' Andrews;Porter 'Southpaw' Andrews
+7366;[C] Posie' Simmons;Posie' Simmons
+7367;[C] Robbie Gray;Robbie Gray
+7368;[C] Robert 'Wheeler' Harris;Robert 'Wheeler' Harris
+7369;[C] Rorke O'Hara;Rorke O'Hara
+7370;[C] Ryan Adams;Ryan Adams
+7371;[L] Sarah Gunderson;Sarah Gunderson
+7372;[C] Scrapyard Joe;Scrapyard Joe
+7373;[C] Sergeant Walker;Sergeant Walker
+7374;[L] Shotgun Chavez;Shotgun Chavez
+7375;[C] Sideways Sammy;Sideways Sammy
+7376;[C] Smash & Grab Sally;Smash & Grab Sally
+7377;[L] Stick-up Castro;Stick-up Castro
+7378;[C] 'Truck' Morrison;'Truck' Morrison
+7379;[L] Tyler Urban;Tyler Urban
+7380;[L] Vera Bernbaum;Vera Bernbaum
+7381;[L] Vinnie 'Man' Malovsky;Vinnie 'Man' Malovsky
+7382;[C] Virtuous Vinnie;Virtuous Vinnie
+7383;[L] Wayne 'Fanboy' Beavis;Wayne 'Fanboy' Beavis
+7384;[L] Wendel 'Bud' Black P.I;Wendel 'Bud' Black P.I
+7385;[C] William 'Bookworm' Beckett;William 'Bookworm' Beckett
+8492;[G]_bowalley_plus_security_01;Security Guard
+8493;[G]_bowalley_plus_security_02;Security Guard
+8606;[G]_apart4D_resident_02;Resident
+8607;[G]_apart4D_resident_03;Resident
+8629;[C] Boosh's Cousin;Boosh's Cousin
+8630;[C] Boosh's Cousin 2;Boosh's Cousin
+8799;[L] Antonio Bandolero;Antonio Bandolero
+8857;[G]_tanning_staff_01;Staff
+8859;[G]_tanning_staff_02;Staff
+8861;[G]_tanning_staff_03;Staff
+8862;[L] Esmeralda Lopez;Esmeralda Lopez
+8863;[G]_tanning_staff_04;Staff
+8864;[G]_tanning_staff_05;Staff
+8865;[C] Mary 'Money' McLaren - Vendor;'More Money' McFlaren
+8872;[G]_tanning_patron_02;Guest
+8873;[G]_tanning_patron_01;Guest
+8874;[G]_tanning_patron_03;Guest
+8875;[G]_tanning_patron_04;Guest
+8876;[G]_tanning_patron_05;Guest
+8894;[C] Susie 'Vicious' Gang Member 1;South-Side Gang Member
+8895;[C] Susie 'Vicious' Gang Member 2;South-Side Gang Member
+8896;[C] Susie 'Vicious' Gang Member 3;South-Side Gang Member
+8902;[C] Janie 'Rotten' Gang Member 1;North-Side Gang Member
+8903;[C] Janie 'Rotten' Gang Member 2;North-Side Gang Member
+8904;[C] Janie 'Rotten' Gang Member 3;North-Side Gang Member
+8907;[C] Janie 'Rotten' Gang Member 4;North-Side Gang Member
+8911;[L] Basketball Kid 1;Basketball Kid
+8914;[L] Basketball Kid 2;Basketball Kid
+8920;[L] Gilda Vamp Girl 1;Gilda Vamp's Girl
+8921;[L] Gilda Vamp Girl 2;Gilda Vamp's Girl
+8925;[L] Gilda Vamp Rocker Bodyguard;Gilda Vamp's Bodyguard
+8926;[L] Stinger Bell Gang Member 1;Stinger Bell's Crook
+8927;[L] Stinger Bell Gang Member 2;Stinger Bell's Crook
+8928;[C] Pearse 'Bigmouth' Girlfriend;Pearse 'Bigmouth' Girlfriend
+9038;[G]_musicpalace_security_01;Security
+9087;[G]_musicpalace_security_04;Security
+9088;[G]_musicpalace_security_03;Security
+9089;[G]_musicpalace_security_02;Security
+9170;[L] Mick Haggard;Mick Haggard 
+9381;[G]_cheaphotelCE_security_01;Security
+9391;Trailer_Male_Sports (Copy);Trailer_Male_Sports (Copy)
+9392;[C] 'Boosh' Brannigan;'Boosh' Brannigan
+9393;[C] 'Daring' Dan Sullivan;'Daring' Dan Sullivan
+9646;[G]_cheaphotelCF_security_01;Security
+9647;[G]_grandstand_guard_01;Guard
+9648;[G]_grandstand_guard_03;Guard
+9649;[G]_grandstand_guard_02;Guard
+9831;[G]_flowershopG_security_01;Guard
+9850;[G]_cheaphotelLG_security_01;Security
+10088;[G]_machine_guard_01;Guard
+10089;[G]_machine_guard_02;Guard
+10179;[G]_distillery_guard_02;Guard
+10180;[G]_distillery_guard_01;Guard
+10313;z_outfit_catsuit_yellow;z_outfit_catsuit_yellow
+10314;z_outfit_catsuit_green;z_outfit_catsuit_green
+10316;z_outfit_catsuit_black;z_outfit_catsuit_black
+10325;z_outfit_test;z_outfit_test
+10392;[G]_bankbranch_cj_guard_01;Security Guard
+10393;Screenshot Jolina 'Angel' Gardner;Screenshot Jolina 'Angel' Gardner
+10394;Screenshot Arthur 'Fixer' Eden;Screenshot Arthur 'Fixer' Eden
+10395;Screenshot Vera Bernbaum;Screenshot Vera Bernbaum
+10396;Screenshot Nicola 'Cheats' Leeson;Screenshot Nicola 'Cheats' Leeson
+10397;Screenshot Jerry Lyndgard;Screenshot Jerry Lyndgard
+10398;Screenshot Martin 'Bull' O'Connor;Screenshot Martin 'Bull' O'Connor
+10399;Screenshot Eddie Moran;Screenshot Eddie Moran
+10400;Screenshot Vinnie 'Man' Malovsky;Screenshot Vinnie 'Man' Malovsky
+10401;Screenshot PrisonGuard_01;Screenshot PrisonGuard_01
+10422;z_outfit_test2;z_outfit_test2
+10430;z_outfit_catsuit_black _male;z_outfit_catsuit_black _male
+10444;[C] Arthur 'Fixer' Eden;Arthur 'Fixer' Eden
+10449;z_outfit_mariachi_female;z_outfit_mariachi
+10450;z_outfit_mariachi_male;z_outfit_mariachi_male
+10476;[L] Christina Delores;Christina Delores
+10477;[L] Jackal Brown;Jackal Brown
+10518;z_outfit_1900_male ;z_outfit_1900_male 
+10681;z_outfit_1900_female;z_outfit_1900_female
+10761;z_outfit_beat_male;z_outfit_beat_male
+10764;z_outfit_beat_female;z_outfit_beat_female
+10800;z_outfit_gangstar_male;z_outfit_gangstar_male
+10801;z_outfit_gangstar_female;z_outfit_gangstar_female
+10820;[C] Pearse 'Bigmouth' Finegan Curam EFG;Pearse 'Bigmouth' Finegan
+10857;z_outfit_gangstar_female2;z_outfit_gangstar_female2
+10858;z_outfit_gangstar_male2;z_outfit_gangstar_male2
+10862;z_outfit_panzerknacker_female;z_outfit_panzerknacker_female
+10866;z_outfit_panzerknacker_male;z_outfit_panzerknacker_male
+10892;[G]_office_worker_01;Office Worker
+10999;[G]_mbank_guard_01;Security Guard
+11064;[G]_cinemaF_guard_01;Guard
+11250;z_outfit_ragga_female;z_outfit_rasta_female
+11251;z_outfit_ragga_male;z_outfit_rasta_male
+11262;z_outfit_thriller_male;z_outfit_thriller_male
+11264;z_outfit_thriller_female;z_outfit_thriller_female
+11272;[L] Dino 'Full Dec' Dillo;Dino 'Full Dec' Dillo
+11273;[C] Elisabeth 'Lucky Edi' Davis;Elisabeth 'Lucky Edi' Davis
+11274;[L] Member 22;Member 22
+11275;[L] Rex 'Raw' Shank;Rex 'Raw' Shank
+11293;TestLevelVendor;TestLevelVendor
+11305;z_outfit_razormoon_female;z_outfit_razormoon_female
+11315;z_outfit_razormoon_male;z_outfit_razormoon_male
+11347;[C] Black Market Billy;Black Market Billy
+11348;[L] Miss Daisy;Miss Daisy
+11382;[G]_apart1CF_guard_01;Security
+11383;[G]_apart1CF_guard_02;Security
+11384;[G]_apart1CF_guard_03;Security
+11415;z_outfit_angel;z_outfit_angel
+11435;z_outfit_fifties_female;z_outfit_fifties_female
+11457;[G]_apart2CG_police_01;Police Officer
+11458;[G]_apart2CG_police_02;Police Officer
+11483;z_outfit_fifties_male;z_outfit_fifties_male
+11489;z_outfit_police_female;Police Officer
+11490;z_outfit_police_male;Police Officer
+11523;[G]_musicworkshop_l_security_01;Security
+11525;[G]_musicworkshop_l_security_02;Security
+11682;z_outfit_test3;z_outfit_test3
+11689;[C] Barkeeper CA_1;Jim O'Flaherty
+11690;[C] Mr. Muinteoir;Mr. Muinteoir
+11691;[C] Sister Diolaim;Sister Diolaim
+11692;[C] Barkeeper CB_1;Ronan O'Grien
+11693;[C] CIA Instructor 1 B;CIA Instructor
+11694;[C] Sister Diolaim 1 B;Sister Diolaim
+11695;[C] Barkeeper CC_1;Amy O'Connell
+11696;[C] CIA Instructor 1 C;CIA Instructor
+11697;[C] Sister Diolaim 2 C;Sister Diolaim
+11698;[C] Barkeeper CC_2;Doyle O'Reilly
+11699;[C] CIA Instructor 1 A;CIA Instructor
+11700;[C] Sister Diolaim 1 C;Sister Diolaim
+11701;[C] Barkeeper CD_1;Tara O'Boyle
+11702;[C] CIA Instructor 1 D;CIA Instructor
+11703;[C] Sister Diolaim 1 D;Sister Diolaim
+11704;[L] Barkeeper LA_1;Johnny Tapster
+11707;[L] Barkeeper LB_2;Frankie Tapster
+11708;[L] Trainer 2 B;Preciosa 'Feebles' Fernando
+11709;[L] Chen 'Mr. Fixit' Dao LB_1;Chen 'Mr. Fixit' Dao
+11710;[L] Barkeeper LC_3;Jimmy Tapster
+11711;[L] Trainer 3 C;Agata 'Feebles' Fernando
+11712;[L] Chen 'Mr. Fixit' Dao LC_2;Chen 'Mr. Fixit' Dao
+11803;[TEST] Questgiver A;[TEST] Questgiver A
+11804;[TEST] Questgiver B;[TEST] Questgiver B
+11812;z_outfit_test4;z_outfit_test4
+11814;z_outfit_test5;z_outfit_test5
+11838;[test_level_d]Guard01;[test_level_d]Guard01
+11861;z_outfit_test6;z_outfit_test6
+11912;[TEST] GangMan;[TEST] GangMan
+12094;[G]_penthouseLF_cleaner_01;Cleaning Staff
+12095;[G]_penthouseLF_concierge_01;Concierge
+12277;[G]_locksmithG_locksmith_01;Guard
+12390;[G]_casino2_guard_01;Guard
+12391;[G]_casino2_guard_02;Guard
+12392;[G]_casino2_guard_03;Guard
+12393;[G]_casino2_guard_04;Guard
+12538;z_outfit_christmas_female;z_outfit_christmas_female
+12539;z_outfit_santa_male;z_outfit_santa_male
+12540;z_outfit_santa_female;z_outfit_santa_female
+13590;[L] Chen 'Mr. Fixit' Dao;Chen 'Mr. Fixit' Dao
+13591;[C] Dave 'Stand-In' Daglow;Dave 'Stand-In' Daglow
+13593;[L] Estefania 'Feebles' Fernando;Estefania 'Feebles' Fernando
+13594;[C] Jon 'Saturday Johnny' McLaughlin;Jon 'Saturday Johnny' McLaughlin
+14149;TestLevelVendor TWO;TestLevelVendor TWO
+14154;[test_level_b]NPC01;[test_level_b]NPC01
+14530;[C] Mr. Rogers;Mr. Rogers
+14618;[L] Niko Laus;Claus Santa
+14619;[C] Niko Laus;Claus Santa
+14620;[L] Christl Kind;Miss Santa
+14621;[C] Christl Kind;Miss Santa
+14691;[G]_musicworkshop_security_01 (Copy);Security
+14693;[L] Mia 'Elvis' Vega;Mia 'Elvis' Vega
+14697;[L] Gerlinde 'Gerli' Friday;Gerlinde 'Gerli' Friday
+14698;[L] Edward 'Napstar' Fenning;Edward 'Napstar' Fenning
+14814;[L] Will 'Eightball' Jackson Gang Member 1;Will 'Eightball' Jackson's Gang Member
+14815;[L] Will 'Eightball' Jackson Gang Member 2;Will 'Eightball' Jackson's Gang Member
+14816;[L] Peter 'Junior' McClusky Gang Member 1;Peter 'Junior' McClusky's Associate
+14817;[L] Porter 'Southpaw' Andrews Gang Member 1;Porter 'Southpaw' Andrews' Friend
+14818;[L] Porter 'Southpaw' Andrews Gang Member 2;Porter 'Southpaw' Andrews' Friend
+14819;[L] Mel Mariachi Gang Member 1;Mel Mariachi's Gang Member
+14820;[L] Cyndy Hugs Gang Member 1;Cyndy Hugs' Gang Member
+14969;[G]_penthouseLE_cleaner_01;Cleaner
+14970;[G]_penthouseLE_concierge_01;Concierge
+14985;[G]_cheaphotelLF_security_02;Security
+15309;[L] Barkeeper LE_1;Casey Tapster
+15311;[L] Barkeeper LF_1;Markie Tapster
+15312;[L] Barkeeper LG_1;Josie Tapster
+15313;[C] Barkeeper CE_1;Norah O'Leary
+15314;[C] Barkeeper CF_1;Cullan O'Shea
+15315;[C] Barkeeper CG_1;Taran O'Donnel
+15316;[C] Sister Diolaim 1 E;Sister Diolaim
+15317;[C] Sister Diolaim 1 F;Sister Diolaim
+15318;[C] Sister Diolaim 1 G;Sister Diolaim
+15319;[L] Chen 'Mr. Fixit' Dao LE_1;Chen 'Mr. Fixit' Dao
+15320;[L] Chen 'Mr. Fixit' Dao LF_1;Chen 'Mr. Fixit' Dao
+15321;[L] Chen 'Mr. Fixit' Dao LG_1;Chen 'Mr. Fixit' Dao
+15346;[TEST]KristiansScriptingDummy;[TEST] Trainer
+15401;[C] CIA Instructor Outside 1;CIA Instructor
+15402;[C] CIA Instructor Outside 2;CIA Instructor
+15403;[C] CIA Instructor Outside 3;CIA Instructor
+15404;[C] CIA Instructor Outside 5;CIA Instructor
+15405;[L] Trainer Outside 1;Lopita 'Feebles' Fernando
+15406;[L] Trainer Outside 2;Lopita 'Feebles' Fernando
+15407;[L] Trainer Outside 3;Lopita 'Feebles' Fernando
+15408;[L] Trainer 1 A;Julieta 'Feebles' Fernando
+15409;[S] Don Antonio "Tony" Baritone;Don Antonio 'Tony' Baritone
+15410;[C] Ian 'The' McKensie;Ian "The" McKensie
+15447;[TEST] Questgiver C;[TEST] Questgiver C
+15528;[N]_grandstand_barkeeper_01;Grandstand Barkeeper
+15529;[N]_grandstand_receiptionist_01;Grandstand Receptionist
+15534;[G]_grandstand_cashier_01;Cashier
+15540;[N]_grandstand_guest_01;Guest
+15541;[N]_grandstand_guest_02;Guest
+15646;[G]_vipretirementJ_waiter;Waiter
+15647;[G]_vipretirementJ_security;Security
+15648;[G]_vipretirementJ_cleaner;Cleaner
+15649;[G]_vipretirementJ_clerk;Clerk
+15650;[G]_vipretirementJ_wyomingjones;Wyoming Jones
+15767;MiniGameQuestor;MiniGameQuestor
+15840;z_outfit_test7;z_outfit_test7
+15842;[L] Simenon Tubbs;Simenon Tubbs
+15978;[N]_boxingI_receiptionist_01;Receptionist
+16229;[G]_rndfacilityLi_clerk;Clerk
+16230;[G]_rndfacilityLi_guard_02;Guard
+16231;[G]_rndfacilityLi_guard_01;Guard
+16233;[G]_rndfacilityLi_guard_03;Guard
+16589;[G]_condoLi_resident_01;Resident
+16590;[G]_condoLi_resident_02;Resident
+16735;[G]_freight2D_guard_01;Guard
+17011;[G]_boxingclub_cc_guard_01;Guard
+17031;[TEST] CityQuestGiverA;[TEST] CityQuestGiverA
+17034;[TEST] CityQuestVendor;[TEST] CityQuestVendor
+17041;[TEST] NonCityQuestGiverA;[TEST] NonCityQuestGiverA
+17042;[TEST] NonCityQuestGiverB;[TEST] NonCityQuestGiverB
+17050;[TEST] CityQuestGiverB;[TEST] CityQuestGiverB
+17093;[N]_recStoreCC_vendor_01;Vendor
+17137;[C] Offstore_Keeper;Shop Keeper
+17179;[G]_flowershopG_security_02;Security
+17203;z_outfit_cook;z_outfit_cook
+17238;z_outfit_bobo_u3;z_outfit_bobo_u3
+17286;z_outfit_lobowski;z_outfit_lobowski
+17287;z_outfit_test8;z_outfit_test8
+17295;z_outfit_sevensuperman;z_outfit_test9
+17323;z_outfit_test10;z_outfit_test10
+17603;[N]_cheapmotel_receptionist_01;Receptionist
+17872;[G]DinerLCGuard01;Cook
+17966;[N]_cheaphotel_lg_receptionist;Receptionist
+18059;[N]_casino2_croupier_01;Croupier
+18060;[N]_casino2_malepatron_03;Guest
+18061;[N]_casino2_malepatron_02;Guest
+18062;[N]_casino2_malepatron_01;Guest
+18063;[N]_casino2_femalepatron_03;Guest
+18064;[N]_casino2_femalepatron_02;Guest
+18065;[N]_casino2_femalepatron_01;Guest
+18066;[N]_casino2_croupier_06;Croupier
+18067;[N]_casino2_croupier_05;Croupier
+18068;[N]_casino2_croupier_04;Croupier
+18476;MiniGamePlanVendor;MiniGamePlanVendor
+18477;MiniGameQuestItemVendor;MiniGameQuestItemVendor
+18485;[L] Cowgirl;Cowgirl
+18486;[L] Belle Lawford ABCD;Belle
+18488;[L] Queenie;Queenie
+18489;[L] Sweets;Sweets
+18494;[L] Doll;Doll
+18495;[L] Edward 'King' Fisk;Edward 'King' Fisk
+18499;[L] Ike the Bike;Ike the Bike
+18502;[L] James 'Chuckles' Cagney;James 'Chuckles' Cagney
+18513;[L] Matt 'Bard' Simpson Lawford EFG;Matt 'Bard' Simpson
+18518;[L] Walter Sobchak;Walter Sobchak
+18543;[L] The Plaza Man L;The Plaza Man
+18571;[L]BielsNohr;Biels Nohr
+18575;[C] Benjamin 'Cain' Grim;Benjamin 'Cain' Grim
+18576;[C] Abel Grim;Abel Grim
+18578;[C] Young Brannigan;Young Brannigan
+18620;[C] West Side Gang Maria;Maria
+18621;[C]WestSideGang_Consuela;Consuela
+18622;[C]WestSideGang_Rosalia;Rosalia
+18623;[C]WestSideGang_Teresita;Teresita
+18624;[C] The Plaza Man C;The Plaza Man
+18625;[C] Ike the Bike;Ike the Bike
+18626;[C] Bobo;Bobo
+18627;[C] Bobo's Manager;Bobo's Manager
+18628;[C] Matt 'Bard' Simpson Curam IJ;Matt 'Bard' Simpson
+18629;[C] Officer CD;Anonymous Officer
+18631;[C] Officer CE;Anonymous Officer
+18644;[L] Wave;Wave
+18647;[L] Wave's Driver;Wave's Driver
+18648;[C]Guard;Guard
+18656;[L] Ol'Labouski;Ol'Labouski
+18657;MiniGameQuestorTestor;MiniGameQuestorTestor
+18658;[L]pub_vis_m_01;Pub Guest
+18659;[L]pub_vis_m_02;Pub Guest
+18660;[L]pub_vis_m_03;Pub Guest
+18661;[L]pub_vis_m_04;Pub Guest
+18662;[L]pub_vis_f_01;Pub Guest
+18663;[L]pub_vis_f_02;Pub Guest
+18664;[L]pub_vis_f_03;Pub Guest
+18665;[L]pub_vis_f_04;Pub Guest
+21225;[N]_cheaphotelLF_receiptionist_01;Receptionist
+21390;[S] Ike the Bike;Ike the Bike
+21409;[L] Sergio 'Stalkerazzi' Pliskin;Sergio 'Stalkerazzi' Pliskin
+21632;MiniGameQuestorTestor (Copy);teleportTest01
+22651;[C] CIA Instructor Outside 4;CIA Instructor
+22652;[L] Trainer Outside 4;Lopita 'Feebles' Fernando
+22653;[L] Trainer Outside 5;Lopita 'Feebles' Fernando
+22683;[TEST] Trainer;[TEST] Trainer
+22684;z_outfit_sevensupergirl;z_outfit_sevensupergirl
+22704;[L] Gamona Man L;Gamona Man
+22742;[S] The Plaza Man S;The Plaza Man
+22763;[C] 'Fatty' Manning;[C] 'Fatty' Manning
+22848;[N]_pizzashackSC_chef01;Chef
+22915;[S] Donnie Dampo;Donnie Dampo
+22918;z_outfit_bunny;z_outfit_bunny
+22924;z_outfit_starcrew01_kork;z_outfit_starcrew01_kork
+22925;z_outfit_starcrew_schrotti;z_outfit_starcrew_schrotti
+22926;z_outfit_starcrew_spogg;z_outfit_starcrew_spogg
+22927;z_outfit_joker;z_outfit_joker
+22928;z_outfit_metal;z_outfit_metal
+23012;[G]_pennyarcadeSC_guard_01;Guard
+23019;[N]_offlicenseSC_owner_01;Shop Owner
+23362;[G]_penthouse1SF_concierge_01;Concierge
+23363;[G]_penthouse1SF_cleaner_01;Cleaner
+23460;[S] Bookie 1;Bookie
+23464;[S] Bookie 1;Bookie
+23465;[S] Bookie 3;Bookie
+23466;[S] Bookie 2;Bookie
+23467;[S] Bookie 3;Bookie
+23469;[S] Bookie 1;Bookie
+23480;[G]_penthouse2SF_concierge_01;Concierge
+23482;[G]_penthouse2SF_resident_01;Resident
+23527;[G]_pennyarcadeSC_guard_02;Guard
+23591;[N]_cheaphotelSE_receptionist_01;Receptionist
+23592;[G]cheaphotel_se_guard01;Security
+23598;[S] Bookie 2;Bookie
+23614;[S] Bookie 4;Bookie
+23615;[S] Bookie 3;Bookie
+23640;[S] Bookie 5;Bookie
+23643;[S] Bookie 2;Bookie
+23644;[S] Bookie 6;Bookie
+23813;[G]_theatre_guard_01;Guard
+23814;[G]_theatre_magician_01;Magician
+23840;MiniGameScriptStarter;MiniGameScriptStarter
+23920;[G]_fishmongersSE_guard_01;Guard
+23924;[G]_fishmongersSE_guard_02;Guard
+23925;[G]_fishmongersSE_guard_03;Guard
+24621;[G]_icecreamparlourSF_chef_01;Chef
+24771;[G]_auctioneer_sf_guard_01;Guard
+24772;[G]_auctioneer_sf_guard_02;Guard
+24773;[G]_auctioneer_sf_guard_03;Guard
+24774;[G]_auctioneer_sf_guard_04;Guard
+24776;[S]_auctioneers_Judy_Baritone;Guiliana 'Judy' Baritone
+24989;[G]_icecreamparlour2SD_chef_01;Chef
+24991;[G]_arena1_sd_staff;Staff Member
+24992;[G]_arena2_sd_staff;Staff Member
+25026;[S]_arenagroundfloor_sg_sales;Sales Person
+25032;[G]_pizzashackSD_thug;Thug
+25074;[G]_pennyarcade_se_guard;Guard
+25131;[N]_cathedralSE_restorer_01;Restorer
+25132;[G]_cathedralSE_priest_01;Priest
+25133;[G]_cathedralSE_priest_02;Priest
+25134;[G]_cathedralSE_priest_03;Priest
+25135;[G]_cathedralSE_priest_04;Priest
+25136;[G]_cathedralSE_priest_05;Priest
+25137;[G]_cathedralSE_priest_06;Priest
+25138;[G]_cathedralSE_priest_07;Priest
+25139;[G]_cathedralSE_priest_08;Priest
+25212;[N]_cathedralSE_priest_09;Priest
+25317;[S]Little Angelo;Little Angelo
+25412;[N]_cheaphotelSE_dealer_01 ;Dealer 
+25796;[S] Bepi Bacchus;Bepi Bacchus
+25798;[S] Ernesto 'Guppy' Gallo;Ernesto 'Guppy' Gallo
+25799;[S] Fabio 'Flatfoot' Fausto;Fabio 'Flatfoot' Fausto
+25800;[S] Fabulous' Voudini;Fabulous' Voudini
+25801;[S] Father Antonio;Father Antonio
+25802;[S] Frankie 'Scoops' Sarpico;Frankie 'Scoops' Sarpico
+25803;[S] Gloria Rocco;Gloria Rocco
+25804;[S] Jackie 'Moo' LaMotta;Jackie 'Moo' LaMotta
+25805;[S] Jimmy 'Tilt' Tycho;Jimmy 'Tilt' Tycho
+25806;[S] Joseph 'Joey' Rocco;Joseph 'Joey' Rocco
+25807;[S] Lil Angelo Rocco;Lil Angelo Rocco
+25808;[S] Livia 'Mama' DeAngelis;Livia 'Mama' DeAngelis
+25809;[S] Marlin 'Old Man' Garupa;Marlin 'Old Man' Garupa
+25810;[S] Marlon 'One Coin' Fandango;Marlon 'One Coin' Fandango
+25811;[S] Maurizio 'Jokes' Pacini;Maurizio 'Jokes' Pacini
+25812;[S] Mulan Rouge;Mulan Rouge
+25813;[S] Olivia 'Kisses' Fidanza;Olivia 'Kisses' Fidanza
+25814;[S] Paolo 'Paulie' DiNero;Paolo 'Paulie' DiNero
+25815;[S] Roberto 'Nose' Ferella;Roberto 'Nose' Ferella
+25816;[S] Roxanne 'Letters' Amoretti;Roxanne 'Letters' Amoretti
+25817;[S] Samuel 'Big Sammy' Balboa;Samuel 'Big Sammy' Balboa
+25818;[S] Savio 'Sal' Pacini;Savio 'Sal' Pacini
+25819;[S] Tito 'Carousel' Grimaldi;Tito 'Carousel' Grimaldi
+25820;[S] Uncle Fabrizio;Uncle Fabrizio
+25821;[S] Vitto 'Cones' Corlione;Vitto 'Cones' Corlione
+25857;[S] 'Big' Vito Daniele;'Big' Vito Daniele
+25858;[S] 'Black' Sophia Moreno;'Black' Sophia Moreno
+25859;[S] Bruno 'Bambino' Leone;Bruno 'Bambino' Leone
+25860;[S] Brutus 'Bambino' Leone;Brutus 'Bambino' Leone
+25861;[S] Carlita Pacini;Carlita Pacini
+25862;[S] Dean Calosso;Dean Calosso
+25863;[S] Franco 'Forgetful Frank' Franzetti;Franco 'Forgetful Frank' Franzetti
+25864;[S] Guiliana 'Judy' Baritone;Guiliana 'Judy' Baritone
+25865;[S] Jacomo 'Jazz' Palumberi;Jacomo 'Jazz' Palumberi
+25866;[S] Maria DeAngelis;Maria DeAngelis
+25867;[S] Sister 'Theresa' Fidanza;Sister 'Theresa' Fidanza
+25868;[S] Sister Venus Ciccone;Sister Venus Ciccone
+26267;[G]_hauntedhouseSC_guard_01;Guard
+26268;[G]_hauntedhouseSC_guard_02;Guard
+26269;[G]_hauntedhouseSC_operator_01;Funride Operator
+26289;[S] Barkeeper SF_4;Piero Barista
+26290;[S] Barkeeper SC_2;Beppino Barista
+26291;[S] Barkeeper SE_3;Cesare Barista
+26292;[S] Barkeeper SA_1;Giacomo Barista
+26293;[S] Barkeeper SG_5;Salvatore Barista
+26298;[S] Maestro 'Odds' Docente;Maestro 'Odds' Docente
+26299;[S] Donna Generosa SA;Donna Generosa
+26300;[S] Harlequin;Harlequin
+26301;[S] Trigger Happy;Trigger Happy
+26302;[S] Sore Thumbs;Sore Thumbs
+26303;[S] Button Masher;Button Masher
+26305;[S] Donna Generosa SC;Donna Generosa
+26306;[S] Donna Generosa SE;Donna Generosa
+26307;[S] Donna Generosa SF;Donna Generosa
+26308;[S] Donna Generosa SG;Donna Generosa
+26345;[S] Drunkard;Drunkard
+26554;[S] Captain McCarthy;Captain McCarthy
+26875;[S] Father Virgil;Father Virgil
+27014;[L] ArmoredVanDriver;Van Driver
+27272;[S] Vendor 01-05;Alba Affare
+27303;[S] Vendor 11-15;Adriana Affare
+27305;[L] Vendor 06-10;Chandra Chanal
+27306;[C] Vendor 01-05;Muirenn Margáil
+27337;[C] Vendor 06-10;Megan Margáil
+27338;[S] Vendor 06-10;Allegria Affare
+27340;[C] Vendor 11-15;Maire Margáil
+27707;[C] [CC_IH] Tools Vendor 05-10;Margáil
+27927;[S] Gamona Man S;Gamona Man
+27928;[C] Gamona Man C;Gamona Man
+27929;[L] Gamona Lady L;Gamona Lady
+27930;[S] Gamona Lady S;Gamona Lady
+27931;[C] Gamona Lady C;Gamona Lady
+27950;[S] Benedetta 'Black Betty' D'Alimonte;Benedetta 'Black Betty' D'Alimonte
+27951;[S] Speakeasy' Mancini;Speakeasy' Mancini
+27962;[S] Delivery Man;Delivery Man
+27970;[S] Kim 'Pixie' Gallagher;Kim 'Pixie' Gallagher
+28062;Delete [Gamona];Gamona Man
+29196;[L] Biels Nohr;Biels Nohr
+29197;[L] Bill Jobs;Bill Jobs
+29198;[C] Dr. 'Pills' Donovan;Dr. 'Pills' Donovan
+29199;[S] Fredo 'Lounger' DiNero;Fredo 'Lounger' DiNero
+29200;[S] Jack 'Joker' Costello;Jack 'Joker' Costello
+29201;[C] Jackie Sparrow;Jackie Sparrow
+29202;[C] Lurcher' Smith;Lurcher' Smith
+29203;[L] Tweak' Hoyzer;Tweak' Hoyzer
+29249;[C] Fiona 'Moonshine' McCarthy;Fiona 'Moonshine' McCarthy
+30220;[L] Natalie 'Sugar' Coleman Lawford IJ;Natalie 'Sugar' Coleman
+30248;[S] Orabella 'Odds' Docente 2;Orabella 'Odds' Docente
+30249;[S] Orlanda 'Odds' Docente 3;Orlanda 'Odds' Docente
+30250;[S] Ornella 'Odds' Docente 4;Ornella 'Odds' Docente
+30251;[S] Orsina 'Odds' Docente 5;Orsina 'Odds' Docente
+30252;[S] Orabella 'Odds' Docente SA;Orabella 'Odds' Docente
+30253;[S] Orabella 'Odds' Docente SC;Orabella 'Odds' Docente
+30254;[S] Orabella 'Odds' Docente SE;Orabella 'Odds' Docente
+30255;[S] Orabella 'Odds' Docente SF;Orabella 'Odds' Docente
+30256;[S] Orabella 'Odds' Docente SG;Orabella 'Odds' Docente
+30257;[S] Ottavia 'Odds' Docente 1;Ottavia 'Odds' Docente
+30287;z_outfit_c_reputation_female;z_outfit_c_reputation_female
+30288;z_outfit_c_reputation_male;z_outfit_c_reputation_male
+30289;z_outfit_l_reputation_male;z_outfit_l_reputation_male
+30296;z_outfit_l_reputation_female;z_outfit_l_reputation_female
+30302;z_outfit_s_reputation_female;z_outfit_s_reputation_female
+30307;[C] Sammy Davis Senior;Sammy Davis Senior
+30311;z_outfit_s_reputation_male;z_outfit_s_reputation_male
+30322;[L] Jack 'Showtime' Palooka;Jack 'Showtime' Palooka
+30323;[L] Nellie Young;Nellie Young
+30459;[L] Jonny Phoenix;Jonny Phoenix
+30460;[L] Dream Triplet Anna;Dream Triplet Anna
+30503;[L] Dream Triplet Bianca;Dream Triplet Bianca
+30540;[L] Dr. Everett V. Scott;Dr. Everett V. Scott
+30541;[L] Elsie Boerwinkle;Elsie Boerwinkle
+30543;[C] Tournament Final's Referee;Tournament Final's Referee
+30544;[L] Tournament Opener's Referee;Tournament Opener's Referee
+30545;[L] Tournament Semi-Final's Referee;Tournament Semi-Final's Referee
+30546;[C] Twitchy' Joe Salerno;Twitchy' Joe Salerno
+30558;[L] Dream Triplet Cindy;Dream Triplet Cindy
+30560;[L] Movie Director A;Director Allen
+30561;[L] Movie Director B;Director Alfred
+30562;[L] Movie Director C;Director Stanley
+30565;[L] Sugar's Bodyguard;Sugar's Bodyguard
+30571;[L] Danny Boy's Female Bodyguard;Danny Boy's Female Bodyguard
+30572;[L] Danny Boy's Male Bodyguard;Danny Boy's Male Bodyguard
+30573;[C] Daring Dan's Female Minder;Daring Dan's Female Minder
+30576;[C] Daring Dan's Male Minder;Daring Dan's Male Minder
+30577;[C] Brickwall's Squeeze;Brickwall's Squeeze
+31469;[G]_rndsecondfloor_li_guard_01;Guard
+31475;z_outfit_cr7_elvis_male;z_outfit_pr7_elvis_male
+31476;z_outfit_cr7_elvis_female;z_outfit_pr7_elvis_female
+31558;[C] Barkeeper CJ_1;Finley O'Rourke
+31559;[C] Sister Diolaim CJ;Sister Diolaim
+31560;[C] CIA Instructor CJ;CIA Instructor
+31561;[L] Barkeeper LJ_1;Lily Tapster
+31563;[L] Trainer LJ;Alvara 'Feebles' Fernando
+31564;[L] Chen 'Mr. Fixit' Dao LJ;Chen 'Mr. Fixit' Dao
+31622;z_outfit_cr7_monroe;z_outfit_pr7_monroe
+31624;z_outfit_cr7_monroe_male;z_outfit_pr7_monroe_male
+31743;z_outfit_cr2to6_like_a_virgin;z_outfit_pr2to6_like_a_virgin
+31766;[G]_condo2LK_resident_01;Resident
+31834;[S] Grandhotel Cook;Cook
+31850;[S] Grandhotel Receptionist;Receptionist
+31920;z_outfit_dr8;z_outfit_dr8
+31924;z_outfit_dr2_4;z_outfit_dr2_4
+31925;z_outfit_dr5_7;z_outfit_dr5_7
+32125;[S] Hoodz 1;Bodyguard
+32126;[S] Hoodz 2;Rapstar
+32127;[S] Hoodz 3;Rapstar
+32128;[S] Hoodz 4;Rapstar
+32129;[S] Hoodz 5;Rapstar
+32130;[S] Hoodz 6;Rapstar
+32131;[S] Hoodz 7;Rapstar
+32392;[G]_distilleryCK_guard_01;Guard
+32393;[G]_distilleryCK_guard_02;Guard
+32398;[G]_distilleryCK_guard_03;Guard
+32399;[G]_distilleryCK_guard_04;Guard
+32764;[G]_ChapelSH_Priest_01;Priest
+32780;z_outfit_pr2to6_male;z_outfit_pr2to6_male
+32804;z_outfit_pr2to6_female;z_outfit_pr2to6_female
+32814;[G]_ChapelSH_Priest_02;Priest
+32815;[G] ChapelSH Congregation 01;Congregation
+32819;[G] ChapelSH Congregation 02;Congregation
+32820;[G]_cathedralSE_priest_01 (Copy);Priest
+32829;[G] ChapelSH Congregation 03;Congregation
+32835;[G] ChapelSH Congregation 04;Congregation
+32836;[G] ChapelSH Congregation 05;Congregation
+32841;[G] ChapelSH Congregation 06;Congregation
+32930;[G]_garmentfactory1SK_guard_01;Guard
+32932;[G]_garmentfactory1SK_guard_02;Guard
+33107;[C] Curam Referee;Curam Referee
+33108;[L] Lawford Referee;Lawford Referee
+33109;[U] Master Of The Tournament;Master Of The Tournament
+33110;[S] Stimato Referee;Stimato Referee
+33125;[S] Antonio Vivaldi XIII;Antonio Vivaldi XIII
+33126;[L] Arnold Reagan Jr;Arnold Reagan Jr
+33127;[L] Bud 'Confidential' Ellroy;Bud 'Confidential' Ellroy
+33128;[S] Calvin Kline;Calvin Kline
+33129;[S] Don Kang;Don Kang
+33130;[S] Emiliana 'The Whip' Ferella;Emiliana 'The Whip' Ferella
+33131;[S] Enrico 'Ermine' Costello;Enrico 'Ermine' Costello
+33132;[S] Fortune Gallo;Fortune Gallo
+33133;[L] Guy Foley;Guy Foley
+33134;[L] Hunter 'Jess' Thomson;Hunter 'Jess' Thomson
+33135;[S] Manny 'Maestro' Angelotti;Manny 'Maestro' Angelotti
+33136;[S] Roberto 'Little Cesar' diNero;Roberto 'Little Cesar' diNero
+33237;[S] 'Umberto 'Stitch' Piro;'Umberto 'Stitch' Piro
+33238;[L] Belle Stimato HK;Belle
+33239;[S] Bootleg' Lazlo;Bootleg' Lazlo
+33240;[C] Cahal 'Birdy' MacKenna;Cahal 'Birdy' MacKenna
+33241;[S] Enrica Baritone;Enrica Baritone
+33242;[S] Father Petrelli;Father Petrelli
+33243;[S] Fiorella 'Fio' Franzetti;Fiorella 'Fio' Franzetti
+33244;[C] Georgie 'Watchman' Kelling;Georgie 'Watchman' Kelling
+33245;[S] Lizzie Creo;Lizzie Creo
+33246;[C] Martha 'Mrs Bull' O'Connor;Martha 'Mrs Bull' O'Connor
+33247;[C] Martin 'Bull' O'Connor;Martin 'Bull' O'Connor
+33248;[S] Pasquale 'Junior' Verretti;Pasquale 'Junior' Verretti
+33250;[S] Widow 'Moe' Pavese;Widow 'Moe' Pavese
+33361;[G]_tinningplant_guard_01;Guard
+33377;[G]_tinningplant_guard_02;Guard
+33567;[G]_garmentfactory2SK_guard_01;Guard
+33568;[G]_garmentfactory2SK_guard_02;Guard
+33569;[G]_garmentfactory2SK_guard_03;Guard
+33574;z_outfit_pr7_male;z_outfit_pr7_male
+33575;z_outfit_pr7_female;z_outfit_pr7_female
+33593;[G]_fishmongersSH_guard_01;Guard
+33732;[G]_printworks_ch_guard_01;Guard
+33883;[G]_operahouse_guard_01;Ticket Vendor
+33895;[G]_operahouse_guard_02;Guard
+33896;[G]_operahouse_guard_03;Guard
+33898;[S] Guiliana 'Judy' Baritone Operahouse;Guiliana 'Judy' Baritone
+33899;[S] Emiliana 'The Whip' Ferella Operahouse;Emiliana 'The Whip' Ferella
+33958;[S] Pasquale 'Junior' Verretti Operahouse;Pasquale 'Junior' Verretti
+34058;[L] Danny Boy's Female Bodyguard (Copy);Danny Boy's Female Bodyguard
+34059;[L] Porter 'Southpaw' Andrews Gang Member 2 (Copy);Porter 'Southpaw' Andrews Gang Member
+34060;[L] Will 'Eightball' Jackson Gang Member 1 (Copy);Will 'Eightball' Jackson Gang Member
+34061;[L] Will 'Eightball' Jackson Gang Member 2 (Copy);Will 'Eightball' Jackson Gang Member
+34062;[L] Esmeralda Lopez (Copy);Esmeralda Lopez (Copy)
+34306;[C] Male Health&Safety Inspector;Health&Safety Inspector
+34335;[C] Tag-inator Crewmember 1;Tag-inator Crewmember
+34497;[C] Female Health&Safety Inspector;Health&Safety Inspector
+34498;[C] Tag-inator Crewmember 2;Tag-inator Crewmember
+34499;[C] Tag-inator Crewmember 3;Tag-inator Crewmember
+34502;[C] Tag-inator Crewmember 4;Tag-inator Crewmember
+34524;[S] Franco 'Forgetful Frank' Franzetti Stimato IJ;Franco 'Forgetful Frank' Franzetti
+34572;[C] Pearse 'Bigmouth' Finegan Stimato HK;Pearse 'Bigmouth' Finegan
+34604;[C] Moonshine's Duellist;Moonshine's Duellist
+34605;[S] Sal's Duellist;Sal's Duellist
+34607;[L] Eightball's Duellist;Eightball's Duellist
+34608;[U] Stevie Steelberg;Stevie Steelberg
+34609;[U] Brett Pitt;Brett Pitt
+34610;[U] Elton Joan;Elton Joan
+34611;[U] Tim Cruise;Tim Cruise
+34612;[U] Victoria Buckingham;Victoria Buckingham
+34613;[U] Jon Bovi;Jon Bovi
+34614;[U] Jimmy Deep;Jimmy Deep
+34615;[U] Will Smitts;Will Smitts
+34616;[U] Julia Richards;Julia Richards
+34617;[U] Anastasia Jolie;Anastasia Jolie
+34618;[U] Jay-X;Jay-X
+34619;[U] Megan Foxx;Megan Foxx
+34627;[S] Sal's Driver;Sal's Driver
+34628;[C] Andrea 'Agita' Bellaci;Andrea 'Agita' Bellaci
+34629;[C] Dean 'Mean' Martin;Dean 'Mean' Martin
+34630;[S] Sacco Franzetti;Sacco Franzetti
+34639;[C] Barkeeper CK_1;Teague O'Doherty
+34640;[L] Barkeeper LK_1;Rosy Tapster
+34641;[S] Barkeeper SJ_1;Vittore Barista
+34642;[S] Barkeeper SK_1;Antonio Barista
+34643;[C] Sister Diolaim CK;Sister Diolaim
+34644;[C] CIA Instructor CK;CIA Instructor
+34645;[L] Trainer LK;Marquita 'Feebles' Fernando
+34646;[L] Chen 'Mr. Fixit' Dao LK;Chen 'Mr. Fixit' Dao
+34647;[S] Orabella 'Odds' Docente SJ;Orabella 'Odds' Docente
+34648;[S] Orabella 'Odds' Docente SK;Orabella 'Odds' Docente
+34649;[S] Donna Generosa SJ;Donna Generosa
+34650;[S] Donna Generosa SK;Donna Generosa
+34676;z_outfit_toxicsuit;z_outfit_toxicsuit
+34688;[C] Vendor 15-17;Muirenn Margáil
+34690;[L] Vendor 15-17;Greta Gucci
+34693;[S] Vendor 17-19;Amadea Affare
+34711;z_outfit_movieville_wigopera;z_outfit_movieville_wigopera
+34718;[L] Vendor 17-19;Brenda Bennetun
+34719;[C] Vendor 19-21;Morrigan Margáil
+34722;[S] Vendor 19-21;Annunziata Affare
+44692;[G]labyrinth_cm_archeologist01;Archaeologist
+44693;[G]labyrinth_cm_archeologist02;Archaeologist
+44694;[G]labyrinth_cm_archeologist04;Archaeologist
+44705;[G]labyrinth_cm_archeologist05;Archaeologist
+44706;[G]labyrinth_cm_archeologist03;Archaeologist
+44707;[G]labyrinth_cm_worker01;Worker
+44708;[G]labyrinth_cm_worker02;Worker
+44709;[G]labyrinth_cm_worker03;Worker
+44712;2009-05-14 13:09:15.13832111;2009-05-14 13:09:15.13832111
+44713;[G]labyrinth_cm_worker04;Worker
+44714;[G]labyrinth_cm_worker05;Worker
+45310;[G]_cityprison_wing01_guard01;Guard
+45311;[G]_cityprison_wing01_guard02;Guard
+45312;[G]_cityprison_wing01_guard03;Guard
+45313;[G]_cityprison_wing01_guard04;Guard
+45432;[G]labyrinth_cm_timer01;Mr. Timer
+45442;z_outfit_test_monastery_monk;z_outfit_test_monastery_monk
+45469;[G]test_level_a_timer01;[G]test_level_a_timer01
+45576;[G]_sciencemuseumLL_guard_01;Guard
+45577;[G]_sciencemuseumLL_guard_02;Guard
+45578;[G]_sciencemuseumLL_guard_03;Guard
+45579;[G]_sciencemuseumLL_guard_04;Guard
+45580;[G]_sciencemuseumLL_guard_05;Guard
+45581;[G]_sciencemuseumLL_guard_06;Guard
+45582;[G]_sciencemuseumLL_guard_07;Guard
+45583;[N]_sciencemuseumLL_scientist_01;Professor
+45771;[G]_artmuseumSL_guard01;Guard
+45772;[G]_artmuseum_sl_guard_02;Guard
+45773;[G]_artmuseum_sl_guard_03;Guard
+45774;[N]_artmuseumSL_driver;Driver
+45775;[G]_cityhallSN_guard01;Guard
+45776;[G]_cityhallSN_guard02;Guard
+45801;[G]_mausoleumLN_guard01;Guard
+45803;2009-05-18 18:32:0010;2009-05-18 18:32:0010
+45804;2009-05-18 18:32:0011;2009-05-18 18:32:0011
+45805;2009-05-18 18:34:0812;2009-05-18 18:34:0812
+45807;2009-05-18 18:34:0813;2009-05-18 18:34:0813
+45808;2009-05-18 18:34:0814;2009-05-18 18:34:0814
+45809;[G]_citylibrary02_cl_librarian_01;Librarian
+45810;[G]_citylibrary02_cl_librarian_02;Librarian
+45811;[G]_citylibrary02_cl_librarian_03;Librarian
+45812;[G]_citylibrary02_cl_librarian_04;Librarian
+46106;[G]_nightclub1LL_guard_01;Guard
+46108;[G]_nightclub1LL_thief_01;Thief
+46599;[N]mainbank_sm_henchman;Henchman
+46725;[S]_Grandhotel_CL_Cook_01;Cook
+46726;[S]_Grandhotel_CL_Receptionist_01;Receptionist
+46727;[G]_Grandhotel_CL_Guard_01;Guard
+46809;[C] CIA Instructor CE;CIA Instructor
+46810;[C] CIA Instructor CF;CIA Instructor
+46811;[C] CIA Instructor CG;CIA Instructor
+46812;[L] Trainer LE;Gabriela 'Feebles' Fernando
+46813;[L] Trainer LF;Lupita 'Feebles' Fernando
+46814;[L] Trainer LG;Marcela 'Feebles' Fernando
+46816;MiniGameGlobalTrainer;MiniGameToolVendor
+47899;[G]mainbank_sm_timer01;[G]mainbank_sm_timer01
+48257;[L] Emily 'Einstein' DeChapelle LMN;Emily 'Einstein' DeChapelle
+48258;[S] Livia 'Mama' DeAngelis LMN;Livia 'Mama' DeAngelis
+48259;[C] Pearse 'Bigmouth' Finegan Stimato LMN;Pearse 'Bigmouth' Finegan
+48552;[L] Sweets LMN;Sweets
+48683;[S] 'Mudraker' Papini;'Mudraker' Papini
+48684;[L] Barnaby The Bouncer;Barnaby The Bouncer
+48685;[S] Boss Don Antonio 'Tony' Baritone;Boss Don Antonio 'Tony' Baritone
+48686;[C] Bullethead' Ryan;Bullethead' Ryan
+48687;[C] Caitleen 'Cat' MacDermott;Caitleen 'Cat' MacDermott
+48688;[L] Christine 'Chrissy' Lawford;Christine 'Chrissy'
+48689;[S] Dante Pacini;Dante Pacini
+48690;[L] Ex-Casino Royale Croupier;Ex-Casino Royale Croupier
+48691;[S] Ex-Communiated Monk;Ex-Communiated Monk
+48692;[S] Gia 'Foxy' Volpone;Gia 'Foxy' Volpone
+48693;[C] Harvey 'Hawk';Harvey 'Hawk'
+48694;[C] Ian 'The' McKensie;Ian 'The' McKensie
+48695;[S] Jacomo 'Jazz' Palumberi LMN;Jacomo 'Jazz' Palumberi
+48696;[C] Liam 'Chief' Kelly;Liam 'Chief' Kelly
+48697;[C] McKensie's Sacked Locksmith;McKenzie's Sacked Locksmith
+48698;[L] Mr. Smith LMN;Mr. Smith
+48699;[L] Ms. Smith LMN;Ms. Smith
+48700;[C] Neil Strong;Neil Strong
+48701;[S] Stiletto' Spillane;Stiletto' Spillane
+48702;[L] Tamara Crown;Tamara Crown
+48703;[S] Tiziano 'Tiny Tim' Mazzanti;Tiziano 'Tiny Tim' Mazzanti
+48923;[G]_casino_wing02_guard_01;Guard
+48924;[G]_casino_wing02_guard_02;Guard
+48925;[G]_casino_wing02_guard_03;Guard
+48926;[G]_casino_wing02_guard_04;Guard
+48927;[G]_casino_wing02_guard_05;Guard
+48928;[G]_casino_wing02_guard_06;Guard
+48929;[G]_casino_wing02_guard_07;Guard
+48930;[G]_casino_wing02_guard_08;Guard
+48937;[L] Chrissy's Henchwoman;Chrissy's Henchwoman
+48940;[S] Dante's Henchman;Dante's Henchman
+48941;[N]MausoleumCN Ghost Poet ;Ghost Poet 
+48946;[U] City Official;City Official
+48947;[L] Frankie Sylvester;Frankie Sylvester
+48949;[L] Dean Barton;Dean Barton
+48950;[S] Stimato Goodfella 1;Stimato Goodfella
+48951;[S] Stimato Goodfella 2;Stimato Goodfella
+48952;[S] Stimato Goodfella 3;Stimato Goodfella
+48953;[S] Stimato Goodfella 4;Stimato Goodfella
+48954;[S] Stimato Goodfella 5;Stimato Goodfella
+48956;[C] Curam Warrior 1;Curam Warrior
+48957;[C] Curam Warrior 2;Curam Warrior
+48958;[C] Curam Warrior 3;Curam Warrior
+48959;[C] Curam Warrior 4;Curam Warrior
+48960;[C] Curam Warrior 5;Curam Warrior
+48961;[L] Sonny Prince Jr.;Sonny Prince Jr.
+48962;[L] Lawford Associate 1;Lawford Associate
+48963;[L] Lawford Associate 2;Lawford Associate
+48964;[L] Lawford Associate 3;Lawford Associate
+48965;[L] Lawford Associate 4;Lawford Associate
+48966;[L] Lawford Associate 5;Lawford Associate
+49050;[C] Curam Warrior 6;Curam Warrior
+49051;[C] Curam Warrior 7;Curam Warrior
+49052;[C] Curam Warrior 8;Curam Warrior
+49053;[C] Curam Warrior 9;Curam Warrior
+49054;[C] Curam Warrior 10;Curam Warrior
+49055;[L] Lawford Associate 6;Lawford Associate
+49056;[L] Lawford Associate 7;Lawford Associate
+49057;[L] Lawford Associate 8;Lawford Associate
+49058;[L] Lawford Associate 9;Lawford Associate
+49059;[L] Lawford Associate 10;Lawford Associate
+49060;[S] Stimato Goodfella 6;Stimato Goodfella
+49061;[S] Stimato Goodfella 7;Stimato Goodfella
+49062;[S] Stimato Goodfella 8;Stimato Goodfella
+49063;[S] Stimato Goodfella 9;Stimato Goodfella
+49064;[S] Stimato Goodfella 10;Stimato Goodfella
+49065;[C] Dirty Dan;Dirty Dan
+49066;[L] Patent Clerk;Patent Clerk
+49067;[U] Pickpocket;Pickpocket
+49068;[U] Architect 1;Architect
+49069;[U] Architect 2;Architect
+49070;[U] Architect 3;Architect
+49071;[U] Architect 4;Architect
+49509;[S] Smoking Vendor;Arabella Affare
+49542;[L] Peter 'Junior' McClusky Operah;Peter 'Junior' McClusky Operah
+49960;z_outfit_swat;z_outfit_test8 (Copy)
+50129;[G]_office1_lm_guard_01;Guard
+50298;[N]_monastery_core_apostolic_imposter;Apostolic Imposter
+50299;[G]_monastery_core_guard_01;Guard
+50300;[G]_monastery_core_guard_02;Guard
+50301;[G]_monastery_core_guard_03;Guard
+50304;[G]_citylibrary01_cl_librarian_01;Guard
+50305;[G]_citylibrary01_cl_librarian_02;Guard
+50306;[G]_citylibrary01_cl_librarian_03;Guard
+50307;[G]_citylibrary01_cl_librarian_04;Guard
+50308;[G]_citylibrary01_cl_librarian_05;Guard
+50309;[G]_citylibrary01_cl_librarian_06;Guard
+50321;[G]_monastery_wing01_headmonk;Monk
+50322;[G]_monastery_wing01_guard_01;Guard
+50323;[G]_monastery_wing01_guard_02;Guard
+50324;[G]_monastery_wing01_guard_03;Guard
+50325;[G]_monastery_wing02_guard_01;Guard
+50326;[G]_monastery_wing02_guard_02;Guard
+50327;[G]_monastery_wing02_guard_03;Guard
+50331;[G]_monastery_wing02_guard_04;Guard
+50733;[C] Barkeeper CL;Charles O'Carrol
+50734;[C] Barkeeper CM;Bradan O'Dunne
+50735;[C] Barkeeper CN;Branna O'Duffy
+50741;[C] CIA Instructor CL;CIA Instructor
+50742;[C] CIA Instructor CM;CIA Instructor
+50743;[C] CIA Instructor CN;CIA Instructor
+50796;[C] Sister Diolaim CL;Sister Diolaim
+50797;[C] Sister Diolaim CM;Sister Diolaim
+50798;[C] Sister Diolaim CN;Sister Diolaim
+50799;[L] Barkeeper LM;Cora Tapster
+50800;[L] Barkeeper LN;Denise Tapster
+50801;[L] Barkeeper LL;Emely Tapster
+50802;[L] Chen 'Mr. Fixit' Dao LL;Chen 'Mr. Fixit' Dao
+50803;[L] Chen 'Mr. Fixit' Dao LM;Chen 'Mr. Fixit' Dao
+50804;[L] Chen 'Mr. Fixit' Dao LN;Chen 'Mr. Fixit' Dao
+50805;[L] Trainer LL;Dorita 'Feebles' Fernando
+50806;[L] Trainer LM;Elena 'Feebles' Fernando
+50807;[L] Trainer LN;Fidelia 'Feebles' Fernando
+50808;[S] Barkeeper SL;Angelo Barista
+50809;[S] Barkeeper SM;Francesco Barista
+50810;[S] Barkeeper SN;Giuseppe Barista
+50811;[S] Donna Generosa SL;Donna Generosa
+50812;[S] Donna Generosa SM;Donna Generosa
+50813;[S] Donna Generosa SN;Donna Generosa
+50814;[S] Orabella 'Odds' Docente SL;Orabella 'Odds' Docente
+50815;[S] Orabella 'Odds' Docente SM;Orabella 'Odds' Docente
+50816;[S] Orabella 'Odds' Docente SN;Orabella 'Odds' Docente
+50877;[C] Vendor 22-25;Mallaidh Margáil
+50879;[L] Vendor 22-25;Francesca Fendi
+50881;[S] Vendor 22-25;Antonella Affare
+51008;[G]mainbank_sm_guard01;Guard
+51009;[G]mainbank_sm_guard02;Guard
+51010;[TEST] Questgiver D;[TEST] Questgiver D
+51091;[L] Vendor 01-05;Angela Armane
+51092;[L] Vendor 11-15;Delilah Diesell
+51093;[L] Pass Vendor;'Bags' Bunny
+51094;[C] [LC_SH_E] Tools Vendor 05-10;'Knock-Off'
+51095;[C] [G] Tools Vendor 05-10;'Hawker'
+51096;[L] [CC_IH] Tools Vendor 05-10;'Buyout'
+51097;[L] [G] Tools Vendor 05-10;Bennetun
+51098;[L] [LC_SH_E] Tools Vendor 05-10;'Bargain'
+51099;[S] [CC_IH] Tools Vendor 05-10;Argentina Affare
+51100;[S] [G] Tools Vendor 05-10;Anna-Maria Affare
+51101;[S] [LC_SH_E] Tools Vendor 05-10;Alberto Affare
+51102;[C] [CC_IH] Tools Vendor 10-15;Margáil
+51103;[C] [G] Tools Vendor 10-15;'Hawker'
+51104;[C] [LC_SH_E] Tools Vendor 10-15;'Knock-Off'
+51105;[C] [CC_IH] Tools Vendor 15-17;Margáil
+51106;[C] [G] Tools Vendor 17-19;'Hawker'
+51107;[C] [LC_SH_E] Tools Vendor 19-21;'Knock-Off'
+51108;[C] [CC_IH] Tools Vendor 21-23;Margáil
+51109;[C] [G] Tools Vendor 21-23;'Hawker'
+51110;[C] [LC_SH_E] Tools Vendor 21-23;'Knock-Off'
+51111;[C] [CC_IH] Tools Vendor 23-25;Margáil
+51112;[C] [G] Tools Vendor 23-25;'Hawker'
+51113;[C] [LC_SH_E] Tools Vendor 23-25;'Knock-Off'
+51114;[L] [CC_IH] Tools Vendor 10-15;'Buyout'
+51115;[L] [G] Tools Vendor 10-15;Bennetun
+51116;[L] [LC_SH_E] Tools Vendor 10-15;'Bargain'
+51117;[L] [LC_SH_E] Tools Vendor 15-17;'Bargain'
+51118;[L] [CC_IH] Tools Vendor 17-19;'Buyout'
+51119;[L] [G] Tools Vendor 19-21;Bennetun
+51120;[L] [CC_IH] Tools Vendor 21-23;'Buyout'
+51121;[L] [G] Tools Vendor 21-23;Bennetun
+51122;[L] [LC_SH_E] Tools Vendor 21-23;'Bargain'
+51123;[L] [CC_IH] Tools Vendor 23-25;'Buyout'
+51124;[L] [G] Tools Vendor 23-25;Bennetun
+51125;[L] [LC_SH_E] Tools Vendor 23-25;'Bargain'
+51126;[S] [CC_IH] Tools Vendor 10-15;Adalberta Affare
+51127;[S] [G] Tools Vendor 10-15;Adelina Affare
+51128;[S] [LC_SH_E] Tools Vendor 10-15;Antonio Affare
+51129;[S] [G] Tools Vendor 15-17;Adina Affare
+51130;[S] [LC_SH_E] Tools Vendor 17-19;Arno Affare
+51131;[S] [CC_IH] Tools Vendor 19-21;Adora Affare
+51132;[S] [CC_IH] Tools Vendor 21-23;Agathe Affare
+51133;[S] [G] Tools Vendor 21-23;Aida Affare
+51134;[S] [LC_SH_E] Tools Vendor 21-23;Adriano Affare
+51135;[S] [CC_IH] Tools Vendor 23-25;Alanna Affare
+51136;[S] [G] Tools Vendor 23-25;Alexa Affare
+51137;[S] [LC_SH_E] Tools Vendor 23-25;Alfonso Affare
+51143;[N]_fishmongersSE_vendor_01;Fish Vendor
+51144;[N]_fishmongersSE_vendor_02;Fish Vendor
+51145;[N]_fishmongersSE_vendor_03;Fish Vendor
+51146;[N]_fishmongersSE_vendor_04;Fish Vendor
+51147;[N]_fishmongersSE_vendor_05;Fish Vendor
+51148;[N]_fishmongersSE_visitor_01;Market Visitor
+51149;[N]_fishmongersSE_visitor_02;Market Visitor
+51150;[N]_fishmongersSE_visitor_03;Market Visitor
+51151;[N]_fishmongersSE_visitor_04;Market Visitor
+51152;[N]_fishmongersSE_visitor_05;Market Visitor
+51536;[test_level_b]Guard01;[test_level_b]Guard01
+51555;[U] Peace-Cop Betty;Peace-Cop Betty
+51602;[C] Faction Rep Vendor (Female);Curam's Best
+51603;[C] Faction Rep Vendor (Male);Curam's Best
+51604;[L] Faction Rep Vendor (Female);Lawford's Best
+51605;[L] Faction Rep Vendor (Male);Lawford's Best
+51606;[S] Faction Rep Vendor (Female);Stimato's Best
+51607;[S] Faction Rep Vendor (Male);Stimato's Best
+51608;[U] Popularity Rep Vendor (Male);His Majesty
+51609;[U] Popularity Rep Vendor (Female);Her Majesty
+51610;[U] Duelist Rep Vendor Curam (Master);The Master
+51611;[U] Coolness Rep Vendor (Male);The King
+51612;[U] Coolness Rep Vendor (Female);Bombshell
+51613;[U] Duelist Rep Vendor Curam (Apprentice);The Apprentice
+51614;z_outfit_cr2to6_thriller;z_outfit_cr2to6_thriller
+51618;[U] Duelist Rep Vendor Lawford (Apprentice);The Apprentice
+51619;[U] Duelist Rep Vendor Stimato (Apprentice);The Apprentice
+51620;[U] Duelist Rep Vendor Lawford (Master);The Master
+51621;[U] Duelist Rep Vendor Stimato (Master);The Master
+51747;[U] Duelist Rep Vendor General (Apprentice);The Apprentice
+51748;[U] Duelist Rep Vendor General (Master);The Master
+51810;[G]_casino_wing01_guard_10;Guard
+51811;[G]_casino_wing01_guard_11;Guard
+51812;[G]_casino_wing01_guard_12;Guard
+51813;[G]_casino_wing01_poker_guard_02;Guard
+51814;[G]_casino_wing01_blackjack_guard_01;Guard
+51815;[G]_casino_wing01_blackjack_guard_02;Guard
+51816;[G]_casino_wing01_roulette_guard_01;Guard
+51817;[G]_casino_wing01_roulette_guard_02;Guard
+51818;[G]_casino_wing01_guard_09;Guard
+51819;[G]_casino_wing01_poker_guard_01;Guard
+51820;[G]_casino_wing01_craps_guard_01;Guard
+51821;[G]_casino_wing01_craps_guard_02;Guard
+51822;[G]_casino_wing01_guard_13;Guard
+51823;[G]_casino_wing01_guard_14;Guard
+51824;[G]_casino_wing01_guard_15;Guard
+51825;[G]_casino_wing01_guard_16;Guard
+51827;[C] Liam 'Chief' Kelly HQ;Liam 'Chief' Kelly
+51828;[C] Liam 'Chief' Kelly (Copy);Liam 'Chief' Kelly (Copy)
+51829;[C] Maureen 'Ice Queen' Maher HQ;Maureen 'Ice Queen' Maher
+51834;[C] Faction Rep Vendor (Male) HQ;Curam's Best
+51835;[C] Faction Rep Vendor (Female) HQ;Curam's Best
+51836;[C] Sister Diolaim HQ;Sister Diolaim
+51837;[C] CIA Instructor HQ;CIA Instructor
+51839;[L] Gentleman' George Martin HQ;Gentleman' George Martin
+51840;[L] Emily 'Einstein' DeChapelle HQ;Emily 'Einstein' DeChapelle
+51844;[L] Chen 'Mr. Fixit' Dao HQ;Chen 'Mr. Fixit' Dao
+51845;[L] Faction Rep Vendor (Female) HQ;Lawford's Best
+51846;[L] Faction Rep Vendor (Male) HQ;Lawford's Best
+51847;[L] Trainer HQ;Trainer
+51849;[S] Enrica Baritone HQ;Enrica Baritone
+51853;[S] Faction Rep Vendor (Female) HQ;Stimato's Best
+51854;[S] Faction Rep Vendor (Male) HQ;Stimato's Best
+51855;[S] Donna Generosa HQ;Donna Generosa
+51856;[S] Orabella 'Odds' Docente HQ;Orabella 'Odds' Docente
+51857;[S] Dante Pacini HQ;Dante Pacini
+51868;[U] Easy Buy;Easy Buy
+52247;[G]_casinoroyale_core_guard_01;Guard
+52248;[G]_casinoroyale_core_guard_02;Guard
+52249;[N]_casinoroyale_core_supervisor_01;Security Supervisor
+52250;[G]_casinoroyale_core_security_01;Security
+52251;[G]_casinoroyale_core_security_02;Security
+52253;[G]_cityprison_wing01_timer_01;[G]_cityprison_wing01_timer_01
+52570;[N]_casino_wing01_poker_croupier_01;Croupier
+52571;[N]_casino_wing01_craps_croupier_01;Croupier
+52572;[N]_casino_wing01_blackjack_croupier_01;Croupier
+52573;[N]_casino_wing01_roulette_croupier_01;Croupier
+52575;[N]_casino_wing01_dresser_01;Concierge
+52576;[G]_casino_wing01_a_bonus_guard_01;Guard
+52599;[G]_casinoroyale_wing02_timer_01;[G]_casinoroyale_wing02_timer_01 (Copy)
+52924;[G]_cityprisonwing02_guard_01;Guard
+52925;[G]_cityprisonwing02_technician_01;Technician
+52926;[G]_cityprisonwing02_technician_02;Technician
+52927;[G]_cityprisonwing02_inmate_01;Accountant
+52951;[G]_cityprisonwing02_inmate_02;Accountant
+52952;[G]_cityprisonwing02_inmate_03;Accountant
+52981;z_outfit_swat_fem;z_outfit_swat_fem
+52986;[L] Sammy 'Ninja';Sammy 'Ninja'
+52987;[S] Sly 'Knuckles' Bilboa;Sly 'Knuckles' Bilboa
+53003;z_outfit_daredevils;z_outfit_daredevils
+53013;[G]_casino_wing01_craps_vip_guard_01;Guard
+53014;[G]_casino_wing01_poker_vip_guard_01;Guard
+53015;[G]_casino_wing01_blackjack_vip_guard_01;Guard
+53016;[G]_casino_wing01_guard_13;Guard
+53017;[G]_casino_wing01_guard_14;Guard
+53020;2009-06-29 15:59:25.2870428;2009-06-29 15:59:25.2870428
+53022;[G]_casino_wing01_roulette_vip_guard_01;Guard
+53173;[L]_casino_wing01_poker_vip_Mick Haggard;Mick Haggard
+53174;[L]_casino_wing01_roulette_vip_Britney Smears;Britney Smears
+53175;[L]_casino_wing01_craps_vip_Jean Claude Van Hamme;Jean Claude Van Hamme
+53176;[L]_casino_wing01_blackjack_vip_Sonny Prince Jr.;Sonny Prince Jr.
+53177;[L]_casino_wing01_poker_Walter Sobchak;Walter Sobchak
+53178;[L]_casino_wing01_craps_Dave 'Pics' Koslowski;Dave 'Pics' Koslowski
+53180;[N]_casino_wing01_blackjack_malepatron_01;Patron
+53181;[N]_casino_wing01_blackjack_malepatron_02;Patron
+53183;[N]_casino_wing01_blackjack_femalepatron_01;Patron
+53184;[N]_casino_wing01_blackjack_femalepatron_02;Patron
+53185;[N]_casino_wing01_poker_malepatron_01;Patron
+53186;[N]_casino_wing01_poker_malepatron_02;Patron
+53187;[N]_casino_wing01_craps_malepatron_01;Patron
+53188;[N]_casino_wing01_craps_malepatron_02;Patron
+53189;[N]_casino_wing01_roulette_malepatron_01;Patron
+53190;[N]_casino_wing01_roulette_malepatron_02;Patron
+53191;[N]_casino_wing01_poker_femalepatron_01;Patron
+53192;[N]_casino_wing01_poker_femalepatron_02;Patron
+53193;[N]_casino_wing01_craps_femalepatron_01;Patron
+53194;[N]_casino_wing01_craps_femalepatron_02;Patron
+53195;[N]_casino_wing01_roulette_femalepatron_01;Patron
+53196;[N]_casino_wing01_roulette_femalepatron_02;Patron
+53197;[N]_casino_wing01_poker_croupier_02;Croupier
+53198;[N]_casino_wing01_poker_croupier_03;Croupier
+53199;[N]_casino_wing01_poker_vip_croupier_01;Croupier
+53200;[N]_casino_wing01_craps_croupier_03;Croupier
+53201;[N]_casino_wing01_craps_croupier_02;Croupier
+53202;[N]_casino_wing01_craps_vip_croupier_01;Croupier
+53203;[N]_casino_wing01_blackjack_croupier_02;Croupier
+53204;[N]_casino_wing01_blackjack_croupier_03;Croupier
+53205;[N]_casino_wing01_roulette_croupier_03;Croupier
+53206;[N]_casino_wing01_roulette_croupier_02;Croupier
+53207;[N]_casino_wing01_roulette_vip_croupier_01;Croupier
+53208;[N]_casino_wing01_blackjack_vip_croupier_01;Croupier
+53209;[L]_casino_wing01_roulette_vip_Nellie Young;Nellie Young
+53210;[L]_casino_wing01_craps_vip_Dean Barton;Dean Barton
+53211;z_outfit_test4 (Copy);z_outfit_test4 (Copy)
+53212;[L]_casino_wing01_poker_vip_Frankie Sylvester;Frankie Sylvester
+53213;[L]_casino_wing01_blackjack_vip_Jane Galliano;Jane Galliano
+53219;[G]_casino_wing01_entrance_guard_02;Guard
+53220;[G]_casino_wing01_entrance_guard_01;Guard
+53225;[N]_casino_wing01_dresser_02;Concierge
+53226;[L]_casino_wing01_blackjack_Natalie 'Sugar' Coleman;Natalie 'Sugar' Coleman
+53227;[L]_casino_wing01_roulette_Daniel 'Danny Boy' Gardner;Daniel 'Danny Boy' Gardner
+53268;[N]_casinoroyale_core_henchwoman_01;Henchwoman
+53282;[MG] Balancing-Lady;Balancing-Lady
+53465;z_outfit_daredevils_skirt;z_outfit_daredevils_skirt
+53533;[G]_casinoroyale_wing02_timer_02;[G]_casinoroyale_wing02_timer_02
+53540;test_level_waypoints___npc03;Curam Intro Character
+53541;test_level_waypoints___npc04;Lawford Intro Character
+53542;test_level_waypoints___npc02;Stimato Intro Character
+53566;IntroVendor;IntroVendor
+53584;[Arch] Lawford_female;Cathy
+53620;[Arch] Curam male;Conor
+53624;[Arch] Stimato male;Lorenzo
+53791;[G]_Intro_casino_guard_01;Guard
+53792;[G]_Intro_casino_guard_02;Guard
+53793;[G]_Intro_casino_guard_03;Guard
+53794;[G]_Intro_casino_guard_04;Guard
+53795;[G]_Intro_casino_guard_05;Guard
+53841;[G]_Intro_casino_guard_06;Guard
+53917;[G]_Intro_casino_guard_07;[G]_Intro_casino_guard_07
+53918;[G]_Intro_casino_guard_08;[G]_Intro_casino_guard_08
+54103;z_outfit_pirate_female_level05;z_outfit_pirate_fem05
+54106;z_outfit_pirate_male_level05;z_outfit_pirate_male
+54172;z_outfit_pirate_female_level14_rank3;z_outfit_pirate_female_level14_rank3
+54295;z_outfit_pirate_male_level14_rank3;z_outfit_pirate_male_level14_rank3
+54296;z_outfit_pirate_female_test;z_outfit_pirate_male_level14_rank3 (Copy)
+54332;z_outfit_pirate_female_level14_rank4;z_outfit_pirate_female_level14_rank4
+54342;z_outfit_pirate_male_level14_rank4;z_outfit_pirate_male_level14_rank4
+54402;[P] Bilgepants Bob;Bilgepants Bob
+54403;[P] Booty's All Saints Greeter;Booty's All Saints Greeter
+54404;[P] Booty's All Saints Recruiter;Booty's All Saints Recruiter
+54405;[P] Booty's Boardwalk Greeter;Booty's Boardwalk Greeter
+54406;[P] Booty's Boardwalk Recruiter;Booty's Boardwalk Recruiter
+54407;[P] Booty's Hare Green Greeter;Booty's Hare Green Greeter
+54408;[P] Booty's Hare Green Recruiter;Booty's Hare Green Recruiter
+54409;[P] Booty's Market Greeter;Booty's Market Greeter
+54410;[P] Booty's Market Recruiter;Booty's Market Recruiter
+54411;[P] Booty's Outskirts Greeter;Booty's Outskirts Greeter
+54412;[P] Booty's Outskirts Recruiter;Booty's Outskirts Recruiter
+54413;[P] Booty's Sprawl Greeter;Booty's Sprawl Greeter
+54414;[P] Booty's Sprawl Recruiter;Booty's Sprawl Recruiter
+54415;[P] Booty's Strip Greeter;Booty's Strip Greeter
+54416;[P] Booty's Strip Recruiter;Booty's Strip Recruiter
+54417;[P] Booty's Westside Greeter;Booty's Westside Greeter
+54418;[P] Booty's Westside Recruiter;Booty's Westside Recruiter
+54419;[P] Bos'n Chock;Bos'n Chock
+54420;[P] Captain Booty;Captain Booty
+54421;[P] Car Park Lookout;Car Park Lookout
+54422;[P] Dizzie Cutlass;Dizzie Cutlass
+54423;[P] Dockside Lookout;Dockside Lookout
+54424;[P] Gateway Lookout;Gateway Lookout
+54425;[P] Gunner Scuttle;Gunner Scuttle
+54426;[P] Harry Hogshead;Harry Hogshead
+54427;[P] Master Gibbet;Master Gibbet
+54428;[P] Pirate Pier Lookout;Pirate Pier Lookout
+54429;[P] Pirate 'Puzzle';Pirate 'Puzzle'
+54430;[P] Powder Monkey;Powder Monkey
+54431;[P] Quartermaster Hornswoggle;Quartermaster Hornswoggle
+54498;z_outfit_pirate_female_level17_rank5;z_outfit_pirate_female_level17_rank5
+54506;z_outfit_pirate_male_level17_rank5;z_outfit_pirate_male_level17_rank5
+54507;[N] VIP Vendor vipclub_efg;VIP Vendor
+54508;[N] VIP Vendor vipclub_lmn;VIP Vendor
+54509;[N] VIP Vendor 03;VIP Vendor
+54510;[N] VIP Vendor 04;VIP Vendor
+54511;[N] VIP Vendor 05;VIP Vendor
+54512;[N] VIP Vendor 06;VIP Vendor
+54513;[N] VIP Vendor 07;VIP Vendor
+54514;[N] VIP Vendor 08;VIP Vendor
+54515;[N] VIP Vendor 09;VIP Vendor
+54516;[N] VIP Vendor 10;VIP Vendor
+54517;[N] VIP Vendor 11;VIP Vendor
+54518;[N] VIP Vendor 12;VIP Vendor
+54519;[N] VIP Driver curam_efg;VIP Driver
+54520;[N] VIP Driver curam_lawford_ij;VIP Driver
+54521;[N] VIP Driver curam_stimato_hk;VIP Driver
+54522;[N] VIP Driver stimato_efg;VIP Driver
+54523;[N] VIP Driver lawford_lmn;VIP Driver
+54524;[N] VIP Driver curam_lmn;VIP Driver
+54525;[N] VIP Driver lawford_hk_stimato_ij;VIP Driver
+54526;[N] VIP Driver lawford_efg;VIP Driver
+54527;[N] VIP Driver 09;VIP Driver
+54528;[N] VIP Driver 10;VIP Driver
+54529;[N] VIP Driver stimato_lmn;VIP Driver
+54530;[N] VIP Driver 12;VIP Driver
+54531;[P] Master Gibbet;Master Gibbet
+54532;[P] Pirate 'Puzzle';Pirate 'Puzzle'
+54533;[P] Pirate Pier Lookout;Pirate Pier Lookout
+54534;[P] Powder Monkey;Powder Monkey
+54535;[P] Quartermaster Hornswoggle;Quartermaster Hornswoggle
+54553;[N] VIP Trainer vipclub_efg;VIP Trainer
+54554;[N] VIP Trainer vipclub_lmn;VIP Trainer
+54555;[N] VIP Trainer 02;VIP Trainer
+54556;[N] VIP Trainer 03;VIP Trainer
+54557;[N] VIP Trainer 05;VIP Trainer
+54558;[N] VIP Trainer 06;VIP Trainer
+54559;[N] VIP Trainer 07;VIP Trainer
+54560;[N] VIP Trainer 08;VIP Trainer
+54561;[N] VIP Trainer 09;VIP Trainer
+54562;[N] VIP Trainer 10;VIP Trainer
+54596;z_outfit_pirate_test;z_outfit_pirate_test
+54651;[N]_sailingdeck_pirate_01;Pirate
+54678;[P] Bos'n Chock (Duplicate for testworld);[P] Bos'n Chock (Duplicate for testworld)
+54679;[P] Gunner Scuttle (Duplicate for testworld);[P] Gunner Scuttle (Duplicate for testworld)
+54720;[N] VIP Trainer 11;VIP Trainer
+54796;[P] Moby Pick (Dockside Dog);Moby Pick
+54801;[P] Code Buccaneer (Dockside Dog);Code Buccaneer
+54806;[P] Lazaretto Hax (Dockside Dog);Lazaretto 'Hax'
+54825;[P] Long Code Silver (Bootytown Rat);Long Code Silver
+54826;[P] Lock Bust-aaar! (Bootytown Rat);Lock Bust-aaar!
+54827;[P] Jack 'Hacker' Tar (Bootytown Rat);Jack 'Hacker' Tar
+54828;[P] RAM Pirate (Bootytown Rat);RAM Pirate
+54842;[N] VIP Driver curam_efg (in club);VIP Driver
+54843;[N] VIP Driver stimato_efg (in club);VIP Driver
+54844;[N] VIP Driver lawford_efg (in club);VIP Driver
+54851;[N] VIP Driver curam_lmn (in club);VIP Driver
+54852;[N] VIP Driver lawford_lmn (in club);VIP Driver
+54853;[N] VIP Driver stimato_lmn (in club);VIP Driver
+54859;[N] VIP Driver curam_lawford_ij (in club);VIP Driver
+54860;[N] VIP Driver lawford_hk_stimato_ij (in club);VIP Driver
+54861;[N] VIP Driver curam_stimato_hk (in club);VIP Driver
+54862;[N] VIP Trainer vipclub_hkij;VIP Trainer
+54863;[N] VIP Vendor vipclub_hkij;VIP Vendor
+54906;[P] Faction Reputation Vendor (female);Pirate's Best
+54907;[P] Faction Reputation Vendor (male);Pirate's Best
+54908;[P] Trainer;Slouchin' Rita Cooke
+54909;[P] [G] Tools Vendor 05-10;William Buttscar
+54911;[P] [G] Tools Vendor 10-15;'Fish Breath' Roger
+54912;[P] [CC_IH] Tools Vendor 10-15;Sword Jugglin' Gus
+54913;[P] [LC_SH_E] Tools Vendor 10-15;Disembowlin' Carla Cutty
+54916;[P] [CC_IH] Tools Vendor 05-10;Gurglin' Benjamin
+54917;[P] [LC_SH_E] Tools Vendor 05-10;Scowlin' Daria Bones
+54918;[N] Barkeeper vipclub_efg;Victoria Flanagan
+54919;[N] Barkeeper vipclub_hkij;Iris Flanagan
+54920;[N] Barkeeper vipclub_lmn;Patricia Flanagan
+54942;[N]_gunnerdeck_pirate_01;Pirate
+54943;[N]_gunnerdeck_pirate_02;Pirate
+55006;[C] Conor (abcd);Conor
+55007;[L] Cathy (abcd);Cathy
+55008;[S] Lorenzo (abcd);Lorenzo
+55044;z_outfit_female_vip01;z_outfit_test_vip01
+55045;z_outfit_female_vip02;z_outfit_test_vip02
+55079;z_outfit_male_vip01;z_outfit_male_vip01
+55098;z_outfit_male_vip02;z_outfit_male_vip02
+55192;[U] Dragon Dealer;Dragon Master
+55194;[U] Dragon Dealer;Dragon Master
+55196;Test_Char_01;Test_Char_01
+55199;Test;Test
+55200;Kaweh;Kaweh
+55219;[G]_operahouse_guard_04;Guard
+55353;[S] Christl Kind;Miss Santa
+55354;[S] Niko Laus;Claus Santa

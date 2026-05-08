@@ -1,0 +1,11 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_801c7ff7' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/collision_801c7ff7.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Shadow' '' StaticModel 'data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Shadow.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'fishtrawler02' '' AnimatedModel 'data/scenes/cc_scene_stimato/__optimized__/anim_801c7ff7_0.ini' 2293.000000 -657.000000 0.000000 -90.000000 {}

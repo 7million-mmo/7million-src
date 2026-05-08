@@ -1,0 +1,74 @@
+{
+  "sector_id": 100198,
+  "scene_name": "target_casino2_lg",
+  "category": "target",
+  "display_name": "Casino2 Lg",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60019800,
+      "name": "Pearse 'Bigmouth' Girlfriend",
+      "stable_id": 8928,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2019800
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 273.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 979,
+        "skin": 809,
+        "hair": 456,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60019801,
+      "name": "Mick Haggard",
+      "stable_id": 9170,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 48.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 957,
+        "skin": 808,
+        "hair": 1533,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2019800,
+      "stable_id": 33113,
+      "title": "Pearse 'Bigmouth' Girlfriend has a score to settle",
+      "description": "Hit the target at target_casino2_lg.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040980
+  ]
+}

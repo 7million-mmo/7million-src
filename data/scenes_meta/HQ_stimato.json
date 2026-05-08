@@ -1,0 +1,53 @@
+{
+  "sector_id": 100317,
+  "scene_name": "HQ_stimato",
+  "category": "misc",
+  "display_name": "Hq Stimato",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60031700,
+      "name": "Twitchy' Joe Salerno",
+      "stable_id": 30546,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2031700
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 184.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1047,
+        "skin": 812,
+        "hair": 1135,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2031700,
+      "stable_id": 33113,
+      "title": "Lend Twitchy' Joe Salerno a hand",
+      "description": "Help out near HQ_stimato.",
+      "faction": "stimato",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2707493
+  ]
+}

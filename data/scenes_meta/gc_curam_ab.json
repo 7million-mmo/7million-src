@@ -1,0 +1,51 @@
+{
+  "sector_id": 100119,
+  "scene_name": "gc_curam_ab",
+  "category": "misc",
+  "display_name": "Gc Curam Ab",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60011900,
+      "name": "Questgiver D",
+      "stable_id": 51010,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011900
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 5.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1052,
+        "skin": 814,
+        "hair": 518,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2011900,
+      "stable_id": 33113,
+      "title": "Lend Questgiver D a hand",
+      "description": "Help out near gc_curam_ab.",
+      "faction": "curam",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

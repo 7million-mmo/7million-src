@@ -1,0 +1,74 @@
+{
+  "sector_id": 100295,
+  "scene_name": "target_office02_lm",
+  "category": "target",
+  "display_name": "Office02 Lm",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60029500,
+      "name": "Kim 'Pixie' Gallagher",
+      "stable_id": 27970,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 138.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 865,
+        "skin": 757,
+        "hair": 505,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2371
+      }
+    },
+    {
+      "oid": 60029501,
+      "name": "",
+      "stable_id": 28062,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 201.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 807,
+        "hair": 1556,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029501,
+      "stable_id": 33113,
+      "title": " has a score to settle",
+      "description": "Hit the target at target_office02_lm.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643758
+  ]
+}

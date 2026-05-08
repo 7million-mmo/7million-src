@@ -1,0 +1,74 @@
+{
+  "sector_id": 100200,
+  "scene_name": "target_fishmongers_sa",
+  "category": "target",
+  "display_name": "Fishmongers Sa",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60020000,
+      "name": "Ernesto 'Guppy' Gallo",
+      "stable_id": 25798,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 276.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1028,
+        "skin": 812,
+        "hair": 1549,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60020001,
+      "name": "Fabio 'Flatfoot' Fausto",
+      "stable_id": 25799,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 194.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 984,
+        "skin": 807,
+        "hair": 1531,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020000,
+      "stable_id": 33113,
+      "title": "Ernesto 'Guppy' Gallo has a score to settle",
+      "description": "Hit the target at target_fishmongers_sa.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1818862
+  ]
+}

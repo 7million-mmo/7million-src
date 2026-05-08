@@ -1,0 +1,74 @@
+{
+  "sector_id": 100050,
+  "scene_name": "target_musicworkshop_cg",
+  "category": "target",
+  "display_name": "Musicworkshop Cg",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60005000,
+      "name": "Dante Pacini",
+      "stable_id": 48689,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2005000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 32.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1022,
+        "skin": 814,
+        "hair": 456,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60005001,
+      "name": "Ex-Casino Royale Croupier",
+      "stable_id": 48690,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 267.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 814,
+        "hair": 475,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2005000,
+      "stable_id": 33113,
+      "title": "Dante Pacini has a score to settle",
+      "description": "Hit the target at target_musicworkshop_cg.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040593
+  ]
+}

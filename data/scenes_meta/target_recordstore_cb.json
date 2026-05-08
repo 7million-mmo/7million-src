@@ -1,0 +1,74 @@
+{
+  "sector_id": 100145,
+  "scene_name": "target_recordstore_cb",
+  "category": "target",
+  "display_name": "Recordstore Cb",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60014500,
+      "name": "Peace-Cop Betty",
+      "stable_id": 51555,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 127.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1051,
+        "skin": 811,
+        "hair": 484,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60014501,
+      "name": "Liam 'Chief' Kelly HQ",
+      "stable_id": 51827,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2014501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 165.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1035,
+        "skin": 809,
+        "hair": 477,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2014501,
+      "stable_id": 33113,
+      "title": "Liam 'Chief' Kelly HQ has a score to settle",
+      "description": "Hit the target at target_recordstore_cb.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    775980
+  ]
+}

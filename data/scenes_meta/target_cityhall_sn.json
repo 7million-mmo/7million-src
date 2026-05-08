@@ -1,0 +1,74 @@
+{
+  "sector_id": 100286,
+  "scene_name": "target_cityhall_sn",
+  "category": "target",
+  "display_name": "Cityhall Sn",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60028600,
+      "name": "Booty's Westside Greeter",
+      "stable_id": 54417,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 20.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 971,
+        "skin": 808,
+        "hair": 1446,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60028601,
+      "name": "Booty's Westside Recruiter",
+      "stable_id": 54418,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 48.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 2457,
+        "skin": 813,
+        "hair": 1533,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028601,
+      "stable_id": 33113,
+      "title": "Booty's Westside Recruiter has a score to settle",
+      "description": "Hit the target at target_cityhall_sn.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643755
+  ]
+}

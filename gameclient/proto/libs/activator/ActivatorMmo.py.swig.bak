@@ -1,0 +1,934 @@
+# uncompyle6 version 3.9.3
+# Python bytecode version base 2.5 (62131)
+# Decompiled from: Python 3.9.6 (default, Jan  9 2026, 11:03:41) 
+# [Clang 17.0.0 (clang-1700.6.4.2)]
+# Embedded file name: proto\libs\activator\ActivatorMmo.pyo
+# Compiled at: 2009-12-01 03:22:53
+from sys import version_info
+# Patched: bypass the SWIG import helper (which tries to find a sibling
+# `_ActivatorMmo.py` shim and fails on Py3) and use the stub already
+# installed in sys.modules by main.py.
+import _ActivatorMmo
+del version_info
+try:
+    _swig_property = property
+except NameError:
+    pass
+
+def _swig_setattr_nondynamic(self, class_type, name, value, static=1):
+    if name == 'thisown':
+        return self.this.own(value)
+    if name == 'this':
+        if type(value).__name__ == 'SwigPyObject':
+            self.__dict__[name] = value
+            return
+    method = class_type.__swig_setmethods__.get(name, None)
+    if method:
+        return method(self, value)
+    if not static or hasattr(self, name):
+        self.__dict__[name] = value
+    else:
+        raise AttributeError('You cannot add attributes to %s' % self)
+    return
+
+
+def _swig_setattr(self, class_type, name, value):
+    return _swig_setattr_nondynamic(self, class_type, name, value, 0)
+
+
+def _swig_getattr(self, class_type, name):
+    if name == 'thisown':
+        return self.this.own()
+    method = class_type.__swig_getmethods__.get(name, None)
+    if method:
+        return method(self)
+    raise AttributeError(name)
+    return
+
+
+def _swig_repr(self):
+    try:
+        strthis = 'proxy of ' + self.this.__repr__()
+    except:
+        strthis = ''
+
+    return '<%s.%s; %s >' % (self.__class__.__module__, self.__class__.__name__, strthis)
+
+
+try:
+    _object = object
+    _newclass = 1
+except AttributeError:
+
+    class _object:
+        pass
+
+
+    _newclass = 0
+
+try:
+    import weakref
+    weakref_proxy = weakref.proxy
+except:
+    weakref_proxy = lambda x: x
+
+AEC_BYTEBUFFERUNDERFLOW = _ActivatorMmo.AEC_BYTEBUFFERUNDERFLOW
+AEC_MESAGEQUEUE = _ActivatorMmo.AEC_MESAGEQUEUE
+AEC_DNSERROR = _ActivatorMmo.AEC_DNSERROR
+AEC_P2PEXCEPTION = _ActivatorMmo.AEC_P2PEXCEPTION
+AEC_NOTIMPLEMENTEDEXCEPTION = _ActivatorMmo.AEC_NOTIMPLEMENTEDEXCEPTION
+AEC_SENDEXCEPTION = _ActivatorMmo.AEC_SENDEXCEPTION
+AEC_INVALIDARGUMENT = _ActivatorMmo.AEC_INVALIDARGUMENT
+AEC_STATE = _ActivatorMmo.AEC_STATE
+AEC_ENCRYPTION = _ActivatorMmo.AEC_ENCRYPTION
+AEC_INVALIDCALL = _ActivatorMmo.AEC_INVALIDCALL
+
+class ActivatorException(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ActivatorException, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ActivatorException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ActivatorException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    def what(self):
+        return _ActivatorMmo.ActivatorException_what(self)
+
+    def toString(self):
+        return _ActivatorMmo.ActivatorException_toString(self)
+
+    def getType(self):
+        return _ActivatorMmo.ActivatorException_getType(self)
+
+    def getDescription(self):
+        return _ActivatorMmo.ActivatorException_getDescription(self)
+
+    def getErrorCode(self):
+        return _ActivatorMmo.ActivatorException_getErrorCode(self)
+
+    def getSourceString(self):
+        return _ActivatorMmo.ActivatorException_getSourceString(self)
+
+    __swig_destroy__ = _ActivatorMmo.delete_ActivatorException
+    __del__ = lambda self: None
+
+
+ActivatorException_swigregister = _ActivatorMmo.ActivatorException_swigregister
+ActivatorException_swigregister(ActivatorException)
+
+class ByteBufferUnderflowException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ByteBufferUnderflowException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, ByteBufferUnderflowException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ByteBufferUnderflowException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ByteBufferUnderflowException
+    __del__ = lambda self: None
+
+
+ByteBufferUnderflowException_swigregister = _ActivatorMmo.ByteBufferUnderflowException_swigregister
+ByteBufferUnderflowException_swigregister(ByteBufferUnderflowException)
+
+class MessageQueueException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, MessageQueueException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, MessageQueueException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_MessageQueueException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_MessageQueueException
+    __del__ = lambda self: None
+
+
+MessageQueueException_swigregister = _ActivatorMmo.MessageQueueException_swigregister
+MessageQueueException_swigregister(MessageQueueException)
+
+class DnsResolveException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, DnsResolveException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, DnsResolveException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_DnsResolveException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_DnsResolveException
+    __del__ = lambda self: None
+
+
+DnsResolveException_swigregister = _ActivatorMmo.DnsResolveException_swigregister
+DnsResolveException_swigregister(DnsResolveException)
+
+class P2PException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, P2PException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, P2PException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_P2PException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_P2PException
+    __del__ = lambda self: None
+
+
+P2PException_swigregister = _ActivatorMmo.P2PException_swigregister
+P2PException_swigregister(P2PException)
+
+class SendException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, SendException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, SendException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_SendException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_SendException
+    __del__ = lambda self: None
+
+
+SendException_swigregister = _ActivatorMmo.SendException_swigregister
+SendException_swigregister(SendException)
+
+class NotImplementedException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, NotImplementedException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, NotImplementedException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_NotImplementedException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_NotImplementedException
+    __del__ = lambda self: None
+
+
+NotImplementedException_swigregister = _ActivatorMmo.NotImplementedException_swigregister
+NotImplementedException_swigregister(NotImplementedException)
+
+class InvalidArgumentException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, InvalidArgumentException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, InvalidArgumentException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_InvalidArgumentException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_InvalidArgumentException
+    __del__ = lambda self: None
+
+
+InvalidArgumentException_swigregister = _ActivatorMmo.InvalidArgumentException_swigregister
+InvalidArgumentException_swigregister(InvalidArgumentException)
+
+class StateException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, StateException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, StateException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_StateException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_StateException
+    __del__ = lambda self: None
+
+
+StateException_swigregister = _ActivatorMmo.StateException_swigregister
+StateException_swigregister(StateException)
+
+class EncryptionException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, EncryptionException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, EncryptionException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_EncryptionException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_EncryptionException
+    __del__ = lambda self: None
+
+
+EncryptionException_swigregister = _ActivatorMmo.EncryptionException_swigregister
+EncryptionException_swigregister(EncryptionException)
+
+class InvalidCallException(ActivatorException):
+    __swig_setmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_setmethods__.update(getattr(_s, '__swig_setmethods__', {}))
+
+    __setattr__ = lambda self, name, value: _swig_setattr(self, InvalidCallException, name, value)
+    __swig_getmethods__ = {}
+    for _s in [ActivatorException]:
+        __swig_getmethods__.update(getattr(_s, '__swig_getmethods__', {}))
+
+    __getattr__ = lambda self, name: _swig_getattr(self, InvalidCallException, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_InvalidCallException(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_InvalidCallException
+    __del__ = lambda self: None
+
+
+InvalidCallException_swigregister = _ActivatorMmo.InvalidCallException_swigregister
+InvalidCallException_swigregister(InvalidCallException)
+
+class ByteBufferReader(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ByteBufferReader, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ByteBufferReader, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ByteBufferReader(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ByteBufferReader
+    __del__ = lambda self: None
+
+    def clone(self):
+        return _ActivatorMmo.ByteBufferReader_clone(self)
+
+    def getBytes(self):
+        return _ActivatorMmo.ByteBufferReader_getBytes(self)
+
+    def resetPosition(self):
+        return _ActivatorMmo.ByteBufferReader_resetPosition(self)
+
+    def size(self):
+        return _ActivatorMmo.ByteBufferReader_size(self)
+
+    def remaining(self):
+        return _ActivatorMmo.ByteBufferReader_remaining(self)
+
+    def readChar(self):
+        return _ActivatorMmo.ByteBufferReader_readChar(self)
+
+    def readUChar(self):
+        return _ActivatorMmo.ByteBufferReader_readUChar(self)
+
+    def readByte(self):
+        return _ActivatorMmo.ByteBufferReader_readByte(self)
+
+    def readUByte(self):
+        return _ActivatorMmo.ByteBufferReader_readUByte(self)
+
+    def readInt(self):
+        return _ActivatorMmo.ByteBufferReader_readInt(self)
+
+    def readUInt(self):
+        return _ActivatorMmo.ByteBufferReader_readUInt(self)
+
+    def readInt64(self):
+        return _ActivatorMmo.ByteBufferReader_readInt64(self)
+
+    def readUInt64(self):
+        return _ActivatorMmo.ByteBufferReader_readUInt64(self)
+
+    def readShort(self):
+        return _ActivatorMmo.ByteBufferReader_readShort(self)
+
+    def readUShort(self):
+        return _ActivatorMmo.ByteBufferReader_readUShort(self)
+
+    def readFloat(self):
+        return _ActivatorMmo.ByteBufferReader_readFloat(self)
+
+    def readDouble(self):
+        return _ActivatorMmo.ByteBufferReader_readDouble(self)
+
+    def readString256(self, *args):
+        return _ActivatorMmo.ByteBufferReader_readString256(self, *args)
+
+
+ByteBufferReader_swigregister = _ActivatorMmo.ByteBufferReader_swigregister
+ByteBufferReader_swigregister(ByteBufferReader)
+
+class ByteBufferWriter(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ByteBufferWriter, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ByteBufferWriter, name)
+    __repr__ = _swig_repr
+
+    def __init__(self):
+        this = _ActivatorMmo.new_ByteBufferWriter()
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ByteBufferWriter
+    __del__ = lambda self: None
+
+    def resetPosition(self):
+        return _ActivatorMmo.ByteBufferWriter_resetPosition(self)
+
+    def allocatedSize(self):
+        return _ActivatorMmo.ByteBufferWriter_allocatedSize(self)
+
+    def usedSize(self):
+        return _ActivatorMmo.ByteBufferWriter_usedSize(self)
+
+    def getBytes(self):
+        return _ActivatorMmo.ByteBufferWriter_getBytes(self)
+
+    def getRawBytes(self):
+        return _ActivatorMmo.ByteBufferWriter_getRawBytes(self)
+
+    def writeChar(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeChar(self, *args)
+
+    def writeUChar(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeUChar(self, *args)
+
+    def writeByte(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeByte(self, *args)
+
+    def writeUByte(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeUByte(self, *args)
+
+    def writeInt(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeInt(self, *args)
+
+    def writeUInt(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeUInt(self, *args)
+
+    def writeInt64(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeInt64(self, *args)
+
+    def writeUInt64(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeUInt64(self, *args)
+
+    def writeShort(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeShort(self, *args)
+
+    def writeUShort(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeUShort(self, *args)
+
+    def writeFloat(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeFloat(self, *args)
+
+    def writeDouble(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeDouble(self, *args)
+
+    def writeString256(self, *args):
+        return _ActivatorMmo.ByteBufferWriter_writeString256(self, *args)
+
+
+ByteBufferWriter_swigregister = _ActivatorMmo.ByteBufferWriter_swigregister
+ByteBufferWriter_swigregister(ByteBufferWriter)
+LOGLEVEL_TRACE = _ActivatorMmo.LOGLEVEL_TRACE
+LOGLEVEL_DEBUG = _ActivatorMmo.LOGLEVEL_DEBUG
+LOGLEVEL_INFO = _ActivatorMmo.LOGLEVEL_INFO
+LOGLEVEL_WARNING = _ActivatorMmo.LOGLEVEL_WARNING
+LOGLEVEL_ERROR = _ActivatorMmo.LOGLEVEL_ERROR
+LOGLEVEL_FATAL_ERROR = _ActivatorMmo.LOGLEVEL_FATAL_ERROR
+LOGLEVEL_DISABLED = _ActivatorMmo.LOGLEVEL_DISABLED
+BASICEVENT_CONNECT = _ActivatorMmo.BASICEVENT_CONNECT
+BASICEVENT_LOGINACCEPTED = _ActivatorMmo.BASICEVENT_LOGINACCEPTED
+BASICEVENT_LOGINDENIED = _ActivatorMmo.BASICEVENT_LOGINDENIED
+BASICEVENT_DISCONNECT = _ActivatorMmo.BASICEVENT_DISCONNECT
+BASICEVENT_RECEIVE = _ActivatorMmo.BASICEVENT_RECEIVE
+GAMEEVENT_CONNECT = _ActivatorMmo.GAMEEVENT_CONNECT
+GAMEEVENT_LOGINACCEPTED = _ActivatorMmo.GAMEEVENT_LOGINACCEPTED
+GAMEEVENT_LOGINDENIED = _ActivatorMmo.GAMEEVENT_LOGINDENIED
+GAMEEVENT_DISCONNECT = _ActivatorMmo.GAMEEVENT_DISCONNECT
+GAMEEVENT_ACTORENTERVISION = _ActivatorMmo.GAMEEVENT_ACTORENTERVISION
+GAMEEVENT_ACTORLEAVEVISION = _ActivatorMmo.GAMEEVENT_ACTORLEAVEVISION
+GAMEEVENT_CHANGEINSTANCE = _ActivatorMmo.GAMEEVENT_CHANGEINSTANCE
+GAMEEVENT_CLIENTRECEIVE = _ActivatorMmo.GAMEEVENT_CLIENTRECEIVE
+GAMEEVENT_SERVERRECEIVE = _ActivatorMmo.GAMEEVENT_SERVERRECEIVE
+
+class ActivatorEvent(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ActivatorEvent, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ActivatorEvent, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ActivatorEvent(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ActivatorEvent
+    __del__ = lambda self: None
+
+    def getType(self):
+        return _ActivatorMmo.ActivatorEvent_getType(self)
+
+    def getActorId(self):
+        return _ActivatorMmo.ActivatorEvent_getActorId(self)
+
+    def isPlayer(self):
+        return _ActivatorMmo.ActivatorEvent_isPlayer(self)
+
+    def getDataSize(self):
+        return _ActivatorMmo.ActivatorEvent_getDataSize(self)
+
+    def getReader(self):
+        return _ActivatorMmo.ActivatorEvent_getReader(self)
+
+    def getData(self):
+        return _ActivatorMmo.ActivatorEvent_getData(self)
+
+
+ActivatorEvent_swigregister = _ActivatorMmo.ActivatorEvent_swigregister
+ActivatorEvent_swigregister(ActivatorEvent)
+
+class ActivatorMmo(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ActivatorMmo, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ActivatorMmo, name)
+    __repr__ = _swig_repr
+    __swig_getmethods__['getVersion'] = lambda x: _ActivatorMmo.ActivatorMmo_getVersion
+    if _newclass:
+        getVersion = staticmethod(_ActivatorMmo.ActivatorMmo_getVersion)
+    __swig_getmethods__['initLog'] = lambda x: _ActivatorMmo.ActivatorMmo_initLog
+    if _newclass:
+        initLog = staticmethod(_ActivatorMmo.ActivatorMmo_initLog)
+    __swig_getmethods__['setLogLevel'] = lambda x: _ActivatorMmo.ActivatorMmo_setLogLevel
+    if _newclass:
+        setLogLevel = staticmethod(_ActivatorMmo.ActivatorMmo_setLogLevel)
+    __swig_getmethods__['activateUnhandledExceptionFilter'] = lambda x: _ActivatorMmo.ActivatorMmo_activateUnhandledExceptionFilter
+    if _newclass:
+        activateUnhandledExceptionFilter = staticmethod(_ActivatorMmo.ActivatorMmo_activateUnhandledExceptionFilter)
+
+    def __init__(self):
+        this = _ActivatorMmo.new_ActivatorMmo()
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ActivatorMmo
+    __del__ = lambda self: None
+
+
+ActivatorMmo_swigregister = _ActivatorMmo.ActivatorMmo_swigregister
+ActivatorMmo_swigregister(ActivatorMmo)
+
+def ActivatorMmo_getVersion():
+    return _ActivatorMmo.ActivatorMmo_getVersion()
+
+
+ActivatorMmo_getVersion = _ActivatorMmo.ActivatorMmo_getVersion
+
+def ActivatorMmo_initLog(*args):
+    return _ActivatorMmo.ActivatorMmo_initLog(*args)
+
+
+ActivatorMmo_initLog = _ActivatorMmo.ActivatorMmo_initLog
+
+def ActivatorMmo_setLogLevel(*args):
+    return _ActivatorMmo.ActivatorMmo_setLogLevel(*args)
+
+
+ActivatorMmo_setLogLevel = _ActivatorMmo.ActivatorMmo_setLogLevel
+
+def ActivatorMmo_activateUnhandledExceptionFilter():
+    return _ActivatorMmo.ActivatorMmo_activateUnhandledExceptionFilter()
+
+
+ActivatorMmo_activateUnhandledExceptionFilter = _ActivatorMmo.ActivatorMmo_activateUnhandledExceptionFilter
+
+class IActivatorBasicListener(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, IActivatorBasicListener, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, IActivatorBasicListener, name)
+    __repr__ = _swig_repr
+    __swig_destroy__ = _ActivatorMmo.delete_IActivatorBasicListener
+    __del__ = lambda self: None
+
+    def onConnect(self):
+        return _ActivatorMmo.IActivatorBasicListener_onConnect(self)
+
+    def onLoginAccepted(self):
+        return _ActivatorMmo.IActivatorBasicListener_onLoginAccepted(self)
+
+    def onLoginDenied(self, *args):
+        return _ActivatorMmo.IActivatorBasicListener_onLoginDenied(self, *args)
+
+    def onDisconnect(self):
+        return _ActivatorMmo.IActivatorBasicListener_onDisconnect(self)
+
+    def onReceive(self, *args):
+        return _ActivatorMmo.IActivatorBasicListener_onReceive(self, *args)
+
+    def __init__(self):
+        if self.__class__ == IActivatorBasicListener:
+            _self = None
+        else:
+            _self = self
+        this = _ActivatorMmo.new_IActivatorBasicListener(_self)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    def __disown__(self):
+        self.this.disown()
+        _ActivatorMmo.disown_IActivatorBasicListener(self)
+        return weakref_proxy(self)
+
+
+IActivatorBasicListener_swigregister = _ActivatorMmo.IActivatorBasicListener_swigregister
+IActivatorBasicListener_swigregister(IActivatorBasicListener)
+
+class ActivatorBasicClient(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ActivatorBasicClient, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ActivatorBasicClient, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ActivatorBasicClient(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ActivatorBasicClient
+    __del__ = lambda self: None
+
+    def connect(self, *args):
+        return _ActivatorMmo.ActivatorBasicClient_connect(self, *args)
+
+    def disconnect(self):
+        return _ActivatorMmo.ActivatorBasicClient_disconnect(self)
+
+    def isConnected(self):
+        return _ActivatorMmo.ActivatorBasicClient_isConnected(self)
+
+    def getTrafficPerSecondIn(self):
+        return _ActivatorMmo.ActivatorBasicClient_getTrafficPerSecondIn(self)
+
+    def getTrafficPerSecondOut(self):
+        return _ActivatorMmo.ActivatorBasicClient_getTrafficPerSecondOut(self)
+
+    def send(self, *args):
+        return _ActivatorMmo.ActivatorBasicClient_send(self, *args)
+
+    def hasEventsLeft(self):
+        return _ActivatorMmo.ActivatorBasicClient_hasEventsLeft(self)
+
+    def fireNextEvent(self):
+        return _ActivatorMmo.ActivatorBasicClient_fireNextEvent(self)
+
+    def fireAllEvents(self):
+        return _ActivatorMmo.ActivatorBasicClient_fireAllEvents(self)
+
+    def getNextEvent(self):
+        return _ActivatorMmo.ActivatorBasicClient_getNextEvent(self)
+
+
+ActivatorBasicClient_swigregister = _ActivatorMmo.ActivatorBasicClient_swigregister
+ActivatorBasicClient_swigregister(ActivatorBasicClient)
+
+class IActivatorGameListener(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, IActivatorGameListener, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, IActivatorGameListener, name)
+    __repr__ = _swig_repr
+    __swig_destroy__ = _ActivatorMmo.delete_IActivatorGameListener
+    __del__ = lambda self: None
+
+    def onConnect(self):
+        return _ActivatorMmo.IActivatorGameListener_onConnect(self)
+
+    def onLoginAccepted(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onLoginAccepted(self, *args)
+
+    def onLoginDenied(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onLoginDenied(self, *args)
+
+    def onDisconnect(self):
+        return _ActivatorMmo.IActivatorGameListener_onDisconnect(self)
+
+    def onActorEnterVision(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onActorEnterVision(self, *args)
+
+    def onActorLeaveVision(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onActorLeaveVision(self, *args)
+
+    def onChangeInstance(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onChangeInstance(self, *args)
+
+    def onClientReceive(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onClientReceive(self, *args)
+
+    def onServerReceive(self, *args):
+        return _ActivatorMmo.IActivatorGameListener_onServerReceive(self, *args)
+
+    def __init__(self):
+        if self.__class__ == IActivatorGameListener:
+            _self = None
+        else:
+            _self = self
+        this = _ActivatorMmo.new_IActivatorGameListener(_self)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    def __disown__(self):
+        self.this.disown()
+        _ActivatorMmo.disown_IActivatorGameListener(self)
+        return weakref_proxy(self)
+
+
+IActivatorGameListener_swigregister = _ActivatorMmo.IActivatorGameListener_swigregister
+IActivatorGameListener_swigregister(IActivatorGameListener)
+
+class ActivatorGameClient(_object):
+    __swig_setmethods__ = {}
+    __setattr__ = lambda self, name, value: _swig_setattr(self, ActivatorGameClient, name, value)
+    __swig_getmethods__ = {}
+    __getattr__ = lambda self, name: _swig_getattr(self, ActivatorGameClient, name)
+    __repr__ = _swig_repr
+
+    def __init__(self, *args):
+        this = _ActivatorMmo.new_ActivatorGameClient(*args)
+        try:
+            self.this.append(this)
+        except:
+            self.this = this
+
+        return
+
+    __swig_destroy__ = _ActivatorMmo.delete_ActivatorGameClient
+    __del__ = lambda self: None
+
+    def connect(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_connect(self, *args)
+
+    def disconnect(self):
+        return _ActivatorMmo.ActivatorGameClient_disconnect(self)
+
+    def isConnected(self):
+        return _ActivatorMmo.ActivatorGameClient_isConnected(self)
+
+    def sendToServer(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_sendToServer(self, *args)
+
+    def sendToPlayer(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_sendToPlayer(self, *args)
+
+    def sendToRange(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_sendToRange(self, *args)
+
+    def sendToVisionRange(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_sendToVisionRange(self, *args)
+
+    def updateActorPosition(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_updateActorPosition(self, *args)
+
+    def getPlayerInfoString(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_getPlayerInfoString(self, *args)
+
+    def getServerLatency(self):
+        return _ActivatorMmo.ActivatorGameClient_getServerLatency(self)
+
+    def getSyncedTime(self):
+        return _ActivatorMmo.ActivatorGameClient_getSyncedTime(self)
+
+    def getPlayerCountInVision(self):
+        return _ActivatorMmo.ActivatorGameClient_getPlayerCountInVision(self)
+
+    def getTrafficPerSecondIn(self):
+        return _ActivatorMmo.ActivatorGameClient_getTrafficPerSecondIn(self)
+
+    def getTrafficPerSecondOut(self):
+        return _ActivatorMmo.ActivatorGameClient_getTrafficPerSecondOut(self)
+
+    def getP2PTrafficPerSecondIn(self):
+        return _ActivatorMmo.ActivatorGameClient_getP2PTrafficPerSecondIn(self)
+
+    def getP2PTrafficPerSecondOut(self):
+        return _ActivatorMmo.ActivatorGameClient_getP2PTrafficPerSecondOut(self)
+
+    def debugDumpState(self, *args):
+        return _ActivatorMmo.ActivatorGameClient_debugDumpState(self, *args)
+
+    def hasEventsLeft(self):
+        return _ActivatorMmo.ActivatorGameClient_hasEventsLeft(self)
+
+    def fireNextEvent(self):
+        return _ActivatorMmo.ActivatorGameClient_fireNextEvent(self)
+
+    def fireAllEvents(self):
+        return _ActivatorMmo.ActivatorGameClient_fireAllEvents(self)
+
+    def getNextEvent(self):
+        return _ActivatorMmo.ActivatorGameClient_getNextEvent(self)
+
+
+ActivatorGameClient_swigregister = _ActivatorMmo.ActivatorGameClient_swigregister
+ActivatorGameClient_swigregister(ActivatorGameClient)
+# return  # was bare module-level return

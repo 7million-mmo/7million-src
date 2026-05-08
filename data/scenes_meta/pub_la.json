@@ -1,0 +1,113 @@
+{
+  "sector_id": 100117,
+  "scene_name": "pub_la",
+  "category": "pub",
+  "display_name": "La",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60011700,
+      "name": "Vitto 'Cones' Corlione",
+      "stable_id": 25821,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011700
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 197.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1012,
+        "skin": 808,
+        "hair": 1560,
+        "shirt_id": 2467,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60011701,
+      "name": "Bruno 'Bambino' Leone",
+      "stable_id": 25859,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 113.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1021,
+        "skin": 808,
+        "hair": 1420,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60011702,
+      "name": "Brutus 'Bambino' Leone",
+      "stable_id": 25860,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011702
+      ],
+      "x": -3.71,
+      "y": -1.48,
+      "h": 335.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 960,
+        "skin": 808,
+        "hair": 1536,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2011700,
+      "stable_id": 33113,
+      "title": "Vitto 'Cones' Corlione owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2011702,
+      "stable_id": 33113,
+      "title": "Brutus 'Bambino' Leone owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    539258
+  ]
+}

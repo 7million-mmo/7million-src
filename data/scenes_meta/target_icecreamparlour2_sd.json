@@ -1,0 +1,74 @@
+{
+  "sector_id": 100231,
+  "scene_name": "target_icecreamparlour2_sd",
+  "category": "target",
+  "display_name": "Icecreamparlour2 Sd",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60023100,
+      "name": "Donnie Dampo",
+      "stable_id": 22915,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2023100
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 354.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1016,
+        "skin": 815,
+        "hair": 1400,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60023101,
+      "name": "Little Angelo",
+      "stable_id": 25317,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 225.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 968,
+        "skin": 812,
+        "hair": 1542,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023100,
+      "stable_id": 33113,
+      "title": "Donnie Dampo has a score to settle",
+      "description": "Hit the target at target_icecreamparlour2_sd.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819516
+  ]
+}

@@ -1,0 +1,728 @@
+1;;Padlock
+2;;Locked Cover
+3;;Cover
+4;;Safe Lock
+10;;Code Panel
+11;;Code Terminal
+20;;Security Panel
+21;;Security Terminal
+30;;Data Panel
+31;;Data Terminal
+40;;Electrical Panel
+42;;Electrical Terminal
+43;;Connection Box
+44;;Fuse Box
+250;;Camera
+251;;Corridor Camera
+252;;Service Corridor Camera
+500;;Door
+501;;Glass Door
+502;;Heavy Door
+503;;Lattice Door
+504;;Metal Door
+505;;Truck Door
+506;;Door to Vault
+507;;Wooden Door
+508;;Door to Bathroom
+509;;Door to Toilets
+600;;Card Reader
+601;;Card Reader Terminal
+1000;;Alarm
+1001;;Boiler
+1002;;Bookshelf
+1003;;Box
+1004;;Cabinet
+1005;;Card Box
+1006;;Cash Register
+1007;;Computer
+1008;;Cupboard
+1009;;Display Cabinet
+1010;;Drawer
+1011;;Filing Cabinet
+1012;;First Aid Kit
+1013;;Flower Freezer
+1014;;Food Silo
+1015;;Freezer
+1016;;Garbage Can
+1017;;Garbage Container
+1018;;Glass Cabinet
+1019;;High Shelf
+1020;;Intercom System
+1021;;Key Box
+1022;;Labelling Machine
+1023;;Lockbox
+1024;;Locker
+1025;;Mechanical Lock
+1026;;Metal Cabinet
+1027;;Pin Board
+1028;;Printing Plate
+1029;;Rack
+1030;;Record Shelf
+1031;;Refrigerator
+1032;;Safe
+1033;;Shelf
+1034;;Storage rack
+1035;;Strongbox
+1036;;Switch
+1037;;Table
+1038;;Telephone
+1039;;Tins
+1040;;Tool Cabinet
+1041;;Tool Rack
+1042;;TV Set
+1043;;Wardrobe
+1044;;Server Rack
+1045;;Safe Lock
+1046;;Jukebox
+1047;;Laundry Cart
+1048;;Pinball
+1049;;Sports Bag
+1050;;Bathrobe
+1051;;Garbage Bag
+1052;;Mirror
+1053;;Santana's Diner Table
+1054;;Washing Machine
+1055;;Barrel
+1056;;Crane Game
+1057;;Copy Machine
+1058;;Desk
+1059;;Legendary Guitar
+1060;;Woden's Trumpet
+1061;;Car
+1062;;Billy's Tanning Bed
+1063;;J-Blo's Locker
+1064;;One-Armed Bandit
+1065;;Kiosk
+1066;;Craps Table
+1067;;Coffee Machine
+1068;;Movie Projector
+1069;;Slot Machines
+1070;;Amplifier
+1071;;Mixing Desk
+1072;;Door to Manager's Office
+1073;;Manager's Safe
+1074;;Door to Laundry Room
+1075;;Door to Changing Room
+1076;;Door to Room 1
+1077;;Door to Room 2
+1078;;Door to Room 5
+1079;;Door to Living Room
+1080;;Door to Recording Suite
+1081;;Door to Backstage Area
+1082;;Door to Mixing Room
+1083;;Door to Room 3
+1084;;Door to Room 4
+1085;;Door to Billy's Tanning Booth
+1086;;Billy's Locker
+1087;;Door to Craps Tables
+1088;;Door to Main Vault
+1089;;Display Case
+1090;;Door to Slots Repair
+1091;;Door to Pink's Room
+1092;;Door to Bandidos' Room
+1093;;Door to Detective's Room
+1094;;Door to Recording Booths
+1097;;Door to Jewellery Shop
+1098;;Door to Antiques Shop
+1099;;Chink in the Wall
+1100;;Sink
+1101;;Research Table
+1102;;Dart Machine
+1103;;Printer
+1104;;Keyboard
+1105;;Cooker
+1106;;Dining Table
+1107;;Prototype Lock
+1108;;Picture
+1109;;Tanning Bed
+1110;;Door to Tanning Bed
+1111;;Security Desk
+1112;;Compressor
+1113;;Treasure Chest
+1114;;Wine
+1115;;Flour
+1116;;Coat Rack
+1117;;Money Bags
+1118;;Bed
+1119;;Stone
+1120;;Ike's Bike
+1121;;Poker Table
+1122;;Arcade Machine
+1123;;Fireplace
+1124;;Fridge
+1125;;Oven
+1126;;Imported Anchovy Tins
+1127;;Opened Anchovy Tins
+1128;;Extracted Hippy Gum Sachets
+1129;;Light Wall
+1130;;Serving Counter
+1131;;Ice Box
+1132;;Counter
+1133;;Door to Freezer Room
+1134;;Automated Bells Button
+1135;;Urn
+1136;;Veretti's Urn
+1137;;Door to Shrines
+1138;;Door to Study
+1139;;Door to Restorer's Room
+1140;;Vase
+1141;;Fortune Teller Machine
+1142;;Ice Machine
+1143;;Door to Freezer Room
+1144;;Sabotage Device
+1145;;Contraption
+1146;;Painting
+1147;;Tool Box
+1148;;Laser Protection
+1149;;Workbench
+1150;;Door to Locker Room
+1151;;Confetti Blower
+1152;;Editing Desk
+1153;;Toilet
+1154;;Bridge
+1155;;Cockroach Trap
+1156;;Bench
+1157;;Barrier
+1158;;Litter Bin
+1159;;Electronic Signpost
+1160;;Fire Axe
+1161;;Ancient Contraption
+1162;;Parrot Cage
+1163;;Fork-Lift Truck
+1164;;Calendar
+1165;;Jonny's Bed
+1166;;Door to Kitchen
+1167;;Door to Jonny's Room
+1168;;Dartboard
+1169;;Jonny's Special Dish
+1170;;Secret Hideout
+1171;;Elevator
+1172;;Jacuzzi
+1173;;Luggage
+1174;;Lever
+1175;;Confession Booth
+1176;;Organ
+1177;;Relic Container
+1178;;Fashion Design
+1179;;Dress Prototype
+1180;;Template
+1181;;Altar
+1182;;Pile of Stones
+1183;;Suitcase
+1184;;Reception Flap
+1185;;Laundry Chute
+1186;;Sprinkler
+1187;;Flowerbed
+1188;;Bush
+1189;;Plant
+1190;;Tree
+1191;;Hedge
+1192;;Case
+1193;;Chariot
+1194;;Costume
+1195;;Door to Props
+1196;;Door to Sound & Lighting
+1197;;Hidden Bug
+1198;;Scooter
+1199;;Safety Harness
+1200;;Sign
+1201;;Fountain
+1202;;Truck
+1203;;Toxic Deposit
+1204;;Clothesline
+1205;;Ladder
+1206;;Gamona Container
+1207;;Shredder
+1208;;Van
+1209;;Helium Canister
+1210;;Sculpture
+1211;;Name of PLACEHOLDER
+1212;;Plinth
+1213;;Door to Security Room
+1214;;Portcullis
+1215;;Door to Power Room
+1216;;Door to Storage Room
+1217;;Door to Service Corridor
+1218;;Service Bell
+1219;;Carbon Dating Device
+1220;;Meeting Table
+1221;;Seal
+1222;;Gardners' Snapshots
+1223;;Danny Boy's Bar Tab
+1224;;Chair
+1225;;Monitor
+1226;;Book Cart
+1227;;Archive Shelf
+1228;;Movable Archive Shelf
+1229;;Button
+1230;;Music Stand
+1231;;Crank
+1232;;Wallchest
+1233;;Cart
+1234;;Shower Curtain
+1235;;Minibar
+1236;;Statue
+1237;;Chest
+1238;;Tomb
+1239;;Linkin Skeleton
+1240;;Maher Skeleton
+1241;;Money Box
+1242;;Spotlights
+1243;;Telecom Box
+1244;;Hotdog Stand
+1245;;Clamp
+1246;;Poster
+1247;;Roulette Table
+1248;;Blackjack Table
+1249;;Bonus Lock
+1250;;Floor Tile
+1251;;Cell Door
+1252;;Keylock
+1253;;Plate
+1254;;Fire Alarm
+1255;;Power Generator
+1256;;Emergency Switch
+1257;;Hoffa (Boardwalk & All Saints)
+1258;;Funwalk (Boardwalk & All Saints)
+1259;;All Saints (Boardwalk & All Saints)
+1260;;Deco Heights (Boardwalk & All Saints)
+1261;;Small Fry Island (Boardwalk & All Saints)
+1262;;The Strip - Main Street (The Sprawl & The Strip)
+1263;;The Strip - Moviewalk (The Sprawl & The Strip)
+1264;;The Burbs (The Sprawl & The Strip)
+1265;;Cheapseats (The Sprawl & The Strip)
+1266;;Glitterwalk (The Sprawl & The Strip)
+1267;;Trailer Flats (The Sprawl & The Strip)
+1268;;Haven (Haven)
+1269;;Amity (Haven)
+1270;;Casino Royale (Casino Royale)
+1271;;Movieville (Westside)
+1272;;Gracecliff (Westside)
+1273;;Bel Canto Garden (Westside)
+1274;;Ironbride (Eastside)
+1275;;Brazza (Eastside)
+1276;;Stitch Streets (Eastside)
+1277;;Prison Island (The Bluff)
+1278;;The Bluff (The Bluff)
+1279;;Angel Stone (Central)
+1280;;Purse (Central)
+1281;;Goldfax (Central)
+1282;;Monument (Central)
+1283;;Museums Quarter (Central)
+1284;;City Hall (Central)
+1285;;Clubland (Central)
+1286;;Downtown (Central)
+1287;;Hare Green (Hare Green & Palmview)
+1288;;Palmview (Hare Green & Palmview)
+1289;;The Square (Outskirts & Market)
+1290;;The Backwater (Outskirts & Market)
+1291;;Industrial Zone (Outskirts & Market)
+1292;;Dockside (Outskirts & Market)
+1293;;Market (Outskirts & Market)
+1294;;Locksharp (Outskirts & Market)
+1295;;Fascination Street (Outskirts & Market)
+1296;;Manager's Desk
+1297;;'Rosy Monk' Wine Kegs
+1298;;Thou shalt only pass if you can find the holy trinity and invoke it united at once.
+1299;;Air hockey
+1300;;Bars of gold
+1301;;Bell
+1302;;Main Mast
+1303;;Mast
+1304;;Sail
+1305;;Jolly Roger
+1306;;Steering Wheel
+1307;;Model Ship
+1308;;Davenport
+1309;;Sextant
+1310;;Game Console
+1311;;Map
+1312;;Skull
+1313;;Barrow
+1314;;Flagpole
+1315;;Cannon
+1316;;Stuffed Parrot
+1317;;Rat Trap
+1318;;Rat
+1319;;Chain
+1320;;Miniature Route
+1321;;Parrot Camera
+1322;;Crate
+1333;;Fishing Net
+1334;;Miniature Sail
+1335;;Miniature Steering Wheel
+1336;;Miniature Jolly Roger
+1337;;Curtain Ropes
+1338;;Modified Alarm System
+10000;target_pavillion_ca;Pavillion
+10001;target_pavillion_ca;Leave Pavillion
+10002;target_flowershop_ca;Green Man Florists
+10003;target_flowershop_ca;Leave Green Man Florists
+10004;target_printworks_ca;The Press Printworks
+10005;target_printworks_ca;Leave The Press Printworks
+10006;target_pipeshop_cb;Smoky's Pipes
+10007;target_pipeshop_cb;Leave Smoky's Pipes
+10008;;NOT USED ANYMORE Erin's Flowers
+10009;;NOT USED ANYMORE Leave Erin's Flowers
+10010;target_recordstore_cb;Guitar Rockstar Record Store
+10011;target_recordstore_cb;Leave Guitar Rockstar Record Store
+10012;target_offlicense_cc;Cam's Cornershop
+10013;target_offlicense_cc;Leave Cam's Cornershop
+10014;target_boxingclub_cc;Boxing Club
+10015;target_boxingclub_cc;Leave Boxing Club
+10016;target_printworks_cd;Paradise City Times
+10017;target_printworks_cd;Leave Paradise City Times
+10018;target_tinningplant_cd;Chunks
+10019;target_tinningplant_cd;Leave Chunks
+10020;target_freightbarge2_cd;Freight Barge No. 2-531
+10021;target_freightbarge2_cd;Leave Freight Barge No. 2-531
+10022;target_freightbarge1_cd;Freight Barge No. 1-482
+10023;target_freightbarge1_cd;Leave Freight Barge No. 1-482
+10024;target_freightbarge3_cd;Freight Barge No. 3-960
+10025;target_freightbarge3_cd;Leave Freight Barge No. 3-960
+10026;pub_ca;Andy's Tavern
+10027;pub_ca;Leave Andy's Tavern
+10028;pub_cb;Brannigan's
+10029;pub_cb;Leave Brannigan's
+10030;pub_cc;Canalside Inn
+10031;pub_cc;Leave Canalside Inn
+10032;;NOT USED ANYMORE Chariot Inn
+10033;;NOT USED ANYMORE Leave Chariot Inn
+10034;pub_cd;O'Breedy's
+10035;pub_cd;Leave O'Breedy's
+11000;target_sleazytrailer_la;Trailer No. 3
+11001;target_sleazytrailer_la;Leave Trailer No. 3
+11002;target_trailerhome_la;Trailer No. 7
+11003;target_trailerhome_la;Leave Trailer No. 7
+11004;target_bowlingalley_la;Bowling Alley
+11005;target_bowlingalley_la;Leave Bowling Alley
+11006;target_tanningsalon_lb;Sun Fun Salon
+11007;target_tanningsalon_lb;Leave Sun Fun Salon
+11008;;Stakeout Trailer
+11009;;Leave Stakeout Trailer
+11010;target_motel_lc;Cashville Motel
+11011;target_motel_lc;Leave Cashville Motel
+11012;target_gasstation_lc;Staroil Gas Station
+11013;target_gasstation_lc;Leave Staroil Gas Station
+11014;target_diner_lc;Just Desert Diner
+11015;target_diner_lc;Leave Just Desert Diner
+11016;target_cheaphouse1_lb;Desert Drive 250
+11017;target_cheaphouse1_lb;Leave Desert Drive 250
+11018;target_cheaphouse2_lc;Desert Drive 241
+11019;target_cheaphouse2_lc;Leave Desert Drive 241
+11020;;NOT USED ANYMORE Desert Drive 232
+11021;;NOT USED ANYMORE Leave Desert Drive 232
+11022;target_apartment2_ld;Desert Gardens Apartment No. 2
+11023;target_apartment2_ld;Leave Desert Gardens Apartment No. 2
+11024;target_apartment4_ld;Desert Gardens Apartment No. 4
+11025;target_apartment4_ld;Leave Desert Gardens Apartment No. 4
+11026;target_apartment3_ld;Desert Gardens Apartment No. 7
+11027;target_apartment3_ld;Leave Desert Gardens Apartment No. 7
+11028;pub_lc;Duke's Corner Bar
+11029;pub_lc;Leave Duke's Corner Bar
+11030;pub_lb;Hopper's 
+11031;pub_lb;Leave Hopper's 
+11032;pub_la;Queen's Bar
+11033;pub_la;Leave Queen's Bar
+11034;target_coveredmarket_ce;Covered Market
+11035;target_coveredmarket_ce;Leave Covered Market
+11036;target_cheaphotel_ce;Market Hotel
+11037;target_cheaphotel_ce;Leave Market Hotel
+11038;target_cheaphotel_cf;Market Inn
+11039;target_cheaphotel_cf;Leave Market Inn
+11040;target_locksmith_cf;Casey's Keys
+11041;target_locksmith_cf;Leave Casey's Keys
+11042;target_musicworkshop_cg;'Fine Tuned' Music Workshop
+11043;target_musicworkshop_cg;Leave 'Fine Tuned' Music Workshop
+11044;;NOT USED ANYMORE Musicworkshop_plus
+11045;;NOT USED ANYMORE Leave Musicworkshop_plus
+11046;target_flowershop_cf;Croft Flowers Shop
+11047;target_flowershop_cf;Leave Croft Flowers Shop
+11048;target_flowershop_cg;LeFleur's Flowers
+11049;target_flowershop_cg;Leave LeFleur's Flowers
+11050;target_pipeshop_cf;Fine Oak Pipeshop
+11051;target_pipeshop_cf;Leave Fine Oak Pipeshop
+11052;target_cinema_cf;Market Cinema
+11053;target_cinema_cf;Leave Market Cinema
+11054;target_offlicense_cg;7-7 Corner Store
+11055;target_offlicense_cg;Leave 7-7 Corner Store
+11056;target_apartment1_cf;Mr. Rogers' Apartment
+11057;target_apartment1_cf;Leave Mr. Rogers' Apartment
+11058;target_apartment2_cg;Cloverfield Apartment
+11059;target_apartment2_cg;Leave Cloverfield Apartment
+11060;target_casino2_lg;Zeus Casino
+11061;target_casino2_lg;Leave Zeus Casino
+11062;target_cheaphotel_lf;Strip Hotel
+11063;target_cheaphotel_lf;Leave Strip Hotel
+11064;target_cheaphotel_lg;Moviewalk Hotel
+11065;target_cheaphotel_lg;Leave Moviewalk Hotel
+11066;target_bowlingalley_lf;'Big Strike' Bowling Alley
+11067;target_bowlingalley_lf;Leave 'Big Strike' Bowling Alley
+11068;target_tanningsalon_lg;'Empire Of The Sun' Tanning Salon
+11069;target_tanningsalon_lg;Leave 'Empire Of The Sun' Tanning Salon
+11070;target_multiplex_lg;'Stars' Movie Multiplex
+11071;target_multiplex_lg;Leave 'Stars' Movie Multiplex
+11072;target_musicpalace_lf;Music Palace
+11073;target_musicpalace_lf;Leave Music Palace
+11074;;NOT USED ANYMORE Music Palace_plus
+11075;;NOT USED ANYMORE Leave Musicpalace_plus
+11076;target_musicworkshop_lf;Guitar Rockstar Music Store
+11077;target_musicworkshop_lf;Leave Guitar Rockstar Music Store
+11078;target_casino1_lg;Coconuts Casino
+11079;target_casino1_lg;Leave Coconuts Casino
+11080;target_casino2_lg;Ingot's Casino Penthouse
+11081;target_casino2_lg;Leave Ingot's Casino Penthouse
+11082;pub_le;'The Strip' Bar
+11083;pub_le;Leave 'The Strip' Bar
+11084;pub_lf;Paradise Bar
+11085;pub_lf;Leave Paradise Bar
+11086;pub_lg;Moviewalk Bar
+11087;pub_lg;Leave Moviewalk Bar
+11088;pub_ce;Market Pub
+11089;pub_ce;Leave Market Pub
+11090;pub_cg;'Full Jug' Pub
+11091;pub_cg;Leave 'Full Jug' Pub
+11092;pub_cf;'Angel & Harp' Bar
+11093;pub_cf;Leave 'Angel & Harp' Bar
+11094;;NOT USED ANYMORE Desert Gardens Apartment No. 4
+11095;;NOT USED ANYMORE Leave Desert Gardens Apartment No. 4
+11096;target_locksmith_cg;McLaughlin's Locks
+11097;target_locksmith_cg;Leave McLaughlin's Locks
+11098;target_penthouse_le;Club 7 Penthouse
+11099;target_penthouse_le;Leave Club 7 Penthouse
+11100;target_junkshop_cd;The Junk Shop
+11101;target_junkshop_cd;Leave The Junk Shop
+11102;target_restaurant_cc;The Restaurant
+11103;target_restaurant_cc;Leave The Restaurant
+11104;target_fishingtrawler1_sa;Sea Queen
+11105;target_fishingtrawler1_sa;Leave Sea Queen
+11106;target_fishmongers_sa;Captain Fishy's
+11107;target_fishmongers_sa;Leave Captain Fishy's
+11108;target_fishingtrawler2_sa;Paulie Shark
+11109;target_fishingtrawler2_sa;Leave Paulie Shark
+11110;target_pennyarcade_sb;Paradise Amusements
+11111;target_pennyarcade_sb;Leave Paradise Amusements
+11112;target_pizzashack_sc;Paradise Pizzas
+11113;target_pizzashack_sc;Leave Paradise Pizzas
+11114;target_hauntedhouse_sc;Funwalk Spooky Mansion
+11115;target_hauntedhouse_sc;Leave Funwalk Spooky Mansion
+11116;target_theatre_sd;Funwalk Theatre
+11117;target_theatre_sd;Leave Funwalk Theatre
+11118;target_offlicense_sc;Off-License
+11119;target_offlicense_sc;Leave Off-License
+11120;target_icecreamparlour1_sd;Cones Corlione's Ice Cream Parlour
+11121;target_icecreamparlour1_sd;Leave Cones Corlione's Ice Cream Parlour
+11122;target_icecreamparlour2_sd;Scoops Sarpico's Ice Cream Parlour
+11123;target_icecreamparlour2_sd;Leave Scoops Sarpico's Ice Cream Parlour
+11124;target_apartment1_sd;Donny Dampo's Apartment
+11125;target_apartment1_sd;Leave Donny Dampo's Apartment
+11126;target_pizzashack_sd;Funwalk Pizzas
+11127;target_pizzashack_sd;Leave Funwalk Pizzas
+11128;target_arenabasement_sg;Arena Basement
+11129;target_arenabasement_sg;Leave Arena Basement
+11130;target_arenagroundfloor_sg;Arena Ground Floor
+11131;target_arenagroundfloor_sg;Leave Arena Ground Floor
+11132;target_arenavip_sg;Arena VIP Floor
+11133;target_arenavip_sg;Leave Arena VIP Floor
+11134;target_bettingshop1_sg;Bigga Bets
+11135;target_bettingshop1_sg;Leave Bigga Bets
+11136;target_bettingshop2_sg;Brazza Bookie
+11137;target_bettingshop2_sg;Leave Brazza Bookie
+11138;target_bettingshop3_sg;Fortuna
+11139;target_bettingshop3_sg;Leave Fortuna
+11140;target_penthouse1_sf;Tycoon's Penthouse
+11141;target_penthouse1_sf;Leave Tycoon's Penthouse
+11142;target_cathedral_se;All Saints Cathedral
+11143;target_cathedral_se;Leave All Saints Cathedral
+11144;target_icecreamparlour_sf;Cones' Parlour
+11145;target_icecreamparlour_sf;Leave Cones' Parlour
+11146;target_auctioneers_sf;House Of Deco
+11147;target_auctioneers_sf;Leave House Of Deco
+11148;target_pennyarcade_se;All Slots
+11149;target_pennyarcade_se;Leave All Slots
+11150;target_fishmongers_se;Neptune's Locker
+11151;target_fishmongers_se;Leave Neptune's Locker
+11152;pub_sa;Mermaid Taverna
+11153;pub_sa;Leave Mermaid Taverna
+11154;pub_sc;Funwalk Bar
+11155;pub_sc;Leave Funwalk Bar
+11156;pub_se;Saints & Sinners
+11157;pub_se;Leave Saints & Sinners
+11158;pub_sg;Stallions Bar
+11159;pub_sg;Leave Stallions Bar
+11160;pub_sf;Deco Bar
+11161;pub_sf;Leave Deco Bar
+11162;target_cheaphotel_se;All Saints Hotel
+11163;target_cheaphotel_se;Leave All Saints Hotel
+11164;target_penthouse2_sf;DiNero's Penthouse
+11165;target_penthouse2_sf;Leave DiNero's Penthouse
+11166;target_pennyarcade_sc;Funwalk Penny Arcade
+11167;target_pennyarcade_sc;Leave Funwalk Penny Arcade
+11168;target_bank_cj;Hare Green Bank
+11169;target_bank_cj;Leave Hare Green Bank
+11170;target_boxingclub_ci;'The March Hares' Club
+11171;target_boxingclub_ci;Leave 'The March Hares' Club
+11172;target_distillery_ck;Smokey's Whiskey Distillery
+11173;target_distillery_ck;Leave Smokey's Whiskey Distillery
+11174;target_grandstand_ci;The Dogs' Stadium
+11175;target_grandstand_ci;Leave The Dogs' Stadium
+11176;target_labyrinth_ci;Hare Green Labyrinth
+11177;target_labyrinth_ci;Leave Hare Green Labyrinth
+11178;pub_cj;The Dog & Hare Pub
+11179;pub_cj;Leave The Dog & Hare Pub
+11180;target_condo_li;Gardners' Residence
+11181;target_condo_li;Leave Gardners' Residence
+11182;target_multiplex_li;Palmview Pictures
+11183;target_multiplex_li;Leave Palmview Pictures
+11184;target_RnD_li;Cool Chemicals Groundfloor
+11185;target_RnD_li;Leave Cool Chemicals Groundfloor
+11186;target_vipretirement_lj;Elysium Fields Retirement Home
+11187;target_vipretirement_lj;Leave Elysium Fields Retirement Home
+11188;pub_lj;The Silver Palms' Bar
+11189;pub_lj;Leave The Silver Palms' Bar
+11190;pub_cj;The Dog & Hare Pub
+11191;pub_cj;Leave The Dog & Hare Pub
+11192;pub_lj;'The Silver Palms' Bar
+11193;pub_lj;Leave 'The Silver Palms' Bar
+11194;pub_lk;Shakey's Bar
+11195;pub_lk;Leave Shakey's Bar
+11196;pub_sj;'Bel Canto' Wine Bar
+11197;pub_sj;Leave 'Bel Canto' Wine Bar
+11198;pub_ck;The Anvil Pub
+11199;pub_ck;Leave The Anvil Pub
+20000;pub_sk;Brazza Taverna
+20001;pub_sk;Leave Brazza Taverna
+20002;target_machinefactory1_ch;Ironbride Works - Unit 1
+20003;target_machinefactory1_ch;Leave Ironbride Works - Unit 1
+20004;target_machinefactory2_ch;Ironbride Works - Unit 2
+20005;target_machinefactory2_ch;Leave Ironbride Works - Unit 2
+20006;target_tinningplant_ck;Ironbride Tinning Plant
+20007;target_tinningplant_ck;Leave Ironbride Tinning Plant
+20008;target_printworks_ch;The Daily Post
+20009;target_printworks_ch;Leave The Daily Post
+20010;target_condo2_lk;'Twin Palms' Residence
+20011;target_condo2_lk;Leave 'Twin Palms' Residence
+20012;target_condo3_lk;Cupola's Residence
+20013;target_condo3_lk;Leave Cupola's Residence
+20014;target_filmstudio1_lh;Studio A
+20015;target_filmstudio1_lh;Leave Studio A
+20016;target_filmstudio2_lh;Studio B
+20017;target_filmstudio2_lh;Leave Studio B
+20018;target_rndsecondfloor_li;Cool Chemicals 2nd Floor
+20019;target_rndsecondfloor_li;Leave Cool Chemicals 2nd Floor
+20020;;NOT USED ANYMORE Foley's Trailer
+20021;;NOT USED ANYMORE Leave Foley's Trailer
+20022;target_fishingtrawler_si;SS Barbarossa
+20023;target_fishingtrawler_si;Leave SS Barbarossa
+20024;target_fishmongers_sh;Brazza Fish Market
+20025;target_fishmongers_sh;Leave Brazza Fish Market
+20026;target_garmentfactory1_sk;Bolce & Gabanna Garment Factory
+20027;target_garmentfactory1_sk;Leave Bolce & Gabanna Garment Factory
+20028;target_garmentfactory2_sk;Versacci Garment Factory
+20029;target_garmentfactory2_sk;Leave Versacci Garment Factory
+20030;target_grandhotel01_si;Hotel Grande Groundfloor
+20031;target_grandhotel01_si;Leave Hotel Grande Groundfloor
+20032;target_grandhotel02_si;Hotel Grande 2nd Floor
+20033;target_grandhotel02_si;Leave Hotel Grande 2nd Floor
+20034;target_operahouse_sj;Bel Canto Opera House
+20035;target_operahouse_sj;Leave Bel Canto Opera House
+20036;target_chapel_sh;Saint Peter's Chapel
+20037;target_chapel_sh;Leave Saint Peter's Chapel
+20038;Curam;Outskirts & Market
+20039;Lawford;The Sprawl & The Strip
+20040;Stimato;Boardwalk & All Saints
+20041;hub_curam_lawford_ij;Hare Green & Palmview
+20042;hub_curam_lawford_stimato_lmn;Central
+20043;hub_curam_p;The Bluff
+20044;hub_curam_stimato_hk;Eastside
+20045;hub_lawford_hk_stimato_ij;Westside
+20046;hub_lawford_q;Casino Royale
+20047;hub_stimato_p;Haven
+20048;;Sector Transition
+20049;;Sector Transition
+20050;;Sector Transition
+20051;;Sector Transition
+20052;target_cityhall_sn;City Hall
+20053;target_mausoleum_cn;City Mausoleum
+20054;target_mainbank_sm;City Bank
+20055;target_citylibrary01_cl;City Library
+20056;target_artmuseum_sl;Art Museum
+20057;target_office1_lm;Crane & Gable Offices
+20058;target_grandhotel_cl;Royal Hotel
+20059;target_labyrinth_cm;Seal Of The Rose Labyrinth
+20060;target_sciencemuseum_ll;Science & Technology Museum
+20061;target_nightclub1_ln;Snake Pit
+20062;target_office2_lm;Dice Enterprises Offices
+20064;pub_cn;The Banshee
+20065;pub_cm;The Banker
+20066;pub_cl;The Scholar
+20067;pub_sm;The Golden Bull
+20068;pub_sn;Linkin's Rest
+20069;pub_sl;The Forum
+20070;pub_ll;Erudite's Cafe
+20071;pub_ln;Oxygen
+20072;pub_lm;Downtown
+20073;target_cityhall_sn;Leave City Hall
+20074;target_mausoleum_cn;Leave City Mausoleum
+20075;target_mainbank_sm;Leave City Bank
+20076;target_citylibrary01_cl;Leave City Library
+20077;target_artmuseum_sl;Leave Art Museum
+20078;target_office1_lm;Leave Crane & Gable Offices
+20079;target_grandhotel_cl;Leave Royal Hotel
+20080;target_labyrinth_cm;Leave Seal Of The Rose Labyrinth
+20081;target_sciencemuseum_ll;Leave Science & Technology Museum
+20082;target_nightclub1_ln;Leave Snake Pit
+20083;target_office2_lm;Leave Dice Enterprises Offices
+20084;pub_cn;Leave The Banshee
+20085;pub_cm;Leave The Banker
+20086;pub_cl;Leave The Scholar
+20087;pub_sm;Leave The Golden Bull
+20088;pub_sn;Leave Linkin's Rest
+20089;pub_sl;Leave The Forum
+20090;pub_ll;Leave Erudite's Cafe
+20091;pub_ln;Leave Oxygen
+20092;pub_lm;Leave Downtown
+20093;target_citylibrary02_cl;City Library Archive Department
+20094;target_citylibrary02_cl;Leave City Library Archive Department
+20095;;Leave Casino Royale
+20096;target_cityprison_wing01;City Prison Watchtower
+20097;target_cityprison_wing01;Leave City Prison Watchtower
+20098;target_cityprison_wing02;City Prison Cell Block
+20099;target_cityprison_wing02;Leave City Prison Cell Block
+20100;target_cityprison_core;McKenzie's Lair
+20101;target_cityprison_core;Leave McKenzie's Lair
+20102;target_monastery_wing01;Monastery Scriptorium
+20103;target_monastery_wing01;Leave Monastery Scriptorium
+20104;target_monastery_wing02;Monastery Winery
+20105;target_monastery_wing02;Leave Monastery Winery
+20106;target_monastery_core;Monastery Emissary's Quarters
+20107;target_monastery_core;Leave Monastery Emissary's Quarters
+20108;HQ_curam;McKensie's Headquarters
+20109;HQ_curam;Leave McKensie's Headquarters
+20110;HQ_lawford;Chrissy's Headquarters
+20111;HQ_lawford;Leave Chrissy's Headquarters
+20112;HQ_stimato;Baritone's Headquarters
+20113;HQ_stimato;Leave Baritone's Headquarters
+20114;target_casinoroyale_core;Casino Royale Vaults
+20115;target_casinoroyale_wing01;Casino Royale Public Area
+20116;target_casinoroyale_wing02;Casino Royale Closed Area
+20117;target_casinoroyale_core;Leave Casino Royale Vaults
+20118;target_casinoroyale_wing01;Leave Casino Royale Public Area
+20119;target_casinoroyale_wing02;Leave Casino Royale Closed Area
+20120;;Cool Chemicals
+20121;;Hotel Grande
+20122;;Monastery
+20123;;Casino Royale
+20124;;City Prison
+20125;;Casino (Intro)
+20126;;VIP Club
+20127;;Pirate Ship
+20128;;Sailing Deck
+20129;;Leave Sailing Deck
+20130;;Gunner Deck
+20131;;Leave Gunner Deck
+20132;;Leave VIP Club
+20133;;Goodship Booty
+20134;;The Sprawl (The Sprawl & The Strip)
+20135;;Boardwalk (Boardwalk & All Saints)
+20136;;Outskirts (Outskirts & Market)

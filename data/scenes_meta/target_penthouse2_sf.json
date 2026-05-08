@@ -1,0 +1,74 @@
+{
+  "sector_id": 100240,
+  "scene_name": "target_penthouse2_sf",
+  "category": "target",
+  "display_name": "Penthouse2 Sf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60024000,
+      "name": "Bos'n Chock (Duplicate for testworld)",
+      "stable_id": 54678,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2024000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 189.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1067,
+        "skin": 815,
+        "hair": 1328,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60024001,
+      "name": "Gunner Scuttle (Duplicate for testworld)",
+      "stable_id": 54679,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 205.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1021,
+        "skin": 816,
+        "hair": 491,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2024000,
+      "stable_id": 33113,
+      "title": "Bos'n Chock (Duplicate for testworld) has a score to settle",
+      "description": "Hit the target at target_penthouse2_sf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1821066
+  ]
+}

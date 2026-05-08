@@ -1,0 +1,74 @@
+{
+  "sector_id": 100018,
+  "scene_name": "target_printworks_ca",
+  "category": "target",
+  "display_name": "Printworks Ca",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60001800,
+      "name": "Megan Foxx",
+      "stable_id": 34619,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 222.1,
+      "appearance": {
+        "body_type": 3,
+        "face": 903,
+        "skin": 755,
+        "hair": 1318,
+        "shirt_id": 2382,
+        "legs_id": 2383,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60001801,
+      "name": "Sal's Driver",
+      "stable_id": 34627,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2001801
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 71.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 965,
+        "skin": 807,
+        "hair": 495,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2001801,
+      "stable_id": 33113,
+      "title": "Sal's Driver has a score to settle",
+      "description": "Hit the target at target_printworks_ca.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    539551
+  ]
+}

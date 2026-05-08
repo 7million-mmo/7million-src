@@ -1,0 +1,74 @@
+{
+  "sector_id": 100026,
+  "scene_name": "target_multiplex_lg",
+  "category": "target",
+  "display_name": "Multiplex Lg",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60002600,
+      "name": "Paper' Mario Patrone",
+      "stable_id": 7357,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 321.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1043,
+        "skin": 816,
+        "hair": 1541,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60002601,
+      "name": "Patrick 'Black Paddy' Mulligan",
+      "stable_id": 7358,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2002601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 106.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1041,
+        "skin": 807,
+        "hair": 499,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2002601,
+      "stable_id": 33113,
+      "title": "Patrick 'Black Paddy' Mulligan has a score to settle",
+      "description": "Hit the target at target_multiplex_lg.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1632922
+  ]
+}

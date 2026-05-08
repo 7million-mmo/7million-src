@@ -1,0 +1,97 @@
+{
+  "sector_id": 100343,
+  "scene_name": "vipclub_efg",
+  "category": "vipclub",
+  "display_name": "Efg",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60034300,
+      "name": "Archibald Loach",
+      "stable_id": 1318,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034300
+      ],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 16.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1066,
+        "skin": 807,
+        "hair": 1428,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60034301,
+      "name": "Dave 'Pics' Koslowski",
+      "stable_id": 1319,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 36.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 975,
+        "skin": 814,
+        "hair": 475,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60034302,
+      "name": "Britney Smears",
+      "stable_id": 1320,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 199.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 892,
+        "skin": 752,
+        "hair": 1456,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034300,
+      "stable_id": 33113,
+      "title": "Archibald Loach has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "shared",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2778910,
+    2778913,
+    2778917
+  ]
+}

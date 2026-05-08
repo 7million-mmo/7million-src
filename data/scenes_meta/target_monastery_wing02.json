@@ -1,0 +1,74 @@
+{
+  "sector_id": 100298,
+  "scene_name": "target_monastery_wing02",
+  "category": "target",
+  "display_name": "Monastery Wing02",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60029800,
+      "name": "Sacco Franzetti",
+      "stable_id": 34630,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 263.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1045,
+        "skin": 809,
+        "hair": 456,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60029801,
+      "name": "Sister Diolaim CK",
+      "stable_id": 34643,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029801
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 271.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1011,
+        "skin": 815,
+        "hair": 1524,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029801,
+      "stable_id": 33113,
+      "title": "Sister Diolaim CK has a score to settle",
+      "description": "Hit the target at target_monastery_wing02.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2714763
+  ]
+}

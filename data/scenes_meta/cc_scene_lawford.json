@@ -1,0 +1,213 @@
+{
+  "sector_id": 100106,
+  "scene_name": "cc_scene_lawford",
+  "category": "district",
+  "display_name": "Lawford",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60010600,
+      "name": "Chen 'Mr. Fixit' Dao LN",
+      "stable_id": 50804,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2010600
+      ],
+      "x": 0.0,
+      "y": 18.0,
+      "h": 192.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 981,
+        "skin": 816,
+        "hair": 1535,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60010601,
+      "name": "Trainer LL",
+      "stable_id": 50805,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 22.0,
+      "y": -10.0,
+      "h": 17.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 993,
+        "skin": 816,
+        "hair": 1543,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60010602,
+      "name": "Trainer LM",
+      "stable_id": 50806,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2010602
+      ],
+      "x": -22.0,
+      "y": -10.0,
+      "h": 20.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1054,
+        "skin": 812,
+        "hair": 1430,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60010603,
+      "name": "Trainer LN",
+      "stable_id": 50807,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2010603
+      ],
+      "x": 0.0,
+      "y": -22.0,
+      "h": 65.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 997,
+        "skin": 809,
+        "hair": 1581,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60010604,
+      "name": "Barkeeper SL",
+      "stable_id": 50808,
+      "role": "vendor",
+      "title_stable_id": 5,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 2.86,
+      "y": 17.87,
+      "h": 92.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1071,
+        "skin": 808,
+        "hair": 1535,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60010605,
+      "name": "Barkeeper SM",
+      "stable_id": 50809,
+      "role": "vendor",
+      "title_stable_id": 1,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 22.76,
+      "y": -11.79,
+      "h": 157.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 992,
+        "skin": 816,
+        "hair": 482,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60010606,
+      "name": "Barkeeper SN",
+      "stable_id": 50810,
+      "role": "vendor",
+      "title_stable_id": 2,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -23.72,
+      "y": -8.97,
+      "h": 300.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1067,
+        "skin": 811,
+        "hair": 1533,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2010600,
+      "stable_id": 33113,
+      "title": "Chen 'Mr. Fixit' Dao LN needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2010602,
+      "stable_id": 33113,
+      "title": "Trainer LM needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2010603,
+      "stable_id": 33113,
+      "title": "Trainer LN needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

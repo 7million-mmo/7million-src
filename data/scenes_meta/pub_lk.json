@@ -1,0 +1,113 @@
+{
+  "sector_id": 100280,
+  "scene_name": "pub_lk",
+  "category": "pub",
+  "display_name": "Lk",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60028000,
+      "name": "Master Gibbet",
+      "stable_id": 54427,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 126.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1044,
+        "skin": 811,
+        "hair": 1533,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60028001,
+      "name": "Pirate Pier Lookout",
+      "stable_id": 54428,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028001
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 203.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1060,
+        "skin": 817,
+        "hair": 1564,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60028002,
+      "name": "Pirate 'Puzzle'",
+      "stable_id": 54429,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028002
+      ],
+      "x": -0.83,
+      "y": -5.58,
+      "h": 140.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1001,
+        "skin": 816,
+        "hair": 1569,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028001,
+      "stable_id": 33113,
+      "title": "Pirate Pier Lookout owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2028002,
+      "stable_id": 33113,
+      "title": "Pirate 'Puzzle' owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2222467
+  ]
+}

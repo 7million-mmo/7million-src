@@ -1,0 +1,113 @@
+{
+  "sector_id": 100254,
+  "scene_name": "pub_sf",
+  "category": "pub",
+  "display_name": "Sf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60025400,
+      "name": "Screenshot Arthur 'Fixer' Eden",
+      "stable_id": 10394,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 310.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 983,
+        "skin": 816,
+        "hair": 1567,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60025401,
+      "name": "Screenshot Vera Bernbaum",
+      "stable_id": 10395,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025401
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 4.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 969,
+        "skin": 808,
+        "hair": 1536,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60025402,
+      "name": "Screenshot Nicola 'Cheats' Leeson",
+      "stable_id": 10396,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025402
+      ],
+      "x": -0.54,
+      "y": -5.38,
+      "h": 134.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1033,
+        "skin": 813,
+        "hair": 1417,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2025401,
+      "stable_id": 33113,
+      "title": "Screenshot Vera Bernbaum owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2025402,
+      "stable_id": 33113,
+      "title": "Screenshot Nicola 'Cheats' Leeson owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "shared",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1820031
+  ]
+}

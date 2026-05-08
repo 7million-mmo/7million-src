@@ -1,0 +1,93 @@
+{
+  "sector_id": 100339,
+  "scene_name": "vipclub_lawfordHKstimatoIJ",
+  "category": "vipclub",
+  "display_name": "Lawfordhkstimatoij",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60033900,
+      "name": "Ex-Casino Royale Croupier",
+      "stable_id": 48690,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 81.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 807,
+        "hair": 1555,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60033901,
+      "name": "Ex-Communiated Monk",
+      "stable_id": 48691,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2033901
+      ],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 86.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 986,
+        "skin": 811,
+        "hair": 1431,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60033902,
+      "name": "Gia 'Foxy' Volpone",
+      "stable_id": 48692,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 116.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1025,
+        "skin": 807,
+        "hair": 519,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2033901,
+      "stable_id": 33113,
+      "title": "Ex-Communiated Monk has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "lawford",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

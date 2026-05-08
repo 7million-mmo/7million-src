@@ -1,0 +1,93 @@
+{
+  "sector_id": 100332,
+  "scene_name": "vipclub_curamlawfordIJ",
+  "category": "vipclub",
+  "display_name": "Curamlawfordij",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60033200,
+      "name": "Rex 'Raw' Shank",
+      "stable_id": 11275,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 102.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 963,
+        "skin": 811,
+        "hair": 1311,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60033201,
+      "name": "Black Market Billy",
+      "stable_id": 11347,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2033201
+      ],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 75.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1059,
+        "skin": 816,
+        "hair": 1141,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60033202,
+      "name": "Miss Daisy",
+      "stable_id": 11348,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 108.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1062,
+        "skin": 814,
+        "hair": 1420,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2033201,
+      "stable_id": 33113,
+      "title": "Black Market Billy has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "curam",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

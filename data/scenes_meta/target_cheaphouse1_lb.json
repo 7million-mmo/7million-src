@@ -1,0 +1,74 @@
+{
+  "sector_id": 100156,
+  "scene_name": "target_cheaphouse1_lb",
+  "category": "target",
+  "display_name": "Cheaphouse1 Lb",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60015600,
+      "name": "Dream Triplet Cindy",
+      "stable_id": 30558,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 134.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 816,
+        "hair": 479,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60015601,
+      "name": "Movie Director A",
+      "stable_id": 30560,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2015601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 335.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1011,
+        "skin": 809,
+        "hair": 1551,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2015601,
+      "stable_id": 33113,
+      "title": "Movie Director A has a score to settle",
+      "description": "Hit the target at target_cheaphouse1_lb.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    822830
+  ]
+}

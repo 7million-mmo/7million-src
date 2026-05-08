@@ -1,0 +1,113 @@
+{
+  "sector_id": 100283,
+  "scene_name": "pub_sk",
+  "category": "pub",
+  "display_name": "Sk",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60028300,
+      "name": "Gentleman' George Martin",
+      "stable_id": 7322,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028300
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 308.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1053,
+        "skin": 813,
+        "hair": 1518,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60028301,
+      "name": "Harvey 'Sleazy' Stern",
+      "stable_id": 7323,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028301
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 335.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1059,
+        "skin": 813,
+        "hair": 1578,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60028302,
+      "name": "Jane Charity",
+      "stable_id": 7324,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -6.1,
+      "y": -1.4,
+      "h": 297.3,
+      "appearance": {
+        "body_type": 3,
+        "face": 768,
+        "skin": 756,
+        "hair": 1126,
+        "shirt_id": 2464,
+        "legs_id": 2383,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028300,
+      "stable_id": 33113,
+      "title": "Gentleman' George Martin owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2028301,
+      "stable_id": 33113,
+      "title": "Harvey 'Sleazy' Stern owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2263808
+  ]
+}

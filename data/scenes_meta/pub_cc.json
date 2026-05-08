@@ -1,0 +1,113 @@
+{
+  "sector_id": 100168,
+  "scene_name": "pub_cc",
+  "category": "pub",
+  "display_name": "Cc",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60016800,
+      "name": "Emily 'Einstein' DeChapelle LMN",
+      "stable_id": 48257,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2016800
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 70.1,
+      "appearance": {
+        "body_type": 3,
+        "face": 773,
+        "skin": 760,
+        "hair": 1504,
+        "shirt_id": 2369,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60016801,
+      "name": "Livia 'Mama' DeAngelis LMN",
+      "stable_id": 48258,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2016801
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 225.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 991,
+        "skin": 817,
+        "hair": 1140,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60016802,
+      "name": "Pearse 'Bigmouth' Finegan Stimato LMN",
+      "stable_id": 48259,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -0.7,
+      "y": -1.86,
+      "h": 63.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1034,
+        "skin": 815,
+        "hair": 479,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2016800,
+      "stable_id": 33113,
+      "title": "Emily 'Einstein' DeChapelle LMN owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2016801,
+      "stable_id": 33113,
+      "title": "Livia 'Mama' DeAngelis LMN owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    865073
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sector_id": 100236,
+  "scene_name": "target_cheaphotel_se",
+  "category": "target",
+  "display_name": "Cheaphotel Se",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60023600,
+      "name": "Orabella 'Odds' Docente SK",
+      "stable_id": 34648,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 116.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 816,
+        "hair": 434,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60023601,
+      "name": "Donna Generosa SJ",
+      "stable_id": 34649,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2023601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 283.2,
+      "appearance": {
+        "body_type": 3,
+        "face": 773,
+        "skin": 751,
+        "hair": 1480,
+        "shirt_id": 2464,
+        "legs_id": 2383,
+        "shoes_id": 2465
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023601,
+      "stable_id": 33113,
+      "title": "Donna Generosa SJ has a score to settle",
+      "description": "Hit the target at target_cheaphotel_se.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819942
+  ]
+}

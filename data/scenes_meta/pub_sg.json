@@ -1,0 +1,113 @@
+{
+  "sector_id": 100252,
+  "scene_name": "pub_sg",
+  "category": "pub",
+  "display_name": "Sg",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60025200,
+      "name": "Harvey 'Sleazy' Stern",
+      "stable_id": 7323,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025200
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 235.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 979,
+        "skin": 817,
+        "hair": 1531,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60025201,
+      "name": "Jane Charity",
+      "stable_id": 7324,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 152.2,
+      "appearance": {
+        "body_type": 3,
+        "face": 886,
+        "skin": 759,
+        "hair": 1407,
+        "shirt_id": 2464,
+        "legs_id": 2383,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60025202,
+      "name": "Jean Claude Van Hamme",
+      "stable_id": 7325,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025202
+      ],
+      "x": -2.56,
+      "y": -4.69,
+      "h": 165.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1049,
+        "skin": 813,
+        "hair": 1417,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2025200,
+      "stable_id": 33113,
+      "title": "Harvey 'Sleazy' Stern owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2025202,
+      "stable_id": 33113,
+      "title": "Jean Claude Van Hamme owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1820427
+  ]
+}

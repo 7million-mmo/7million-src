@@ -1,0 +1,74 @@
+{
+  "sector_id": 100293,
+  "scene_name": "target_office01_lm",
+  "category": "target",
+  "display_name": "Office01 Lm",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60029300,
+      "name": "Matt 'Bard' Simpson Curam IJ",
+      "stable_id": 18628,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 9.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 992,
+        "skin": 814,
+        "hair": 1403,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60029301,
+      "name": "Wave's Driver",
+      "stable_id": 18647,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029301
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 121.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 972,
+        "skin": 808,
+        "hair": 525,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029301,
+      "stable_id": 33113,
+      "title": "Wave's Driver has a score to settle",
+      "description": "Hit the target at target_office01_lm.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643759
+  ]
+}

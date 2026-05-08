@@ -1,0 +1,74 @@
+{
+  "sector_id": 100182,
+  "scene_name": "target_apartment1_cf",
+  "category": "target",
+  "display_name": "Apartment1 Cf",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60018200,
+      "name": "Sergeant Walker",
+      "stable_id": 7373,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 106.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 995,
+        "skin": 817,
+        "hair": 1403,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60018201,
+      "name": "Shotgun Chavez",
+      "stable_id": 7374,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018201
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 27.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1035,
+        "skin": 807,
+        "hair": 1526,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018201,
+      "stable_id": 33113,
+      "title": "Shotgun Chavez has a score to settle",
+      "description": "Hit the target at target_apartment1_cf.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1230299
+  ]
+}

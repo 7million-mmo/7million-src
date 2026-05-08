@@ -1,0 +1,113 @@
+{
+  "sector_id": 100281,
+  "scene_name": "pub_sj",
+  "category": "pub",
+  "display_name": "Sj",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60028100,
+      "name": "Britney Smears",
+      "stable_id": 1320,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2028100
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 102.2,
+      "appearance": {
+        "body_type": 3,
+        "face": 762,
+        "skin": 755,
+        "hair": 1460,
+        "shirt_id": 2369,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60028101,
+      "name": "Joey 'Fingers' Arakas",
+      "stable_id": 1321,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028101
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 347.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1054,
+        "skin": 816,
+        "hair": 1427,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60028102,
+      "name": "Gilda Vamp",
+      "stable_id": 1322,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -2.77,
+      "y": -4.44,
+      "h": 170.8,
+      "appearance": {
+        "body_type": 3,
+        "face": 947,
+        "skin": 758,
+        "hair": 1416,
+        "shirt_id": 2446,
+        "legs_id": 2383,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028100,
+      "stable_id": 33113,
+      "title": "Britney Smears owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2028101,
+      "stable_id": 33113,
+      "title": "Joey 'Fingers' Arakas owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2222468
+  ]
+}

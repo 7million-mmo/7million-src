@@ -1,0 +1,74 @@
+{
+  "sector_id": 100203,
+  "scene_name": "target_pennyarcade_sb",
+  "category": "target",
+  "display_name": "Pennyarcade Sb",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60020300,
+      "name": "Grandhotel Cook",
+      "stable_id": 31834,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 248.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 989,
+        "skin": 816,
+        "hair": 455,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60020301,
+      "name": "Grandhotel Receptionist",
+      "stable_id": 31850,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020301
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 150.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 978,
+        "skin": 815,
+        "hair": 1520,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020301,
+      "stable_id": 33113,
+      "title": "Grandhotel Receptionist has a score to settle",
+      "description": "Hit the target at target_pennyarcade_sb.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819500
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sector_id": 100303,
+  "scene_name": "target_casinoroyale_wing01",
+  "category": "target",
+  "display_name": "Casinoroyale Wing01",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60030300,
+      "name": "Stinger Bell",
+      "stable_id": 1323,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 152.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 2453,
+        "skin": 816,
+        "hair": 434,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60030301,
+      "name": "Natalie 'Sugar' Coleman Lawford ABCD",
+      "stable_id": 1324,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2030301
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 230.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 894,
+        "skin": 754,
+        "hair": 509,
+        "shirt_id": 2464,
+        "legs_id": 2368,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2030301,
+      "stable_id": 33113,
+      "title": "Natalie 'Sugar' Coleman Lawford ABCD has a score to settle",
+      "description": "Hit the target at target_casinoroyale_wing01.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2712363
+  ]
+}

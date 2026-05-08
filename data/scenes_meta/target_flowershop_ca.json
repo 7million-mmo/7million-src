@@ -1,0 +1,74 @@
+{
+  "sector_id": 100122,
+  "scene_name": "target_flowershop_ca",
+  "category": "target",
+  "display_name": "Flowershop Ca",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60012200,
+      "name": "Wave's Driver",
+      "stable_id": 18647,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 231.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 2453,
+        "skin": 809,
+        "hair": 496,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60012201,
+      "name": "Ike the Bike",
+      "stable_id": 21390,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2012201
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 251.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1054,
+        "skin": 809,
+        "hair": 1566,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2012201,
+      "stable_id": 33113,
+      "title": "Ike the Bike has a score to settle",
+      "description": "Hit the target at target_flowershop_ca.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    539550
+  ]
+}

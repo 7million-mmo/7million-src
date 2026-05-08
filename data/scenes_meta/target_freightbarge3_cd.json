@@ -1,0 +1,74 @@
+{
+  "sector_id": 100160,
+  "scene_name": "target_freightbarge3_cd",
+  "category": "target",
+  "display_name": "Freightbarge3 Cd",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60016000,
+      "name": "Barkeeper LL",
+      "stable_id": 50801,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 68.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1032,
+        "skin": 814,
+        "hair": 1568,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60016001,
+      "name": "Chen 'Mr. Fixit' Dao LL",
+      "stable_id": 50802,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2016001
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 299.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 959,
+        "skin": 813,
+        "hair": 1518,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2016001,
+      "stable_id": 33113,
+      "title": "Chen 'Mr. Fixit' Dao LL has a score to settle",
+      "description": "Hit the target at target_freightbarge3_cd.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    822493
+  ]
+}

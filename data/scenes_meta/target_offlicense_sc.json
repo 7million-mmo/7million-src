@@ -1,0 +1,74 @@
+{
+  "sector_id": 100234,
+  "scene_name": "target_offlicense_sc",
+  "category": "target",
+  "display_name": "Offlicense Sc",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60023400,
+      "name": "CIA Instructor CJ",
+      "stable_id": 31560,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 308.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 995,
+        "skin": 813,
+        "hair": 1552,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60023401,
+      "name": "Trainer LJ",
+      "stable_id": 31563,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2023401
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 176.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 959,
+        "skin": 816,
+        "hair": 1528,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023401,
+      "stable_id": 33113,
+      "title": "Trainer LJ has a score to settle",
+      "description": "Hit the target at target_offlicense_sc.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819512
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "sector_id": 100108,
+  "scene_name": "target_boxingclub_ci",
+  "category": "target",
+  "display_name": "Boxingclub Ci",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60010800,
+      "name": "Donna Generosa SE",
+      "stable_id": 26306,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 275.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 879,
+        "skin": 751,
+        "hair": 1489,
+        "shirt_id": 2446,
+        "legs_id": 2490,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60010801,
+      "name": "Donna Generosa SF",
+      "stable_id": 26307,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2010801
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 222.9,
+      "appearance": {
+        "body_type": 3,
+        "face": 941,
+        "skin": 752,
+        "hair": 1150,
+        "shirt_id": 2446,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2010801,
+      "stable_id": 33113,
+      "title": "Donna Generosa SF has a score to settle",
+      "description": "Hit the target at target_boxingclub_ci.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1998550,
+    1998551
+  ]
+}

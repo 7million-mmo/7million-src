@@ -1,0 +1,74 @@
+{
+  "sector_id": 100204,
+  "scene_name": "target_pennyarcade_sc",
+  "category": "target",
+  "display_name": "Pennyarcade Sc",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60020400,
+      "name": "Emiliana 'The Whip' Ferella Operahouse",
+      "stable_id": 33899,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 177.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 970,
+        "skin": 815,
+        "hair": 1538,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60020401,
+      "name": "Pasquale 'Junior' Verretti Operahouse",
+      "stable_id": 33958,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020401
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 18.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1050,
+        "skin": 809,
+        "hair": 1443,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020401,
+      "stable_id": 33113,
+      "title": "Pasquale 'Junior' Verretti Operahouse has a score to settle",
+      "description": "Hit the target at target_pennyarcade_sc.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1822173
+  ]
+}

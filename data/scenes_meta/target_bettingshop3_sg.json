@@ -1,0 +1,74 @@
+{
+  "sector_id": 100241,
+  "scene_name": "target_bettingshop3_sg",
+  "category": "target",
+  "display_name": "Bettingshop3 Sg",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60024100,
+      "name": "Frank 'Craps' Castle",
+      "stable_id": 1329,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2024100
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 166.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1039,
+        "skin": 809,
+        "hair": 1572,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60024101,
+      "name": "Maria Lopez",
+      "stable_id": 1330,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 301.7,
+      "appearance": {
+        "body_type": 3,
+        "face": 930,
+        "skin": 756,
+        "hair": 1472,
+        "shirt_id": 2446,
+        "legs_id": 2490,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2024100,
+      "stable_id": 33113,
+      "title": "Frank 'Craps' Castle has a score to settle",
+      "description": "Hit the target at target_bettingshop3_sg.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819963
+  ]
+}

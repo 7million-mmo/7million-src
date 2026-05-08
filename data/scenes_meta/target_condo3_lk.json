@@ -1,0 +1,74 @@
+{
+  "sector_id": 100266,
+  "scene_name": "target_condo3_lk",
+  "category": "target",
+  "display_name": "Condo3 Lk",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60026600,
+      "name": "Lizzie Creo",
+      "stable_id": 33245,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 343.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1053,
+        "skin": 809,
+        "hair": 1557,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60026601,
+      "name": "Martha 'Mrs Bull' O'Connor",
+      "stable_id": 33246,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 155.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1010,
+        "skin": 807,
+        "hair": 1521,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2026601,
+      "stable_id": 33113,
+      "title": "Martha 'Mrs Bull' O'Connor has a score to settle",
+      "description": "Hit the target at target_condo3_lk.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2210997
+  ]
+}

@@ -1,0 +1,556 @@
+1;22065.category;Missionen
+2;22065.description;Erledige 75 Missionen für die Lawford Connection.
+3;22065.name;75 Missionen für Lawford abgeschlossen
+4;22065.title; Lawford Spürnase
+5;22066.category;Missionen
+6;22066.description;Erledige 75 Missionen für die Cúram Bruderschaft.
+7;22066.name;75 Missionen für Cúram abgeschlossen
+8;22066.title;Cúram Spürnase
+9;22067.category;Missionen
+10;22067.description;Erledige 75 Missionen für die Stimato.
+11;22067.name;75 Missionen für Stimato abgeschlossen
+12;22067.title;Stimato Spürnase
+13;22075.category;Missionen
+14;22075.description;Erledige 10 Missionen.
+15;22075.name;10 Missionen abgeschlossen
+16;22075.title;
+17;22076.category;Missionen
+18;22076.description;Erledige 25 Missionen.
+19;22076.name;25 Missionen abgeschlossen
+20;22076.title;
+21;22077.category;Missionen
+22;22077.description;Erledige 50 Missionen.
+23;22077.name;50 Missionen abgeschlossen
+24;22077.title;
+25;22078.category;Missionen
+26;22078.description;Erledige 100 Missionen.
+27;22078.name;100 Missionen abgeschlossen
+28;22078.title;
+29;22079.category;Missionen
+30;22079.description;Erledige 200 Missionen.
+31;22079.name;200 Missionen abgeschlossen
+32;22079.title;
+33;22080.category;Missionen
+34;22080.description;Erledige als Erster in der Stadt 200 Missionen.
+35;22080.name;Erster bei 200 abgeschlossenen Missionen
+36;22080.title;Abgebrüht
+37;22081.category;Missionen
+38;22081.description;Erledige als Erster in der Stadt 250 tägliche Missionen für die Lawford Connection.
+39;22081.name;Erster bei 250 abgeschlossenen täglichen Missionen für Lawford
+40;22081.title;Lawford Ass
+41;22082.category;Missionen
+42;22082.description;Erledige als Erster in der Stadt 250 tägliche Missionen für die Cúram Bruderschaft.
+43;22082.name;Erster bei 250 abgeschlossenen täglichen Missionen für Cúram
+44;22082.title;Cúram Ass
+45;22083.category;Missionen
+46;22083.description;Erledige als Erster in der Stadt 250 tägliche Missionen für die Stimato.
+47;22083.name;Erster bei 250 abgeschlossenen täglichen Missionen für Stimato
+48;22083.title;Stimato Ass
+49;22084.category;Einbrüche
+50;22084.description;Erledige als Erster in der Stadt 250 Einbrüche.
+51;22084.name;Erster bei 250 abgeschlossenen Einbrüchen
+52;22084.title;Blitzschnell
+53;22085.category;Einbrüche
+54;22085.description;Erledige als Erster in der Stadt 500 Einbrüche.
+55;22085.name;Erster bei 250 abgeschlossenen Einbrüchen
+56;22085.title;Der Trickster
+57;22086.category;Einbrüche
+58;22086.description;Erledige als Erster in der Stadt 1000 Einbrüche.
+59;22086.name;Erster bei 1000 abgeschlossenen Einbrüchen
+60;22086.title;Der Kingpin
+61;22092.category;Popularität
+62;22092.description;Erreiche als Erster in der Stadt den Popularitätsrang: Unwiderstehlich.
+63;22092.name;Glamourös
+64;22092.title;Glamourös
+65;22093.category;Popularität
+66;22093.description;Erreiche als Erster in der Stadt den Popularitätsrang: Herz aus Gold.
+67;22093.name;Herzensbrecher
+68;22093.title;Herzensbrecher
+69;22094.category;Allgemein
+70;22094.description;Erreiche als erster Lawford in der Stadt Stufe 15.
+71;22094.name;Erster Stufe 15 Lawford
+72;22094.title;Erster Partner der Lawfords
+73;22095.category;Allgemein
+74;22095.description;Erreiche als erster Cúram in der Stadt Stufe 15.
+75;22095.name;Erster Stufe 15 Cúram
+76;22095.title;Erster Offizier der Cúram
+77;22096.category;Allgemein
+78;22096.description;Erreiche als erster Stimato in der Stadt Stufe 15.
+79;22096.name;Erster Stufe 15 Stimato
+80;22096.title;Erster Capo der Stimato
+81;22101.category;Allgemein
+82;22101.description;Erreiche als Erster in der Stadt den Ehrenwert-Ruf bei der Cúram Bruderschaft.
+83;22101.name;Erster Ehrenwerter bei den Cúram
+84;22101.title;Vorbild der Cúram
+85;22102.category;Allgemein
+86;22102.description;Erreiche als Erster in der Stadt den Ehrenwert-Ruf bei den Stimato.
+87;22102.name;Erster Ehrenwerter bei den Stimato
+88;22102.title; Obermotz der Stimato
+89;22103.category;Missionen
+90;22103.description;Erledige 5 tägliche Missionen für die Lawford Connection.
+91;22103.name;5 tägliche Missionen für Lawford abgeschlossen
+92;22103.title;
+93;22104.category;Missionen
+94;22104.description;Erledige 5 tägliche Missionen für die Cúram Bruderschaft.
+95;22104.name;5 tägliche Missionen für Cúram abgeschlossen
+96;22104.title;
+97;22105.category;Missionen
+98;22105.description;Erledige 5 tägliche Missionen für die Stimato.
+99;22105.name;5 tägliche Missionen für Stimato abgeschlossen
+100;22105.title;
+101;22106.category;Missionen
+102;22106.description;Erledige 25 tägliche Missionen für die Lawford Connection.
+103;22106.name;25 tägliche Missionen für Lawford abgeschlossen
+104;22106.title;
+105;22107.category;Missionen
+106;22107.description;Erledige 25 tägliche Missionen für die Cúram Bruderschaft.
+107;22107.name;25 tägliche Missionen für Cúram abgeschlossen
+108;22107.title;
+109;22108.category;Missionen
+110;22108.description;Erledige 25 tägliche Missionen für die Stimato.
+111;22108.name;25 tägliche Missionen für Stimato abgeschlossen
+112;22108.title;
+113;22109.category;Missionen
+114;22109.description;Erledige 50 tägliche Missionen für die Lawford Connection.
+115;22109.name;50 tägliche Missionen für Lawford abgeschlossen
+116;22109.title;
+117;22110.category;Missionen
+118;22110.description;Erledige 50 tägliche Missionen für die Cúram Bruderschaft.
+119;22110.name;50 tägliche Missionen für Cúram abgeschlossen
+120;22110.title;
+121;22111.category;Missionen
+122;22111.description;Erledige 50 tägliche Missionen für die Stimato.
+123;22111.name;50 tägliche Missionen für Stimato abgeschlossen
+124;22111.title;
+125;22112.category;Missionen
+126;22112.description;Erledige 200 tägliche Missionen für die Lawford Connection.
+127;22112.name;200 tägliche Missionen für Lawford abgeschlossen
+128;22112.title;Lawford Getreuer
+129;22113.category;Missionen
+130;22113.description;Erledige 200 tägliche Missionen für die Cúram Bruderschaft.
+131;22113.name;200 tägliche Missionen for Cúram abgeschlossen
+132;22113.title;Cúram Getreuer
+133;22114.category;Missionen
+134;22114.description;Erledige 200 tägliche Missionen für die Stimato.
+135;22114.name;200 tägliche Missionen für Stimato abgeschlossen
+136;22114.title;Stimato Getreuer
+137;22116.category;Einbrüche
+138;22116.description;Erledige 5 Einbrüche.
+139;22116.name;5 Einbrüche abgeschlossen
+140;22116.title;
+141;22117.category;Einbrüche
+142;22117.description;Erledige 10 Einbrüche.
+143;22117.name;10 Einbrüche abgeschlossen
+144;22117.title;
+145;22118.category;Einbrüche
+146;22118.description;Erledige 50 Einbrüche.
+147;22118.name;50 Einbrüche abgeschlossen
+148;22118.title;
+149;22119.category;Einbrüche
+150;22119.description;Erledige 100 Einbrüche.
+151;22119.name;100 Einbrüche abgeschlossen
+152;22119.title;Langfinger
+153;22120.category;Einbrüche
+154;22120.description;Erledige 250 Einbrüche.
+155;22120.name;250 Einbrüche abgeschlossen
+156;22120.title; Einbruchexperte
+157;22121.category;Einbrüche
+158;22121.description;Erledige 500 Einbrüche.
+159;22121.name;500 Einbrüche abgeschlossen
+160;22121.title;Meisterdieb
+161;22122.category;Einbrüche
+162;22122.description;Erledige 1000 Einbrüche.
+163;22122.name;1000 Einbrüche abgeschlossen
+164;22122.title;Verbrecherkönig
+165;22123.category;Popularität
+166;22123.description;Erreiche den Popularitätsrang: Single.
+167;22123.name;Popularitätsrang: Single
+168;22123.title;Single
+169;22124.category;Popularität
+170;22124.description;Erreiche den Popularitätsrang: Herzblatt.
+171;22124.name;Popularität: Herzblatt
+172;22124.title;Herzblatt
+173;22125.category;Popularität
+174;22125.description;Erreiche den Popularitätsrang: Schwarm.
+175;22125.name;Popularität: Schwarm
+176;22125.title;Schwarm
+177;22126.category;Popularität
+178;22126.description;Erreiche den Popularitätsrang: Schatz.
+179;22126.name;Popularität: Schatz
+180;22126.title;Schatz
+181;22127.category;Popularität
+182;22127.description;Erreiche den Popularitätsrang: Angebetet.
+183;22127.name;Popularität: Angebetet
+184;22127.title;Angebetet
+185;22128.category;Popularität
+186;22128.description;Erreiche den Popularitätsrang: Unwiderstehlich.
+187;22128.name;Popularität: Unwiderstehlich
+188;22128.title;Unwiderstehlich
+189;22129.category;Popularität
+190;22129.description;Erreiche den Popularitätsrang: Herz aus Gold.
+191;22129.name;Popularität: Herz aus Gold
+192;22129.title;Herz aus Gold
+193;22130.category;Allgemein
+194;22130.description;Erreiche den Angeheuert-Ruf bei den Stimato.
+195;22130.name;Stimato: Angeheuert
+196;22130.title;Stimato Vertrauter
+197;22131.category;Allgemein
+198;22131.description;Erreiche den Respektiert-Ruf bei den Stimato.
+199;22131.name;Stimato: Respektiert
+200;22131.title;Stimato Consigliere
+201;22132.category;Allgemein
+202;22132.description;Erreiche den Ehrenwert-Ruf bei den Stimato.
+203;22132.name;Ehre die Familie
+204;22132.title;Ehrenwerter Consigliere
+205;22133.category;Allgemein
+206;22133.description;Erreiche den Angeheuert-Ruf bei der Lawford Connection.
+207;22133.name;Lawford: Angeheuert
+208;22133.title;Lawford Vertrauter
+209;22134.category;Allgemein
+210;22134.description;Erreiche den Respektiert-Ruf bei der Lawford Connection.
+211;22134.name;Lawford: Respektiert
+212;22134.title;Lawford Junior Partner
+213;22135.category;Allgemein
+214;22135.description;Erreiche den Ehrenwert-Ruf bei der Lawford Connection.
+215;22135.name;Ein Bombengeschäft
+216;22135.title;Bevorzugter Partner
+217;22136.category;Allgemein
+218;22136.description;Erreiche den Angeheuert-Ruf bei der Cúram Bruderschaft.
+219;22136.name;Cúram: Angeheuert
+220;22136.title;Cúram Vertrauter
+221;22137.category;Allgemein
+222;22137.description;Erreiche den Respektiert-Ruf bei der Cúram Bruderschaft.
+223;22137.name;Cúram: Respektiert
+224;22137.title;Cúram Laoch
+225;22138.category;Allgemein
+226;22138.description;Erreiche den Ehrenwert-Ruf bei der Cúram Bruderschaft.
+227;22138.name;Für die Bruderschaft
+228;22138.title; Erster Krieger
+229;22139.category;Allgemein
+230;22139.description;Erreiche Stufe 5.
+231;22139.name;Stufe 5
+232;22139.title;
+233;22140.category;Allgemein
+234;22140.description;Erreiche Stufe 10.
+235;22140.name;Stufe 10
+236;22140.title;
+237;22147.category;Duell
+238;22147.description;Erreiche den Duell-Rang: Einsteiger.
+239;22147.name;Duell: Einsteiger
+240;22147.title;Einsteiger
+241;22148.category;Duell
+242;22148.description;Erreiche den Duell-Rang: Neuling.
+243;22148.name;Duell: Neuling
+244;22148.title;Neuling
+245;22149.category;Duell
+246;22149.description;Erreiche den Duell-Rang: Herausforderer.
+247;22149.name;Duell: Herausforderer
+248;22149.title;Herausforderer
+249;22150.category;Duell
+250;22150.description;Erreiche den Duell-Rang: Veteran.
+251;22150.name;Duell: Veteran
+252;22150.title;Veteran
+253;22151.category;Duell
+254;22151.description;Erreiche den Duell-Rang: Profi.
+255;22151.name;Duell: Profi
+256;22151.title;Profi
+257;22152.category;Duell
+258;22152.description;Erreiche den Duell-Rang: Meister.
+259;22152.name;Duell: Meister
+260;22152.title;Meister
+261;22153.category;Duell
+262;22153.description;Erreiche den Duell-Rang: Großmeister.
+263;22153.name;Duell: Großmeister
+264;22153.title;Großmeister
+265;22154.category;Duell
+266;22154.description;Erreiche den Duell-Rang: All-Star.
+267;22154.name;Duell: All-Star
+268;22154.title;All-Star
+269;22156.category;Allgemein
+270;22156.description;Erreiche eine persönliche Wertung von 1600 bei Code Cracker.
+271;22156.name;Code Cracker: Persönliche Wertung 1600
+272;22156.title;Code Cracker-Experte
+273;22157.category;Allgemein
+274;22157.description;Erreiche eine persönliche Wertung von 1800 bei Code Cracker.
+275;22157.name;Code Cracker: Persönliche Wertung 1800
+276;22157.title;Code Cracker-Profi
+277;22158.category;Allgemein
+278;22158.description;Erreiche eine persönliche Wertung von 2000 bei Code Cracker.
+279;22158.name;Code Cracker: Persönliche Wertung 2000
+280;22158.title;Code Cracker-Meister
+281;22159.category;Allgemein
+282;22159.description;Erreiche eine persönliche Wertung von 2400 bei Code Cracker.
+283;22159.name;Code Cracker: Persönliche Wertung 2400
+284;22159.title;Code Cracker-Großmeister
+285;27568.category;Allgemein
+286;27568.description;Erreiche als Erster in der Stadt einen Ehrenwert-Ruf bei der Lawford Connection.
+287;27568.name;Erster Ehrenwerter bei Lawford
+288;27568.title;Hellster Kopf der Lawford
+337;31286.category;Duell
+338;31286.description;Gewinne ein Duell gegen ein Mitglied der Lawford Connection.
+339;31286.name;Erstes Duell: Lawford
+340;31286.title;
+341;31287.category;Duell
+342;31287.description;Gewinne ein Duell gegen ein Mitglied der Cúram Bruderschaft.
+343;31287.name;Erstes Duell: Cúram
+344;31287.title;
+345;31288.category;Duell
+346;31288.description;Gewinne ein Duell gegen ein Mitglied der Stimato.
+347;31288.name;Erstes Duell: Stimato
+348;31288.title;
+349;31289.category;Duell
+350;31289.description;Gewinne 50 Duelle gegen Mitglieder der Lawford Connection.
+351;31289.name;Training gegen die Lawford
+352;31289.title;
+353;31290.category;Duell
+354;31290.description;Gewinne 50 Duelle gegen Mitglieder der Cúram Bruderschaft.
+355;31290.name;Training gegen die Cúram
+356;31290.title;
+357;31291.category;Duell
+358;31291.description;Gewinne 50 Duelle gegen Mitglieder der Stimato.
+359;31291.name;Training gegen die Stimato
+360;31291.title;
+361;31292.category;Duell
+362;31292.description;Gewinne 100 Duelle gegen Mitglieder der Lawford Connection.
+363;31292.name;Die Lawford auf die Probe stellen
+364;31292.title;
+365;31293.category;Duell
+366;31293.description;Gewinne 100 Duelle gegen Mitglieder der Cúram Bruderschaft.
+367;31293.name;Die Cúram auf die Probe stellen
+368;31293.title;
+369;31294.category;Duell
+370;31294.description;Gewinne 100 Duelle gegen Mitglieder der Stimato.
+371;31294.name;Die Stimato auf die Probe stellen
+372;31294.title;
+373;31295.category;Duell
+374;31295.description;Gewinne 200 Duelle gegen Mitglieder der Lawford Connection.
+375;31295.name;Es mit den Lawford aufnehmen
+376;31295.title;
+377;31296.category;Duell
+378;31296.description;Gewinne 200 Duelle gegen Mitglieder der Cúram Bruderschaft.
+379;31296.name;Es mit den Cúram aufnehmen
+380;31296.title;
+381;31297.category;Duell
+382;31297.description;Gewinne 200 Duelle gegen Mitglieder der Stimato.
+383;31297.name;Es mit den Stimato aufnehmen
+384;31297.title;
+385;31298.category;Duell
+386;31298.description;Gewinne 350 Duelle gegen Mitglieder der Lawford Connection.
+387;31298.name;Den Lawford Angst machen
+388;31298.title;Lawford-Schreck
+389;31299.category;Duell
+390;31299.description;Gewinne 350 Duelle gegen Mitglieder der Cúram Bruderschaft.
+391;31299.name;Den Cúram Angst machen
+392;31299.title;Cúram-Schreck
+393;31300.category;Duell
+394;31300.description;Gewinne 350 Duelle gegen Mitglieder der Stimato.
+395;31300.name;Den Stimato Angst machen
+396;31300.title;Stimato-Schreck
+397;31301.category;Duell
+398;31301.description;Gewinne 500 Duelle gegen Mitglieder der Lawford Connection.
+399;31301.name;Lawford-Dominator
+400;31301.title;Lawford-Dominator
+401;31302.category;Duell
+402;31302.description;Gewinne 500 Duelle gegen Mitglieder der Cúram Bruderschaft.
+403;31302.name;Cúram-Dominator
+404;31302.title;Cúram-Dominator
+405;31303.category;Duell
+406;31303.description;Gewinne 500 Duelle gegen Mitglieder der Stimato.
+407;31303.name;Stimato-Dominator
+408;31303.title;Stimato-Dominator
+409;31304.category;Duell
+410;31304.description;Gewinne je 50 Duelle gegen Mitglieder jeder Fraktion.
+411;31304.name;Duelltraining abgeschlossen
+412;31304.title;
+413;31305.category;Duell
+414;31305.description;Gewinne je 100 Duelle gegen Mitglieder jeder Fraktion.
+415;31305.name;Zeig was du kannst
+416;31305.title;
+417;31306.category;Duell
+418;31306.description;Gewinne je 500 Duelle gegen Mitglieder jeder Fraktion.
+419;31306.name;Dominator
+420;31306.title;Dominator
+421;31307.category;Allgemein
+422;31307.description;Erreiche als Lawford Stufe 15.
+423;31307.name;Stufe 15 Lawford
+424;31307.title;Lawford-Angestellter
+425;31308.category;Allgemein
+426;31308.description;Erreiche als Cúram Stufe 15.
+427;31308.name;Stufe 15 Cúram
+428;31308.title;Cúram-Anwärter
+429;31309.category;Allgemein
+430;31309.description;Erreiche als Stimato Stufe 15.
+431;31309.name;Stufe 15 Stimato
+432;31309.title;Stimato-Partner
+433;31310.category;Allgemein
+434;31310.description;Erreiche als Stimato Stufe 25.
+435;31310.name;Stufe 25 Stimato
+436;31310.title;Stimato-Goodfella
+437;31311.category;Allgemein
+438;31311.description;Erreiche 1600 Punkte bei allen Mini-Spielen.
+439;31311.name;Bronze-Experte
+440;31311.title;Spiele-Experte
+441;31312.category;Allgemein
+442;31312.description;Erreiche 1800 Punkte bei allen Mini-Spielen.
+443;31312.name;Silber-Profi
+444;31312.title;Spiele-Profi
+445;31313.category;Allgemein
+446;31313.description;Erreiche 2000 Punkte bei allen Mini-Spielen.
+447;31313.name;Gold-Meister
+448;31313.title;Spiele-Meister
+449;31314.category;Allgemein
+450;31314.description;Erreiche 2400 Punkte bei allen Mini-Spielen.
+451;31314.name;Diamant-Großmeister
+452;31314.title;Spiele-Großmeister
+453;31315.category;Duell
+454;31315.description;Gewinne als Erster 350 Duelle gegen Mitglieder der Lawford Connection.
+455;31315.name;Geißel der Lawford
+456;31315.title;Feind der Lawford
+457;31316.category;Duell
+458;31316.description;Gewinne als Erster 350 Duelle gegen Mitglieder der Cúram Bruderschaft.
+459;31316.name;Geißel der Cúram
+460;31316.title;Feind der Cúram
+461;31317.category;Duell
+462;31317.description;Gewinne als Erster 350 Duelle gegen Mitglieder der Stimato.
+463;31317.name;Geißel der Stimato
+464;31317.title;Feind der Stimato
+465;31318.category;Duell
+466;31318.description;Gewinne als Erster je 350 Duelle gegen Mitglieder jeder Fraktion.
+467;31318.name;Wider alle Wahrscheinlichkeit
+468;31318.title;Staatsfeind
+469;31319.category;Duell
+470;31319.description;Gewinne als Erster je 500 Duelle gegen Mitglieder jeder Fraktion.
+471;31319.name;Einer sie zu knechten
+472;31319.title;Der Absolute Dominator
+473;31320.category;Allgemein
+474;31320.description;Erreiche als erster Lawford in der Stadt Stufe 25.
+475;31320.name;Erster Stufe 25 Lawford
+476;31320.title;Rechte Hand des Direktors
+477;31321.category;Allgemein
+478;31321.description;Erreiche als erster Cúram in der Stadt Stufe 25.
+479;31321.name;Erster Stufe 25 Cúram
+480;31321.title;Rechte Hand des Meisters
+481;31322.category;Allgemein
+482;31322.description;Erreiche als erster Stimato in der Stadt Stufe 25.
+483;31322.name;Erster Stufe 25 Stimato
+484;31322.title;Rechte Hand des Dons
+485;31323.category;Allgemein
+486;31323.description;Erreiche eine persönliche Wertung von 1600 bei Electricity.
+487;31323.name;Electricity: Persönliche Wertung 1600
+488;31323.title;Electricity-Experte
+489;31324.category;Allgemein
+490;31324.description;Erreiche eine persönliche Wertung von 1800 bei Electricity.
+491;31324.name;Electricity: Persönliche Wertung 1800
+492;31324.title;Electricity-Profi
+493;31325.category;Allgemein
+494;31325.description;Erreiche eine persönliche Wertung von 2000 bei Electricity.
+495;31325.name;Electricity: Persönliche Wertung 2000
+496;31325.title;Electricity-Meister
+497;31326.category;Allgemein
+498;31326.description;Erreiche eine persönliche Wertung von 2400 bei Electricity.
+499;31326.name;Electricity: Persönliche Wertung 2400
+500;31326.title;Electricity-Großmeister
+501;31327.category;Allgemein
+502;31327.description;Erreiche eine persönliche Wertung von 1600 bei Lock Cracker.
+503;31327.name;Lock Cracker: Persönliche Wertung 1600
+504;31327.title;Lock Cracker-Experte
+505;31328.category;Allgemein
+506;31328.description;Erreiche eine persönliche Wertung von 1800 bei Lock Cracker.
+507;31328.name;Lock Cracker: Persönliche Wertung 1800
+508;31328.title;Lock Cracker-Profi
+509;31329.category;Allgemein
+510;31329.description;Erreiche eine persönliche Wertung von 2000 bei Lock Cracker.
+511;31329.name;Lock Cracker: Persönliche Wertung 2000
+512;31329.title;Lock Cracker-Meister
+513;31330.category;Allgemein
+514;31330.description;Erreiche eine persönliche Wertung von 2400 bei Lock Cracker.
+515;31330.name;Lock Cracker: Persönliche Wertung 2400
+516;31330.title;Lock Cracker-Großmeister
+517;31334.category;Allgemein
+518;31334.description;Erreiche eine persönliche Wertung von 1600 bei Interface Hacker.
+519;31334.name;Interface Hacker: Persönliche Wertung 1600
+520;31334.title;Interface Hacker-Experte
+521;31335.category;Allgemein
+522;31335.description;Erreiche eine persönliche Wertung von 1800 bei Interface Hacker.
+523;31335.name;Interface Hacker: Persönliche Wertung 1800
+524;31335.title;Interface Hacker-Profi
+525;31336.category;Allgemein
+526;31336.description;Erreiche eine persönliche Wertung von 2000 bei Interface Hacker.
+527;31336.name;Interface Hacker: Persönliche Wertung 2000
+528;31336.title;Interface Hacker-Meister
+529;31337.category;Allgemein
+530;31337.description;Erreiche eine persönliche Wertung von 2400 bei Interface Hacker.
+531;31337.name;Interface Hacker: Persönliche Wertung 2400
+532;31337.title;Interface Hacker-Großmeister
+533;31338.category;Allgemein
+534;31338.description;Erreiche eine persönliche Wertung von 1600 bei Security Hacker.
+535;31338.name;Security Hacker: Persönliche Wertung 1600
+536;31338.title;Security Hacker-Experte
+537;31339.category;Allgemein
+538;31339.description;Erreiche eine persönliche Wertung von 1800 bei Security Hacker.
+539;31339.name;Security Hacker: Persönliche Wertung 1800
+540;31339.title;Security Hacker-Profi
+541;31340.category;Allgemein
+542;31340.description;Erreiche eine persönliche Wertung von 2000 bei Security Hacker.
+543;31340.name;Security Hacker: Persönliche Wertung 2000
+544;31340.title;Security Hacker-Meister
+545;31341.category;Allgemein
+546;31341.description;Erreiche eine persönliche Wertung von 2400 bei Security Hacker.
+547;31341.name;Security Hacker: Persönliche Wertung 2400
+548;31341.title;Security Hacker-Großmeister
+629;53819.category;Allgemein
+630;53819.description;Erreiche als Lawford Stufe 25.
+631;53819.name;Stufe 25 Lawford
+632;53819.title;Lawford Partner
+633;53820.category;Allgemein
+634;53820.description;Erreiche als Cúram Stufe 25.
+635;53820.name;Stufe 25 Curam
+636;53820.title;Garda Cosanta
+653;54090.category;Allgemein
+654;54090.description;Erreiche als Lawford Stufe 20.
+655;54090.name;Stufe 20 Lawford
+656;54090.title;Lawford Stufe 20
+657;54091.category;Allgemein
+658;54091.description;Erreiche als Cúram Stufe 20.
+659;54091.name;Stufe 20 Cúram
+660;54091.title;Cúram Stufe 20
+661;54092.category;Allgemein
+662;54092.description;Erreiche als Stimato Stufe 20.
+663;54092.name;Stufe 20 Stimato
+664;54092.title;Stimato Stufe 20
+689;55203.category;Coolness
+690;55203.description;Erreiche als Erster in der Stadt Coolnessrang: Superstar.
+691;55203.name;Megastar
+692;55203.title;Megastar
+693;55204.category;Coolness
+694;55204.description;Erreiche als Erster in der Stadt Coolnessrang: Legende.
+695;55204.name;Ich bin Legende
+696;55204.title;Ich bin Legende
+697;55205.category;Coolness
+698;55205.description;Erreiche Coolnessrang: Cool.
+699;55205.name;Coolness: Cool
+700;55205.title;Cool
+701;55206.category;Coolness
+702;55206.description;Erreiche Coolnessrang: Coolio.
+703;55206.name;Coolness: Coolio
+704;55206.title;Coolio
+705;55207.category;Coolness
+706;55207.description;Erreiche Coolnessrang: B-Promi.
+707;55207.name;Coolness: B-Promi
+708;55207.title;B-Promi
+709;55208.category;Coolness
+710;55208.description;Erreiche Coolnessrang: Promi.
+711;55208.name;Coolness: Promi
+712;55208.title;Promi
+713;55209.category;Coolness
+714;55209.description;Erreiche Coolnessrang: Star.
+715;55209.name;Coolness: Star
+716;55209.title;Star
+717;55210.category;Coolness
+718;55210.description;Erreiche Coolnessrang: Superstar.
+719;55210.name;Coolness: Superstar
+720;55210.title;Superstar
+721;55211.category;Coolness
+722;55211.description;Erreiche Coolnessrang: Legende.
+723;55211.name;Coolness: Legende
+724;55211.title;Legende

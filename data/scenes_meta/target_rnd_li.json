@@ -1,0 +1,75 @@
+{
+  "sector_id": 100215,
+  "scene_name": "target_rnd_li",
+  "category": "target",
+  "display_name": "Rnd Li",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60021500,
+      "name": "The Plaza Man L",
+      "stable_id": 18543,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 145.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 972,
+        "skin": 814,
+        "hair": 1521,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60021501,
+      "name": "Benjamin 'Cain' Grim",
+      "stable_id": 18575,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2021501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 25.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1039,
+        "skin": 817,
+        "hair": 1579,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2021501,
+      "stable_id": 33113,
+      "title": "Benjamin 'Cain' Grim has a score to settle",
+      "description": "Hit the target at target_rnd_li.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1997536,
+    1997537
+  ]
+}

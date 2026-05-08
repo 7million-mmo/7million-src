@@ -1,0 +1,556 @@
+1;22065.category;Quests
+2;22065.description;Complete 75 quests for the Lawford Connection.
+3;22065.name;75 Quests for Lawford Completed
+4;22065.title;Seeker for Lawford
+5;22066.category;Quests
+6;22066.description;Complete 75 quests for the Curam Brotherhood.
+7;22066.name;75 Quests for Curam Completed
+8;22066.title;Seeker for Cúram
+9;22067.category;Quests
+10;22067.description;Complete 75 quests for the Stimato.
+11;22067.name;75 Quests for Stimato Completed
+12;22067.title;Seeker for Stimato
+13;22075.category;Quests
+14;22075.description;Complete 10 quests.
+15;22075.name;10 Quests Completed
+16;22075.title;
+17;22076.category;Quests
+18;22076.description;Complete 25 quests.
+19;22076.name;25 Quests Completed
+20;22076.title;
+21;22077.category;Quests
+22;22077.description;Complete 50 quests.
+23;22077.name;50 Quests Completed
+24;22077.title;
+25;22078.category;Quests
+26;22078.description;Complete 100 quests.
+27;22078.name;100 Quests Completed
+28;22078.title;
+29;22079.category;Quests
+30;22079.description;Complete 200 quests.
+31;22079.name;200 Quests Completed
+32;22079.title;
+33;22080.category;Quests
+34;22080.description;First person in the city to complete 200 quests.
+35;22080.name;First 200 Quests Completed
+36;22080.title;Wise to the World
+37;22081.category;Quests
+38;22081.description;First person in the city to complete 250 daily quests for the Lawford Connection.
+39;22081.name;First 250 Daily Quests for Lawford Completed
+40;22081.title;Lawford Ace
+41;22082.category;Quests
+42;22082.description;First person in the city to complete 250 daily quests for the Curam Brotherhood.
+43;22082.name;First 250 Daily Quests for Curam Completed
+44;22082.title;Cúram Ace
+45;22083.category;Quests
+46;22083.description;First person in the city to complete 250 daily quests for the Stimato.
+47;22083.name;First 250 Daily Quests for Stimato Completed
+48;22083.title;Stimato Ace
+49;22084.category;Break-Ins
+50;22084.description;First person in the city to complete 250 break-ins.
+51;22084.name;First 250 Break-Ins Completed
+52;22084.title;Fast and Furious
+53;22085.category;Break-Ins
+54;22085.description;First person in the city to complete 500 break-ins.
+55;22085.name;First 500 Break-Ins Completed
+56;22085.title;The Trickster
+57;22086.category;Break-Ins
+58;22086.description;First person in the city to complete 1000 break-ins.
+59;22086.name;First 1000 Break-Ins Completed
+60;22086.title;The Kingpin
+61;22092.category;Popularity
+62;22092.description;First person in the city to achieve Popularity rank: Irresistible.
+63;22092.name;Glamorous
+64;22092.title;Glamorous
+65;22093.category;Popularity
+66;22093.description;First person in the city to achieve Popularity rank: Heart of Gold.
+67;22093.name;Heartbreaker
+68;22093.title;Heartbreaker
+69;22094.category;General
+70;22094.description;First Lawford in the city to achieve level 15.
+71;22094.name;First Level 15 Lawford
+72;22094.title;First Partner of the Lawford
+73;22095.category;General
+74;22095.description;First Curam in the city to achieve level 15.
+75;22095.name;First Level 15 Curam
+76;22095.title;First Officer of the Curam
+77;22096.category;General
+78;22096.description;First Stimato in the city to achieve level 15.
+79;22096.name;First Level 15 Stimato
+80;22096.title;First Capo of the Stimato
+81;22101.category;General
+82;22101.description;First person in the city to achieve Honored reputation with the Curam Brotherhood.
+83;22101.name;First Honored with Curam
+84;22101.title;Pillar of the Cúram
+85;22102.category;General
+86;22102.description;First person in the city to achieve Honored reputation with the Stimato.
+87;22102.name;First Honored with Stimato
+88;22102.title;Top Dog of the Stimato
+89;22103.category;Quests
+90;22103.description;Complete 5 daily quests for the Lawford Connection.
+91;22103.name;5 Daily Quests for Lawford Completed
+92;22103.title;
+93;22104.category;Quests
+94;22104.description;Complete 5 daily quests for the Curam Brotherhood.
+95;22104.name;5 Daily Quests for Curam Completed
+96;22104.title;
+97;22105.category;Quests
+98;22105.description;Complete 5 daily quests for the Stimato.
+99;22105.name;5 Daily Quests for Stimato Completed
+100;22105.title;
+101;22106.category;Quests
+102;22106.description;Complete 25 daily quests for the Lawford Connection.
+103;22106.name;25 Daily Quests for Lawford Completed
+104;22106.title;
+105;22107.category;Quests
+106;22107.description;Complete 25 daily quests for the Curam Brotherhood.
+107;22107.name;25 Daily Quests for Curam Completed
+108;22107.title;
+109;22108.category;Quests
+110;22108.description;Complete 25 daily quests for the Stimato.
+111;22108.name;25 Daily Quests for Stimato Completed
+112;22108.title;
+113;22109.category;Quests
+114;22109.description;Complete 50 daily quests for the Lawford Connection.
+115;22109.name;50 Daily Quests for Lawford Completed
+116;22109.title;
+117;22110.category;Quests
+118;22110.description;Complete 50 daily quests for the Curam Brotherhood.
+119;22110.name;50 Daily Quests for Curam Completed
+120;22110.title;
+121;22111.category;Quests
+122;22111.description;Complete 50 daily quests for the Stimato.
+123;22111.name;50 Daily Quests for Stimato Completed
+124;22111.title;
+125;22112.category;Quests
+126;22112.description;Complete 200 daily quests for the Lawford Connection.
+127;22112.name;200 Daily Quests for Lawford Completed
+128;22112.title;Lawford Stalwart
+129;22113.category;Quests
+130;22113.description;Complete 200 daily quests for the Curam Brotherhood.
+131;22113.name;200 Daily Quests for Curam Completed
+132;22113.title;Cúram Stalwart
+133;22114.category;Quests
+134;22114.description;Complete 200 daily quests for the Stimato.
+135;22114.name;200 Daily Quests for Stimato Completed
+136;22114.title;Stimato Stalwart
+137;22116.category;Break-Ins
+138;22116.description;Complete 5 break-ins.
+139;22116.name;5 Break-Ins Completed
+140;22116.title;
+141;22117.category;Break-Ins
+142;22117.description;Complete 10 break-ins.
+143;22117.name;10 Break-Ins Completed
+144;22117.title;
+145;22118.category;Break-Ins
+146;22118.description;Complete 50 break-ins.
+147;22118.name;50 Break-Ins Completed
+148;22118.title;
+149;22119.category;Break-Ins
+150;22119.description;Complete 100 break-ins.
+151;22119.name;100 Break-Ins Completed
+152;22119.title;Larcenist
+153;22120.category;Break-Ins
+154;22120.description;Complete 250 break-ins.
+155;22120.name;250 Break-Ins Completed
+156;22120.title;Expert Burglar
+157;22121.category;Break-Ins
+158;22121.description;Complete 500 break-ins.
+159;22121.name;500 Break-Ins Completed
+160;22121.title;Master Thief
+161;22122.category;Break-Ins
+162;22122.description;Complete 1000 break-ins.
+163;22122.name;1000 Break-Ins Completed
+164;22122.title;Crime Lord
+165;22123.category;Popularity
+166;22123.description;Reach Popularity Rank: Single.
+167;22123.name;Popularity: Single
+168;22123.title;Single
+169;22124.category;Popularity
+170;22124.description;Reach Popularity Rank: Sweetie.
+171;22124.name;Popularity: Sweetie
+172;22124.title;Sweetie
+173;22125.category;Popularity
+174;22125.description;Reach Popularity Rank: Peachy.
+175;22125.name;Popularity: Peachy
+176;22125.title;Peachy
+177;22126.category;Popularity
+178;22126.description;Reach Popularity Rank: Luv.
+179;22126.name;Popularity: Luv
+180;22126.title;Luv
+181;22127.category;Popularity
+182;22127.description;Reach Popularity Rank: Adored.
+183;22127.name;Popularity: Adored
+184;22127.title;Adored
+185;22128.category;Popularity
+186;22128.description;Reach Popularity Rank: Irresistible.
+187;22128.name;Popularity: Irresistible
+188;22128.title;Irresistible
+189;22129.category;Popularity
+190;22129.description;Reach Popularity Rank: Heart of Gold.
+191;22129.name;Popularity: Heart of Gold
+192;22129.title;Heart of Gold
+193;22130.category;General
+194;22130.description;Reach Hired reputation with the Stimato.
+195;22130.name;Stimato: Hired
+196;22130.title;Stimato Hired
+197;22131.category;General
+198;22131.description;Reach Respected reputation with the Stimato.
+199;22131.name;Stimato: Respected
+200;22131.title;Stimato Consigliere
+201;22132.category;General
+202;22132.description;Reach Honored reputation with the Stimato.
+203;22132.name;Honor the Family
+204;22132.title;Venerable Consigliere
+205;22133.category;General
+206;22133.description;Reach Hired reputation with the Lawford Connection.
+207;22133.name;Lawford: Hired
+208;22133.title;Lawford Hired
+209;22134.category;General
+210;22134.description;Reach Respected reputation with the Lawford Connection.
+211;22134.name;Lawford: Respected
+212;22134.title;Lawford Junior Partner
+213;22135.category;General
+214;22135.description;Reach Honored reputation with the Lawford Connection.
+215;22135.name;It's Good Business
+216;22135.title;Trusted Partner
+217;22136.category;General
+218;22136.description;Reach Hired reputation with the Curam Brotherhood.
+219;22136.name;Curam: Hired
+220;22136.title;Cúram Hired
+221;22137.category;General
+222;22137.description;Reach Respected reputation with the Curam Brotherhood.
+223;22137.name;Curam: Respected
+224;22137.title;Cúram Laoch
+225;22138.category;General
+226;22138.description;Reach Honored reputation with the Curam Brotherhood.
+227;22138.name;For the Brotherhood
+228;22138.title;Brave Warrior
+229;22139.category;General
+230;22139.description;Reach level 5.
+231;22139.name;Level 5
+232;22139.title;
+233;22140.category;General
+234;22140.description;Reach level 10.
+235;22140.name;Level 10
+236;22140.title;
+237;22147.category;Duelist
+238;22147.description;Reach Duelist Rank: Green.
+239;22147.name;Duelist: Green
+240;22147.title;Green
+241;22148.category;Duelist
+242;22148.description;Reach Duelist Rank: Rookie.
+243;22148.name;Duelist: Rookie
+244;22148.title;Rookie
+245;22149.category;Duelist
+246;22149.description;Reach Duelist Rank: Contender.
+247;22149.name;Duelist: Contender
+248;22149.title;Contender
+249;22150.category;Duelist
+250;22150.description;Reach Duelist Rank: Player.
+251;22150.name;Duelist: Player
+252;22150.title;Player
+253;22151.category;Duelist
+254;22151.description;Reach Duelist Rank: Pro.
+255;22151.name;Duelist: Pro
+256;22151.title;Pro
+257;22152.category;Duelist
+258;22152.description;Reach Duelist Rank: Master.
+259;22152.name;Duelist: Master
+260;22152.title;Master
+261;22153.category;Duelist
+262;22153.description;Reach Duelist Rank: Grand Master.
+263;22153.name;Duelist: Grand Master
+264;22153.title;Grand Master
+265;22154.category;Duelist
+266;22154.description;Reach Duelist Rank: All Star.
+267;22154.name;Duelist: All Star
+268;22154.title;All Star
+269;22156.category;General
+270;22156.description;Reach 1600 Personal Score with CodeCracker.
+271;22156.name;CodeCracker: 1600 Personal Score
+272;22156.title;CodeCracker Expert
+273;22157.category;General
+274;22157.description;Reach 1800 Personal Score with CodeCracker.
+275;22157.name;CodeCracker: 1800 Personal Score
+276;22157.title;CodeCracker Artisan
+277;22158.category;General
+278;22158.description;Reach 2000 Personal Score with CodeCracker.
+279;22158.name;CodeCracker: 2000 Personal Score
+280;22158.title;CodeCracker Master
+281;22159.category;General
+282;22159.description;Reach 2400 Personal Score with CodeCracker.
+283;22159.name;CodeCracker: 2400 Personal Score
+284;22159.title;CodeCracker Grand Master
+285;27568.category;General
+286;27568.description;First person in the city to achieve Honored reputation with the Lawford Connection.
+287;27568.name;First Honored with Lawford
+288;27568.title;Brightest of the Lawford
+337;31286.category;Duelist
+338;31286.description;Win one duel against a member of the Lawford Connection.
+339;31286.name;First Time Duel: Lawford
+340;31286.title;
+341;31287.category;Duelist
+342;31287.description;Win one duel against a member of the Curam Brotherhood.
+343;31287.name;First Time Duel: Curam
+344;31287.title;
+345;31288.category;Duelist
+346;31288.description;Win one duel against a member of the Stimato.
+347;31288.name;First Time Duel: Stimato
+348;31288.title;
+349;31289.category;Duelist
+350;31289.description;Win 50 duels against members of the Lawford Connection.
+351;31289.name;Training Against Lawford
+352;31289.title;
+353;31290.category;Duelist
+354;31290.description;Win 50 duels against members of the Curam Brotherhood.
+355;31290.name;Training Against Curam
+356;31290.title;
+357;31291.category;Duelist
+358;31291.description;Win 50 duels against members of the Stimato.
+359;31291.name;Training Against Stimato
+360;31291.title;
+361;31292.category;Duelist
+362;31292.description;Win 100 duels against members of the Lawford Connection.
+363;31292.name;Testing The Lawford
+364;31292.title;
+365;31293.category;Duelist
+366;31293.description;Win 100 duels against members of the Curam Brotherhood.
+367;31293.name;Testing The Curam
+368;31293.title;
+369;31294.category;Duelist
+370;31294.description;Win 100 duels against members of the Stimato.
+371;31294.name;Testing The Stimato
+372;31294.title;
+373;31295.category;Duelist
+374;31295.description;Win 200 duels against members of the Lawford Connection.
+375;31295.name;Take On Lawford
+376;31295.title;
+377;31296.category;Duelist
+378;31296.description;Win 200 duels against members of the Curam Brotherhood.
+379;31296.name;Take On Curam
+380;31296.title;
+381;31297.category;Duelist
+382;31297.description;Win 200 duels against members of the Stimato.
+383;31297.name;Take On Stimato
+384;31297.title;
+385;31298.category;Duelist
+386;31298.description;Win 350 duels against members of the Lawford Connection.
+387;31298.name;Threaten Lawford
+388;31298.title;Lawford Threatener
+389;31299.category;Duelist
+390;31299.description;Win 350 duels against members of the Curam Brotherhood.
+391;31299.name;Threaten Curam
+392;31299.title;Curam Threatener
+393;31300.category;Duelist
+394;31300.description;Win 350 duels against members of the Stimato.
+395;31300.name;Threaten Stimato
+396;31300.title;Stimato Threatener
+397;31301.category;Duelist
+398;31301.description;Win 500 duels against members of the Lawford Connection.
+399;31301.name;Pwing Lawford
+400;31301.title;Lawford Dominator
+401;31302.category;Duelist
+402;31302.description;Win 500 duels against members of the Curam Brotherhood.
+403;31302.name;Pwing Curam
+404;31302.title;Curam Dominator
+405;31303.category;Duelist
+406;31303.description;Win 500 duels against members of the Stimato.
+407;31303.name;Pwing Stimato
+408;31303.title;Stimato Dominator
+409;31304.category;Duelist
+410;31304.description;Win 50 duels against each faction.
+411;31304.name;Duel Training Completed
+412;31304.title;
+413;31305.category;Duelist
+414;31305.description;Win 100 duels against each faction.
+415;31305.name;Bring It On
+416;31305.title;
+417;31306.category;Duelist
+418;31306.description;Win 500 duels against each faction.
+419;31306.name;Dominator
+420;31306.title;Dominator
+421;31307.category;General
+422;31307.description;Reach level 15 as Lawford.
+423;31307.name;Level 15 Lawford
+424;31307.title;Lawford Employee
+425;31308.category;General
+426;31308.description;Reach level 15 as Curam.
+427;31308.name;Level 15 Curam
+428;31308.title;Curam Initiate
+429;31309.category;General
+430;31309.description;Reach level 15 as Stimato.
+431;31309.name;Level 15 Stimato
+432;31309.title;Stimato Associate
+433;31310.category;General
+434;31310.description;Reach level 25 as Stimato.
+435;31310.name;Level 25 Stimato
+436;31310.title;Stimato Consigliere
+437;31311.category;General
+438;31311.description;Reach 1600 with all mini-games.
+439;31311.name;Expert's Bronze
+440;31311.title;Expert Gamer
+441;31312.category;General
+442;31312.description;Reach 1800 with all mini-games.
+443;31312.name;Artisan's Silver
+444;31312.title;Artisan Gamer
+445;31313.category;General
+446;31313.description;Reach 2000 with all mini-games.
+447;31313.name;Master's Gold
+448;31313.title;Master Gamer
+449;31314.category;General
+450;31314.description;Reach 2400 with all mini-games.
+451;31314.name;Grand Master's Diamond
+452;31314.title;Grand Master Gamer
+453;31315.category;Duelist
+454;31315.description;First person in the city to win 350 duels against members of the Lawford Connection.
+455;31315.name;Menace Of Lawford
+456;31315.title;Enemy Of Lawford
+457;31316.category;Duelist
+458;31316.description;First person in the city to win 350 duels against members of the Curam Brotherhood.
+459;31316.name;Menace Of Curam
+460;31316.title;Enemy Of Curam
+461;31317.category;Duelist
+462;31317.description;First person in the city to win 350 duels against members of the Stimato.
+463;31317.name;Menace Of Stimato
+464;31317.title;Enemy Of Stimato
+465;31318.category;Duelist
+466;31318.description;First person in the city to win 350 duels against each faction.
+467;31318.name;Against All Odds
+468;31318.title;Public Enemy
+469;31319.category;Duelist
+470;31319.description;First person in the city to win 500 duels against each faction.
+471;31319.name;One To Rule Them All
+472;31319.title;The Total Dominator
+473;31320.category;General
+474;31320.description;First Lawford in the city to achieve level 25.
+475;31320.name;First Level 25 Lawford
+476;31320.title;The Director's Right Hand
+477;31321.category;General
+478;31321.description;First Curam in the city to achieve level 25.
+479;31321.name;First Level 25 Curam
+480;31321.title;The Master's Right Hand
+481;31322.category;General
+482;31322.description;First Stimato in the city to achieve level 25.
+483;31322.name;First Level 25 Stimato
+484;31322.title;The Don's Right Hand
+485;31323.category;General
+486;31323.description;Reach 1600 Personal Score with Electricity.
+487;31323.name;Electricity: 1600 Personal Score
+488;31323.title;Electricity Expert
+489;31324.category;General
+490;31324.description;Reach 1800 Personal Score with Electricity.
+491;31324.name;Electricity: 1800 Personal Score
+492;31324.title;Electricity Artisan
+493;31325.category;General
+494;31325.description;Reach 2000 Personal Score with Electricity.
+495;31325.name;Electricity: 2000 Personal Score
+496;31325.title;Electricity Master
+497;31326.category;General
+498;31326.description;Reach 2400 Personal Score with Electricity.
+499;31326.name;Electricity: 2400 Personal Score
+500;31326.title;Electricity Grand Master
+501;31327.category;General
+502;31327.description;Reach 1600 Personal Score with LockCracker.
+503;31327.name;LockCracker: 1600 Personal Score
+504;31327.title;LockCracker Expert
+505;31328.category;General
+506;31328.description;Reach 1800 Personal Score with LockCracker.
+507;31328.name;LockCracker: 1800 Personal Score
+508;31328.title;LockCracker Artisan
+509;31329.category;General
+510;31329.description;Reach 2000 Personal Score with LockCracker.
+511;31329.name;LockCracker: 2000 Personal Score
+512;31329.title;LockCracker Master
+513;31330.category;General
+514;31330.description;Reach 2400 Personal Score with LockCracker.
+515;31330.name;LockCracker: 2400 Personal Score
+516;31330.title;LockCracker Grand Master
+517;31334.category;General
+518;31334.description;Reach 1600 Personal Score with InterfaceHacker.
+519;31334.name;InterfaceHacker: 1600 Personal Score
+520;31334.title;InterfaceHacker Expert
+521;31335.category;General
+522;31335.description;Reach 1800 Personal Score with InterfaceHacker.
+523;31335.name;InterfaceHacker: 1800 Personal Score
+524;31335.title;InterfaceHacker Artisan
+525;31336.category;General
+526;31336.description;Reach 2000 Personal Score with InterfaceHacker.
+527;31336.name;InterfaceHacker: 2000 Personal Score
+528;31336.title;InterfaceHacker Master
+529;31337.category;General
+530;31337.description;Reach 2400 Personal Score with InterfaceHacker.
+531;31337.name;InterfaceHacker: 2400 Personal Score
+532;31337.title;InterfaceHacker Grand Master
+533;31338.category;General
+534;31338.description;Reach 1600 Personal Score with SecurityHacker.
+535;31338.name;SecurityHacker: 1600 Personal Score
+536;31338.title;SecurityHacker Expert
+537;31339.category;General
+538;31339.description;Reach 1800 Personal Score with SecurityHacker.
+539;31339.name;SecurityHacker: 1800 Personal Score
+540;31339.title;SecurityHacker Artisan
+541;31340.category;General
+542;31340.description;Reach 2000 Personal Score with SecurityHacker.
+543;31340.name;SecurityHacker: 2000 Personal Score
+544;31340.title;SecurityHacker Master
+545;31341.category;General
+546;31341.description;Reach 2400 Personal Score with SecurityHacker.
+547;31341.name;SecurityHacker: 2400 Personal Score
+548;31341.title;SecurityHacker Grand Master
+629;53819.category;General
+630;53819.description;Reach level 25 as Lawford.
+631;53819.name;Level 25 Lawford
+632;53819.title;Lawford Partner
+633;53820.category;General
+634;53820.description;Reach level 25 as Cúram.
+635;53820.name;Level 25 Curam
+636;53820.title;Garda Cosanta
+653;54090.category;General
+654;54090.description;Reach level 20 as Lawford.
+655;54090.name;Level 20 Lawford
+656;54090.title;
+657;54091.category;General
+658;54091.description;Reach level 20 as Cúram.
+659;54091.name;Level 20 Curam
+660;54091.title;
+661;54092.category;General
+662;54092.description;Reach level 20 as Stimato.
+663;54092.name;Level 20 Stimato
+664;54092.title;
+689;55203.category;Coolness
+690;55203.description;First person in the city to achieve Coolness rank: Superstar.
+691;55203.name;Megastar
+692;55203.title;Megastar
+693;55204.category;Coolness
+694;55204.description;First person in the city to achieve Coolness rank: Legend.
+695;55204.name;I am Legend
+696;55204.title;I am Legend
+697;55205.category;Coolness
+698;55205.description;Reach Coolness Rank: Cool.
+699;55205.name;Coolness: Cool
+700;55205.title;Cool
+701;55206.category;Coolness
+702;55206.description;Reach Coolness Rank: Coolio.
+703;55206.name;Coolness: Coolio
+704;55206.title;Coolio
+705;55207.category;Coolness
+706;55207.description;Reach Coolness Rank: B-lebrity.
+707;55207.name;Coolness: B-lebrity
+708;55207.title;B-lebrity
+709;55208.category;Coolness
+710;55208.description;Reach Coolness Rank: Celebrity.
+711;55208.name;Coolness: Celebrity
+712;55208.title;Celebrity
+713;55209.category;Coolness
+714;55209.description;Reach Coolness Rank: Star.
+715;55209.name;Coolness: Star
+716;55209.title;Star
+717;55210.category;Coolness
+718;55210.description;Reach Coolness Rank: Superstar.
+719;55210.name;Coolness: Superstar
+720;55210.title;Superstar
+721;55211.category;Coolness
+722;55211.description;Reach Coolness Rank: Legend.
+723;55211.name;Coolness: Legend
+724;55211.title;Legend

@@ -1,0 +1,74 @@
+{
+  "sector_id": 100275,
+  "scene_name": "target_chapel_sh",
+  "category": "target",
+  "display_name": "Chapel Sh",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60027500,
+      "name": "Pip Marlowe",
+      "stable_id": 7364,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027500
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 46.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1015,
+        "skin": 811,
+        "hair": 1545,
+        "shirt_id": 2467,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60027501,
+      "name": "Porter 'Southpaw' Andrews",
+      "stable_id": 7365,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 328.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 992,
+        "skin": 814,
+        "hair": 1550,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2027500,
+      "stable_id": 33113,
+      "title": "Pip Marlowe has a score to settle",
+      "description": "Hit the target at target_chapel_sh.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2263807
+  ]
+}

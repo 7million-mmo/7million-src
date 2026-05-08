@@ -1,0 +1,75 @@
+{
+  "sector_id": 100327,
+  "scene_name": "target_sailingdeck",
+  "category": "target",
+  "display_name": "Sailingdeck",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60032700,
+      "name": "Twitchy' Joe Salerno",
+      "stable_id": 30546,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 112.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 809,
+        "hair": 1140,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60032701,
+      "name": "Dream Triplet Cindy",
+      "stable_id": 30558,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032701
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 317.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 996,
+        "skin": 807,
+        "hair": 491,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2032701,
+      "stable_id": 33113,
+      "title": "Dream Triplet Cindy has a score to settle",
+      "description": "Hit the target at target_sailingdeck.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    788816,
+    2780610
+  ]
+}

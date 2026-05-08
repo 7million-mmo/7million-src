@@ -1,0 +1,93 @@
+{
+  "sector_id": 100337,
+  "scene_name": "vipclub_curamstimatHK_02",
+  "category": "vipclub",
+  "display_name": "Curamstimathk 02",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60033700,
+      "name": "Manny 'Maestro' Angelotti",
+      "stable_id": 33135,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2033700
+      ],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 209.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1030,
+        "skin": 815,
+        "hair": 1581,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60033701,
+      "name": "Roberto 'Little Cesar' diNero",
+      "stable_id": 33136,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 298.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 957,
+        "skin": 807,
+        "hair": 1561,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60033702,
+      "name": "Belle Stimato HK",
+      "stable_id": 33238,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 136.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1035,
+        "skin": 809,
+        "hair": 1555,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2033700,
+      "stable_id": 33113,
+      "title": "Manny 'Maestro' Angelotti has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "curam",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

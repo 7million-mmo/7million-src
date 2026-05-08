@@ -1,0 +1,74 @@
+{
+  "sector_id": 100277,
+  "scene_name": "target_garmentfactory2_sk",
+  "category": "target",
+  "display_name": "Garmentfactory2 Sk",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60027700,
+      "name": "Belle Lawford ABCD",
+      "stable_id": 18486,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027700
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 125.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 973,
+        "skin": 816,
+        "hair": 1522,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60027701,
+      "name": "Edward 'King' Fisk",
+      "stable_id": 18495,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 58.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1056,
+        "skin": 812,
+        "hair": 1375,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2027700,
+      "stable_id": 33113,
+      "title": "Belle Lawford ABCD has a score to settle",
+      "description": "Hit the target at target_garmentfactory2_sk.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2263804
+  ]
+}

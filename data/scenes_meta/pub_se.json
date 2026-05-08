@@ -1,0 +1,113 @@
+{
+  "sector_id": 100260,
+  "scene_name": "pub_se",
+  "category": "pub",
+  "display_name": "Se",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60026000,
+      "name": "Female Health&Safety Inspector",
+      "stable_id": 34497,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026000
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 136.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1056,
+        "skin": 811,
+        "hair": 1528,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60026001,
+      "name": "Pearse 'Bigmouth' Finegan Stimato HK",
+      "stable_id": 34572,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 206.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1055,
+        "skin": 813,
+        "hair": 1580,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60026002,
+      "name": "Moonshine's Duellist",
+      "stable_id": 34604,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026002
+      ],
+      "x": -4.79,
+      "y": -2.42,
+      "h": 288.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1009,
+        "skin": 814,
+        "hair": 1548,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2026000,
+      "stable_id": 33113,
+      "title": "Female Health&Safety Inspector owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2026002,
+      "stable_id": 33113,
+      "title": "Moonshine's Duellist owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1820426
+  ]
+}

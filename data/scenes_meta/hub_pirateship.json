@@ -1,0 +1,115 @@
+{
+  "sector_id": 100342,
+  "scene_name": "hub_pirateship",
+  "category": "hub",
+  "display_name": "Pirateship",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60034200,
+      "name": "Gunner Scuttle",
+      "stable_id": 54425,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034200
+      ],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 80.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1070,
+        "skin": 812,
+        "hair": 1556,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60034201,
+      "name": "Harry Hogshead",
+      "stable_id": 54426,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034201
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 114.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1072,
+        "skin": 812,
+        "hair": 516,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60034202,
+      "name": "Master Gibbet",
+      "stable_id": 54427,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 11.38,
+      "y": 6.28,
+      "h": 344.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 958,
+        "skin": 808,
+        "hair": 1527,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034200,
+      "stable_id": 33113,
+      "title": "Help Gunner Scuttle clear the corner",
+      "description": "Run an errand at hub_pirateship.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2034201,
+      "stable_id": 33113,
+      "title": "Help Harry Hogshead clear the corner",
+      "description": "Run an errand at hub_pirateship.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2773498,
+    2780608,
+    2781936
+  ]
+}

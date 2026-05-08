@@ -1,0 +1,1229 @@
+;Accessory1;Accessoire
+;Accessory2;Accessoire
+;accountErrorMsg;$reason\n\nVersuche es später erneut. Sollte das Problem bestehen bleiben kontaktiere Bitte\n\1url\1support@7million.com\2\n.
+;achievementDateAndTime;Abgeschlossen am  $date  um  $time
+;achievementDescription;$achievementDescription
+;achievementEarned;Du hast die Errungenschaft $achievementName erhalten
+;achievementFirstCategory;Allgemein
+;achievementName;$achievementName
+;achievementsCategorySummary;Übersicht
+;achievementsCategoryTitle;$categoryName Errungeschaften
+;achievementsCompleted;Erreichte Errungenschaften
+;achievementsCompletedCount;$achievementsCompleted/$numAchievements
+;achievementsDialogCaption;Errungenschaften
+;achievementsDialogLatestAchievementsEarned;Neueste freigespielte Erfolge
+;achievementsDialogSelectCategory;Kategorie wählen:
+;achievementsEarned;Errungenschaften
+;achievementsValueBronze;Bronze
+;achievementsValueDiamond;Diamant
+;achievementsValueGold;Gold
+;achievementsValueSilver;Silber
+;achievementTitle;Titel: $achievementTitle
+;achievementWidgetAchievementEarned;Errungenschaft
+;achievementWidgetTitleUnlocked;Neuer Titel freigeschaltet
+;addedToFriendsList;$name hat dich zu seiner Freundesliste hinzugefügt.
+;addFriendDescription;Gib den Namen des Freundes ein, den du hinzufügen willst:
+;Body;Körper
+;breakinStateBigSuccess;... war ein Riesenerfolg!
+;breakinStateFailed;... ist gescheitert!
+;breakinStateNotYetStarted;hat noch nicht angefangen...
+;breakinStateStarted;läuft...
+;breakinStateSuccess;... war erfolgreich!
+;buttonAdd;Hinzufügen
+;buttonCancel;Abbrechen
+;buttonInvite;Einladen
+;buttonNo;Nein
+;buttonOk;OK
+;buttonRemove;Entfernen
+;buttonWhisper;Flüstern
+;buttonYes;Ja
+;cameraName;Kamera
+;changePwdDesc;Charakter speichern
+;changePwdEmail;E-Mail Adresse
+;changePwdEnter;Passwort
+;changePwdErrorEmail;Bitte gib eine korrekte E-Mail Adresse ein.
+;changePwdErrorEmpty;Das Passwort darf nicht leer bleiben.
+;changePwdErrorSame;Die eingegebenen Passwörter stimmen nicht überein.
+;changePwdExit;Speichern und Verlassen
+;changePwdRetype;Erneute Eingabe des Passworts
+;changeWorld;Welt wechseln
+;characterName;$characterName
+;characterSelectionCharacter;Charakter:
+;characterSelectionListInfo;$characterFaction - Stufe $characterLevel
+;characterSelectionWorld;Aktuelle Welt:
+;characterTitle;$characterTitle
+;characterWindowCoolness;Coolness
+;characterWindowCoolnessRank0;-
+;characterWindowCoolnessRank1;Cool
+;characterWindowCoolnessRank2;Coolio
+;characterWindowCoolnessRank3;B-Promi
+;characterWindowCoolnessRank4;Promi
+;characterWindowCoolnessRank5;Star
+;characterWindowCoolnessRank6;Superstar
+;characterWindowCoolnessRank7;Legende
+;characterWindowDuellist;Duell
+;characterWindowDuellistRank0;-
+;characterWindowDuellistRank1;Herausforderer
+;characterWindowDuellistRank2;Könner
+;characterWindowDuellistRank3;Profi
+;characterWindowDuellistRank4;Veteran
+;characterWindowDuellistRank5;Meister
+;characterWindowDuellistRank6;Großmeister
+;characterWindowDuellistRank7;Meister aller Klassen
+;characterWindowDuellistRank8;All-Star
+;characterWindowFactionCURAM;Cúram
+;characterWindowFactionLAWFORD;Lawford
+;characterWindowFactionPIRATES;Booty's Bukaniere
+;characterWindowFactionReputation;$faction: $reputation
+;characterWindowFactionSTIMATO;Stimato
+;characterWindowLeadership;Führung
+;characterWindowLeadershipRank0;-
+;characterWindowLeadershipRank1;Rang1
+;characterWindowLeadershipRank2;Rang2
+;characterWindowLeadershipRank3;Rang3
+;characterWindowLeadershipRank4;Rang4
+;characterWindowLeadershipRank5;Rang5
+;characterWindowLeadershipRank6;Rang6
+;characterWindowMiniGameElo;$elo
+;characterWindowMiniGameNoTime;Noch nicht gespielt.
+;characterWindowMiniGameTime;Bestzeit: $bestTime auf Stufe: $highestLevel
+;characterWindowMiniGameWonLost;Gewonnen: $gamesWon      Verloren: $gamesLost
+;characterWindowNoTitle;Kein Titel
+;characterWindowPopularity;Popularität
+;characterWindowPopularityRank0;-
+;characterWindowPopularityRank1;Single
+;characterWindowPopularityRank2;Herzblatt
+;characterWindowPopularityRank3;Schwarm
+;characterWindowPopularityRank4;Schatz
+;characterWindowPopularityRank5;Angebetet
+;characterWindowPopularityRank6;Unwiderstehlich
+;characterWindowPopularityRank7;Herz aus Gold
+;characterWindowRank;Titel:
+;characterWindowReputation0;Unfreundlich
+;characterWindowReputation1;Neutral
+;characterWindowReputation2;Freundlich
+;characterWindowReputation3;Angeheuert
+;characterWindowReputation4;Respektiert
+;characterWindowReputation5;Ehrenwert
+;characterWindowRevokeStar;Stern zurückfordern
+;characterWindowSkillLevel;$skill
+;characterWindowSkillLevelLabel;Fertigkeitsstufe:
+;characterWindowTab1Title;Charakter
+;characterWindowTab2Title;Werte
+;characterWindowTab3Title;Ruf
+;characterWindowTab4Title;Highscores
+;chatBagIsFull;Deine Taschen sind voll.
+;chatBreakinIsBigSuccess;Der Einbruch war ein Riesenerfolg!
+;chatBreakinIsFailed;Der Einbruch ist gescheitert!
+;chatBreakinIsSuccess;Der Einbruch war erfolgreich!
+;chatBreakinNotYetStarted;Der Einbruch hat noch nicht angefangen.
+;chatBreakinStarted;Der Einbruch hat angefangen!
+;chatDialogEmoteApplaud;Applaudieren
+;chatDialogEmoteBeg;Betteln
+;chatDialogEmoteBow;Sich verbeugen
+;chatDialogEmoteCry;Weinen
+;chatDialogEmoteDance1;Tanzen
+;chatDialogEmoteFear;Fürchten
+;chatDialogEmoteHappy;Glücklich sein
+;chatDialogEmoteKiss;Küssen
+;chatDialogEmoteLaugh;Lachen
+;chatDialogEmoteLove;Lieben
+;chatDialogEmoteMad;Wütend sein
+;chatDialogEmoteNo;Nein
+;chatDialogEmoteShrug;Mit den Schultern zucken
+;chatDialogEmoteWave;Winken
+;chatDialogEmoteWelcome;Begrüßen
+;chatDialogEmoteWhistle;Pfeifen
+;chatDialogEmoteYawn;Gähnen
+;chatDialogEmoteYes;Ja
+;chatDialogTypeGang;Bande
+;chatDialogTypeGroup;Gruppe
+;chatDialogTypeSay;Sagen
+;chatDialogTypeWhisper;Flüstern
+;chatDialogTypeYell;Rufen
+;chatDialogWhisperPrefix;zu $name
+;chatEnteredGang;$npc_name ist der Bande beigetreten.
+;chatEnteredGroup;$npc_name ist der Gruppe beigetreten.
+;chatGangStarted;$npc_name hat eine Bande gegründet.
+;chatGroupStarted;$npc_name hat eine Gruppe gegründet.
+;chatHasLeftGang;$npc_name hat die Bande verlassen.
+;chatHasLeftGroup;$npc_name hat die Gruppe verlassen.
+;chatObjectRemovedFromBag;Gegenstand aus der Tasche entfernt.
+;chatPlanIsNormalObject;Du erhältst ein Durchgeführter Plan"-Abzeichen."
+;chatPlanIsValuableobject;Du erhältst ein Erfolgreicher Plan"-Abzeichen."
+;chatPlanIsWorthless;Du erhältst ein Fehlgeschlagener Plan"-Abzeichen."
+;chatPlayerReceived;Du erhältst: $item_name.
+;chatTheGangWasDisbanded;Deine Bande wurde aufgelöst.
+;chatTheGroupWasDisbanded;Deine Gruppe wurde aufgelöst.
+;chatTimeForBreakinDone;Die Zeit ist abgelaufen!
+;chatYouDisbandedGang;Du hast die Bande aufgelöst.
+;chatYouDisbandedGroup;Du hast die Gruppe aufgelöst.
+;chatYouHaveEnteredGang;Du bist einer Bande beigetreten.
+;chatYouHaveEnteredGroup;Du bist einer Gruppe beigetreten.
+;chatYouHaveLeftGang;Du hast die Bande verlassen.
+;chatYouHaveLeftGroup;Du hast die Gruppe verlassen.
+;chatYouHavePlan;Du hast einen Plan-Gegenstand erhalten.
+;chatYouKickedSomebodyFromGang;Du hast $npc_name aus der Bande geworfen.
+;chatYouKickedSomebodyFromGroup;Du hast $npc_name aus der Gruppe geworfen.
+;citymapCaption;Stadtplan
+;clientVersion;Version des Client $version
+;codeCrackerBlockedStage;Keine möglichen Spielzüge mehr - versuch es noch mal!
+;codeCrackerCodesDescription1;Schalte $digits Stelle(n) frei, um zu gewinnen!
+;codeCrackerCodesDescription2;Schalte eine Stelle frei mit $points Punkten.
+;codeCrackerCodesDuelDescription1;Schalte als Erster $digits Stelle(n) frei
+;codeCrackerCodesDuelDescription2;um das Spiel zu gewinnen!
+;codeCrackerDrawGame;Unentschieden!
+;codeCrackerLoseGame;Zeit ist um!\nVersuch es noch einmal!
+;codeCrackerName;Code Cracker
+;codeCrackerWinGame;Glückwunsch!\nDu hast alle Stellen freigeschaltet.
+;connectionError;Es konnte keine Verbindung zum Server hergestellt werden.
+;containerName;Behälter
+;createAccountButton;Erstellen
+;createAccountDesc;Um einen neuen Account zu erstellen, gib bitte eine gültige E-Mail Adresse an. Nach der Erstellung erhältst du eine E-Mail mit einem Aktivierungs-Link an die angegebene Adresse. Achte bitte darauf, dass dein Passwort aus mindestens 6 Zeichen besteht.
+;createAccountTitle;Erstelle neuen Account
+;createAccountWaiting;Erstellt neuen Account und speichert Charakter...
+;createCharacter;Charakter erstellen
+;createCharacterTitle;Spiel starten
+;currentWorld;Aktuelle Welt:
+;customizeCharacter;Aussehen
+;customizeCharacterAssignedAccept;Angenommen
+;customizeCharacterAssignedChange;Wechsle Welt
+;customizeCharacterAssignedTitle;Du wurdest der Welt $world zugewiesen.
+;customizeCharacterBeard;Bart
+;customizeCharacterCancel;Zurück
+;customizeCharacterCuramDesc;Die Cúram waren immer schon die Underdogs in Paradise City. Doch die harten Zeiten die sie überstehen mussten haben die Cúram nur noch entschlossener gemacht und wehe dem der versucht ihnen einen Distrikt abzujagen. Die Cúram sind und bleiben Individualisten - es sei denn man bedroht sie von außen.
+;customizeCharacterCuramTitle;Cúram
+;customizeCharacterErrorNoModel;Kein Modell ausgewählt.
+;customizeCharacterErrorNoName;Bitte gib einen Namen ein um fortzufahren.
+;customizeCharacterErrorNotAlphabetic;Fehler: Namen dürfen nur aus Buchstaben des Alphabets bestehen.
+;customizeCharacterFace;Gesicht
+;customizeCharacterFaction;Wähle eine Fraktion
+;customizeCharacterHair;Haarschnitt
+;customizeCharacterHairColor;Haarfarbe
+;customizeCharacterLawfordDesc;Jedes Mitglied der Lawfords möchte für fünf Minuten berühmt sein - und zwar täglich! Die Lawfords sind neu in der Stadt und scheren sich nicht um Traditionen und Regeln. Für sie zählen Ergebnisse. Sie lieben das Rampenlicht, doch die Konkurrenz ist hart und es ist nicht so einfach aufzufallen bei Leuten deren Hauptziel es ist, sich überall hervorzutun!
+;customizeCharacterLawfordTitle;Lawford Connection
+;customizeCharacterLegs;Hosen
+;customizeCharacterName;Name eingeben
+;customizeCharacterOk;Fortfahren
+;customizeCharacterRandom;Zufällig
+;customizeCharacterShoes;Schuhe
+;customizeCharacterSkinColor;Hautfarbe
+;customizeCharacterStimatoDesc;Die Stimato sind die zweitälteste Fraktion in der Stadt und sie besitzen einen besonderen Sinn für Moral und Ehre: Bestiehl wen du willst - solange er nicht Mitglied der Famiglia ist! Ihre Traditionen sind ihnen heilig und sie sind stets bemüht ihr Gesicht zu wahren. Wenn Familie und Traditionen der Leim sind der die Stimato zusammenhält dann ist es die Leidenschaft die sie antreibt.
+;customizeCharacterStimatoTitle;Stimato
+;customizeCharacterTop;Oberteil
+;default;<unbekannt>
+;deleteCharacter;Charakter löschen
+;destroyDialog;Willst du $item wirklich zerstören?
+;downloadErrorMsg;Es gab einen Fehler beim Versuch, Daten herunterzuladen. Bitte kontaktiere \1url\1support@7million.com\2.
+;downloading;Bitte gedulde dich ein wenig während das Spiel neue Inhalte herunterlädt. Schalte deinen PC während dieses Vorgangs nicht aus.\n Dies ist ein einmaliger Vorgang beim Start des Spiels, der nicht wiederholt wird.
+;dressingRoomCaption;Ankleideraum
+;dressingRoomDescription;Halte die Umschalttaste und klicke mit der linken Maustaste auf die Objekte zur Voransicht auf deinem Spielcharakter.
+;dressingRoomReset;Zurücksetzen
+;duelDialogButtonAccept;Akzeptieren
+;duelDialogButtonCancel;Abbrechen
+;duelDialogCents;\5Cent\5
+;duelDialogChooseGame;Spiel wählen:
+;duelDialogDecline;$pc_name hat das Duell abgebrochen.
+;duelDialogBusy;$pc_name ist beschäftigt.
+;duelDialogDraw;Das Duell ging unentschieden aus!
+;duelDialogDuelList;Duell
+;duelDialogLost;Leider hast du das Duell verloren.\nVersuch es noch mal!
+;duelDialogMoney;\5Dollar\5
+;duelDialogOtherItem;Gegenstand des Gegners
+;duelDialogOtherStake;Einsatz des Gegners:
+;duelDialogRank;Rang: $rankTitle
+;duelDialogSkillLevel;Das Duell wird auf Fertigkeitsstufe $skillLevel stattfinden.
+;duelDialogStateChoosing;Bei der Auswahl
+;duelDialogStateReady;Bereit
+;duelDialogVs;gegen
+;duelDialogWarningTakeLoot;Bist du sicher?\nWenn du das Fenster schließt, ohne die Beute zu nehmen, geht sie verloren!
+;duelDialogWon;Glückwunsch!\nDu hast das Duell gewonnen!
+;duelDialogDuelScore;Duell-Punkte: $duelScore
+;duelDialogYourItem;Dein Gegenstand
+;duelDialogYourStake;Dein Einsatz:
+;duelOver;Das Duell ist vorbei
+;duelTakeReward;Gewinn bekommen
+;electricityDrawGame;Unentschieden!
+;electricityDuelInfoDescription0;Schließe als Erster $numLevels Schaltkreis/e
+;electricityDuelInfoDescription1;um das Spiel zu gewinnen!
+;electricityInfoDescription0;Löse $numLevels Level, um zu gewinnen!
+;electricityInfoDescription1;Finde einen Weg durch die $numFuses Sicherungen.
+;electricityInfoDescription2;Achte auf diese Hindernisse
+;electricityInfoDescription3;Sicherungen
+;electricityInfoDescription3;Start-/Endstein
+;electricityLevelSolved;Du hast $levelsSolved / $levelsToSolve Level gelöst.\nGleich den nächsten!
+;electricityLevelSolvedDuel;Du hast den Level gelöst. Gleich den nächsten!
+;electricityLevelsSolved;$levelsSolved / $levelsToSolve gelöst.
+;electricityLooseGame;Die Leitung ist undicht!\nVersuch es noch mal!
+;electricityLooseGameTimeOut;Die Zeit ist um!\nVersuch es noch mal!
+;electricityName;Electricity
+;electricityWinGame;Glückwunsch!\nDu hast alle Level gelöst.
+;email;E-Mail Adresse
+;emoteApplaud;$name applaudiert.
+;emoteBeg;$name bettelt.
+;emoteBow;$name verbeugt sich.
+;emoteCry;$name weint.
+;emoteDances;$name tanzt.
+;emoteDancesWith;$name tanzt mit $toName.
+;emoteDetectsOthers;Ein Wächter hat ein Mitglied deiner Gruppe entdeckt!
+;emoteDetectsYou;Ein Wächter hat dich entdeckt!
+;emoteFear;$name fürchtet sich.
+;emoteFlirt;$name flirtet.
+;emoteHappy;$name ist glücklich.
+;emoteJoke;$name scherzt.
+;emoteKiss;$name gibt Luftküsschen.
+;emoteKneel;$name kniet nieder.
+;emoteLaugh;$name lacht.
+;emoteLaydown;$name legt sich hin.
+;emoteLove;$name ist verliebt.
+;emoteMad;$name ist wütend.
+;emoteNo;$name sagt Nein.
+;emoteSalute;$name salutiert.
+;emoteShrug;$name zuckt die Schultern.
+;emoteToApplaud;$name applaudiert $toName.
+;emoteToCry;$name weint um $toName.
+;emoteToFear;$name fürchtet $toName.
+;emoteToFlirt;$name flirtet mit $toName.
+;emoteToJoke;$name scherzt mit $toName.
+;emoteToKiss;$name küsst $toName.
+;emoteToKneel;$name kniet vor $toName nieder.
+;emoteToLaugh;$name lacht $toName aus.
+;emoteToLove;$name ist in $toName verliebt.
+;emoteToMad;$name ist wütend auf $toName.
+;emoteToNo;$name sagt Nein zu $toName.
+;emoteToSalute;$name salutiert vor $toName.
+;emoteToWave;$name winkt $toName zu.
+;emoteToWelcome;$name begrüßt $toName.
+;emoteToYes;$name sagt Ja zu $toName.
+;emoteWave;$name winkt.
+;emoteWelcome;$name sagt Hallo.
+;emoteYawn;$name gähnt.
+;emoteYes;$name sagt Ja.
+;enterCity;Stadt betreten
+;enterTutorial;Einführung starten
+;enterWorld;Spielen
+;exit;Spiel verlassen
+;friendAdded;Du hast $name zu deiner Freundesliste hinzugefügt.
+;friendOffline;$name ist jetzt offline.
+;friendOnline;$name ist jetzt online.
+;friendRemoved;Du hast $name von deiner Freundesliste entfernt.
+;friendsList;Freundesliste
+;friendsListDescription;$faction - Level $level - $sector
+;friendsListOffline;Offline
+;gangDialogCreateGangDesc;Gib den Namen deiner Bande ein
+;gangDialogCreateGangHeading;Bande gründen
+;gangNameEmptyError;Der Bandenname darf nicht leer bleiben.
+;giveStar;Gib deinen Stern
+;gotStar;Erhält deinen Stern
+;Hands;Hände
+;Head;Kopf
+;heartItemReceived;Du hast ein Herz von $name bekommen.
+;initialConnectionError;Die Serverliste kann derzeit nicht abgerufen werden.\n Kontrolliere bitte, ob du mit dem Internet verbunden bist.\n\nKontaktiere \1url\1support@7million.com\2\n sollte das Problem weiterhin bestehen.
+;interfaceHackerDrawGame;Unentschieden!
+;interfaceHackerDuelInfoDescription1;Gewinn das Duell, indem du
+;interfaceHackerDuelInfoDescription2;\1points\1 $points\2 Punkte erzielst.
+;interfaceHackerInfoDescription0;Erziele \1points\1 $points\2 Punkte um das
+;interfaceHackerInfoDescription1;Passwort zu knacken!
+;interfaceHackerLevelSolved;Du hast $levelsSolved / $levelsToSolve Level gelöst.\nGleich den nächsten!
+;interfaceHackerLevelSolvedDuel;Du hast den Level gelöst. Gleich den nächsten!
+;interfaceHackerLevelsSolved;$levelsSolved / $levelsToSolve gelöst.
+;interfaceHackerLooseGame;Spiel vorbei!\nVersuch es noch mal!
+;interfaceHackerLooseGameTimeOut;Die Zeit ist um!\nVersuch es noch mal!
+;interfaceHackerName;Interface Hacker
+;interfaceHackerNextStoneInfoDescription;nächster Stein
+;interfaceHackerWinGame;Glückwunsch!\nDu hast alle Level gelöst.
+;interfaceOptionsAutoTrackLastAcceptedQuest;Missionen automatisch verfolgen
+;interfaceOptionsLanguage;Sprache
+;interfaceOptionsLanguageEng;Englisch
+;interfaceOptionsLanguageGer;Deutsch
+;interfaceOptionsNotifyFriendsStatus;Über Freunde benachrichtigen
+;interfaceOptionsTutorialEnable;Einführung
+;interfaceOptionsTutorialReset;Zurücksetzen
+;interfaceOptionsTutorialResetMsgText;Bist du sicher, dass du die Einführung zurücksetzen möchten?
+;Jacket;Jacke
+;Legs;Beine
+;loadingScreenHint0;Hint0
+;loadingScreenHint1;Hint1
+;lockCrackerBlockedStage;Blockiert - versuch es noch mal!
+;lockCrackerDrawGame;Unentschieden!
+;lockCrackerLooseGame;Die Zeit ist um!\nVersuch es noch mal!
+;lockCrackerMultipleLocksDescription1;Knacke $locks Schlösser um zu gewinnen!
+;lockCrackerMultipleLocksDescription2;Schalte $pins Stifte bei jedem Schloss frei!
+;lockCrackerName;Lock Cracker
+;lockCrackerNumCellsNeeded;Verbinde $numCellsNeededForRemove Zellen zu einem Block!
+;lockCrackerPinsDescription;Schalte $pins Stifte frei, um zu gewinnen!
+;lockCrackerPinsDuelDescription1;Schalte als Erster $pins Stifte frei
+;lockCrackerPinsDuelDescription2;um das Duell zu gewinnen!
+;lockCrackerPuzzlesSolved;$puzzlesSolved / $puzzlesToSolve freigeschaltet
+;lockCrackerWinGame;Glückwunsch!\nDu hast alle Schlösser geöffnet!
+;login;Anmelden
+;loginDescription1;Klicke auf Anmelden, um 7Million mit einem
+;loginDescription2;bereits bestehenden Charakter weiterzuspielen.
+;loginFlowConnectingToServer;Verbinde mit dem Server...
+;loginFlowDeleteCharacter;Möchtest du $name wirklich löschen?\n\nBitte gib $confirm in das untenstehende Feld ein, um das Löschen zu bestätigen.
+;loginFlowDeleteConfirmationString;LÖSCHEN
+;loginFlowLoginDenied;Der Server hat die Anmeldung abgelehnt. Die Ablehnung erfolgte, weil: $reason
+;loginFlowNoClientVersion;Version des Client kann nicht ermittelt werden, Spiel wird abgebrochen...
+;loginFlowNoConnection;Verbindung zum Server fehlgeschlagen! Bitte überprüfe den Serverstatus auf \1url\1www.7million.com\2 und versuche es später noch einmal. \n\nSollte das Problem weiterhin bestehen kontaktiere den Technischen Support: \1url\1support@7million.com\2.
+;loginFlowUnexpectedMessageDuringLogin;Unerwartete Nachricht beim Anmelden ($message).
+;loginFlowUnexpectedMessageDuringVersionCheck;Unerwartete Nachricht beim Prüfen der Version ($message).
+;loginFlowUnexpectedResult;Unerwartetes Ergebnis beim Prüfen der Version
+;loginFlowUpdateButton;Update
+;loginFlowUpdateNeeded;Ein Update ist notwendig.\n\nEine neue Version von 7Million ist verfügbar.\n\nKlicke bitte auf die untenstehende Update-Schaltfläche. 7Million wird dann geschlossen und das Herunterladen des Updates startet automatisch.
+;loginFlowUpdateNeededNoUpdater;es wird ein Patch benötigt, kann aber nicht automatisch heruntergeladen werden.\n\nKontaktiere \1url\1support@7million.com\2\nif wenn das Problem bestehen bleibt.
+;lookingForPlayersAll;Alle
+;lookingForPlayersAscending;Aufsteigend
+;lookingForPlayersCheck;Suche
+;lookingForPlayersComment;Kommentar:
+;lookingForPlayersDescending;Absteigend
+;lookingForPlayersFilter;Filter:
+;lookingForPlayersFirstTabHeading;Ich suche nach anderen Spielern für:
+;lookingForPlayersName;Name
+;lookingForPlayersPage;Seite $page of $pages
+;lookingForPlayersPage;Seite $page of $pages
+;lookingForPlayersPlayersFirstTab;Wer sucht?
+;lookingForPlayersPlayersLookingQuest;Spieler, die nach einer Mission suchen: $quest
+;lookingForPlayersPlayersLookingTarget;Spieler, die nach einem Zielgebäude suchen: $target
+;lookingForPlayersPlayersSecondTab;Such nach Spielern
+;lookingForPlayersQuest;Mission
+;lookingForPlayersQuestTarget;Mission/Zielgebäude
+;lookingForPlayersSkillLevel;Fertigkeitsstufe
+;lookingForPlayersSkillLevelDescription;Fertigkeitsstufe $level
+;lookingForPlayersSortBy;Sortieren nach:
+;lookingForPlayersSortOrder;Reihenfolge:
+;lookingForPlayersStart;Start
+;lookingForPlayersStop;Stop
+;lookingForPlayersTarget;Zielgebäude
+;lootDelayDialog;Öffne
+;mainMenu;Hauptmenü
+;mainMenuCharacterQuitButtonText;Verlassen
+;mainMenuCharacterSaveAreYouSureMsgText;Bist du sicher? Du wirst alle bisher \nerzielten Fortschritte verlieren!
+;mainMenuCharacterSaveButtonText;Speichern
+;mainMenuCharacterSaveMsgText;Möchtest du deinen Charakter speichern?
+;mainMenuExitGame;Spiel verlassen
+;mainMenuHelp;Hilfe
+;mainMenuInterfaceOptions;Interface
+;mainMenuLogout;Ausloggen
+;mainMenuReturnToGame;Zurück zum Spiel
+;mainMenuSaveCharacter;Charakter speichern
+;mainMenuSoundOptions;Sound
+;mainMenuVideoOptions;Grafik
+;mainMenuCredits;Team
+;masterServerDisconnected;Du wurdest vom Server getrennt.
+;mentorCuram;Conor
+;mentorLawford;Cathy
+;mentorStimato;Lorenzo
+;minigameEffectDescriptionAlarmLevelManipulator;ALARMSTUFE -$levels
+;minigameEffectDescriptionLifeSaver;ALARMSTUFE -$levels
+;minigameEffectDescriptionMasterAlarmLevelManipulator;ALARMSTUFE -$levels
+;minigameEffectDescriptionScoreEnhancer;PUNKTE +$points%
+;minigameEffectDescriptionSlowdown;Verlangsamung auf $speed Prozent
+;minigameEffectDescriptionTimeBonus;+$time SEKUNDEN
+;minigameEffectTextAlarmLevelManipulator;ALARM-MANIPULATOR
+;minigameEffectTextLifeSaver;LEBENSRETTER
+;minigameEffectTextMasterAlarmLevelManipulator;MEISTERMANIPULATOR
+;minigameEffectTextScoreEnhancer;WERTERHÖHER
+;minigameEffectTextTimeBonus;ZEITBONUS
+;minigameEndScreenBestGame;BESTES SPIEL
+;minigameEndScreenBestGameLevel;$bestLevel
+;minigameEndScreenBestGameTime;$bestTime
+;minigameEndScreenContinue;Fortfahren
+;minigameEndScreenCurrentDuelRank;Dein aktueller Duell-Rang
+;minigameEndScreenDeltaELOPoints;Du hast $deltaELOPoints Punkte verloren.
+;minigameEndScreenDuelLose;Du hast das Duell verloren.
+;minigameEndScreenDuelOpponentTime;$opponentTime
+;minigameEndScreenDuelOpponentTimeText;Gewinnzeit deines Gegners:
+;minigameEndScreenDuelRank;$duelRank
+;minigameEndScreenDuelTryAgain;Versuch es noch mal.
+;minigameEndScreenDuelWin;Glückwunsch. Du hast gewonnen!
+;minigameEndScreenDuelWinningTime;Siegzeit:
+;minigameEndScreenELO;ELO
+;minigameEndScreenELOPoints;Dein neuer ELO ist $ELO.
+;minigameEndScreenGainELO1;Du erhältst
+;minigameEndScreenGainELO2;$deltaELOPoints
+;minigameEndScreenGainELO3;ELO-Punkte.
+;minigameEndScreenGainSkill1;Du erhältst
+;minigameEndScreenGainSkill2;$deltaSkillPoints
+;minigameEndScreenGainSkill3;Fertigkeitspunkte.
+;minigameEndScreenGainTime1;Zeitbonus
+;minigameEndScreenGainTime2;+$timeBonus
+;minigameEndScreenGainTime3;Fertigkeitspunkte.
+;minigameEndScreenGetRewards;Gewinn nehmen
+;minigameEndScreenLevel;Stufe
+;minigameEndScreenLose;Autsch. Du bist gescheitert.
+;minigameEndScreenNewBestScore;NEUE BESTLEISTUNG
+;minigameEndScreenNewDuelRank;NEUER DUELL-RANG
+;minigameEndScreenThisGame;DIESES SPIEL
+;minigameEndScreenThisGameELO;$ELO (+$deltaELOPoints)
+;minigameEndScreenThisGameLevel;$level
+;minigameEndScreenThisGameTime;$time
+;minigameEndScreenTime;Zeit
+;minigameEndScreenTutorialLose;Du hast verloren. Versuch es noch mal.
+;minigameEndScreenTutorialWin;Glückwunsch. Du hast gewonnen!
+;minigameEndScreenWin;Glückwunsch. Du warst erfolgreich!
+;minigameInfoScreenSkillLevel;Fertigkeitsstufe: $skill
+;minigameName;$description
+;minigameScoreEnhancerProgressBonus;BONUS
+;miniGameStart;Spiel starten
+;miniGameStartDuel1;Spiel startet in
+;miniGameStartDuel2;Sekunden.
+;moneyCoinsOnlyDisplayText;\5coins\5 $coins
+;moneyDisplayText;\5dollars\5 $dollars \5cents\5 $cents
+;moneyWithCoinsDisplayText;\5coins\5 $coins \5dollars\5 $dollars \5cents\5 $cents
+;newspaperCaption;Neuigkeiten
+;no;Nein
+;obstacleName;Hindernis
+;optionsCancel;Zurück
+;optionsOk;OK
+;otherAchievementEarned;$playerName hat den Erfolg $achievementName erhalten
+;otherplayerCoolnessRankChanged;$player hat den Coolness-Rang $rank erreicht!
+;otherplayerDuellistRankChanged;$player hat den Duell-Rang $rank erreicht!
+;otherplayerFactionReputationRankChanged;$player hat den Ruf-Rang $rank bei $factionName erreicht!
+;otherplayerLeadershipRankChanged;$player hat den Führungs-Rang $rank erreicht!
+;otherplayerPopularityRankChanged;$player hat den Popularitäts-Rang $rank erreicht!
+;otherplayerSkillLevelChanged;$player hat die Fertigkeitsstufe $skill_level erreicht!
+;peopleWindowAbandonGang;Willst du deine Bande wirklich verlassen?
+;peopleWindowAbandonGangReally;Bist du WIRKLICH ganz sicher, dass du deine Bande verlassen willst?\nDieser Schritt lässt sich nicht rückgängig machen und du erhältst keinerlei Entschädigung für deine Unkosten.
+;peopleWindowAddMember;Mitglied hinzufügen
+;peopleWindowGangCaption;$rank von $gangName
+;peopleWindowGangRank0;Probemitglied
+;peopleWindowGangRank1;Mitglied
+;peopleWindowGangRank2;Offizier
+;peopleWindowGangRank3;Leiter
+;peopleWindowInvite;Einladen
+;peopleWindowLevel;Stufe $level
+;peopleWindowNoGangCaption;Du bist Mitglied keiner Bande.
+;peopleWindowRemove;Entfernen
+;peopleWindowShowOfflineGangMembers;Bandenmitglieder anzeigen, die offline sind
+;peopleWindowTab3Title;Bande
+;peopleWindowTalk;Sprechen
+;playerCoolnessPointsGained;Du hast $delta Coolness-Punkte erhalte n!
+;playerCoolnessPointsLost;Du hast $delta Coolness-Punkte verloren!
+;playerCoolnessRankChanged;Du hast den Coolness-Rang $rank erreicht!
+;playerDuellistPointsGained;Du erhältst $delta Duell-Punkte!
+;playerDuellistPointsLost;Du hast $delta Duell-Punkte verloren!
+;playerDuellistRankChanged;Du hast den Duell-Rang $rank erreicht!
+;playerFactionReputationPointsChanged;Du erhältst $delta Rufpunkte bei $factionName!
+;playerFactionReputationRankChanged;Du hast den Ruf-Rang $rank bei $factionName erreicht!
+;playerLeadershipPointsChanged;Du erhältst $delta Führungspunkte!
+;playerLeadershipRankChanged;Du hast den Führungs-Rang $rank erreicht!
+;playerPopularityPointsChanged;Du erhältst $delta Popularitätspunkte!
+;playerPopularityRankChanged;Du hast den Popularitäts-Rang $rank erreicht!
+;playerSkillLevelChanged;Glückwunsch! Du hast die Fertigkeitsstufe $skill_level erreicht!
+;playerSkillPointsChanged;Du erhältst $delta Fertigkeitspunkte!
+;playerSkillPointsChangedByGroupMember;Du erhältst $delta Fertigkeitspunkte (Gruppe)!
+;playTutorial;Willst du die Einführung spielen?
+;portalInfoMissingErrorMsg;Keine Portal-Information erhältlich. Bitte kontaktiere \1url\1support@7million.com\2.
+;Pullover;Pullover
+;queryUserDialogServerInfo;Server-Informationen
+;queryUserDialogServerWarning;Warnung
+;questCannotDestroyQuestItems;Missionsgegenstände können nicht zerstört werden!
+;questCompleted;Mission abgeschlossen: $questName
+;questDialogAvailableQuests;Verfügbare Missionen
+;questDialogButtonAbandon;Aufgeben
+;questDialogButtonAccept;Annehmen
+;questDialogButtonCancel;Abbrechen
+;questDialogButtonComplete;Abschließen
+;questDialogButtonContinue;Fortfahren
+;questDialogButtonDecline;Ablehnen
+;questDialogButtonGoodbye;Auf Wiedersehen
+;questDialogButtonShare;Teilen
+;questDialogButtonLookingForPlayers;Suche Spieler...
+;questDialogButtonTrackQuest;Mission Verfolgen
+;questDialogButtonUntrackQuest;Verfolgen beenden
+;questDialogCaption;$npcName
+;questDialogCashReward;Du erhältst \5dollars\5 $dollars \5cents\5 $cents
+;questDialogChoiceRewardAdditionaly;Du kannst einen der folgenden Gegenstände auswählen:
+;questDialogChooseReward;Such dir eine Belohung aus, um die Mission abzuschließen.
+;questDialogCurrentQuests;Aktuelle Missionen
+;questDialogDescription;Beschreibung
+;questDialogFinishedQuests;Abgeschlossene Missionen
+;questDialogLogTitle;Missionslogbuch
+;questDialogObjectives;Ziele
+;questDialogQuestsCaption;Missionen
+;questDialogRepeatableQuestsCaption;Tägliche Missionen
+;questDialogReward;Du bekommst:
+;questDialogRewards;Belohnungen
+;questFlagCompleted; - abgeschlossen
+;questItemProgress;$itemName : $progress $completed
+;questObjectivesCompleted;Alle Missionsziele abgeschlossen: $questName
+;questStatus;$statusText
+;remainingTime;Übrige Zeit: $remainingTime
+;saveCharacterContinuePlaying;Weiterspielen
+;saveCharacterCreateAccount;Erstelle neuen Account
+;saveCharacterCreateAccountDesc;Um deinen Spielcharakter zu speichern, musst du entweder einen Account erstellen, oder einen bereits existierenden Account benutzen. \n\nDie Erstellung eines neuen Spielcharakters und das Weiterspielen von 7Million ist gratis.\n\nMöchtest du einen neuen Spielcharakter erstellen oder einen existierenden Account benutzen?
+;saveCharacterCreateAccountTitle;Erstelle Account
+;saveCharacterHasBeenSavedDesc;Benutze deine E-Mail Adresse und Passwort, um dich in das Spiel einzuloggen\n und weiterzuspielen. Der Fortschritt deines Spielcharakters wird automatisch gespeichert.\n\nSolltest du ein Problem bei der Registrierung haben, so kontaktiere bitte support@7million.com.\n\nWillkommen in der Paradise City!
+;saveCharacterHasBeenSavedShortDesc;Ist ab sofort mit deinem Account verbunden.
+;saveCharacterHasBeenSavedShortTitle;Dein Spielcharakter wurde gespeichert.
+;saveCharacterHasBeenSavedTitle;Dein Spielcharakter wurde gespeichert.\n\nDu erhältst in Kürze eine E-Mail Adresse mit dem Aktivierungs-Link. Folge bitte dem Link in der E-Mail, um deinen Account zu aktivieren. Sobald du deinen Account aktiviert hast, kannst du deine angegebene E-Mail Adresse dazu benutzen, dich in 7Million einzuloggen.
+;saveCharacterQuitAnyways;Trotzdem beenden
+;saveCharacterQuitAnyways;Trotzdem beenden
+;saveCharacterQuitTitle;Bist du sicher, dass du 7Million verlassen möchtest?
+;saveCharacterSaveCharacter;Speicher Spielcharakter
+;saveCharacterSaveCharacterDesc;Um mit diesem Spielcharakter weiterzuspielen, musst du einen Account erstellen (oder einen bereits existierenden Account benutzen). \n\nSolltest du dich dazu entschließen, deinen Spielcharakter nicht zu speichern, verlierst du den Fortschritt dieses Spielcharakters. Der Spielcharakter wird danach gelöscht.  \n\nDie Erstellung eines neuen Accounts und das Weiterspielen von 7Million ist gratis.
+;saveCharacterSaveCharacterTitle;Speicher deinen Spielcharakter
+;saveCharacterUseExistingAccount;Benutze existierenden Account
+;sectorNotDownloadedMsg;Dieser Sektor ist noch nicht geladen. Bitte warte, bis er fertig geladen ist.
+;sectorNotDownloadedMsgWithTime;Dieser Sektor ist nicht nicht geladen. Es dauert noch $remainingTime bis er fertig geladen ist.
+;securityHackerChoosebarInfoDescription;Wähle aus $numStonetypes unterschiedlichen Steinen aus.
+;securityHackerDrawGame;Unentschieden!
+;securityHackerDuelInfoDescription1;Sei als Erster fertig,
+;securityHackerDuelInfoDescription2;um das Duell zu gewinnen!
+;securityHackerInfoDescription;Löse $numSecurityLayers Rätsel.
+;securityHackerLooseGame;Die Zeit ist um!\nVersuch es noch mal!
+;securityHackerName;Security Hacker
+;securityHackerPuzzleSolved;Du hast $puzzlesSolved / $puzzlesToSolve Rätsel gelöst.\nGleich das nächste!
+;securityHackerPuzzleSolvedDuel;Du hast das Rätsel gelöst. Gleich das nächste!
+;securityHackerPuzzlesSolved;$puzzlesSolved / $puzzlesToSolve gelöst.
+;securityHackerRuleDescription1;Platziere jeden Stein nur genau einmal
+;securityHackerRuleDescription2;pro Zeile, Spalte und Gitter.
+;securityHackerWinGame;Glückwunsch!\nDu hast alle Rätsel gelöst.
+;SecuritySystemsBlockingStone;Blockstein
+;SecuritySystemsDescription;Achte auf diese Hindernisse
+;SecuritySystemsFuses;Sicherungen
+;SecuritySystemsPenaltyStone;Strafstein
+;SecuritySystemsStartEndStone;Start-/Endstein
+;selectCharacterBack;Zurück
+;Shoes;Schuhe
+;Socks;Socken
+;soundOptionsMusic;Musik
+;soundOptionsSoundFX;Soundeffekte
+;soundOptionsVolume;Lautstärke
+;SpecialEventCool;Cool!
+;SpecialEventCoolSwap;Cooler Tausch!
+;SpecialEventDigitUnlocked;Ziffer freigeschaltet!
+;SpecialEventExcellent;Exzellent!
+;SpecialEventExcellentSwap;Exzellent vertauscht!
+;SpecialEventGrandSwap;HERAUSRAGEND VERTAUSCHT!
+;SpecialEventGreat;Super!
+;SpecialEventImpressive;Beeindruckend!
+;SpecialEventLuckyStrike;Schwein gehabt!
+;SpecialEventSophisticated;Raffiniert!
+;starReceived;Du hast einen Stern von $giversName bekommen.
+;starRevoked;$giversName hat den Stern zurückgenommen.
+;startGame;Neues Spiel starten
+;startGameDescription1;Klicke Neues Spiel starten, um 7Million
+;startGameDescription2;zu starten und einen Charakter zu erstellen.
+;storyScreenBack;Zurück
+;storyScreenBack;Zurück
+;storyScreenContinue;Fortfahren...
+;storyScreenContinue;Fortfahren...
+;Subscriptionstatus;\1title\1VIP Mitgliedschaft\2\n\nDu bist VIP Mitglied und hast freien Zugang zu allen Gebäuden.
+;SubscriptionstatusDisabled;\1title\1VIP Mitgliedschaft\2\n\nWenn du ein VIP Mitglied wirst, erhältst du uneingeschränkten Zugang zu allen Gebäuden. Du brauchst keine Tickets mehr zu kaufen. Klicke auf den Deep Silver Knopf neben der Minimap, um ein VIP Mitglied zu werden.
+;tooltipAchievementsAutoGeneratedContent;\1title\1Ausgewählte Erfolge Kategorie\2\n\nZeigt alle Erfolge für die ausgewählte Kategorie an.
+;tooltipAchievementsBronzeAchievements;\1title\1Bronze-Erfolge\2\n\nZeigt die Gesamtzahl der erhaltenen Bronze-Erfolge an.
+;tooltipAchievementsCompleted;\1title\1Abgeschlossene Erfolge\2\n\nZeigt die Anzahl der erhaltenen und vollständigen Erfolge an.
+;tooltipAchievementsDialogCaption;\1title\1Erfolge\2\n\nInformationen zu allen erhaltenen Erfolgen. In verschiedene Kategorien und Klassen unterteilt.
+;tooltipAchievementsDiamondAchievements;\1title\1Diamant-Erfolge\2\n\nZeigt die Gesamtzahl der erhaltenen Diamant-Erfolge an.
+;tooltipAchievementsGoldAchievements;\1title\1Gold-Erfolge\2\n\nZeigt die Gesamtzahl der erhaltenen Gold-Erfolge an.
+;tooltipAchievementsLatestAchievementsEarned;\1title\1Letzte erhaltene Erfolge\2\n\nZeigt die letzten 5 erhaltenen Erfolge an.
+;tooltipAchievementsSelectCategory;\1title\1Erfolg-Kategorien\2\n\nWähle eine Kategorie aus, um die entsprechenden Erfolge zu sehen.
+;tooltipAchievementsSilverAchievements;\1title\1Silber-Erfolge\2\n\nZeigt die Gesamtzahl der erhaltenen Silber-Erfolge an.
+;tooltipActionBarDuel;\1title\1Duell\2\n\nDuelliere dich mit dem ausgewählten Spieler.
+;tooltipActionBarDuelDisabled;\1title\1Duell\2\n\nWähle einen Spieler aus, um ein Duell zu beginnen.
+;tooltipActionBarGotstar;\1title\1Stern schenken\2\n\nDieser Spieler hat bereits einen Stern von dir erhalten!\n\nUm deinen Stern zurückzufordern, klicke auf das Spielerporträt und auf den Stern in der Wertetabelle.
+;tooltipActionBarHeart;\1title\1Herz schenken\2\n\nSchenk dem ausgewählten Spieler ein Herz.\n$hearts Herzen verfügbar.
+;tooltipActionBarHeartDisabled;\1title\1Herz schenken\2\n\nWähle einen Spieler aus, um ihm ein Herz zu schenken.\n$hearts Herzen verfügbar.
+;tooltipActionBarHeartDisabled_NoHeart;\1title\1Herz schenken\2\n\nKeine Herzen mehr verfügbar. \nHerzen wachsen mit der Zeit oder beim Erreichen der nächsten Stufe nach.
+;tooltipActionBarHeartDisabled_Temporary;\1title\1Herz schenken\2\n\nDu musst deinen Charakter speichern, um diese Funktion zu aktivieren.\nDu kannst deinen Charakter kostenlos speichern und einen Account eröffnen.\nGeh zum Hauptmenü und klicke auf "Charakter speichern".
+;tooltipActionBarInspect;\1title\1Betrachten\2\n\Betrachte den ausgewählten Spieler, um mehr über ihn zu erfahren...
+;tooltipActionBarInspectDisabled;\1title\11Betrachten\2\n\nWähle einen Spieler aus, um ihn zu betrachten.
+;tooltipActionBarInvite;\1title\1Einladen\2\n\nLade einen ausgewählten Spieler in deine Gruppe ein.
+;tooltipActionBarInviteDisabled;\1title\1Einladen\2\n\nWähle einen Spieler aus, um ihn in deine Gruppe einzuladen.
+;tooltipActionBarKick;\1title\1Rauswerfen\2\n\nWirf einen Spieler aus deiner Gruppe raus.
+;tooltipActionBarKickDisabled;\1title\1Rauswerfen\2\n\nWähle einen Spiele aus deiner Gruppe aus, um ihn rauszuwerfen.
+;tooltipActionBarLeave;\1title\1Verlassen\2\n\nGruppe verlassen.
+;tooltipActionBarLeaveDisabled;\1title\1Verlassen\2\n\nGruppe verlassen.
+;tooltipActionBarStar;\1title\1Stern schenken\2\n\nSchenk dem ausgewählten Spieler einen Stern. \nSterne erhöhen den Coolness-Wert.
+;tooltipActionBarStarDisabled;\1title\1Stern schenken\2\n\nWähle einen Spieler aus, um ihm einen Stern zu schenken. \nSterne erhöhen den Coolness-Wert.
+;tooltipActionBarStarDisabled_Received;\1title\1Stern schenken\2\n\nDu hast dem ausgewählten Spieler schon einen Stern geschenkt.
+;tooltipActionBarStarDisabled_Temporary;\1title\1Stern schenken\2\n\nDu musst deinen Charakter speichern, um diese Funktion zu aktivieren. \nDu kannst deinen Charakter kostenlos speichern und einen Account eröffnen.\nGeh zum Hauptmenü und klicke auf "Charakter speichern".\nDu kannst auch mit diesem Charakter weiterspielen, wenn du dich wieder anmeldest.
+;tooltipActionBarTalk;\1title\1Sprechen\2\n\nSprich mit dem ausgewählten Spieler.
+;tooltipActionBarTalkDisabled;\1title\1Sprechen\2\n\nSprich mit einem Spieler.
+;tooltipActionBarTrade;\1title\1Handeln\2\n\nHandle mit einem ausgewählten Spieler Gegenstände.
+;tooltipActionBarTradeDisabled;\1title\1Handeln\2\n\nWähle einen Spieler aus, um Gegenstände zu handeln.
+;tooltipAddFriendWindow;\1title\1Freund hinzufügen-Fenster\2\n\nIn diesem Fenster kannst du einen Spieler auf deine Freundesliste setzen.
+;tooltipAddFriendWindowCancelButton;\1title\1Abbrechen\2\n\nSchließt das Fenster, ohne einen Spieler hinzuzufügen.
+;tooltipAddFriendWindowEnterName;\1title\1Eintrag\2\n\nTippe hier den Namen des Spielers, den du hinzufügen willst.
+;tooltipAddFriendWindowOkButton;\1title\1Okay\2\n\nFügt den Spieler hinzu und schließt das Fenster.
+;tooltipBagItemTypeName;Tasche
+;tooltipBindOnEquip;Wird beim Anziehen gebunden
+;tooltipBindOnPickup;Wird beim Aufheben gebunden
+;tooltipBindOnUse;Wird durch Verwendung gebunden
+;tooltipBuyItem;\nZum Kauf klicken\n
+;tooltipChangePwdCancelButton;\1title\1Abbrechen\2\n\nSchließe diesen Dialog, ohne deinen Charakter zu speichern.
+;tooltipChangePwdEnterEmail;\1title\1E-Mail-Adresse\2\n\nGib eine gültige E-Mail-Adresse ein.
+;tooltipChangePwdEnterPwd;\1title\1Passwort eingeben\2\n\nDas Passwort muss zwischen 6 und 10 Zeichen enthalten. \n\nDie folgenden Zeichen sind erlaubt: \n0-9, a-z, A-Z, \n! " # $ % & ' ( ) * + , - . / : < = > ? @
+;tooltipChangePwdRepeatPwd;\1title\1Passwort erneut eingeben\2\n\nGib das Passwort noch mal ein.
+;tooltipChangePwdSaveButton;\1title\1Speichern und Verlassen\2\n\nSpeichere deinen Charakter und schließe den Dialog.
+;tooltipCharacterWindowAccessorySlot;\1title\1Accessoire-Slot\2\n\nZeigt deine derzeit einsetzbaren Accessoires an. \n\nWenn du ein Accessoire anziehen willst, ziehe es auf deinen Charakter.
+;tooltipCharacterWindowBodySlot;\1title\1Körper-Slot\2\n\nZeigt an, welches Oberteil du gerade anhast. \n\nUm ein Oberteil anzuziehen, zieh es einfach auf deinen Charakter.
+;tooltipCharacterWindowCharacterPortrait;\1title\1Charakter-Porträt\2\n\nZeigt ein Porträt deines Charakters und deiner momentanen Kleidung an.
+;tooltipCharacterWindowCharacterWindow;\1title\1Charakter\2\n\nZeigt deinen Charakter und deine momentane Kleidung an.
+;tooltipCharacterWindowCoolness;\1title\1Coolness\2\n\nZeigt den Coolness-Wert deines Charakters an. \n\nDu kannst verschenkte Sterne jederzeit zurückfordern.
+;tooltipCharacterWindowDropDownTitle;\1title\1Charakter-Titel\2\n\nWenn ein neuer Titel durch einen Erfolg freigeschaltet wurde, kann er aus der Dropdown-Liste ausgewählt werden. \n\nDer ausgewählte Titel wird unter dem Namen deines Charakters angezeigt.
+;tooltipCharacterWindowDuellist;\1title\1Duell\2\n\nZeigt den aktuellen Duell-Rang deines Charakters an.
+;tooltipCharacterWindowFactionLogo;\1title\1Fraktion\2\n\nZeigt das Logo der Fraktion deines Charakters an.
+;tooltipCharacterWindowFramePlayerName;\1title\1Charakter-Name\2\n\nZeigt den Namen deines Charakters an.
+;tooltipCharacterWindowHandsSlot;\1title\1Hände-Slot\2\n\nZeigt an, welche Handschuhe du gerade anhast. \n\nUm Handschuhe anzuziehen, zieh sie einfach auf deinen Charakter.
+;tooltipCharacterWindowHeadSlot;\1title\1Kopf-Slot\2\n\nZeigt an, welche Kopfbedeckung du gerade trägst. \n\nUm eine Kopfbedeckung aufzusetzen, zieh sie einfach auf deinen Charakter.
+;tooltipCharacterWindowJacketSlot;\1title\1Jacken-Slot\2\n\nZeigt an, welche Jacke du gerade anhast. \n\nUm eine Jacke anzuziehen, zieh sie einfach auf deinen Charakter.
+;tooltipCharacterWindowLeadership;\1title\1Führung\2\n\nZeigt den aktuellen Führungs-Rang deines Charakters an.
+;tooltipCharacterWindowLegSlot;\1title\1Bein-Slot\2\n\nZeigt an, welche Beinbekleidung du gerade anhast. \n\nUm eine Hose oder einen Rock anzuziehen, zieh das Kleidungsstück einfach auf deinen Charakter.
+;tooltipCharacterWindowPopularity;\1title\1Popularität\2\n\nZeigt den aktuellen Popularitäts-Rang deines Charakters an.
+;tooltipCharacterWindowReputationCuram;\1title\1Cúram-Ruf\2\n\nZeigt deinen aktuellen Ruf-Rang bei den Cúram an. \n\nDie Fortschrittsleiste zeigt an, wie viele Rufpunkte dir zum nächsten Rang fehlen.
+;tooltipCharacterWindowReputationLawford;\1title\1Lawford-Ruf\2\n\nZeigt deinen aktuellen Ruf-Rang bei den Lawfords an. \n\nDie Fortschrittsleiste zeigt an, wie viele Rufpunkte dir zum nächsten Rang fehlen.
+;tooltipCharacterWindowReputationPirates;\1title\1Piraten-Ruf\2\n\nZeigt deinen aktuellen Ruf-Rang bei den Piraten an. \n\nDie Fortschrittsleiste zeigt an, wie viele Rufpunkte dir zum nächsten Rang fehlen.
+;tooltipCharacterWindowReputationStimato;\1title\1Stimato-Ruf\2\n\nZeigt deinen aktuellen Ruf-Rang bei den Stimato an. \n\nDie Fortschrittsleiste zeigt an, wie viele Rufpunkte dir zum nächsten Rang fehlen.
+;tooltipCharacterWindowReputationWindow;\1title\1Ruf\2\n\nZeigt an, welchen Ruf du bei den einzelnen Fraktionen hast.
+;tooltipCharacterWindowScoresCodeCracker;\1title\1Code Cracker-Wert\2\n\nZeigt dein bestes Ergebnis im Code Cracker-Spiel an. \n\nDeine Siege und Niederlagen werden hier auch festgehalten.
+;tooltipCharacterWindowScoresElectricity;\1title\1Electricity-Wert\2\n\nZeigt dein bestes Ergebnis im Electricity-Spiel an. \n\nDeine Siege und Niederlagen werden hier auch festgehalten.
+;tooltipCharacterWindowScoresInterfaceHacker;\1title\1Interface Hacker-Wert\2\n\nZeigt dein bestes Ergebnis im Interface Hacker-Spiel an. \n\nDeine Siege und Niederlagen werden hier auch festgehalten.
+;tooltipCharacterWindowScoresLockCracker;\1title\1Lock Cracker-Wert\2\n\nZeigt dein bestes Ergebnis im Lock Cracker-Spiel an. \n\nDeine Siege und Niederlagen werden hier auch festgehalten.
+;tooltipCharacterWindowScoresSecurityHacker;\1title\1Security Hacker-Wert\2\n\nZeigt dein bestes Ergebnis im Security Hacker-Spiel an. \n\nDeine Siege und Niederlagen werden hier auch festgehalten.
+;tooltipCharacterWindowScoresWindow;\1title\1Bestwerte\2\n\nZeigt deine persönlichen Bestwerte für \ndiesen Charakter an. Der Bestwert basiert auf der Anzahl deiner Siege und Niederlagen und der Stufe der gespielten Spiele.
+;tooltipCharacterWindowShirtSlot;\1title\1Shirt-Slot\2\n\nZeigt an, welches T-Shirt du gerade anhast. \n\nUm ein T-Shirt anzuziehen, zieh es einfach auf deinen Charakter.
+;tooltipCharacterWindowShoesSlot;\1title\1Schuhe-Slot\2\n\nZeigt an, welche Schuhe du gerade trägst. \n\nUm ein paar Schuhe anzuziehen, zieh sie einfach auf deinen Charakter.
+;tooltipCharacterWindowSkillLevel;\1title\1Fertigkeitsstufe\2\n\nZeigt den aktuellen Fortschritt der Fertigkeitsstufe deines Charakters an.
+;tooltipCharacterWindowSocksSlot;\1title\1Socken-Slot\2\n\nZeigt an, welche Socken du gerade anhast. \n\nUm Socken anzuziehen, zieh sie mit dem Cursor auf deinen Charakter.
+;tooltipCharacterWindowStatsWindow;\1title\1Werte\2\n\nGibt dir Informationen zum Level-Fortschritt, zur Popularität, Coolness, zum Duell-Rang und Führungs-Rang deines Charakters.
+;tooltipCharCustomizeRotateChar;Dreh deinen Charakter nach links oder rechts.
+;tooltipCharCustomizeScreenBack;Zurück zum letzten Bildschirm
+;tooltipCharCustomizeScreenChangeBeard;Wähle die Gesichtsbehaarung deines Charakters aus.
+;tooltipCharCustomizeScreenChangeFace;Wähle die Gesichtszüge deines Charakters aus.
+;tooltipCharCustomizeScreenChangeHair;Wähle aus, was für eine Frisur dein Charakter hat.
+;tooltipCharCustomizeScreenChangeHaircolor;Wähle die Haarfarbe deines Charakters aus.
+;tooltipCharCustomizeScreenChangeLegs;Wähle die Beinbekleidung deines Charakters aus.
+;tooltipCharCustomizeScreenChangeShoes;Wähle aus, welche Schuhe dein Charakter trägt.
+;tooltipCharCustomizeScreenChangeSkincolor;Wähle die Hautfarbe deines Charakters aus.
+;tooltipCharCustomizeScreenChangeTop;Wähle aus, was dein Charakter am Oberkörper trägt.
+;tooltipCharCustomizeScreenChangeWorld;Wähle aus, welche Welt dein Charakter betreten wird.
+;tooltipCharCustomizeScreenContinue;Betritt die ausgewählte Welt mit deinem Charakter.
+;tooltipCharCustomizeScreenCuramFactionButton;Wechsle mit deinem Charakter zur Cúram-Fraktion.
+;tooltipCharCustomizeScreenCurrentWorld;Zeigt an, welche Welt dein Charakter betreten wird. Du kannst nur mit anderen Spielern in derselben Welt zusammenspielen.
+;tooltipCharCustomizeScreenEnterCharacterName;Gib hier deinen Charakternamen ein. Du kannst nur Buchstaben eingeben:\na-z, A-Z.
+;tooltipCharCustomizeScreenFactionDescription;\1title\1Fraktions-Hintergrund\2\n\nGibt dir Hintergrundinformationen zur ausgewählten Fraktion.
+;tooltipCharCustomizeScreenFemaleNormal;\1title\1Normal\2\n\nLegt fest, dass dein Charakter von normaler Körpergröße ist.
+;tooltipCharCustomizeScreenFemaleSmall;\1title\1Klein\2\n\nLegt fest, dass dein Charakter von kleiner Körpergröße ist.
+;tooltipCharCustomizeScreenFemaleTall;\1title\1Groß\2\n\nLegt fest, dass dein Charakter von großer Körpergröße ist.
+;tooltipCharCustomizeScreenGenderFemale;\1title\1Weiblich\2\n\nLegt fest, dass dein Charakter weiblich ist.
+;tooltipCharCustomizeScreenGenderMale;\1title\1Männlich\2\n\nLegt fest, dass dein Charakter männlich ist.
+;tooltipCharCustomizeScreenLawfordFactionButton;Wechsle mit deinem Charakter zur Lawford Connection.
+;tooltipCharCustomizeScreenMaleNormal;\1title\1Normal\2\n\nLegt fest, dass dein Charakter von normaler Körpergröße ist.
+;tooltipCharCustomizeScreenMaleSmall;\1title\1Klein\2\n\nLegt fest, dass dein Charakter von kleiner Körpergröße ist.
+;tooltipCharCustomizeScreenMaleTall;\1title\1Groß\2\n\nLegt fest, dass dein Charakter von großer Körpergröße ist.
+;tooltipCharCustomizeScreenRandomize;Legt fest, dass die Erscheinung deines Charakters zufällig ist. Fraktion und Geschlecht bleiben unverändert.
+;tooltipCharCustomizeScreenStimatoFactionButton;Wechsle mit deinem Charakter zur Stimato-Fraktion.
+;tooltipChargesTitle;Ladungen: $charges
+;tooltipCharSelectionScreenBack;Zurück zum letzten Bildschirm
+;tooltipCharSelectionScreenCharacterName;Ausgewählter Charakter-Name
+;tooltipCharSelectionScreenCharacters;Zeigt alle für diesen Account gespeicherten Charaktere an.
+;tooltipCharSelectionScreenCreate;Du kannst bis zu 3 Charaktere erstellen und auf deinem Account speichern.
+;tooltipCharSelectionScreenCurrentWorld;Zeigt an, welche Welt dein Charakter betreten wird.
+;tooltipCharSelectionScreenDelete;Löscht den ausgewählten Charakter.
+;tooltipCharSelectionScreenEnter;Betritt die Stadt mit dem ausgewählten Charakter.
+;tooltipChatDialogChat;Mit anderen Spielern in der Nachbarschaft chatten.
+;tooltipChatDialogEmote;Emotion
+;tooltipChatDialogSystem;Systemnachricht anzeigen
+;tooltipChatDialogTrade;Handels-Chat
+;tooltipChatEmotes;\1title\1Emotionen\2\n\nHier kannst du Emotionen auswählen, die dein Charakter in der Welt ausführt. \n\nAlternativ kannst du auch den Emotions-Befehl im Chat eingeben, um eine Emotion auszulösen \n(i.e. /dance, /kiss).
+;tooltipChatGeneralChat;\1title\1Allgemeiner Chat\2\n\nIn diesem Chat kannst du mit Spielern aus deiner Gegend kommunizieren. \n\nGib deine Nachrichten in das untere Feld ein.
+;tooltipChatSystemChat;\1title\1System-Chat\2\n\nHier werden systembezogene Nachrichten angezeigt.
+;tooltipChatTradeChat;\1title\1Handels-Chat\2\n\nIn diesem Chat kannst du Waren anbieten und nach Schäppchen suchen. \n\nGib deine Nachrichten in das untere Feld ein.
+;tooltipChequeItemTypeName;Geld
+;tooltipCityMapHubList;\1title\1Karte\2\n\nWähle die Karte aus, die du sehen möchtest.
+;tooltipClickDisable;Zum Abschalten rechtsklicken
+;tooltipClickInProgress;In Arbeit
+;tooltipClickOpen;Zum Öffnen rechtsklicken
+;tooltipClickUnlock;Zum Aufschließen rechtsklicken
+;tooltipClickUse;Zum Verwenden rechtsklicken
+;tooltipClothItemTypeName;Kleidung
+;tooltipCodeCrackerRating;+$rating Code Cracker-Wert (Zeit/Bestwert-Bonus)
+;tooltipConditionTitle;Zustand: $condition%
+;tooltipCooldownTitle;Cooldown: $time
+;tooltipCountdownTitle;Countdown: $time
+;tooltipCreateAccountCancelButton;\1title\1Account-Erstellung abbrechen\2\n\nSchließt diesen Dialog, ohne einen neuen Account zu erstellen.
+;tooltipCreateAccountCreateButton;\1title\1Neuen Account erstlellen\2\n\nErstellt einen neuen Account mit den oben eingegebenen Daten.
+;tooltipCreditsWindowTitle;\1title\1Credits\2\n\Hier kannst du sehen wer das Spiel entwickelt hat.
+;tooltipCreditsOkButton;\1title\1Okay\2\n\nKehre zum letzten Bildschirm zurück.
+;tooltipDeleteCharacterWindowCancelButton;\1title\1Abbrechen\2\n\nKehrt zum letzten Menu zurück, ohne diesen Charakter zu löschen.
+;tooltipDeleteCharacterWindowEntry;\1title\1Eingeben\2\n\Gib zur Bestätigung LÖSCHEN ein.
+;tooltipDeleteCharacterWindowOkButton;\1title\1Okay\2\n\nBestätigt, dass du diesen Charakter löschen und zum letzten Bilschirm zurückkehren willst.
+;tooltipDownloadScreenCancel;\1title\1Download abbrechen\2\n\nBricht den Download ab und schließt dieses Fenster.
+;tooltipDressingReset;\1title\1Zurücksetzen\2\n\nKlicke hier um die Kleidung anzuzeigen die du gerade trägst.
+;tooltipDressingRoomCharacterPortrait;\1title\1Charakter Vorschau\2\n\nZeigt dir eine Vorschau deines Charakters mit der ausgewählten Kleidung.
+;tooltipDressingRoomRotateChar;\1title\1Rotate\2\n\nDreh deinen Charakter nach links oder rechts.
+;tooltipDuelWindowAcceptButton;\1title\1Annehmen\2\n\nBestätigt die Bedingungen und startet das Duell.
+;tooltipDuelWindowCancelButton;\1title\1Abbrechen\2\n\nLehnt die Bedingungen ab und schließt das Duell-Fenster.
+;tooltipDuelWindowDuelistMe;\1title\1Duellist\2\n\nDer Name deines Spielcharakters.
+;tooltipDuelWindowDuelistOpponent;\1title\1Duellist\2\n\nDer Name des Spielcharakters deines Gegners.
+;tooltipDuelWindowDuelists;\1title\1Duell-Fenster\2\n\nDuelliere mit einem anderen Spieler und gewinne seinen Einsatz, indem du ihn schlägst. \n\nBewege dine Maus über die verschiedenen Symbole und Slots, um mehr Informationen zu erhalten.
+;tooltipDuelWindowOpponentStakeCash;\1title\1Cash-Einsatz des Gegners\2\n\nZeigt den Geldwert an, um den dein Gegner spielen will.
+;tooltipDuelWindowOpponentStakeItem;\1title\1Item-Einsatz des Gegners\2\n\nZeigt den Gegenstand an, um den dein Gegner spielen will.
+;tooltipDuelWindowOpponentStatistics;\1title\1Duell-Werte des Gegners\2\n\nZeigt den aktuellen Duell-Titel und die Anzahl der geführten und gewonnenen Duelle deines Gegners an.
+;tooltipDuelWindowPlayerMinigame;\1title\1Spielauswahl\2\n\nWähle aus, in welchem Spiel du deinen Gegner duellieren willst.
+;tooltipDuelWindowPlayerStatistics;\1title\1Deine Duell-Werte\2\n\nZeigt deinen aktuellen Duell-Titel und deine aktuellen Duell-Punkte an.
+;tooltipDuelWindowOpponentStatistics;\1title\1Duell-Werte des Gegners\2\n\nZeigt den aktuellen Duell-Titel und die aktiellen Duell-Punkte deines Gegners an.
+;tooltipDuelWindowSkillLevel;\1title\1Fertigkeitsstufe\2\n\nDie Spielstufe entspricht der Fertigkeitsstufe des Spielers mit der niedrigeren Stufe.
+;tooltipDuelWindowYourStakeCash;\1title\1Dein Cash-Einsatz\2\n\nGibt den Geldwert ein, um den du spielen willst (optional).
+;tooltipDuelWindowYourStakeItem;\1title\1Dein Item-Einsatz\2\n\nZieh den Gegenstand, um den du spielen willst, mit dem Cursor heran (optional).
+;tooltipElectricityRating;+$rating Electricity-Wert (Zeitbonus)
+;tooltipExistingAccountCancelButton;\1title\1Abbrechen\2\n\nKehre zum letzten Bildschirm zurück, ohne dich anzumelden.
+;tooltipExistingAccountOkButton;\1title\1Okay\2\n\nBestätige und melde dich bei einem bestehenden Account an.
+;tooltipExistingAccountWindowMail;\1title\1E-Mail\2\n\nGib eine bestehende E-Mail-Adresse ein.
+;tooltipExistingAccountWindowPassword;\1title\1Passwort\2\n\nGib das Passwort ein, mit dem du dich registriert hast.
+;tooltipExistingAccountWindowTitle;\1title\1Bestehenden Account verwenden\2\n\nHier kannst du dich bei einem bestehenden Account anmelden.
+;tooltipFactionLevel;$faction Stufe $level
+;tooltipFactionNameCURAM;Cúram
+;tooltipFactionNameLAWFORD;Lawford
+;tooltipFactionNamePIRATES;Piraten
+;tooltipFactionNameSTIMATO;Stimato
+;tooltipFriendsList;\1title\1Freundesliste\2\n\nHier kannst du alle deine Freunde direkt kontaktieren.
+;tooltipFriendsListAddFriendButton;\1title\1Freund hinzufügen\2\n\nKlicke auf diese Schaltfläche, um deiner Freundesliste einen Freund hinzuzufügen.
+;tooltipFriendsListInviteFriendButton;\1title\1Freund einladen\2\n\nKlicke auf diese Schaltfläche, um den ausgewählten Freund in deine Gruppe einzuladen.
+;tooltipFriendsListPlayerInfo;\1title\1Freunde-Info\2\n\nZeigt die Fraktion, die Stufe und den Status des Freundes an.
+;tooltipFriendsListPlayerName;\1title\1Name des Freundes\2\n\nZeigt den Namen des Freundes an.
+;tooltipFriendsListRemoveFriendButton;\1title\1Freund entfernen\2\n\nKlicke auf diese Schaltfläche, um den ausgewählten Freund aus deiner Liste zu löschen.
+;tooltipFriendsListWhisperFriendButton;\1title\1Freund anflüstern\2\n\nKlicke auf diese Schaltfläche, um mit dem ausgewählten Freund einen Privat-Chat zu starten.
+;tooltipGroupExpDescription;Gruppenbonus: $groupExpPercent%
+;tooltipHeartItemFactionCURAM;Cúram
+;tooltipHeartItemFactionLAWFORD;Lawford
+;tooltipHeartItemFactionPIRATES;Piraten
+;tooltipHeartItemFactionSTIMATO;Stimato
+;tooltipHeartItemGender1;Weiblich\n
+;tooltipHeartItemGender2;Männlich\n
+;tooltipInterfaceHackerRating;+$rating Interface Hacker-Wert (Zeit/Bestwertbonus)
+;tooltipInterfaceOptionsAutoTrackQuests;\1title\1Missionen automatisch verfolgen An/Aus\2\n\nZeigt den Pfeil für die automatische Verfolgung deiner letzten angenommenen oder aktivierten Mission an.
+;tooltipInterfaceOptionsCancelButton;\1title\1Abbrechen\2\n\nKehre zum letzten Bildschirm zurück, ohne deine Änderungen zu speichern.
+;tooltipInterfaceOptionsLanguage;\1title\1Sprache\2\n\nWähle hier deine Sprache aus.
+;tooltipInterfaceOptionsNotifyAboutFriends;\1title\1Über Freunde benachrichtigen An/Aus\2\n\nLasse dich benachrichtigen, wenn ein Freund online ist.
+;tooltipInterfaceOptionsOkButton;\1title\1Okay\2\n\nSpeichere die Änderungen und kehre zum letzten Bildschirm zurück.
+;tooltipInterfaceOptionsResetTutorial;\1title\1Einführung zurücksetzen\2\n\nKlicke auf diese Schaltfläche, um alle Einführungsobjekte zurückzusetzen.
+;tooltipInterfaceOptionsTitle;\1title\1Interface\2\n\nÄndere hier deine Spieloptionen.
+;tooltipInterfaceOptionsTutorial;\1title\1Einführung An/Aus\2\n\nKlicke hier, um die Einführung an- bzw. auszuschalten.
+;tooltipIsBound;Gebunden
+;tooltipItemConditionCoolness;Erfordert Coolness-Rang $rank
+;tooltipItemConditionDuellist;Erfordert Duell-Rang $rank
+;tooltipItemConditionFactionReputation;Erfordert Rang $rank bei Fraktion $faction.
+;tooltipItemConditionPopularity;Erfordert Popularitäts-Rang $rank
+;tooltipItemConditionSkillLevel;Erfordert Fertigkeitsstufe $level
+;tooltipItemConditionSubscription;Erfordert Abonnement
+;tooltipItemSlotsTitle;Taschengröße: $bag_size
+;tooltipLeadershipRating;+$rating Leadership-Wert (Missionszeitbonus)
+;tooltipLockCrackerRating;+$rating Lock Cracker-Wert (Zeitbonus)
+;tooltipLocked;Verschlossen
+;tooltipLookingForPlayersFirstTab;\1title\1Wer sucht?\2\n\nZeige alle Spieler an, die nach einer Gruppe suchen.
+;tooltipLookingForPlayersFirstTabCheck;\1title\1Suche\2\n\nSuche nach Spielern, die deinen Suchangaben entsprechen.
+;tooltipLookingForPlayersFirstTabFilter;\1title\1Filter\2\n\nWähle aus, ob du entweder alle Spieler angezeigt bekommen möchtest, die nach einer Gruppe suchen, oder alle Spieler, die nach einer bestimmten Mission oder einem bestimmten Zielgebäude suchen.
+;tooltipLookingForPlayersFirstTabSort;\1title\1Sortieren nach\2\n\nWähle aus, nach welchen Kriterien du das Suchergebnis sortieren lassen möchtest - nach Name, Fertigkeitsstufe oder Mission/Zielgebäude.
+;tooltipLookingForPlayersFirstTabSortOrder;\1title\1Reihenfolge\2\n\nWähle aus, ob die dein Suchergebnis auf- oder absteigend angezeigt bekommen möchtest.
+;tooltipLookingForPlayersInvite;\1title\1Einladen\2\n\nLade den ausgewählten Spieler in deine Gruppe ein.
+;tooltipLookingForPlayersSecondTab;\1title\1Suche nach Spielern\2\n\nFüge dich zur "Suche nach Spielern"-Liste hinzu für ein bestimmtes Zielgebäude oder eine bestimmte Mission.
+;tooltipLookingForPlayersSecondTabComment;\1title\1Optionales Kommentar\2\n\nDu kannst hier ein optionales Kommentar eintragen (z.B. ob du den Plan für ein bestimmtes Zielgebäude hast).
+;tooltipLookingForPlayersSecondTabContent01;\1title\1District/Missionsfilter\2\n\nSuchst du nach Spielern für eine bestimmte Mission, wähle diese hier aus.\n\nSuchst du nach Spielern für ein bestimmtes Zielgebäude, wähle zuerst den Distrikt und dann das Zielgebäude im Menü aus.
+;tooltipLookingForPlayersSecondTabContent02;\1title\1Zielgebäudefilter\2\n\nSuchst du nach Spielern für ein bestimmtes Zielgebäude, wähle dieses hier aus, sobald du den Distrikt im oberen Feld ausgewählt hast.
+;tooltipLookingForPlayersSecondTabFilter;\1title\1Kategoriefilter\2\n\nWähle diese Option aus, wenn du Spieler angezeigt bekommen möchtest, die nach einer bestimmten Mission oder einem bestimmten Zielgebäude suchen.
+;tooltipLookingForPlayersSecondTabStart;\1title\1Start\2\n\nStarte die Suche nach Gruppenmitgliedern.
+;tooltipLookingForPlayersSecondTabStop;\1title\1Beenden\2\n\nBeende die Suche nach Gruppenmitgliedern.
+;tooltipLookingForPlayersWhisper;\1title\1Flüstern\2\n\nKlicke dieses Feld an, wenn du mit einem ausgewählten Spieler ein privates Gespräch führen willst.
+;tooltipLuckyCharmRating;+$rating Lucky Charm-Wert (Beutebonus)
+;tooltipMainMenuInterface;\1title\1Interface\2\n\nÄndere deine Spieleinstellungen.
+;tooltipMainMenuLogout;\1title\1Ausloggen\2\n\nLogge dich aus diesem Account aus.
+;tooltipMainMenuQuit;\1title\1Spiel verlassen\2\n\n7 Million verlassen.
+;tooltipMainMenuReturnToGame;\1title\1Zurück zum Spiel\2\n\n7 Million weiterspielen.
+;tooltipMainMenuSaveChar;\1title\1Charakter speichern\2\n\nSpeichere deinen Charakter.
+;tooltipMainMenuSound;\1title\1Sound\2\n\nÄndere deine Audioeinstellungen.
+;tooltipMainMenuTitle;\1title\1Hauptmenü\2\n\nHauptmenü-Fenster.
+;tooltipMainMenuUnstuck;\1title\1Charakter teleportieren\2\n\nTeleportiert deinen Charakter zum nächstgelegenen Portal in der Welt, wenn du im Spiel nicht weiterkommst...
+;tooltipMainMenuVideo;\1title\1Video\2\n\nÄndere deine Videoeinstellungen.
+;tooltipMainMenuCredits;\1title\1Credits\2\n\nProduktionsteam
+;tooltipMainMenuSocialNetworks;\1title\1Soziale Netzwerke\2\n\nKonfiguriere die 7Million Unterstützung für Facebook und Twitter.
+;tooltipMenuBarAchievements;\1title\1Erfolge\2\n\nKlicke hier, um deine Erfolge anzuzeigen.
+;tooltipMenuBarDressingRoom;\1title\1Umkleideraum\2\n\nUm zum Umkleideraum zu wechseln, hier klicken.\nIm Umkleideraum kannst du dir die Kleider in einer Voransicht anzeigen lassen.
+;tooltipMenuBarFriendsList;\1title\1Freundesliste\2\n\nKlicke hier, um deine Freundesliste anzuzeigen.
+;tooltipMenuBarLookingForPlayers;\1title\1Suche nach Spielern\2\n\nKlicke hier um den 'Suche nach Spielern' Dialog zu öffnen.\n\nDein aktueller Status: ich suche nicht.
+;tooltipMenuBarLookingForPlayersActive;\1title\1Suche nach Spielern\2\n\nKlicke hier um den 'Suche nach Spielern' Dialog zu öffnen.\n\nDein aktueller Status: ich suche.
+;tooltipMenuBarMainMenu;\1title\1Menü\2\n\nKlicke hier, um das Menüfenster zu öffnen.
+;tooltipMenuBarQuestLog;\1title\1Missionslogbuch\2\n\nKlicke hier, um das Missionslogbuch zu öffnen.
+;tooltipMiniMapAlarmLevel;\1title\1Alarmstufe\2\n\nZeigt deine aktuelle Alarmstufe an. \nWenn die Alarmleiste voll ist, fliegst du aus dem Gebäude.
+;tooltipMiniMapCityMap;\1title\1Stadtplan\2\n\nKlicke hier, um den Stadtplan zu öffnen.
+;tooltipMiniMapDSC;\1title\1Deep Silver Knopf\2\n\nKlicke hier, um Deep Silver Coins (DSC) zu kaufen oder eine VIP Mitgliedschaft abzuschließen.
+;tooltipMiniMapFeedback;\1title\1Feedback schicken\2\n\nKlicke hier, um Feedback und Bug-Berichte an die Entwickler zu schicken.
+;tooltipMiniMapNewsletter;\1title\1Paradise City News\2\n\nKlicke hier, um Neuigkeiten aus Paradise City zu erfahren.
+;tooltipMiniMapQuickBuy;\1title\1Schnellkauf\2\n\nKlicke hier, um Werkzeug und Gegenstände zu kaufen.
+;tooltipMiniMapSector;\1title\1Sektorname\2\n\nZeigt an, in welchem Sektor du dich gerade befindest.
+;tooltipMiniMapTime;\1title\1Zeit\2\n\nZeigt die reale Uhrzeit an. \n\nWährend eines Einbruchs kannst du hier die Restzeit sehen. Klicke hier, um von der Spielzeit zur Echtzeit zu wechseln.
+;tooltipNoBinding;
+;tooltipPlanItemTypeName;Plan
+;tooltipPreviewInDressingRoom;Halte die Umschalttaste und klicke mit der linken Maustaste zur Voransicht.
+;tooltipProtected;Dieses Objekt wird geschützt durch: $elements und kann nicht verwendet werden.
+;tooltipProtects;Dieses Gerät schützt: $elements. Deaktiviere es, um das aufgeführte Objekt zu verwenden.
+;tooltipQuestLogDailyQuests;\1title\1Tägliche Missionen\2\n\nZeigt alle aktiven täglichen Missionen an.
+;tooltipQuestLogLookingForPlayers;\1title\1Suche nach Spielern\2\n\nKlicke hier um nach Spielern für die aktuell ausgewählte Mission zu suchen.
+;tooltipQuestLogNoButton;\1title\1Fortfahren\2\n\nSchließe das Missionslogbuch und fahre mit dem Spiel fort.
+;tooltipQuestLogQuestDescription;\1title\1Missionsbeschreibung\2\n\nZeigt alle Informationen zur ausgewählten Mission an.
+;tooltipQuestLogQuests;\1title\1Missionen\2\n\nZeigt alle aktiven Missionen an.
+;tooltipQuestLogTitle;\1title\1Missionslogbuch\2\n\nIn diesem Fenster erhältst du Informationen zu allen aktiven Missionen.
+;tooltipQuestLogTrackQuest;\1title\1Missionsverfolgung\2\n\Wähle eine Mission aus und klicke hier, um die Verfolgung zu aktivieren.
+;tooltipQuestLogYesButton;\1title\1Verlassen\2\n\nVerlasse eine im Missionslogbuch ausgewählte Mission.
+;tooltipQuestRelevantFalse;
+;tooltipQuestRelevantTrue;Missionsgegenstand
+;tooltipQuestSummaryAvailableQuests;\1title\1Verfügbare Missionen\2\n\nZeigt alle Missionen dieses Charakters an, die du noch nicht angenommen hast.
+;tooltipQuestSummaryCurrentQuests;\1title\1Aktuelle Missionen\2\n\nZeigt alle Missionen dieses Charakters an, die du bereits angenommen hast.
+;tooltipQuestSummaryGoodbyeButton;\1title\1Auf Wiedersehen\2\n\nSchließe die Missionezusammenfassung und fahre mit dem Spiel fort.
+;tooltipQuestSummaryNpcName;\1title\1Missionszusammenfassung\2\n\nHier siehst du alle Missionen, die es für diesen Charakter gibt.
+;tooltipSecondLoginScreenChangeWorldButton;Wähle aus, in welcher Welt zu spielen willst.
+;tooltipSecondLoginScreenCreateCharButton;Erstelle einen neuen Charakter.
+;tooltipSecondLoginScreenLoginButton;Bestätige und logge dich ein.
+;tooltipSecondLoginScreenMail;Gib eine bereits registrierte E-Mail-Adresse ein.
+;tooltipSecondLoginScreenPassword;Gib das Passwort ein, das du bei der Registrierung verwendet hast.
+;tooltipSecondLoginScreenQuitButton;Verlasse 7 Million und kehre zu deinem Betriebssystem zurück.
+;tooltipSecurityHackerRating;+$rating Security Hacker-Wert (Zeitbonus)
+;tooltipSellItem;\n\nKlicke rechts, um diesen Gegenstand zu verkaufenl\n
+;tooltipSkillLevelTitle;Erfordert Fertigkeitsstufe: $skill_level
+;tooltipSoundOptionsWindowBackButton;\1title\1Zurück\2\n\nKehre zum letzten Bildschirm zurück, ohne deine Änderungen zu speichern.
+;tooltipSoundOptionsWindowMusicButton;\1title\1Musik An/Aus\2\n\nKlicke auf diese Schaltfläche, um die Musik an- oder auszuschalten.
+;tooltipSoundOptionsWindowMusicSlider;\1title\1Musik-Regler\2\n\nVerschiebe den Regler, um die Lautstärke der Musik anzupassen.
+;tooltipSoundOptionsWindowOkButton;\1title\1Okay\2\n\nSpeichere die Änderungen und kehre zum letzten Bildschirm zurück.
+;tooltipSoundOptionsWindowSoundFXButton;\1title\1Soundeffekte An/Aus\2\n\nKlicke auf diese Schaltfläche, um die Soundeffekte an- oder auszuschalten.
+;tooltipSoundOptionsWindowSoundFXSlider;\1title\1Soundeffekte-Regler\2\n\nVerschiebe den Regler, um die Lautstärke der Soundeffekte anzupassen.
+;tooltipSoundOptionsWindowTitle;\1title\1Sound-Optionen\2\n\nHier kannst du deine Sound- und Musikeinstellungen ändern.
+;tooltipStatusTitle;Status: $state
+;tooltipTicketDescription;Bestimmte Zielgebäude kannst du nur mit Tickets betreten.
+;tooltipToolBar;\1title\1Werkzeugleiste\2\n\nZiehe Werkzeuge in diese Leiste um sie während eines Spiels benutzen zu können. Du kannst die Werkzeuge auch wieder zurück in deine Tasche ziehen.
+;tooltipToolItemTypeName;Werkzeug
+;tooltipToolMasterRating;+$rating Tool Master-Wert (Schnellere Werkzeuge)
+;tooltipTradeWindowAcceptButton;\1title\1Annehmen\2\n\nBestätige den Handel und schließe das Handels-Fenster.
+;tooltipTradeWindowCancelButton;\1title\1Ablehnen\2\n\nLehne den Handel ab und schließe das Handels-Fenster.
+;tooltipTradeWindowItemOpponent;\1title\1Item-Angebot des anderen Spielers\2\n\nZeigt einen oder mehrere Gegenstände an, die der andere Spieler mit dir handeln will.
+;tooltipTradeWindowItemPlayer;\1title\1Dein Item-Angebot\2\n\nZiehe einen oder mehrere Gegenstände aus deiner Tasche/deinen Taschen, die du mit dem anderen Spieler handeln willst (optional).
+;tooltipTradeWindowMoneyOpponent;\1title\1Geldangebot des anderen Spielers\2\n\nZeigt den Geldwert an, den der andere Spieler mit dir handeln will.
+;tooltipTradeWindowMoneyPlayer;\1title\1Dein Geldangebot\2\n\nGib den Geldwert an, den du mit dem anderen Spieler handeln willst (optional).
+;tooltipTradeWindowTraders;\1title\1Handels-Fenster\2\n\nIn diesem Fenster handelst du mit einem anderen Spieler. \n\nBewege deine Maus über die verschiedenen Symbole und Slots, um mehr Informationen zu erhalten.
+;tooltipVendorWindowCash;\1title\1Geld\2\n\nDeine aktuelle Geldmenge.
+;tooltipVendorWindowName;\1title\1Händler\2\n\nDieser Charakter kauft und verkauft Gegenstände.
+;tooltipVendorWindowSilverCoins;\1title\1Deep Silver Coins\2\n\nDie Anzahl deiner Deep Silver Coins.
+;tooltipVideoOptionsCancelButton;\1title\1Abbrechen\2\n\nZurück zum letzten Menü, ohne Änderungen zu speichern.
+;tooltipVideoOptionsOkButton;\1title\1Okay\2\n\nÄnderungen annehmen und zurück zum letzten Menü.
+;tooltipVideoOptionsWindowDisplay;\1title\1Anzeige\2\n\nWähle hier dein Wiedergabegerät aus.
+;tooltipVideoOptionsWindowFullscreen;\1title\1Vollbildschirm\2\n\nKlicke auf diese Schaltfläche, um den Vollbildschirm-Modus an- oder auszuschalten.
+;tooltipVideoOptionsWindowSize;\1title\1Größe\2\n\nWähle hier deine Grafikauflösung aus.
+;tooltipVideoOptionsWindowTitle;\1title\1Grafikoptionen\2\n\nHier kannst du deine Grafikeinstellungen auswählen.
+;tooltipWorldSelectionAcceptButton;\1title\1Annehmen\2\n\nAusgewählte Welt annehmen und zurück zum letzten Menü.
+;tooltipWorldSelectionBackButton;\1title\1Zurück\2\n\nZurück zum letzten Menü, ohne eine Welt auszuwählen.
+;tooltipWorldSelectionWindowLanguage;\1title\1Sprache\2\n\nZeigt die Hauptsprache deiner Welt an.
+;tooltipWorldSelectionWindowPopulation;\1title\1Population\2\n\nZeigt die Auslastung dieser Welt an.
+;tooltipWorldSelectionWindowTitle;\1title\1Weltauswahl\2\n\nZeigt alle verfügbaren Welten an, die du betreten kannst.
+;tooltipWorldSelectionWindowWorld;\1title\1Welt\2\n\nZeigt den Namen und den Standort der Welt an.
+;tradeDialogButtonAccept;Akzeptieren
+;tradeDialogButtonCancel;Abbrechen
+;tradeDialogClickToBuy;Zum Kauf klicken:
+;tradeDialogDecline;$pc_name hat den Handel abgebrochen.
+;tradeDialogMoney;Geld:
+;tradeDialogOtherStake;Einsatz des Gegners
+;tradeDialogTradingWith;Handeln mit
+;tradeDialogYourStake;Dein Einsatz
+;transactionOnTheWay;Transaktion wird durchgeführt. Bitte warte auf die Fertigstellung.
+;transactionSuccess;Durchführung der Transaktion wurde erfolgreich beendet.
+;transactionUnsuccess;Transaktion wurde nicht erfolgreich durchgeführt. Grund: $reason
+;tutorialEpilogue1;So war das nicht geplant!\nWährend du vom Tatort fliehst, versteckst du dich vor den Sirenen\nund Casino-Wachen. Hinter dir lässt du die schweren Säcke gefüllt\nmit Bargeld und Gold und verfluchst atemlos den Tag.\n\n Wie es scheint, gehört das Casino einem wichtigen Mann aus der\nansässigen Verbrecherszene, was bedeutet, dass sowohl die Polizei,\nals auch deine ehemaligen Bandenmitglieder hinter dir her sind.
+;tutorialEpilogue2;Du musst den Schauplatz ändern.\nDu erinnerst dich daran, wie deine Kollegen\nüber Paradise City gesprochen haben - ein Ort,\nwo jemand mit deinen Talenten Karriere machen könnte\nund wo die ansässigen Fraktionen jeden aufnehmen,\nohne Fragen zu stellen.\nMit der restlichen Kohle und einigen Klamotten machst du\ndich auf den Weg.\nDieses Mal wirst du nicht versagen!
+;tutorialEpilogue3;Als die Lichter der Stadt näher kommen, fragst du dich,\nwas das Glück für dich auf Lager hat...
+;tutorialPrologue1;Du bist ein junger Einbrecher, der Glück und Reichtum in der Welt sucht.\nDu hattest kleinere Erfolge und dein Ruf hat sich bereits in den richtigen Kreisen verbreitet.\nWie es das Glück so will, planen drei versierte Diebe, die zu den besten der Stadt gehören,\neinen bedeutenden Einbruch in das ansässige Grand Casino.\nUnd sie wollen, dass du ihnen dabei hilfst!
+;tutorialPrologue2;Du hast dich auf diese Mission vorbereitet und kundschaftest das Gebäude aus,\nin dem du Pläne von ansässigen Quellen beziehst und Werkzeug und Hilfsmittel zusammenstellst.\nDieser Einbruch wird dich gleichzeitig reich und berühmt machen!\nDie Lichter des Casinos blinken verführerisch am Nachthimmel, während du\nund deine Mannschaft langsam auf die Hintertür des Gebäudes zugehen.
+;tutorialPrologue3;Deine erste Aufgabe wird es sein, Anweisungen von deiner Mannschaft zu\nerhalten, um herauszufinden, was du tun musst.\nBewege deinen Spielcharakter mit den Pfeiltasten  \5arrowKeys\5 .\nBewege deine Maus über die Person vor\ndir und klicke mit der rechten Maustaste  \5rightMouseClick\5 auf sie.\nFolge ihren Anweisungen und fahre mit dem Einbruch fort.
+;tutorialPrologue4;Viel Glück beim großen Einbruch!
+;tutorialPrologueCathy;Der Letzte beim Tresorraum hat verloren!\nVergesst nicht eure Aufgaben!
+;tutorialPrologueConor;Tja, Damen und Herren, das ist es.\nAlle bereit für den großen Auftritt?\nDas wird Paradise City grün vor Neid werden lassen!
+;tutorialPrologueLorenzo;Si, meine Freunde. Aber vergesst nicht,\ndas muß ohne Störung passieren, capisce?
+;tutorialWelcome;Willkommen bei
+;tutorialWelcomeText;Diese kurze Einführung zeigt dir, worum es in diesem Spiel geht und wirft dich gleich ins Geschehen\nund lässt dich an einem erstklassigen Einbruch teilhaben.\nAber mach dir keine Sorgen, du bist nicht allein. Einige der besten Verbrecher werden\ndir zur Seite stehen bei deinen ersten Schritten.
+;unstuck;Charakter befreien
+;unstuckCharacterDesc;Bist du sicher?\nWenn du "OK" drückst, wird dein Spielcharakter möglicherweise zu einem anderen Sektor befördert.
+;unstuckCharacterTitle;Befreie Spielcharakter
+;useAccountTitle;Benutze existierenden Account
+;useAccountWaiting;Account wird eingelogged und der Spielcharakter gespeichert...
+;username;Name
+;videoOptionsDisplay;Anzeige
+;videoOptionsDisplayDirectX8;DirectX 8
+;videoOptionsDisplayDirectX9;DirectX 9
+;videoOptionsDisplayOpenGL;Open GL
+;videoOptionsDisplaySize;Größe
+;videoOptionsFullscreen;Vollbildschirm
+;videoOptionsOptionsChangedMsgText;Die neuen Einstellungen werden erst nach einem Neustart des Spiels aktiv.
+;worldSelectionLanguage;Sprache
+;worldSelectionLanguage_de;Deutsch
+;worldSelectionLanguage_en;Englisch
+;worldSelectionPopulation0;Empfohlen
+;worldSelectionPopulation1;Mittel
+;worldSelectionPopulation2;Hoch
+;worldSelectionPopulation;Population
+;worldSelectionTitle;Weltauswahl
+;worldSelectionWorld;Welt
+;yes;Ja
+;Curam;Outskirts & Market
+;Lawford;The Sprawl & The Strip
+;Stimato;Boardwalk & All Saints
+;HQ_curam;McKensie's Hauptquartier
+;HQ_lawford;Chrissy's Hauptquartier
+;HQ_stimato;Baritone's Hauptquartier
+;hub_curam_lawford_ij;Hare Green & Palmview
+;hub_curam_lawford_stimato_lmn;Central
+;hub_curam_p;The Bluff
+;hub_curam_q;Prison Island (The Bluff)
+;hub_curam_stimato_hk;Eastside
+;hub_lawford_hk_stimato_ij;Westside
+;hub_lawford_q;Casino Royale
+;hub_stimato_p;Haven
+;hubNameBoardwalkAndAllSaints;Boardwalk & All Saints
+;hubNameCasinoRoyale;Casino Royale
+;hubNameCentral;Central
+;hubNameDockside;Dockside
+;hubNameEastside;Eastside
+;hubNameHareGreenAndPalmView;Hare Green & Palm View
+;hubNameHaven;Haven
+;hubNameOutskirtsAndMarket;Outskirts & Market
+;hubNameParadiseCity;Paradise City
+;hubNameTheBluff;The Bluff
+;hubNameTheBluffIsland;The Bluff: Island
+;hubNameTheSprawlAndTheStrip;The Sprawl & The Strip
+;hubNameWestside;Westside
+;pub_ca;Andy's Tavern
+;pub_cb;Brannigan's
+;pub_cc;Gasthof am Kanal
+;pub_cd;O'Breedy's
+;pub_ce;Pub am Markt
+;pub_cf;Bar "Angel & Harp"
+;pub_cg;Pub "Full Jug"
+;pub_cj;The Dog & Hare Pub
+;pub_ck;Pub "The Anvil"
+;pub_cl;The Scholar
+;pub_la;Queen's Bar
+;pub_lb;Hopper's
+;pub_lc;Duke's Eckkneipe
+;pub_le;Bar "The Strip"
+;pub_lf;Paradise Bar
+;pub_lg;Moviewalk Bar
+;pub_lh;Shakey's Bar
+;pub_lj;Bar The Silver Palms
+;pub_lk;Shakey's Bar
+;pub_ll;Erudite's Cafe
+;pub_sa;Mermaid Taverna
+;pub_sc;Funwalk-Bar
+;pub_se;Saints & Sinners
+;pub_sf;Deco Bar
+;pub_sg;Stallions Bar
+;pub_sj;Bel Canto-Weinstube
+;pub_sk;Brazza Taverna
+;pub_sn;Linkin's Rest
+;INTRO_casino;Casino
+;target_apartment1_cf;Mr. Rogers' Apartment
+;target_apartment1_sd;Donny Dampos Apartment
+;target_apartment2_cg;Cloverfield Apartment
+;target_apartment2_ld;Desert Garden Apartment Nr. 2
+;target_apartment3_ld;Desert Garden Apartment Nr. 7
+;target_apartment4_ld;Desert Garden Apartment Nr. 4
+;target_arenabasement_sg;Arena-Keller
+;target_arenagroundfloor_sg;Arena-Erdgeschoss
+;target_arenavip_sg;Arena-VIP-Etage
+;target_artmuseum_sl;Kunstmuseum
+;target_auctioneers_sf;House Of Deco
+;target_bank_cj;Hare Green Bank
+;target_bettingshop1_sg;Bigga Bets
+;target_bettingshop2_sg;Brazza-Wettbüro
+;target_bettingshop3_sg;Fortuna
+;target_bowlingalley_la;Bowlingcenter
+;target_bowlingalley_lf;Bowlingcenter "Big Strike"
+;target_boxingclub_cc;Box-Club
+;target_boxingclub_ci;The March Hares' Club
+;target_casino1_lg;Coconuts Casino
+;target_casino2_lg;Zeus Casino
+;target_casinoroyale_core;Casino Royale - Tresorraum
+;target_casinoroyale_wing01;Casino Royale - öffentlicher Bereich
+;target_casinoroyale_wing02;Casino Royale - gesperrter Bereich
+;target_cathedral_se;All Saints-Kathedrale
+;target_chapel_sh;St. Peter's-Kapelle
+;target_cheaphotel_ce;Hotel am Markt
+;target_cheaphotel_cf;Market Inn
+;target_cheaphotel_lf;Strip Hotel
+;target_cheaphotel_lg;Moviewalk Hotel
+;target_cheaphotel_se;All Saints Hotel
+;target_cheaphouse1_lb;Desert Drive 250
+;target_cheaphouse2_lc;Desert Drive 241
+;target_cinema_cf;Kino am Markt
+;target_cityhall_sn;Rathaus
+;target_citylibrary01_cl;Städtische Bücherei
+;target_citylibrary02_cl;Städtische Bücherei-Archive
+;target_cityprison_core;McKenzie's Versteck
+;target_cityprison_wing01;Staatsgefängnis - Wachturm
+;target_cityprison_wing02;Staatsgefängnis - Zellenblock
+;target_condo1_li;Gardners' Wohnsitz
+;target_condo2_lk;Twin Palms Wohnsitz
+;target_condo3_lk;Cupolas Wohnsitz
+;target_coveredmarket_ce;Markthalle
+;target_diner_lc;Diner Just Desert
+;target_distillery_ck;Smokey's Whiskey-Destille
+;target_filmstudio1_lh;Studio A
+;target_fishingtrawler1_sa;Sea Queen
+;target_fishingtrawler2_sa;Paulie Shark
+;target_fishingtrawler_si;Dampfschiff Barbarossa
+;target_fishmongers_sa;Captain Fishy's
+;target_fishmongers_se;Neptuns Kiste
+;target_fishmongers_sh;Brazza-Fischmarkt
+;target_flowershop_ca;Blumenladen Green Man
+;target_flowershop_cf;Croft Blumenladen
+;target_flowershop_cg;LeFleurs Blumenladen
+;target_freightbarge1_cd;Frachtkahn Nr. 1-482
+;target_freightbarge2_cd;Frachtkahn Nr. 2-531
+;target_freightbarge3_cd;Frachtkahn Nr. 3-960
+;target_garmentfactory1_sk;Bolce & Gabanna-Kleidermanufaktur
+;target_garmentfactory2_sk;Versacci-Kleidermanufaktur
+;target_gasstation_lc;Staroil-Tankstelle
+;target_grandhotel01_si;Hotel Grande Erdgeschoss
+;target_grandhotel02_si;Hotel Grande 2. Stock
+;target_grandhotel_cl;Grand Hotel
+;target_grandstand_ci;Stadion der Dogs
+;target_gunnerdeck;Kannonendeck
+;target_hauntedhouse_sc;Funwalk-Geisterhaus
+;target_icecreamparlour1_sd;Cones Corleones Eisdiele
+;target_icecreamparlour2_sd;Scoops Sarpicos Eisdiele
+;target_icecreamparlour_sf;Cones' Eisdiele
+;target_junkshop_ld;The Junk Shop
+;target_labyrinth_ci;Hare Green-Labyrinth
+;target_labyrinth_cm;Seal Of The Rose Labyrinth
+;target_locksmith_cf;Casey's Schlosserei
+;target_locksmith_cg;McLaughlin's Schlosserei
+;target_machinefactory1_ch;Ironbride-Fabrik - Anlage 1
+;target_machinefactory2_ch;Ironbride-Fabrik - Anlage 2
+;target_mainbank_sm;Stadtbank
+;target_mausoleum_cn;Das Mausoleum
+;target_monastery_core;Kloster - Räumlichkeiten des Abgesandten
+;target_monastery_wing01;Kloster - Skriptorium
+;target_monastery_wing02;Kloster - Weingut
+;target_motel_lc;Cashville Motel
+;target_multiplex_lg;Multiplexkino "Stars"
+;target_multiplex_li;Palmview Pictures
+;target_musicpalace_le;Music Palace
+;target_musicworkshop_cg;Fine Tuned
+;target_musicworkshop_lf;Musikladen Guitar Rockstar
+;target_nightclub1_ln;Snake Pit
+;target_office01_lm;Crane & Gable Büros
+;target_office02_lm;Dice Enterprises Büros
+;target_offlicense_cc;Cam's Eckladen
+;target_offlicense_cg;7-7-Spirituosenladen
+;target_offlicense_sc;Spirituosenladen
+;target_operahouse_sj;Bel Canto-Oper
+;target_pavillion_ca;Pavillon
+;target_pennyarcade_sb;Paradise Amusements
+;target_pennyarcade_sc;Funwalk-Spielhalle
+;target_pennyarcade_se;All Slots
+;target_penthouse1_sf;Tycoons Penthouse
+;target_penthouse2_sf;DiNeros Penthouse
+;target_penthouse_le;Club 7 Penthouse
+;target_penthouse_lf;Ingot's Casino-Penthouse
+;target_pipeshop_cb;Smokys Pfeifen
+;target_pipeshop_cf;Pfeifenladen Fine Oak
+;target_pizzashack_sc;Paradise Pizzas
+;target_pizzashack_sd;Funwalk-Pizzeria
+;target_printworks_ca;Druckerei The Press
+;target_printworks_cd;Paradise City Times
+;target_printworks_ch;The Daily Post
+;target_recordstore_cb;Plattenladen Guitar Rockstar
+;target_restaurant_cc;The Restaurant
+;target_rnd_li;Cool Chemicals Entwicklungsabteilung
+;target_rndsecondfloor_li;Cool Chemicals Zweiter Stock
+;target_sailingdeck;Segeldeck
+;target_sciencemuseum_ll;Technikmuseum
+;target_sleazytrailer_la;Wohnwagen Nr. 3
+;target_tanningsalon_lb;Sun Fun-Solarium
+;target_tanningsalon_lg;Solarium "Empire Of The Sun"
+;target_theatre_sd;Funwalk-Theater
+;target_tinningplant_cd;Chunks-Konservenfabrik
+;target_tinningplant_ck;Ironbride-Konservenfabrik
+;target_trailerhome_la;Wohnwagen Nr. 7
+;target_trailerhome_lc;Beschattungswohnwagen
+;target_vipretirement_lj;Seniorenheim Elysium Fields
+;hub_dockside;Dockside
+;hub_pirateship;Badship Booty
+;vipclub_efg;VIP Club 52
+;vipclub_hkij;VIP Club 56
+;vipclub_lmn;VIP Club 59
+;trackedQuest;Quest Tracker: tracke jetzt '$questName'
+;sellDSCItem;Dieser Gegenstand wurde vielleicht mit Deep Silver Coins gekauft. Willst du es wirklich verkaufen?
+;mainMenuSocialNetworkOptions;Soziale Netzwerke
+;socialNetWorkDlgTitle;Soziale Netzwerke
+;socialNetWorkDlgTwitter;Twitter
+;socialNetWorkDlgActivateDescriptionTwitter;Um die 7Million Twitter Unterstützung zu aktivieren musst du deine Twitter Zugangsdaten eingeben und anschließend auf die 'Aktiviere Twitter' Schaltfläche drücken. \n\nDeine Twitter Zugangsdaten werden niemals an die 7Million Server übertragen. Die Zugangsdaten werden nur lokal gespeichert.
+;socialNetWorkDlgDeactivateDescriptionTwitter;\1ActiveSocialNetwork\17Million Twitter Unterstützung ist aktiviert.\2\n\nUm die 7Million Twitter Unterstützung zu deaktivieren bitte auf die 'Deaktiviere Twitter' Schaltfläche drücken.
+;socialNetWorkDlgTwitterHowTo;Um Tweets direkt aus 7Million zu versenden musst du /tweet gefolgt von der Nachricht im Chat eingeben.
+;socialNetWorkDlgFacebook;Facebook
+;socialNetWorkDlgActivateDescriptionFacebook;Um die 7Million Facebook Unterstützung zu aktivieren drücke auf die 'Aktiviere Facebook' Schaltfläche. Du wirst zu deiner Facebook Seite weitergeleitet wo du die 7Million Facebook Unterstützung hinzufügen kannst. \n\nDeine Facebook Zugangsdaten werden niemals an die 7Million Server gesandt.
+;socialNetWorkDlgDeactivateDescriptionFacebook;\1ActiveSocialNetwork\17Million Facebook Unterstützung ist aktiviert.\2\n\nUm die 7Million Facebook Unterstützung zu deaktivieren bitte auf die 'Deaktiviere Facebook' Schaltfläche drücken.
+;socialNetWorkDlgFacebookHowTo;Um eine Nachricht an deiner Pinnwand zu veröffentlichen musst du /wall gefolgt von der Nachricht im Chat eingeben.
+;socialNetWorkDlgUsername;Benutzername
+;socialNetWorkDlgPassword;Passwort
+;socialNetWorkDlgTwitterNotifiy;Welche Ereignisse möchtest du tweeten:
+;socialNetWorkDlgFacebookNotifiy;Welche Ereignisse sollen auf deiner Pinwand veröffentlicht werden:
+;socialNetWorkDlgChooseLanguage;In welcher Sprache sollen die Ereignisse gesendet werden:
+;socialNetWorkDlgLevelUp;Level up
+;socialNetWorkDlgAchievements;Errungenschaft erreicht
+;socialNetWorkDlgQuests;Aufgabe abgeschlossen
+;socialNetWorkDlgLogin;Login
+;socialNetWorkDlgLogout;Logout
+;socialNetWorkDlgLocation;Aufenthaltsort
+;socialNetWorkDlgActivateFacebook;Aktiviere Facebook
+;socialNetWorkDlgActivateTwitter;Aktiviere Twitter
+;socialNetWorkDlgDeactivateFacebook;Deaktiviere Facebook
+;socialNetWorkDlgDeactivateTwitter;Deaktiviere Twitter
+;tooltipActivateFacebook;\1title\1Aktiviere/Deaktivere Facebook\2\n\nAktiviere/Deaktiviere das veröffentlichen von Nachrichten auf deiner Pinwand aus 7Million heraus.
+;tooltipActivateTwitter;\1title\1Aktiviere/Deaktivere Twitter\2\n\nAktiviere/Deaktiviere Tweets aus 7Million heraus.
+;announceTwitterLevelUp; war fleißig und hat Level $level in 7Million erreicht!
+;announceTwitterAchievementEarned; macht sich einen Namen und hat die $achievementValue Errungenschaft "$achievement" in 7Million erhalten.
+;announceTwitterQuestFinished; war erfolgreich und hat als $player die Mission "$quest" in 7Million erfüllt.
+;announceTwitterLogin; will es wissen und ist als $player in 7Million eingeloggt.
+;announceTwitterLogout; ruht sich nach einem Einbruch als $player aus und hat 7Million verlassen.
+;announceTwitterCurrentLocation; macht die Stadt unsicher und ist als $player derzeit in "$sector" in 7Million zu finden.
+;announceFacebookLevelUp; war fleißig und hat Level $level in 7Million erreicht! http://www.7million.com
+;announceFacebookAchievementEarned; macht sich einen Namen und hat die $achievementValue Errungenschaft "$achievement" in 7Million erhalten. http://www.7million.com
+;announceFacebookQuestFinished; war erfolgreich und hat als $player die Mission "$quest" in 7Million erfüllt. http://www.7million.com
+;announceFacebookLogin; will es wissen und ist als $player in 7Million eingeloggt. http://www.7million.com
+;announceFacebookLogout; ruht sich nach einem Einbruch als $player aus und hat 7Million verlassen. http://www.7million.com
+;announceFacebookCurrentLocation; macht die Stadt unsicher und ist als $player derzeit in "$sector" in 7Million zu finden. http://www.7million.com
+;chatSocialNetworkLoginFailed;Login in $network fehlgeschlagen! Bitte überprüfe deine Login Daten. (Haupt Menu -> Soziale Netzwerke).
+;chatSocialNetworkInactive;$network ist nicht aktiv. Bitte überprüfe deine Login Daten. (Haupt Menu -> Soziale Netzwerke).
+;chatMarkerTwitter;"Nachricht auf Twitter: "
+;chatMarkerFacebook;"Nachricht auf Facebook: "
+;twitterAccountFailed;Ungültiger Username oder Passwort für Twitter
+;twitterAccountActivated;Twitter account aktiviert
+;twitterAccountDeactivated;Twitter account deaktiviert
+;twitterWebPassword;Klicke auf 'Browser Öffnen' um Twitter in deinem Standardbrowser zu öffnen. \n\nGib deinen Benutzernamen und dein Passwort ein. \n\nSolltest du bereits bei Twitter eingeloggt sein musst du nur erlauben das 7Million Zugriff auf dein Profil bekommt.
+;twitterPinCodeDescription;Gib bitte deinen Twitter Pin Code ein, den Du im Browser siehst.
+;facebookAccountDeactivated;Facebook account deaktiviert
+;tooltipSocialNetworksFacebookTab;\1title\1Facebook\2\n\nAktiviere und konfiguriere die 7Million Facebook Unterstützung.
+;tooltipSocialNetworksTwitterTab;\1title\1Twitter\2\n\nAktiviere und konfiguriere die 7Million Twitter Unterstützung.
+;tooltipSocialNetworksTwitterName;\1title\1Twitter Benutzername\2\n\nGib deinen Twitter Benutzernamen oder E-Mail Adresse ein.
+;tooltipSocialNetworksTwitterPassword;\1title\1Twitter Passwort\2\n\nGib dein Twitter Passwort ein.
+;tooltipSocialNetworksLevelUp;\1title\1Level up\2\n\nLass deine Freunde wissen wenn du das nächste Level erreichts.
+;tooltipSocialNetworksAchievements;\1title\1Errungenschaft erreicht\2\n\nLass deine Freunde wissen wenn du einen neuen Errungenschaft erreichst.
+;tooltipSocialNetworksQuests;\1title\1Aufgabe abgeschlossen\2\n\nLass deine Freunde wissen das du eine Aufgabe erfolgreich abgeschlossen hast.
+;tooltipSocialNetworksLogin;\1title\1Login\2\n\nLass deine Freunde wissen das du dich eingeloggt hast.
+;tooltipSocialNetworksLogout;\1title\1Logout\2\n\nLass deine Freunde wissen das du dich ausgeloggt hast.
+;tooltipSocialNetworksLocation;\1title\1Aufenthaltsort\2\n\nLass deine Freunde wissen wo du dich gerade aufhältst.
+;tooltipTwitterPinCode;Gib Deinen Twitter Pin Code hier ein
+;tooltipTwitterPinCodeOkButton;Drück diesen Knopf wenn du deinen Pin-code eingegeben hast
+;tooltipTwitterPinCodeCancelButton;Drück um abzubrechen
+;facebookWebPassword;Klicke auf 'Browser Öffnen' um Facebook in deinem Standardbrowser zu öffnen. \n\nGib deinen Benutzernamen und dein Passwort ein und aktiviere das Kontrollkästchen darunter welches danach fragt immer bei 7Million angemeldet zu bleiben. \n\nSolltest du bereits bei Facebook eingeloggt sein musst du nur erlauben das 7Million Zugriff auf dein Profil bekommt. \n\nSolltest du früher schon einmal 7Million Zugriff auf dein Profil erteilt haben kannst du sofort zurückkehren.
+;facebookPasswordEntered;Klicke auf 'Aktivierung Fortsetzen' damit 7Million überprüft ob alle notwendigen Berechtigungen gegeben sind um fortzufahren.
+;facebookWebPermissionsPostToWall;Klicke auf 'Browser Öffnen' um Facebook in deinem Standardbrowser zu öffnen. \n\nDu wirst aufgefordert 7Million zu erlauben Nachrichten auf deiner Pinwand zu veröffentlichen.
+;facebookWebPermissionsStayLoggedIn;Klicke auf 'Browser Öffnen' um Facebook in deinem Standardbrowser zu öffnen. \n\nDu wirst aufgefordert zu bestätigen immer bei 7Million angemeldet zu bleiben.
+;facebookWebPermissionsAll;Klicke auf 'Browser Öffnen' um Facebook in deinem Standardbrowser zu öffnen. \n\nDu wirst aufgefordert zu bestätigen immer bei 7Million angemeldet zu bleiben und 7Million zu erlauben Nachrichten auf deiner Pinwand zu veröffentlichen.
+;facebookPermissionsGranted;Klicke auf 'Aktivierung Fortsetzen' damit 7Million überprüft ob alle notwendigen Berechtigungen gegeben sind um fortzufahren.
+;facebookConfiguredSuccessfully;7Million Facebook Unterstützung ist aktiviert. 7Million kann nun Nachrichten auf deiner Pinnwand veröffentlichen.
+;facebookLoginFailed;Login bei Facebook fehlgeschlagen. \n\nBitte nochmal versuchen oder kontaktiere \1url\1support@7million.com\2 falls dieses Problem weiter auftritt.
+;facebookPermissionsFailed;Die Erlaubnis Nachrichten zu veröffentlichen ist fehlgeschlagen. \n\nBitte nochmal versuchen oder kontaktiere \1url\1support@7million.com\2 falls dieses Problem weiter auftritt.
+;buttonOpenBrowser;Browser Öffnen
+;buttonRetry;Erneut Versuchen
+;buttonContinueActivation;Aktivierung Fortsetzen
+;failedOpenBrowser;Dein Webbrowser konnte nicht geöffnet werden.\n\nBitte kontaktiere deinen System-Administrator.
+;surveyLevelReached;Liebe 7Million Spielerinnen und Spieler,\num 7Million ständig weiter zu verbessern, benötigen wir eure Hilfe und möchten euch einladen, an einer kurzen Online Befragung zum Spiel teil zu nehmen. Nur so können wir das Spiel weiter auf die Bedürfnisse unserer Spieler ausrichten.\n\nNach dem Drücken des 'OK' Buttons, wird automatisch ein Browserfenster mit der Online-Befragung geöffnet.\nDanke, dass ihr uns helft, 7Million zu EUREM Spiel zu machen.

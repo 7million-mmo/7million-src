@@ -1,0 +1,74 @@
+{
+  "sector_id": 100294,
+  "scene_name": "target_grandhotel_cl",
+  "category": "target",
+  "display_name": "Grandhotel Cl",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60029400,
+      "name": "Uncle Fabrizio",
+      "stable_id": 25820,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029400
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 220.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1044,
+        "skin": 816,
+        "hair": 1570,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60029401,
+      "name": "Vitto 'Cones' Corlione",
+      "stable_id": 25821,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 275.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1023,
+        "skin": 807,
+        "hair": 1548,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029400,
+      "stable_id": 33113,
+      "title": "Uncle Fabrizio has a score to settle",
+      "description": "Hit the target at target_grandhotel_cl.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643763
+  ]
+}

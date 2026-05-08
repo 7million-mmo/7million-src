@@ -1,0 +1,74 @@
+{
+  "sector_id": 100155,
+  "scene_name": "target_boxingclub_cc",
+  "category": "target",
+  "display_name": "Boxingclub Cc",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60015500,
+      "name": "Speakeasy' Mancini",
+      "stable_id": 27951,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 337.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1059,
+        "skin": 814,
+        "hair": 1331,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60015501,
+      "name": "Delivery Man",
+      "stable_id": 27962,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2015501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 19.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1050,
+        "skin": 815,
+        "hair": 1548,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2015501,
+      "stable_id": 33113,
+      "title": "Delivery Man has a score to settle",
+      "description": "Hit the target at target_boxingclub_cc.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    822491
+  ]
+}

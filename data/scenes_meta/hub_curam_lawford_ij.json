@@ -1,0 +1,137 @@
+{
+  "sector_id": 100208,
+  "scene_name": "hub_curam_lawford_ij",
+  "category": "hub",
+  "display_name": "Curam Lawford Ij",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60020800,
+      "name": "Sister Diolaim",
+      "stable_id": 11691,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 167.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 959,
+        "skin": 811,
+        "hair": 1564,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60020801,
+      "name": "Questgiver A",
+      "stable_id": 11803,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020801
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 338.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1070,
+        "skin": 807,
+        "hair": 1540,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60020802,
+      "name": "Questgiver B",
+      "stable_id": 11804,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020802
+      ],
+      "x": 9.96,
+      "y": 4.05,
+      "h": 271.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 813,
+        "hair": 1573,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020801,
+      "stable_id": 33113,
+      "title": "Help Questgiver A clear the corner",
+      "description": "Run an errand at hub_curam_lawford_ij.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2020802,
+      "stable_id": 33113,
+      "title": "Help Questgiver B clear the corner",
+      "description": "Run an errand at hub_curam_lawford_ij.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    287969,
+    287970,
+    287976,
+    288006,
+    1447096,
+    1486363,
+    1486364,
+    1493421,
+    1501122,
+    1501123,
+    1515032,
+    1803622,
+    2054375,
+    2061199,
+    2061252,
+    2306655,
+    2306656,
+    2308977,
+    2308978,
+    2334611,
+    2644442,
+    2644443,
+    2644444,
+    2780600,
+    2783476
+  ]
+}

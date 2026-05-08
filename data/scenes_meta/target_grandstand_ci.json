@@ -1,0 +1,75 @@
+{
+  "sector_id": 100022,
+  "scene_name": "target_grandstand_ci",
+  "category": "target",
+  "display_name": "Grandstand Ci",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60002200,
+      "name": "Master Gibbet",
+      "stable_id": 54427,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2002200
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 126.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1005,
+        "skin": 813,
+        "hair": 1405,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60002201,
+      "name": "Pirate Pier Lookout",
+      "stable_id": 54428,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 213.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1044,
+        "skin": 808,
+        "hair": 1442,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2002200,
+      "stable_id": 33113,
+      "title": "Master Gibbet has a score to settle",
+      "description": "Hit the target at target_grandstand_ci.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1998553,
+    1998599
+  ]
+}

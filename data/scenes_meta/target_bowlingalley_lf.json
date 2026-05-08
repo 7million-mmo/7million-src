@@ -1,0 +1,74 @@
+{
+  "sector_id": 100112,
+  "scene_name": "target_bowlingalley_lf",
+  "category": "target",
+  "display_name": "Bowlingalley Lf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60011200,
+      "name": "Sweets LMN",
+      "stable_id": 48552,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 186.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 973,
+        "skin": 816,
+        "hair": 516,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60011201,
+      "name": "Barnaby The Bouncer",
+      "stable_id": 48684,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011201
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 201.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 749,
+        "skin": 807,
+        "hair": 519,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2011201,
+      "stable_id": 33113,
+      "title": "Barnaby The Bouncer has a score to settle",
+      "description": "Hit the target at target_bowlingalley_lf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040993
+  ]
+}

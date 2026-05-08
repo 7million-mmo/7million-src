@@ -1,0 +1,53 @@
+{
+  "sector_id": 100316,
+  "scene_name": "HQ_lawford",
+  "category": "misc",
+  "display_name": "Hq Lawford",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60031600,
+      "name": "Benedetta 'Black Betty' D'Alimonte",
+      "stable_id": 27950,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2031600
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 262.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 993,
+        "skin": 816,
+        "hair": 1528,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2031600,
+      "stable_id": 33113,
+      "title": "Lend Benedetta 'Black Betty' D'Alimonte a hand",
+      "description": "Help out near HQ_lawford.",
+      "faction": "lawford",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2707494
+  ]
+}

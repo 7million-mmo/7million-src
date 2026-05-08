@@ -1,0 +1,113 @@
+{
+  "sector_id": 100186,
+  "scene_name": "pub_lc",
+  "category": "pub",
+  "display_name": "Lc",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60018600,
+      "name": "Sly 'Knuckles' Bilboa",
+      "stable_id": 52987,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018600
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 49.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 987,
+        "skin": 814,
+        "hair": 518,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60018601,
+      "name": "Curam male",
+      "stable_id": 53620,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 353.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 965,
+        "skin": 808,
+        "hair": 491,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60018602,
+      "name": "Stimato male",
+      "stable_id": 53624,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018602
+      ],
+      "x": -3.17,
+      "y": -6.28,
+      "h": 183.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 995,
+        "skin": 817,
+        "hair": 1539,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018600,
+      "stable_id": 33113,
+      "title": "Sly 'Knuckles' Bilboa owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2018602,
+      "stable_id": 33113,
+      "title": "Stimato male owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1091412
+  ]
+}

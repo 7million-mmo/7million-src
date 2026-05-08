@@ -1,0 +1,74 @@
+{
+  "sector_id": 100190,
+  "scene_name": "target_apartment2_cg",
+  "category": "target",
+  "display_name": "Apartment2 Cg",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60019000,
+      "name": "Ex-Communiated Monk",
+      "stable_id": 48691,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2019000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 349.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1067,
+        "skin": 817,
+        "hair": 1519,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60019001,
+      "name": "Gia 'Foxy' Volpone",
+      "stable_id": 48692,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 102.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1039,
+        "skin": 811,
+        "hair": 1245,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2019000,
+      "stable_id": 33113,
+      "title": "Ex-Communiated Monk has a score to settle",
+      "description": "Hit the target at target_apartment2_cg.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1230298
+  ]
+}

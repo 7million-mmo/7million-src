@@ -1,0 +1,74 @@
+{
+  "sector_id": 100146,
+  "scene_name": "target_offlicense_cc",
+  "category": "target",
+  "display_name": "Offlicense Cc",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60014600,
+      "name": "Booty's Strip Greeter",
+      "stable_id": 54415,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2014600
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 336.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 978,
+        "skin": 811,
+        "hair": 519,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60014601,
+      "name": "Booty's Strip Recruiter",
+      "stable_id": 54416,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 181.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 972,
+        "skin": 816,
+        "hair": 488,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2014600,
+      "stable_id": 33113,
+      "title": "Booty's Strip Greeter has a score to settle",
+      "description": "Hit the target at target_offlicense_cc.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    775979
+  ]
+}

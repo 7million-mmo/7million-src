@@ -1,0 +1,922 @@
+﻿1;rejectedLoggedInAlready;Du bist bereits angemeldet.
+2;rejectedNotYetLoggenIn;Du musst dich erst anmelden!
+3;rejectedBadUserOrPassword;Benutzername oder Passwort inkorrekt.
+4;rejectedNotGroupLeader;Du bist nicht der Anführer dieser Bande!
+5;rejectedAlreadyInvited;$npc_name ist schon Mitglied deiner Bande.
+6;rejectedAlreadyInOtherGroup;$npc_name ist schon Mitglied einer anderen Bande.
+7;rejectedNotMemberOfAGroup;Du bist nicht Mitglied einer Bande.
+8;rejectedGroupIsAlreadyAtSizeLimit;Die Bande ist schon vollständig.
+9;rejectedUnknownObject;Der Server kennt dieses Objekt nicht.
+10;rejectedInvalidAction;Diese Aktion ist bei diesem Objekt nicht möglich.
+11;rejectedIllegalMove;Diese Aktion ist unzulässig.
+12;rejectedClosedPortal;Dieses Portal ist für dich geschlossen.
+13;rejectedCannotLeaveGroupMiniGame;Du kannst die Bande nicht während eines Mini-Spiels verlassen.
+14;rejectedLeaderCannotLeaveGroupBreakIn;Als Bandenanführer darfst du die Bande nicht während eines Einbruchs verlassen.
+15;rejectedMiniGameAlreadyPlayedByOther;Dieses Mini-Spiel wird bereits von jemand anderem gespielt.
+16;rejectedYouAreAlreadyPlayingAnotherGame;Du befindest dich bereits in einem anderen Mini-Spiel.
+17;rejectedMiniGameHasAlreadyBeenSolved;Dieses Mini-Spiel wurde schon gelöst.
+18;rejectedInvalidMoveItem;Diese Aktion ist bei diesem Gegenstand unzulässig.
+19;rejectedContainerOpenedByOtherPlayer;Dieses Objekt wird schon von einem anderen Spieler geplündert.
+20;rejectedContainedNotOpenedByYou;Dieses Objekt wurde nicht von dir geöffnet.
+21;rejectedInvalidTakeLoot;Du kannst diese Beute nicht mitnehmen. Deine Taschen sind voll.
+22;rejectedNotEnoughSkillForPlayingMinigame;Deine Fertigkeitsstufe reicht nicht aus, um dieses Mini-Spiel zu spielen.
+23;rejectedPlayerHasSkillGreaterThanMaxSkill;Dieses Mini-Spiel ist mittlerweile zu einfach für dich.
+24;rejectedDynamicObjectIsProtected;Dieses Objekt ist geschützt.
+25;rejectedObstacleAlreadyRemoved;Dieses Objekt wurde bereits entfernt.
+26;rejectedQuestCompletionFailedNoSpace;Mission nicht erfüllt. Deine Taschen sind voll.
+27;rejectedChallengerAlreadyInDuel;Du kannst kein neues Duell beginnen.
+28;rejectedChallengeeAlreadyInDuel;Diese Person ist beschäftigt.
+29;rejectedNotEnoughCash;Du hast nicht genug Geld.
+30;rejectedDuelChallengerIsLooting;Du kannst während eines Beutezugs kein Duell beginnen.
+31;rejectedDuelChallengeeIsLooting;Diese Person ist beschäftigt.
+32;rejectedPlayerIsGhost;Du bist gefangen worden! Jetzt bist du ein Geist.
+33;rejectedCantInviteSelfToGroup;Du kannst dich nicht selbst einladen, Mitglied einer Bande zu werden.
+34;rejectedDetectedByGuard;Ein Wächter hat deine Anwesenheit bemerkt. Deine Alarmstufe hat sich erhöht.
+35;rejectedDetectedByCamera;Du bist von einer Kamera entdeckt worden. Deine Alarmstufe hat sich erhöht.
+36;rejectedLostMiniGame;Du hast ein Mini-Spiel verloren. Deine Alarmstufe hat sich erhöht.
+37;rejectedItemCannotBeTraded;Mit diesem Objekt darf nicht gehandelt werden.
+38;rejectedStarAlreadyReceiver;Diesem Spieler hast du schon einen Stern gegeben.
+39;rejectedStarGivenToYourself;Du kannst dir nicht selbst einen Stern geben.
+40;rejectedInventoryIsFull;Deine Taschen sind voll.
+41;rejectedRevokeStarFromSelf;Du kannst dir nicht selbst einen Stern aberkennen.
+42;rejectedPlayerHasNotReceivedStarFromMe;Dieser Spieler hat keinen Stern von dir erhalten.
+43;rejectedInvalidSellItem;Du kannst keinen Gegenstand verkaufen.
+44;rejectedTryingToGiveHeartToYourself;Du kannst dir nicht selbst ein Herz schenken.
+45;receiverOfHeartsHasNoSpace;Die Taschen dieses Spielers sind voll.
+46;;Hi!
+47;;Hi. Wie wär's mit 'nem bisschen Hilfe?
+48;;Was sollst du denn darstellen? Zieh dir zumindest eine anständige Jacke an... Hier, nimm!
+49;;Hi, warst du im Minimarkt erfolgreich?
+50;;Schön dich wiederzusehen!
+51;;Ich habe keine weiteren Taschen für dich.
+52;;Ich habe nichts mehr für dich.
+53;;Du bist entdeckt worden.
+54;;Hi. Wie wär's mit einem Einbruch?
+55;;Willkommen in Paradise City!
+56;;Der Covered Market bietet Unmengen interessanter Möglichkeiten. Willst du dich mal umsehen?
+57;;Ich habe keine weiteren Pläne für dich.
+59;;Komm zurück, wenn du ein paar Hinweise gefunden hast...
+60;;Such im Lager nach Hinweisen...
+61;;Beeil dich...Terry wird schon ungeduldig.
+62;;Terry sucht gerade im Lager ein paar Sachen. Sprich mit ihr, um mehr zu erfahren.
+64;;Dieses Werkzeug ist nicht gut genug für dich? Nimm die bessere Version!
+65;;Hi! Natürlich kann ich dir was verkaufen...
+67;;Hey, du! Brauchst du ein paar Pläne?
+70;rejectedConditionsForTradingNotMet;Mit diesem Händler darfst du nicht handeln.
+71;rejectedPortalNotFound;Das Portal wurde nicht gefunden.
+72;rejectedInviteeDoesntAccept;Deine Einladung ist nicht angenommen worden.
+73;rejectedNoHeartsToGive;Du hast keine Herzen mehr, die du verschenken könntest.
+74;rejectedObjectStillProtected;Dieses Objekt ist geschützt.
+75;rejectedDuplicateUsername;Dieser Name wird bereits verwendet.
+76;rejectedIllegalUsername;Dieser Name ist unzulässig. Versuche einen anderen Namen.
+77;rejectedBadRequest;Unzulässige Client-Anfrage - Client-Protokoll-Fehler.
+78;rejectedInternalServerError;Interner Serverfehler.
+79;rejectedNotMemberOfYourGroup;Dieser Spieler ist nicht Mitglied deiner Bande.
+80;rejectedMissionForQuestCannotBeDeleted;Du kannst nicht aus der Mission aussteigen. Es ist noch jemand im Zielgebäude.
+81;rejectedUserNameContainsIllegalCharacters;Dieser Name enthält unzulässige Zeichen.
+82;rejectedNotEnoughSpaceToCompleteTrade;Du hast nicht genügend Platz, um den Handel durchzuführen.
+83;rejectedInvalidLease;Ungültiger Kauf.
+84;rejectedActivationMissing;Dein Konto ist noch nicht aktiviert.
+85;rejectedRegistrationIncomplete;Deine Registrierung ist unvollständig.
+86;rejectedEmailVerificationFailed;Deine E-Mail-Adresse konnte nicht überprüft werden.
+87;rejectedEmailAlreadyInUse;Deine E-Mail-Adresse wird bereits verwendet.
+88;rejectedCustomerLocked;Dein Konto ist gesperrt worden.
+89;rejectedInvalidLanguageCode;Ungültiger Sprachencode.
+90;rejectedGameAlreadyActive;Du befindest dich schon in einem anderen Spiel.
+91;rejectedClientInQuery;Diese Person ist beschäftigt.
+92;rejectedTransctionError;Transaktionsfehler.
+93;rejectedPaymentSystemNotWorking;Das Bezahlsystem funktioniert nicht.
+94;rejectedPasswordWrongSize;Gib ein Passwort ein, dass mindestens 6 und maximal 10 Zeichen lang ist und keine Umlaute enthält.
+95;rejectedNotEnoughSilverDollars;Du hast nicht genügend Deep Silver Coins.
+96;NOPLANITEMFORPORTAL;Du besitzt keinen Plan für die Benutzung dieses Portals.
+97;COND_NOTICKETORSUBSCRIPTION;Du benötigst ein Ticket oder ein Abonnement, um das Portal zu benutzen.
+98;COND_NOTENOUGHSKILLLEVEL;Deine Fertigkeitsstufe ist zu niedrig.
+99;COND_NOTENOUGHREPUTATION_CURAM;Dein Cúram-Ruf ist nicht gut genug.
+100;;/wave
+101;COND_NOTENOUGHREPUTATION_LAWFORD;Dein Lawford-Ruf ist nicht gut genug.
+102;COND_NOTENOUGHREPUTATION_STIMATO;Dein Stimato-Ruf ist nicht gut genug.
+103;COND_NOTENOUGHCOOLNESS;Deine Coolness ist zu niedrig.
+104;COND_NOTENOUGHPOPULARITY;Deine Popularität ist zu niedrig.
+105;ITEMCONDITIONSNOTMET;Die Bedingungen für den Kauf dieses Gegenstands sind nicht erfüllt.
+106;rejectedCannotUseTool;Dieses Werkzeug kann jetzt nicht verwendet werden.
+107;rejectedReservedTooManyAvatars;Du kannst maximal 3 Avatare erstellen.
+108;NOTALLOWEDTOENTERPORTAL;Dieses Portal darfst du nicht mehr betreten.
+109;rejectedDuelChallengerIsTrading;Du kannst keinen neuen Handel starten, während du bereits einen anderen Handel abwickelst.
+110;rejectedDuelChallengeeIsTrading;Diese Person ist beschäftigt.
+111;rejectedPlayerIsTemporary;Speichere deinen Avatar im Menü, um ein Benutzerkonto zu erstellen und dein Startguthaben freizuschalten.
+112;rejectedChallengerInMission;Du befindest dich in einer Mission!
+113;rejectedPlanIsRunning;Du kannst keinen laufenden Plan verkaufen.
+114;rejectedPlanlessLeader;Der Anführer deiner Bande hat keinen Plan, um das Portal zu nutzen.
+115;rejectedInvalidSellQuestItem;Du kannst kein Quest Item verkaufen.
+116;COND_NOSUBSCRIPTION;Du benötigst ein Abonnement, um das Portal zu benutzen.
+130;rejectedPlayerEqualsFriend;Du kannst dich nicht selber zum Freund haben.
+131;rejectedFriendNotExistent;Der Spieler existiert nicht.
+132;rejectedAlreadyInFriendsList;Der Spieler, den du hinzufügen möchtest, befindet sich bereits in deiner Freundesliste.
+133;rejectedNotInFriendsList;Der Spieler, den du entfernen möchtest, befindet sich nicht in deiner Freundesliste.
+134;rejectedFriendsListFull;Du kannst diesen Spieler nicht mehr zum Freund haben weil deine Liste von Freunden voll ist.
+135;rejectedNoUnstuckIfPlayingMinigame;Kein Unstuck wenn Du ein Minigame spielst.
+136;rejectedNoUnstuckIfDuel;Kein Unstuck bei Duel.
+137;rejectedNoUnstuckIfTrade;Kein Unstuck bei Handel.
+138;rejectedPlayerNotActivated;Diese Aktion ist nicht möglich für Kontos, die noch nicht aktiviert wurden. Bitte lesen Sie Ihre Email und aktivieren Sie Ihr Konto!
+139;rejectedInvalidLookingForPlayersRequest;Deine Spielersuche hat ungültige Suchparameter!
+140;rejectedInvalidWhoIsLookingRequest;Deine Wer Sucht Anfrage hat ungültige Suchparameter!
+141;rejectedNoSubscriptionNoPortal;Du benötigst ein Abonnement, um das Portal zu benutzen.
+142;rejectedCompletedMissionForQuestCannotBeDeleted;Du kannst die Mission nicht beenden. Es ist noch jemand im Zielgebäude.
+200;rejectedChat;Der Spieler ist derzeit nicht eingelogged. Deine Chat-Nachricht konnte nicht weitergeleitet werden.
+1001;titleGroupInvitation;Bandeneinladung
+1002;textGroupInvitation;$sourceName hat dich in eine Bande eingeladen.\nMöchtest du die Einladung annehmen?
+1003;answerYes;Ja
+1004;answerNo;Nein
+1005;titleTradeReject;Ablehnung des Handels
+2000;;/win Ja!
+3000;;/win Langweiliges Leben, oder?
+4000;;$name hat $item erbeutet.
+4001;;$name hat $money erbeutet.
+4002;;Hi, Schätzchen!!!
+5000;;Lorem Ipsum
+5001;;Tschüss
+5002;;Beginn das Training
+5003;;Vielleicht
+5004;;Lorem ipsum dolor sit amet, consectetuer sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. \n\n\6test1\7\n\nStet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. \n\n\6test2\7\n\nAt vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+5005;;Lorem ipsum dolor sit amet, consectetuer sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+5006;;Du hast mich geöffnet. Glückwunsch!
+5007;;Diese Kamera hat sich in Ehrfurcht vor deiner Fertigkeitsstufe selbst abgeschaltet!
+5008;;Wie ich gehört habe, hast du Tom schon kennengelernt, stimmt's?
+5009;;Ich kann diese Tür dort drüben auf- oder zumachen, je nachdem, was dir lieber ist.
+5010;;Code Cracker
+5011;;Security Hacker
+5012;;Lock Cracker
+5013;;Interface Hacker
+5014;;Electricity
+5015;;Zurück
+5016;;Weiter
+5017;;Zurück
+5018;;Weiter
+6000;;Tschüss
+6001;;Trainieren
+6002;;Code Cracker-Training
+6003;;Ziel des Spiels\n\nKnack die Codes, bevor die Zeit abgelaufen ist!\n\nErziel Punkte, indem du nebeneinander liegende Steine austauschst, um horizontale oder vertikale Reihen aus drei oder mehr farbgleichen Steinen zu erzeugen.\n\n\6mg_cc_01\7\n\nVersuch, drei oder mehr farbgleiche Steine zu verbinden, indem du einen Stein gegen einen benachbarten Stein (darüber, darunter oder daneben) austauschst. Sobald eine Reihe mit drei oder mehr farbgleichen Steinen entstanden ist, verschwindet sie und die Lücken werden mit neuen Steinen gefüllt.\n\nSteuerung\n\nKlick nacheinander mit links die Steine an, die du gegeneinander austauschen möchtest. Du kannst den Stein auch in die gewünschte Richtung ziehen, dann tauscht er automatisch seinen Platz mit dem benachbarten Stein.\n\n\6mg_cc_02\7\n\nBesondere Steine\n\nBlocksteine können nicht aktiv verschoben oder entfernt werden. Sie bleiben so lange in ihrer Position, bis Reihen unterhalb des Blocksteins freigeräumt worden sind. Die Blocksteine selbst können von dir nicht verschoben werden.\n\n\6mg_cc_03\7\n\nStrafsteine können aktiv ausgetauscht und auch entfernt werden. Wenn aber benachbarte Steine (direkt unter, über oder neben dem Strafstein) entfernt werden, erhöht sich die Alarmstufe.\n\n\6mg_cc_04\7\n\nTipps\n\n1) Eine Reihe mit vier oder fünf farbgleichen Steinen bringt dir zusätzliche Punkte.\n2) Denk voraus! Wenn du mehr als eine Reihe in einem Zug wegräumst, werden deine Punkte multipliziert.\n3) Es ist möglich, dass durch einen Zug zwei Reihen abgeräumt werden.\n4) Behalt immer die Zeit im Auge!\n
+6004;;Lock Cracker-Training
+6005;;Ziel des Spiels\n\nEntferne die Steine, um die Bolzen freizulegen!\n\nDu kannst mindestens zwei oder mehr farbgleiche Steine, die seitlich (nicht diagonal!) miteinander verbunden sind, entfernen, um die darin befindlichen Bolzen freizulegen. Leg alle Bolzen in der vorgegebenen Zeit frei. \n\n\6mg_lc_01\7\n\nSteuerung\n\nKlick mit links auf eine Gruppe von farbgleichen Steinen, um sie zu entfernen. Klick mit links auf eine Reihe, um sie an eine andere Stelle zu ziehen (vertikal und horizontal möglich) und so weitere Verbindungen zu erzeugen. In Spielen höheren Levels wird das horizontale und vertikale Verschieben besonders wichtig, da drei oder mehr gleiche Steingruppen benötigt werden, um diese zu entfernen. \n\nBesondere Steine\n\nNach einiger Zeit erscheinen Strafsteine. Wenn du sie genau so entfernst wie die Bolzen, erhöhst du die Alarmstufe. Wart ab, bis ein Strafstein verschwunden ist, bevor du eine Gruppe von Steinen abräumst.\n\n\6mg_lc_02\7\n\nTipps\n\n1) Spiel immer von oben nach unten. Räum immer erst die oberen Reihen ab, um an die Bolzen zu gelangen.\n2) Denk voraus! Versuch, größere Gruppen von farbgleichen Steinen zu erstellen.\n3) Je mehr Steine du in einem Zug aus dem Weg räumst, desto weniger Steine verbleiben.\n4) Behalt immer die Zeit im Auge!\n5) Reihen können vertikal umgesetzt werden!\n5) Reihen können horizontal umgesetzt werden!
+6006;;Interface Hacker-Training
+6007;;Ziel des Spiels\n\nFind vor Ablauf der Zeit das Passwort heraus!\n\nBeweg und dreh fallende Steine so, dass 4 oder mehr farbgleiche Steine in einer Gruppe angeordnet werden und dadurch verschwinden. Rechts oben wird der nächste Stein in einer Vorschau angezeigt.\n\n\6mg_ih_01\7\n\nSteuerung\n\nKlick links, um die Steine im Uhrzeigersinn zu drehen. Klick mit links auf den Stein und halt die Maustaste gedrückt, um den Stein zu ziehen.\n\nDu kannst auch die Pfeiltasten auf deiner Tastatur zum Bewegen und Drehen der Steine verwenden. Mit der linken bzw. rechten Pfeiltaste bewegst du die Steine seitwärts, mit der Pfeiltaste nach oben drehst du den Stein, und mit der Pfeiltaste nach unten lässt du Steine langsam sinken. Mit der Leertaste kannst du Steine fallen lassen.\n\nTipps\n\n1) Vergiss nicht, dass du die Tastatur verwenden kannst!\n2) Versuch nicht, Reihen zu bilden. Verbinde identische Farben!\n3) Behalt immer die Zeit im Auge!\n
+6008;;Security Hacker-Training
+6009;;Ziel des Spiels\n\nFüg die fehlenden Steine ein!\n\nDas Spielfeld gibt es in drei Größen: 4x4, 6x6 oder 9x9. Die Lücken im Feld müssen mit den unten angezeigten, zusätzlichen Steinen gefüllt werden, die du am unteren Spielfeldrand vorfindest. Jeder Stein darf nur je einmal in einem Raster, in einer horizontalen und in einer vertikalen Linie erscheinen. Horizontale/vertikale Linien gehen über das gesamte Spielfeld, während das Raster aus entweder 2x2, 2x3 oder 3x3 Steinen besteht.\n\n\6mg_sh_01\7\n\nSteuerung\n\nKlick in der Leiste unten mit links auf den Stein, den du versetzen möchtest, und zieh ihn an die gewünschte Position. Lass die Maustaste los, um den Stein abzusetzen.\n\n\6mg_sh_02\7\n\nDu kannst einen Stein an einem besetzten Platz absetzen. Der dort vorhandene Stein wird dadurch nach unten auf die Leiste verschoben.\n\nTipps\n\n1) Find die Linie oder das Raster, in dem nur ein oder zwei Steine fehlen.\n2) Wenn du nicht sicher bist, ob die Position eines Steins korrekt ist, sieh dir andere Raster und Linien an, um herauszufinden, wo der Stein hin sollte.\n3) Behalt immer die Zeit im Auge!\n
+6010;;Electricity-Training
+6011;;Ziel des Spiels\n\nOrdne die einzelnen Steine so an, dass eine durchgehende Stromleitung entsteht, durch die der Strom fließen kann. Nach einem kurzen Countdown beginnt der Strom zu fließen, also beeil dich!\n\nVerbinde die verschiedenen Steine so, dass eine ununterbrochene Leitung entsteht, durch die der Strom ungehindert vom Ausgangsstein bis zum Endstein fließen kann.\n\n\6mg_e_01\7\n\nSteuerung\n\nKlick den Stein, den du verschieben möchtest, mit links an und zieh ihn zu seiner neuen Position. Dabei kannst du nicht durch andere Steine hindurch, sondern musst die Steine um andere Steine herum ziehen.\n\nBesondere Steine\n\nBlocksteine sind fixiert und können nicht versetzt werden. Du musst deine Steine um sie herum anordnen.\n\n\6mg_e_02\7\n\nDie Stromleitung muss über Sicherungen verfügen, also vergiss nicht sie einzubauen.\n\n\6mg_e_03\7\n\nTipps\n\n1) Vergiss nicht die Sicherungen zu verbinden!\n2) Stell sicher, dass alle Extrasteine verfügbar sind. Verbau dir deinen Weg nicht mit anderen Steinen!\n3) Der Strom fließt mit gleich bleibender Geschwindigkeit. Erreich den Endstein, bevor der Strom dich erreicht!\n4) Behalt immer die Zeit im Auge!\n
+6012;;Fertigkeitstraining
+6013;;Hi. Ich kann dir detaillierte Anleitungen und Trainingseinheiten für die Verbesserung deiner Fertigkeiten anbieten.\n\nÜber welche Fertigkeit möchtest du mehr erfahren?
+6100;;Code Cracker: Wie du Codes erfolgreich knackst!
+6101;;Lock Cracker: Schlösserknacken für Einsteiger
+6102;;Security Hacker: 1001 Arten ein Sicherheitssystem außer Gefecht zu setzen
+6103;;Interface Hacker: Passwörter leicht gemacht
+6104;;Electricity: In 7 Schritten zur Überlastung eines Stromkreises
+6500;;Weiter
+6501;;Missionsherausforderung
+6502;;Starten
+6503;;$Quest_ID
+6504;;Start
+7000;;/detectsYou
+7001;;/detectsOthers
+8000;;Server wird in $minutes:$seconds abgeschaltet.
+8001;;Server wird in $minutes:$seconds neu gestartet.
+8002;;Du wurdest von einem Game Master vom Server verbannt.
+8003;;Der Cluster ist noch nicht vollständig hochgefahren. Versuche es bitte in ein paar Minuten erneut!
+8004;;Ein anderer Spieler hat sich mit deinem Account eingeloggt. Du wirst aus dem Spiel geworfen.
+8800;;Die Eindalung ist nicht mehr gültig. Der Spieler ist derzeit nicht eingelogged.
+8901;;BEEIL DICH!
+8902;;Du machst das gut!
+8903;;Super!
+8904;;DU MUSST AUFHOLEN!
+8905;;Du bist wirklich gut!
+8906;;Unglaublich!
+8907;;HALT DURCH!
+8908;;Fast geschafft!
+8909;;Brillant!
+9000;;Dein aktuelles Mini-Spiel ist von einem anderen Spieler gelöst worden.
+9001;;Du bist vom Server entfernt worden (außergewöhnlich hohe Spielerzahl erkannt).
+10000;lawford;/wave Schnell, hierher! Beweg dich mit den Pfeiltasten \5arrowKeys\5. Klick mich mit rechts an \5rightMouseClick\5, um mit mir zu reden.
+10001;lawford;Okay, öffne jetzt die Tür und warte im nächsten Raum auf mich.
+10002;lawford;Komm schon. Öffne die Tür und triff mich im nächsten Raum. Wir haben nicht die ganze Nacht Zeit!
+10003;lawford;/happy Gut gemacht. Jetzt sehen wir uns den nächsten Raum mal genauer an.
+10004;lawford;/wave Hey, ich weiß, wo wir sind. Ich hab Insider-Infos zu diesem Raum. Klick mich mit rechts an \5rightMouseClick\5, um mit mir zu reden.
+10005;lawford;Okay, ich steh Schmiere und du suchst nach dem geheimen Durchgang.
+10006;lawford;Beeilung! Ich höre einen Wächter kommen. Suche den geheimen Durchgang und klick mit rechts darauf!
+10007;lawford;/happy Da ist er! Los, weiter zur nächsten Tür.
+10008;lawford;/wave Hmm, davon stand nichts in den Instruktionen. Wir stecken fest. Klick mich mit rechts an \5rightMouseClick\5, um mit mir zu sprechen.
+10009;lawford;Du siehst aus, als könntest du dieses Schloss knacken. Zeig's ihnen!
+10010;lawford;Kann doch nicht so schwer sein, ein Schloss zu knacken! Schneller!
+10011;lawford;/happy Wunderbar! Du hast es drauf!
+10012;lawford;Hey, Conor, was hab ich gesagt? Wir haben's geschafft. Lass die 10 Piepen rüberwachsen.
+10013;curam;Endlich! Ich wart hier schon ewig auf euch!
+10014;lawford;/wave Alles klar, kommt her. Wir müssen uns unterhalten.
+10015;lawford;Wie viel Zeit haben wir noch?
+10016;curam;Wir liegen gut in der Zeit. Wenn wir keine Kaffeepause machen, müssten wir's schaffen.
+10017;lawford;Und jetzt? Wo gehen wir jetzt lang?
+10018;curam;Wir teilen uns auf. Du gehst zum zweiten Sicherheitsraum und ich kümmere mich um unsern Neuling.
+10019;lawford;Ist der Weg gefährlich?
+10020;curam;Keine Sorge, Schwester. Wir zwei passen auf dich auf.
+10021;lawford;Ich fühle mich schon viel sicherer...
+10022;curam;/bow Schön, dass wir helfen konnten.
+10023;lawford;Okay. Ich geh an meinen Platz. Warte, bis ich auf Position bin und sprich dann mit Conor.
+10024;lawford;/yes Bin auf Position. Die Operation kann losgehen!
+10025;curam;/no Hey, Vorsicht mit der Tür. Nicht einfach aufmachen, sonst könnte ein Alarm losgehen.
+10026;curam;Ich hab's dir gesagt. Pfoten weg von der Tür!
+10027;curam;/wave Okay, sprich mit mir!
+10028;curam;Weißt du, was du jetzt tun musst? Dann öffne der Lady die Tür mit dem Schalter da drüben.
+10029;curam;Drück den Schalter, um Cathy die Tür zu öffnen.
+10030;lawford;/yes Cool. Jetzt mach Platz und lass die Erwachsenen ran.
+10031;curam;/happy Gute Arbeit. Jetzt muss Cathy ihren Part erfüllen.
+10032;lawford;/yes Okay, das war's. Weiter jetzt.
+10033;curam;So schnell, wie sie schön ist. Weiter!
+10034;lawford;Verflucht. Hier patrouilliert ein Wächter. Hat mich fast gesehen. Jetzt keine Panik.
+10035;curam;/wave Es wird kompliziert. Sprich mit mir.
+10036;curam;Jetzt muss das Timing stimmen. Warte auf mein Zeichen und öffne dann die Tür mit dem Schalter dort.
+10037;curam;Warte... Warte...
+10038;curam;JETZT! Drück den Schalter!
+10039;curam;/no Nicht den Schalter drücken! Wart auf mein Zeichen!
+10040;lawford;Die Tür ist offen, das ist meine Chance.
+10041;curam;/happy Gute Arbeit. Hoffen wir, dass sie's rechtzeitig schafft.
+10042;lawford;/yes Ich bin durch. Das wird nur eine Sekunde dauern.
+10043;curam;/happy Diese Frau ist nicht aufzuhalten! Und du natürlich auch nicht.
+10044;lawford;Ich glaube, ich höre Geräusche aus dem nächsten Raum. Was siehst du?
+10045;curam;STOPP! Im nächsten Raum sind Uniformen.
+10046;lawford;Und jetzt? Soll ich die mit meinem guten Aussehen einwickeln?
+10047;curam;/no Ich weiß, wie wir die ablenken. Red mit mir!
+10048;curam;Jetzt zeig, was du drauf hast! Knacke das Sicherheitssystem und löse die Sprinkler aus, um die Wächter abzulenken.
+10049;curam;Beeilung! Knacke das Sicherheitssystem und löse die Sprinkleranlage aus.
+10050;lawford;/laugh Ha, der Abend ist wohl ins Wasser gefallen.
+10051;curam;/yes Gut gemacht! Cathy, beeil dich.
+10052;lawford;/no Arbeit, Arbeit, Arbeit. Du hast keine Ahnung, wie man Spaß hat.
+10053;lawford;Bin auf dem Weg. Hol dir nächstes Mal 'nen Türsteher, ja?
+10054;lawford;Das müsste reichen - hoffentlich sieht irgendwer, wie gut ich's draufhab.
+10055;curam;/yes Super. Wir sind nah dran. Weiter, Leute.
+10056;lawford;Was zum... Lorenzo, wie kommst du denn hierher?
+10057;stimato;Nicht aufregen, Kleine. Ich kenne viele Wege...
+10058;curam;/wave Hey, kommen wir jetzt wieder zur Sache?
+10059;lawford;Ich mache keinen Finger krumm, bevor Lorenzo erzählt, wie er hier vor uns reingekommen ist.
+10060;curam;Zugegeben, es ist irgendwie unfair. Wir kämpfen uns mühsam voran und du spazierst einfach rein.
+10061;stimato;Tja, ich hab ein paar Anrufe getätigt, ein paar Namen genannt. Wie's aussieht bin ich Sicherheitsinspektor fürs Sicherheitssystem, capiche?
+10062;lawford;Anrufe? Du hättest uns 'ne Menge Zeit und Mühe sparen können, wenn du uns angerufen hättest.
+10063;curam;Erinnert mich an damals, als ich als Bürgermeister kandidiert hab, um das Rathaus auszurauben...
+10064;stimato;Genug gequatscht. Konzentrieren wir uns und gehen weiter, bevor jemand von unserem Projekt Wind bekommt.
+10065;lawford;Hmm, ich kann das Geld schon riechen...
+10066;curam;Wir müssen uns wohl wieder aufteilen, was?
+10067;stimato;Si. Jeder von euch muss ein Sicherheitssystem lahmlegen, und ihr dürft nicht mehr als 3 Sekunden auseinanderliegen. Vermasselt es nicht.
+10068;lawford;Okay, ich bring mich in Position. Das solltet ihr auch.
+10069;stimato;Schon unterwegs.
+10070;curam;Da schau ich mir mal meinen Arbeitsplatz an.
+10071;curam;Sprich mit dem Wichtigtuer Lorenzo, sobald wir alle in Position sind.
+10072;lawford;Bin in Position, aber wir haben vielleicht ein kleines Problem.
+10073;curam;Bin in Pos... Ach, du... 'ne Kamera. Wurde fast gesehen. Lorenzo, kannst du was machen?
+10074;stimato;Bin bereit.
+10075;stimato;/yes Ich bin mir sicher, dass man die Kameras deaktivieren kann. Sprecht mit mir. Wir wollen nicht den Alarm auslösen!
+10076;stimato;Vergesst nicht, was ihr zu tun habt! Deaktiviert die Kameras für Cathy und Conor mit diesen Konsolen .
+10077;stimato;Beeilt euch und deaktiviert die Kameras mit diesen Konsolen.
+10078;lawford;/yes Meine sind aus.
+10079;curam;/yes Meine auch.
+10080;stimato;/happy Gute Arbeit. Jetzt müssen wir warten, bis die Laserbarrieren deaktiviert sind.
+10081;lawford;/yes Meine sind deaktiviert!
+10082;curam;/yes Mein Sicherheitssystem ist aus!
+10083;stimato;/happy Großartig. Die Laser sind aus. Ihr seid die Besten!
+10084;stimato;/wave Jetzt steht nur noch ein Hindernis zwischen dem Gold und uns. Sprich mit mir.
+10085;stimato;Alles hängt von dir ab. Hältst du den Druck aus? Knacke das Sicherheitssystem.
+10086;stimato;Beeil dich! Der falsche Feueralarm hält die Wächter nicht ewig auf.
+10087;lawford;/happy Juhu! Es ist Zahltag!
+10088;curam;/happy Ich kauf mir 'ne eigene Insel...
+10089;stimato;/happy Sehr gut, wir treffen uns im Tresor.
+10090;stimato;/wave Jetzt kommt die letzte Aufgabe. Komm her.
+10091;stimato;Nicht vergessen, der erste Goldbarren gehört mit, sonst geht einer schwimmen - mit Stiefeln aus Zement.
+10092;stimato;Schnell! Ich muss einen Flug erwischen. Klicke mit der rechten Maustaste \5rightMouseClick\5 auf die Goldbarren, danach mit der linken Maustaste \5leftMouseClick\5 auf den Goldbarren im Beutefenster.
+10093;lawford;Hey, was ist das? Was ist das für 'ne Licht-Show?
+10094;curam;Verdammt, alles umsonst... schon wieder...
+10095;stimato;/no Mamma mia! Das ist nicht gut...
+10096;;/no Nicht drücken, bevor ich's dir sage!
+10097;;/no Du musst warten, bis Cathy die Tür für uns öffnet.
+10098;;/no Du musst warten, bis Cathy und Conor die Sicherheitssysteme lahmlegen.
+10099;;/no Was hab ich dir über Türen gesagt? Genau... nicht öffnen. Das kann den Alarm auslösen.
+10100;;Du hältst dich an den Plan, klar?
+10101;;Feuer! Ich muss hier raus...
+10102;;Feuer! Alle sofort raus!
+10103;;Feuer! Ich muss hier raus...
+10104;;Schnell! Wir müssen alle raus von hier...
+10105;;/loot Das dürfte nicht lang dauern.
+10106;;/no Vorsicht Cathy, du hast gerade die Gruppen-Alarmstufe erhöht. Du siehst die Gruppen-Alarmstufe \5groupAlarmLevel\5 unter deiner Minikarte.
+10107;;/mad Nicht... Verdammt! Du hast die Gruppen-Alarmstufe erhöht. Die Gruppen-Alarmstufe \5groupAlarmLevel\5 steht unter deiner Minikarte.
+10108;;/no Nein, nein, nein. Das ist nicht, was ich geplant habe. Ich muß hier raus.
+10109;;/no Oh, was ist das?
+10110;;Und schon wieder...
+10111;;Um ehrlich zu sein, das sieht nicht gut aus...
+10112;;/shrug Hm, ich dachte ich hätte etwas gehört...
+10113;;/no ...
+10150;;Guten Tag. Bitte betreten Sie den Fahrstuhl, um zu ihrem gewählten Ziel zu gelangen
+10151;;Kann ich behilflich sein? Mitglieder mit Abonnement erhalten das Privileg, jeden VIP-Club betreten zu dürfen. Erwerben sie einfach ein Abonemment im Online Shop von 7Million. Damit erhalten Sie Zutritt zu allen VIP-Clubs der Stadt, in denen sie sich mit anderen exklusiven Mitgliedern treffen können, für VIPs reservierte Gegenstände erwerben und sich direkt an wichtige Orte in Paradise City begeben können.
+10152;;Kann ich behilflich sein? Mitglieder mit Abonnement erhalten das Privileg, jeden VIP-Club betreten zu dürfen. Erwerben sie einfach ein Abonemment im Online Shop von 7Million. Damit erhalten Sie Zutritt zu allen VIP-Clubs der Stadt, in denen sie sich mit anderen exklusiven Mitgliedern treffen können, für VIPs reservierte Gegenstände erwerben und sich direkt an wichtige Orte in Paradise City begeben können.
+10153;;Kann ich behilflich sein? Mitglieder mit Abonnement erhalten das Privileg, jeden VIP-Club betreten zu dürfen. Erwerben sie einfach ein Abonemment im Online Shop von 7Million. Damit erhalten Sie Zutritt zu allen VIP-Clubs der Stadt, in denen sie sich mit anderen exklusiven Mitgliedern treffen können, für VIPs reservierte Gegenstände erwerben und sich direkt an wichtige Orte in Paradise City begeben können.
+10154;;Tut mir leid, aber dir fehlt einfach ein echter Piraten-Ruf - so kannich dich hier nich reinlassen, nech? Da mussu wohl noch 'n büschen Ruf sammeln und deine Stelzen dann wieder herschwingen.
+10155;;Habbich nich heut schon mit die geschnackt? Komm wieder nach der nächsten Ebbe.
+10156;;Tut mir leid aber dein Level ist zu niedrig. Komm später nochmal vorbei wenn dein Level höher ist.
+10157;;Machs gut und viel Spaß mit deinem Begleiter.
+10200;;Willkommen zu unserem interaktiven Seefahrererlebnis Schiff!\n\nKomm rein, schau dich um, stell dich den Herausforderungen. Was, du hast noch kein Spiel gespielt? Na denn man tau, sei keine langweilige Landradde und stürz dich ins Abenteuer!
+10201;;Beim Klabautermann, du has'n paar Herausforderungen bestanden. Wir machen noch'n echten Seeman aus dir, nech? Nun nich' abschlaffen, weider geht's.
+10202;;Ichsachma, hass' schon 'n paar harte Nüsse geknackt. Aber hier gipps noch'n paar mehr davon, also weiter so, dann wissu mal 'n gedieg'ner Seefahrer, Herzilein!
+10203;;Nu hasses ja fass'! No' ein Herausforderung, dann hasse dich als mächtiger Glückspils bewiesen! Vielleich finns ja sogar 'n büsch'n Spielkrom!
+10204;;Nu hasses geschaff'! Hass' alle Herausforderung'n auf diesem Deck in Sack un den Spielkrom gefund'n. Das schaff nur 'n echten Freibeuter!
+10205;;Bevor du dein' Landrattenhinnern zur Schatzins'l schippern kann', setz' die Segel, mach' das Steuerrad los, finde die Karte, schnapp dir den Sextant'n un' nimm Kurs auf Booty Isle, har, har...
+10206;;Segel ist schon gesetzt.
+10207;;Das Steuerrad ist schon gelöst.
+10208;;Was willste? Krissu schon hin, hap zum tun un kann dir nich helf'n.
+10209;;Dizzie hat dich geschickt, was? Hat wohl vergess'n, die zu sag'n, dass ich praktisch unbesiegbar bin. Solls dich also wieder zum Vollhorst mach'n. Von mir aus!
+10210;;Ich kannich glaub'n, dass jemand, der so unerfahr'n is', mich im Zweikampf schlagen kann! Respekt, Leichtmatrose!
+10211;;Hahaha! Wussde ich doch, dass einer wie du nich' das Zeuch hat, mich wechzuhau'n. Zieh Leine un üb ersma büschn, damit'n echter Seehund aus dir werd'n tut.
+10212;;Sorry, Landradde, kann dir grad nich helf'n. Hab zum tun, wie du ja sies'. Komm' später wieder.
+10213;;Was? Dizzie denk', du hass' 'ne Schanse gegen mich? Ja, so'n Klütnkopp! Du hass' natülich keine Schanse, hass' du nich'. Aber Versuch mach' kluch.
+10214;;War wohl nich' mein Tach! Is mir no' nie passiert nich'. Is' das erse Mal, dass mich so'ne Landradde aufgemisch' hat. Schande auch!
+10215;;Ich sachs wirklich nich' gern, aber ich happs dir gesach'. Landradd'n ham mich no' nie wechgehaun un' wernse auch nie. Vielleich' beim nächsen Mal, Alter.
+10216;;Nich' jetz, Herzilein. Sieste nich', dass ich vor Arbeit nich' weiß, wo mir de Kopp steht?
+10217;;Ich hab nie was geg'n 'n gediegenen Kampf, aber ich muss dir sog'n, dassdu nie gewinn' wirs, wirste nich'. Siehst ja au' ganich wie'n Gewinner aus. Eher wie'n Goldfisch ohne Zähne.
+10218;;Dabei bin ich de besde Spieler inne Stadt un' auch annerswo! Wie kann das nu angeh'n? Schande auch! Du machs' mich fertich, machs' du mich!
+10219;;Eins sachich dir: was du brauchs', is'n büsch'n mehr Trening, 'n büsch'n Glück un' sons au' no' 'ne ganze Menge. Wenn du das alles hass', kannse wiederkomm'.
+10220;;Wassis? Ah, nee, nee, hab kein Zeit, bin beschäftig mit mein eignen Krom, annermal, min Jung'.
+10221;;Hassu das Spiel schoma gespiel'? Met Kinners leg ich mich nich' an. Gehn zu leich' kapott. Bissu stak genug für'n Kampf?
+10222;;Ich seh schon, du hassas Spiel schoma gespiel'. Un' schon ziemlich of'. Un' das richtich gud. Verfluch', ich hättes wiss'n müss'n. Nich' schlech', Alter.
+10223;;Happ dir ja gesach', das is hier nix für Anfängers. Also plärr ma' nich' rum hia, ja? Issa keine Überraschung, issas nich'. Ham wir dir alle im Vorraus gesach'.
+10224;;Wer sabbelt mich da vonne Seide an? Ah, du biss'. Bedaure, happ grad keine Zeit für dich. Vielleich' kann dir ein anner'n helf'n.
+10225;;Haben schon viele Leichtmatrosen versucht, mich' wechzuhau'n. Soll ich dir ma' was verrat'n? Sind alle gnadenlos untergegang'. Un' das wirsu auch. Glaubste nicht? Dann kämpf!
+10226;;Das hättich in mein ganzen Lehm nich' für möglich gehalt'n, nich'! Mein schlechter Ruf, für immer dahin, un' das wegen eine' Landradde wie du ein' biss'!
+10227;;Siehste, hass' ja nich' hör'n woll'n. Jetz' hassde dich selbs' zum Vollhorst gemach' und alle Seehunde und Landradd'n klopp'n sich aufe Schenk'l wegen dir. Geh heim un' üb noch'n büschen.
+10228;;Schatzi, ich will grad wiklich nix kauf'n. Geh un' lieg eim annern inne Ohr'n.
+10229;;Noch so ein Großmaul, was denk', er könnt mir das Seewasser reich'n. Tut mir leid, dass ich dein Luftschloss zerstör'n muss. Lass uns kämf'n!
+10230;;Wie kann das denn angeh'n?! Hädde niemals gedach', dass du eine Schanse gegen mich hab'n könn's. Jetz' kann ich mein Gesich' nie mehr öffenlich zeig'n.
+10231;;Weissu, 'n büsch'n Übung, dann hassde vielleich' 'ne Schanse. Spiel weiter un' komm' später wieder.
+10232;;Momentan gipps hier so einiges, was wichtiger is'. Vielleich' hat jemand anners Nerv, dir zu helf'n, Landradde.
+10233;;Fuchs, du hass' de Gans gestohl'n, \ngibb se wieda her, \ngibb se wieda her! \nSons' widdich de Jäga hol'n, \nmim Schießgewehr!\nDu, Herz'l, bisse Gans.
+10234;;Kann do' nich' angeh'n, dass ich hier als Klappskalli enden tu'. Sies gar nich' aus wie'n Fuchs, aber du spiel's wie einen.
+10235;;Alter, war do' kla' wie Alsterwasser, dass du hier als Dösbaddl vom Platz gehs'. Brauchs' einfach 'n büschn mehr Übung, dann kannse wiederkomm.
+10236;;Du hassoch scho'n Beil. Das reichoch ersma', oda nich'?
+10237;;Da gibs no $digits Beile, die was du frei mitnehm' kanns'.
+10238;;Du hassoch scho'n Kanon'nkug'l. Das reichoch ersma', oda nich'?
+10239;;Das Fischernetz is zu zerknüddl't. Unmöchlich, das aufzudrösl'n.
+10240;;Du läds' die falsche Kanone, Torfkopp.
+10241;;Die Kanone is gelad'n!
+10242;;Die Kanone hassu ja nu' schon abgeschoss'n.
+10243;;Hat schein's büschen Rost angesetz'. Is' wohl kapott.
+10244;;Du brauch' wohl'n Beil, wennde die Kist zerklopp'n wills'.
+10245;;Du brauchs' 'ne Kugel, wennde die Kanone abfeuern wills'.
+10246;;Hey, Landradde! \n\nDas Kanon'ndeck is nix für Leichtmatros'n. Lass mich dir'n büsch'n watt erklär'n, bevors böse ausgeht wie bei mir. \nHasse die Beile geseh'n? Sinnich nur schaf, sonnern au' schwer. Da kannse immer nu' eine von trag'n. Außerdem gipps die au' nich' ohne Ende, also aas nich' 'rum damit. \n\nGeh ersma achtern un' hol dir da'n Beil. Die vorne und die am Mastbaum kannse au' einfach so nehm'. \n\nViel Glück!
+10247;;Moin, min Jung! Willkomm' auf'm Kanon'ndeck. Dein Job isses, de feindliche Flodde auf Tauchgang zu schick'n, indem de die Kanon' fütters' un' denn abfeuern tus'.
+10248;;Moin, min Jung! \nWillkomm' auf'm Kanon'ndeck. \n\nDein Job isses, de feindliche Flodde auf Tauchgang zu schick'n, indem de die Kanon' fütters' un' denn abfeuern tus'. \n\nHasse die Tod'nschäd'l gesehn? Sobal' du eine von de Stellungen statkla' gemach' hass', wird de Tod'nschäd'l grün. Denn versuchse dir'n Kanon'nkugel zu greif'n un' anne Hindernisse vorbei zu komm', indem de dein Beil benutz'n tust, biss' de' bei de Kanone biss'. \nMi'm Rechtsklick lädtste, mit no' 'nem Rechtsklick feuerste. Haste beide abgefeuert, is' de annern Stellung statkla'. \n\nMach' so weiter, biss' de alle abgefeuert hass'.
+10249;;Alle Achtung! Du hass' deine erste Kanone abgefeuert. Nich' übel, Alter! Das erse Schiff geht bei die Fische. Denn man tau un' zu de nächse Kanone!
+10250;;Du wirs' immer besser. Nu' hasse auch dein' zweide Kanone abgefeuert! Und schon geht das zweite Schiff bei die Fische. Denn man tau un' zu de nächse Kanone!
+10251;;Bissu sicher, dassu in deim früher'n Lehm nich'n doller Hecht gewes'n biss'? Du hassas ja voll drauf! Das dritte Schiff geht auf Tauchfahrt. Denn ma' gleich zur letsd'n Kanone!
+10252;;Hurra! Du hassi alle abgefeuert und die ranzigen Rostkähne in die Tiefsee versenk'. Du biss' mir ja wirklich'n Doller, bissu wirklich.
+10253;;Viele Wegge führ'n zur Schatzins'l. Dat war er nich'. Vasuch 'ne annere Tür.
+10254;;
+10255;;
+10256;;
+10257;;
+10258;;
+10259;;
+20000;;
+20001;;Was kann ich für Sie tun?
+20002;;Kontrollieren Sie die Arbeitssicherheit?
+20003;;Gut, wir haben Sie erwartet.\nIch informiere alle über Ihre Ankunft.
+20004;;Macht nichts. Ich muss Sie mit jemand anderem verwechselt haben. Schönen Aufenthalt!
+20005;;Leute, die Arbeitssicherheit wird überprüft. Lasst den Kontrolleur seine Arbeit machen!
+20006;;Kein Problem, aber das Büro vom Boss ist tabu, auch für ihn!
+20007;;Hey, was ist denn mit den Monitoren los?
+20008;;FEUER! Ich muss hier raus...
+20009;;Ach, da sind Sie. Ich hoffe, Sie kommen voran. Kontrollieren Sie ruhig alles ganz genau.
+20010;;Hey! Das Büro ist tabu, auch für Sie!
+20011;;Ah, der Hut. Ja, Sie finden den Kerl in Zimmer Nummer 1.
+20012;;Was kann ich für Sie tun?
+20013;;Hallo! Wollen Sie Clubmitglied werden? Ich kann das Anmeldeformular sofort holen.
+20014;;Gute Wahl.
+20015;;Tut mir leid, das zu hören.
+20016;;Ja, ich beeile mich mit dem Anmeldeformular.
+20017;;Ah, der Hut. Ja, Sie finden den Kerl in Zimmer Nummer 2.
+20018;;"Fossil"" will also das Hare Green-Labyrinth erforschen... Ich werde ihm im Namen der Wissenschaft helfen. Könnten Sie das Rätsel dieser alten Vorrichtung lösen? Ich glaube, dass da eine Schlange drin versteckt ist. Ich hasse Schlangen."
+20019;;Waren in dieser Vorrichtung keine Schlangen versteckt? Nehmen Sie diese Karte und grüßen Sie Fossil von mir.
+20020;;Ich kann nichts für Sie tun.
+20021;;Ich warte schon ewig darauf, bedient zu werden. Bring mir hochprozentigen Fusel, sofort!
+20022;;Immer noch hier?
+20023;;Ich bin direkt vom Hunderennen im Greyhound Stadium gekommen. (Spricht über das Manipulieren von Rennen)
+20024;;Soll ich mich nach deinem Freund umsehen?
+20025;;Ich suche ihn doch schon. Nur Geduld.
+20026;;Das ist jetzt zu gefährlich!
+20027;;Mit diesem Ausweis kommen Sie in die Laborräume. Aber fassen Sie nichts an!
+20028;;Tut mir leid, aber ohne Ausweis darf ich Sie nicht in die Laborräume lassen.
+20029;;Ich habe die Tür schon aufgeschlossen.
+20030;;Dir fehlen ein paar Zutaten.
+20031;;Dir fehlt etwas.
+20032;;Dir fehlt die Kamera.
+20033;;Dieses Bild hast du schon mitgenommen.
+20034;;Dir fehlt das Rezept.
+20035;;Das ist eine wirklich seltene LP, die du suchst. Du hast einen guten Geschmack. Ich schau mal hinten nach, ob wir davon ein oder zwei Exemplare haben.
+20036;;Ich brauche etwas mehr Zeit.
+20037;;Scharnier fehlt.
+20038;;Schloss fehlt.
+20039;;Sensor fehlt.
+20040;;Dir fehlt eine Keycard.
+20041;;Diese Tür wird mithilfe eines Kartenlesers geschützt.
+20042;;Entschuldigung, ich muss mich um das Müllproblem kümmern.
+20043;;Kann ich etwas für Sie tun?
+20044;;Bei Ihren Mülltonnen hat jemand ein richtiges Chaos hinterlassen.
+20045;;Du hast $numbers korrekt eingegeben.
+20046;;Ist das Ihr Auto, das da gerade abgeschleppt wird?
+20047;;Entschuldigung. Ich bin gerade sehr beschäftigt...
+20048;;Kann ich bitte Ihren Mitgliedsausweis sehen? Sonst darf ich Sie nicht hereinlassen.
+20049;;Wie kann ich Ihnen helfen?
+20050;;Hier ist mein Mitgliedsausweis.
+20051;;"Dich schickt Frank Craps""? Endlich schickt er jemanden, um mir zu helfen. Danke. Geh zu ihm und sag ihm, dass es mir gut geht."" "
+20052;;Was willst du?
+20053;;Was war das? Ich glaube, ich habe etwas gehört!
+20054;;Hast du etwas gehört?
+20055;;Ich sehe besser mal nach.
+20056;;Sieh mal nach!
+20057;;Ich glaube, ich habe im Gang ein paar Ratten in der Nähe vom Lagerraum gesehen.
+20100;;Mein Bruder Benjamin ist wirklich ein Loser. Er gewinnt nie, wenn er gegen mich spielt.
+20101;;Dich hat mein Bruder Benjamin geschickt, oder? Du schlägst mich ganz sicher nicht!
+20102;;Ich habe doch schon gesagt, dass ich dabei bin!
+20103;;Klar, ich würde sehr gern ein paar Körbe werfen!
+20104;;Maria würde mich sehr gern in ihrer Bande dabeihaben. Überzeug mich und ich bin dabei.
+20105;;Angeblich möchte dieses Mädchen mich in seiner Bande haben und es hat dich geschickt, um mich zu überzeugen, oder?
+20106;;Warum behelligst du mich überhaupt damit?? Okay, okay, dann streng dich an...
+20107;;"Interessiert dich eine Ausgabe von ""Eine Nacht in..."" Was? Barton hat dich geschickt?! Dieser miese...!"
+20108;;Je erfolgreicher ich werde, desto mehr brauch ich eine - Bande. Wie erfolgreich bist du?
+20109;;In diesem Leben musst du kämpfen, um dir deinen Platz zu verdienen. Kannst du dafür kämpfen?
+20110;;Alles, was ich kaufe, ist alt und riecht komisch. Vielleicht habe ich deshalb keine Bande. Hey, du riechst auch komisch!
+20111;;Ich muss zuerst herausfinden, welcher Tisch der richtige ist!
+20112;;1
+20113;;2
+20114;;3
+20115;;4
+20116;;5
+20117;;6
+20118;;7
+20119;;8
+20120;;9
+20121;;10
+20122;;11
+20123;;12
+20124;;13
+20125;;14
+20126;;15
+20127;;Entschuldige. Siehst du nicht, dass ich beschäftigt bin? Geh jemand anders auf den Keks!
+20128;;Was? Wer bist du? Maria? Makkaroni?? Käse??? Du... äh... hast mich hier nicht gesehen, okay? Ich kenne diese Ladies nicht. Wir haben uns... äh... nur unterhalten. Du kannst NIX beweisen! Unsere Unterhaltung hier findet gar nicht statt, verstanden? Sag Maria, dass ich nicht hier war, okay...?
+20129;;Was? Schon wieder? Irgendjemand veranstaltet dauernd Chaos bei den Mülleimern... Den erwisch ich... verlass dich drauf!
+20130;;Ein Gig? Du lieber Himmel! Das ist seine größte Sorge? Sag meinem Manager, dass ich zu sehr mit der Rettung der Welt beschäftigt bin.
+20131;;Dieser Safe ist mit dem Keycard-Lesegerät gesichert.
+20132;;Computer: Es wird nach einer Tischreservierung gesucht... Keine Informationen gefunden!
+20133;;Es scheint eine Geheimtür zu geben. Die ist aber momentan verriegelt.
+20134;;Klick. Eine Geheimtür ist entriegelt worden.
+20135;;Zutritt verboten. Nur für Mitglieder.
+20136;;Hör auf mich zu nerven. Ich bin an deiner Anfrage nicht interessiert.
+20137;;Was war das?
+20138;;Eine Moment noch! Ich bin sicher, ich finde die Broschüre.
+20139;;Guten Abend. Willkommen bei Paradise Pizzas. Womit kann ich dienen?
+20140;;Eine große Party! Einen Moment, ich suche mal unsere Broschüre für besondere Anlässe.
+20141;;Ich möchte die Pizzeria gerne für eine Party nächste Woche anmieten. Gibt es für so einen Anlass besondere Sachen im Angebot?
+20142;;Es gibt nichts Interessantes zu fotografieren.
+20143;;Ich würde gern die Bestellung abholen, die ich aufgegeben habe.
+20144;;Eine Bestellung? Daran kann ich mich gar nicht erinnern, aber ich schau mal nach.
+20145;;Ich bin unterwegs.
+20146;;Hey du, weißt du zufällig, wer auf dem Parkplatz jeden Tag so ein Chaos anrichtet? Ich mache das nicht mehr sauber, das kannst du glauben...
+20147;;Guppy hat also wieder jemanden gefunden, der für ihn einspringt. Welche Ausrede hat er denn diesmal? Ach, egal. Ich kann jeden schlagen.
+20148;;Verloren! Gegen dich - ein absolut unbeschriebenes Blatt. Unglaublich!
+20149;;Ich hatte es gesagt. Ich kann jeden schlagen.
+20150;;"Wer bist du? Was, One Coin"" schickt dich? Er will, dass ich seiner Bande beitrete, damit er noch besser wird? Da musst du mich aber überzeugen..."
+20151;;"Sag One Coin"", dass ich dabei bin."
+20152;;"Sag One Coin"", dass er jemanden braucht, der überzeugender ist."
+20153;;"Was glaubt One Coin"" eigentlich, wer er ist? Ich in seiner Bande? Niemals! Oder kannst du mich überzeugen, bei ihm mitzumachen?"
+20154;;"So eine Beleidigung! Einen Anfänger vorzuschicken, anstatt selbst zu erscheinen! Was sieht One Coin"" in dir? Na ja, mal sehen, ob du dich gegen ""Button Masher"" behaupten kannst."
+20155;;-hicks-\nWas willst du von mir?\n-hicks-\nSiehst du nicht, dass ich beschäftigt bin? Du suchst was? Eine Flasche Wein?\nWarum glaubst du, ich könnte so was Exquisites haben wie... Ach, Bepi schickt dich? Dann nimm, hier.\nUnd grüß Bepi von mir.
+20156;;-hicks-\nWas willst du von mir?\n-hicks-\nSiehst du nicht, dass ich beschäftigt bin?
+20157;;Dieses Objekt ist mit einem komplizierten Schloss geschützt. Ich kann es nicht öffnen!
+20158;;Du bist also ein Freund von Big Sammy'. In dem Fall schließe ich meinen versteckten Safe für dich auf. Finden musst du ihn aber noch allein!
+20159;;"Solche Informationen sind nicht gratis. Der Umzug des Bürgermeisters ist ein großes Ereignis und niemand will, dass ihr Ganoven die Party kaputt macht! Hier ist mein Preis: Ich sammle seltene Briefmarken, zum Teil als Geldanlage. Es gibt einen Satz Marken, den ich sehr gern hätte. Er wurde zur Erinnerung an den berühmten Baseballspieler Payload"" Jones herausgebracht. Die Marken wurden wegen Jones' Bestechungsskandal aus dem Verkehr gezogen. Die Barkeeper rücken die Marken nicht heraus - aus Angst, sie direkt an die Polente zu verkaufen! Bring mir alle 3 Briefmarken, dann gebe ich dir die Sicherheitspläne für den Umzug. Abgemacht?"
+20160;;Du machst das bisher ganz gut, aber ich weiß, dass du es noch besser kannst.
+20161;;Ah, du hast sie alle für mich besorgt. Ausgezeichnet!
+20162;;Ich habe alle Briefmarken gefunden, die du wolltest.
+20163;;Sehr gut! Hinter diesen kostbaren Marken war ich eine ganze Weile her. Als Gegenleistung bekommst du die versprochenen Sicherheitspläne! Bewahr sie sicher auf!
+20164;;Ach du lieber Gott! Ich war in Gedanken so bei der Pilgerreise, dass ich den Termin der Messe verschwitzt habe. Ich kehre sofort zurück, um meine Gemeinde nicht zu enttäuschen.
+20165;;Sind Sie Pater Virgil? Schwester Venus sucht Sie verzweifelt. Ich soll Sie daran erinnern, dass für heute die Messe in der Kathedrale angesetzt ist.
+20166;;Die Sonne schien heute mit solcher Kraft und das Meer hatte eine unglaubliche Farbe. Ist dir das aufgefallen? Die Welt ist ein wundervolles, von Gott geschaffenes Kunstwerk.
+20167;;Es ist der Stillstand, der dich letztlich umbringt, und nicht der Ehrgeiz.
+20168;;Als Rockstar habe ich zwei Instinkte: Ich will Spaß haben und die Welt verändern. Ich bin in der Lage, beiden Instinkten zu folgen. Mir war aber nicht klar, dass es nur 30 Minuten bis zum Gig sind. Danke, dass du mich daran erinnert hast.
+20169;;Entschuldigung, bist du Bobo? Dein Gig fängt in 30 Minuten an und dein Manager sucht dich verzweifelt.
+20170;;Halt den Verkehr auf!\n\nRock and Roll!
+20171;;Mir ist langweilig, den ganzen Tag vor diesem Gebäude zu stehen. Ich brauche etwas, das mir die Zeit vertreibt. Ich denke, ein unauffälliger MP3-Player wäre genau das Richtige. Wenn du mir einen besorgst, hab ich vielleicht Lust, dir zu helfen.
+20172;;Ein schönes Modell. Diesen MP3-Player entdecken meine Bosse nicht. Die nehmen sich selbst viel zu ernst. Sie sagen, wir Wächter dürfen in keiner Weise abgelenkt werden. So eine Paranoia!
+20173;;Hier ist dein MP3-Player.
+20174;;"Sag deinem Boss, dass mir das Geschenk"" gefällt und dass ich kooperieren werde."
+20175;;Dieser Teppich war das Herzstück des Raums.
+20176;;Okay. Der alte Mann hat mir gesagt, ich soll einen beliebigen Teppich im Haus nehmen. Sobald ich den Teppich habe, spreche ich mit Walter. Aber der Teppich, Mensch. Es war wichtig, ihn zu finden!
+20177;;Sind Sie Herr Labouski? Walter hat mir aufgetragen, Sie zu suchen. Er macht sich Sorgen um Sie und möchte, dass Sie zu ihm zurückkehren.
+20178;;Die Geschichte ist lachhaft.
+20179;;Wenn du mir wirklich einen Gefallen tun willst, besorg mir einen starken Cocktail!
+20180;;Fantastisch! Du hast mir im Handumdrehen mein Lieblings-Ale besorgt! Na dann Prost!
+20181;;Ich habe eine Weile gebraucht, aber dein absolutes Lieblings-Ale gefunden. Genieß es!
+20182;;Wow, das Ale ist diesmal ganz besonders gut. Könnte jemand dafür sorgen, dass sich nicht alles dreht?
+20183;;Beklau den außer Gefecht gesetzten Wächter.
+20184;;Ich sehe Musik...
+20185;;Ich bin ein Schauspieler, kein Fahrer! Ich bin nicht schuld! Okay, ich habe die Schlüssel für den Geldtransporter im Geldtransporter eingeschlossen. Aber wieso ist das meine Schuld?\n\nHilf mir! Ohne die Schlüssel schlägt Waves Plan fehl und ich bin ein toter Mann. Wenn du in den Wagen einbrichst und die Schlüssel besorgst, kriegt Wave das gar nicht mit und alles ist, wie es sein soll.\n\nBesorg mir die Schlüssel und sag Wave, dass alles in Ordnung ist. Ich bin bereit, auf sein Kommando loszulegen!
+20186;;Vielen Dank! Wave hätte meiner Karriere ein jähes Ende bereitet.
+20187;;Es war nicht leicht, aber hier sind die Wagenschlüssel.
+20188;;Danke noch mal. Ich muss jetzt los!
+20189;;Fang mich doch!
+20190;;Du suchst nicht gründlich genug!
+20191;;Du musst schneller sein, um mich zu fangen!
+20192;;Ich bin dir immer einen Schritt voraus!
+20193;;Gib dir mehr Mühe!
+20194;;Du hast mich fast gehabt!
+20195;;Endlich hast du mich erwischt! Aber du hast lange gebraucht. Du wirst wohl alt.
+20196;;Entschuldigung, einer der Geisterbahnwagen scheint stecken geblieben zu sein. Könnten Sie sich das vielleicht anschauen?
+20197;;Ja, das passiert von Zeit zu Zeit. Setzen Sie Ihre Tour fort, ich kümmere mich darum.
+20198;;Sehr gut gemacht! Du lernst schnell!
+20199;;Nicht schlecht, aber du kannst es noch besser! Mit ein bisschen Übung bist du bald ein Profi!
+20200;;Entschuldigung, ich glaube, ich habe hier gestern mein Portemonnaie verloren. Hat es vielleicht jemand gefunden?
+20201;;Ich schaue mal in unseren Fundsachen nach. Ich bin gleich wieder zurück.
+20202;;Was willst du von mir? Ich weiß nichts über dieses Hippy Gum, von dem du da redest. Geh jemand anders auf die Nerven!
+20203;;Ich weiß, dass du wertvolle Informationen darüber hast, wo man Hippy Gum herbekommen kann. Also raus mit der Sprache, sonst...
+20204;;Okay, okay. Vielleicht habe ich etwas für dich. Schau in Neptuns Kiste nach. Mehr kann ich auch nicht sagen. Jetzt lass mich in Frieden.
+20205;;Ich habe dir schon alles gesagt, was ich weiß!
+20206;;Es ist schon kaputt!
+20207;;Ich störe ungern, aber irgendetwas hat die Toilette verstopft und jetzt läuft sie über.
+20208;;Oh je! Das zweite Mal in dieser Woche. Ich sehe mir das an. Danke!
+20209;;Ich möchte über 7.000.000 Dollar auf die Stimato Stallions setzen.
+20210;;Eine so hohe Wette muss genehmigt werden. Dazu muss ich telefonieren. Würden Sie bitte hier warten? Ich bin in einer Minute zurück.
+20211;;Diese Tür scheint abgeschlossen zu sein. Ich kann sie gerade nicht öffnen!
+20212;;Könnten Sie den Namen der Person nachschauen, die 1961 hier in Apartment 10b gewohnt hat?
+20213;;Nichts ist unmöglich. Es sind nur ein paar Anrufe notwendig.
+20214;;Ich freue mich zwar über deine Hingabe, junger Mitbürger, aber die Kirche ist wegen Renovierungsarbeiten geschlossen. Ich muss dich leider bitten, die Kirche zu verlassen. Sie ist momentan kein sehr sicherer Ort.
+20215;;Sind Sie der neue Pfarrer?
+20216;;Ja, ich wollte hier alle begrüßen und hatte bisher noch nicht beim Restaurator vorbeigeschaut.
+20217;;Er wird sich freuen, Sie kennenzulernen.
+20218;;Tut mir leid. Ich bin sehr beschäftigt und kann Ihnen nicht helfen. Hier muss irgendwo Klebstoff herumliegen, und die Werkbank da drüben ist gerade frei. Also können Sie das Fenster selbst reparieren, wenn es dringend ist.
+20219;;Hi. Ich suche verzweifelt nach einem Geschenk für meinen Vater. Ich möchte ihm etwas Besonderes geben und brauche deine Hilfe. Hilfst du mir?
+20220;;Das sieht nett aus, aber ich glaube, es ist nicht das richtige Geschenk.
+20221;;Schon viel besser, aber leider noch nicht das Richtige.
+20222;;Das ist perfekt! Da wird er sich freuen!
+20223;;Freut mich, dass ich helfen konnte.
+20224;;Vielen Dank! Du warst eine große Hilfe. Daddy wird begeistert sein!
+20225;;Such bitte weiter. Ich bin sicher, dass du hier irgendwo das richtige Geschenk finden kannst.
+20226;;Dieses Objekt ist mit einem Schalter geschützt.
+20227;;Anscheinend ist dieses Objekt stecken geblieben.
+20228;;Ich bin ein Geist. Huh, huh...
+20229;;Dieser Server wurde bereits gehackt.
+20230;;Alles Verlorene ist dazu da, gefunden zu werden. Keine Sorge!
+20231;;Ich habe ein komisches Rumpeln gehört, mich umgedreht und festgestellt, dass mein einziger Ausgang blockiert ist.
+20232;;Ich habe es geschafft, die Tür zu öffnen, damit du endlich aus dem Labyrinth herauskommst.
+20233;;Danke. Ich hätte es zwar auch alleine geschafft, aber danke.
+20234;;Scheint abgeschlossen zu sein.
+20235;;Der Regisseur wird mich niemals gehen lassen.
+20236;;Ich habe ihn gerade gefragt, und er gibt dir 5 Minuten Pause.
+20237;;Super. Dann kann ich zu Jonny!
+20238;;Ich bin auf dem Weg zu Jonny. Ich habe keine Zeit für dich.
+20239;;Jonny braucht meine volle Aufmerksamkeit. Ich kann nicht mal das Drehbuch suchen, an dem ich gerade arbeiten soll. Wenn du es für mich suchst, kann ich die Beobachtung der Tür mal unterbrechen.
+20240;;Ich habe das Drehbuch gefunden, das du gesucht hast.
+20241;;Vielen Dank! Ich mache kurz Pause, lese das Drehbuch... Sag niemandem, dass ich meinen Posten verlassen habe, okay?
+20242;;Ich haue ab, um das Drehbuch zu lesen.
+20243;;Meine Mädchen machen sich für die nächste Szene bereit.
+20244;;Mein Mädchen macht sich für die nächste Szene bereit.
+20245;;Hansel Bedems ist hier, um die Drillinge zu fotografieren. Er hat es eilig und nicht viel Zeit für die Fotos.
+20246;;Hansel Bedems! Wenn das so ist, sorge dafür, dass die Mädchen ihn sofort sehen und ihr Bestes geben.
+20247;;Hansel Bedems! Wenn das so ist, sorge dafür, dass das Mädchen ihn sofort sieht und ihr Bestes gibt.
+20248;;Ist die Foto-Session schon vorbei?
+20249;;Ich versuche bei Interviews möglichst viel zu lügen. Das ist umgekehrte Psychologie. Wenn ich lüge, drucken Sie die Wahrheit.
+20250;;Ich liebe die Schauspielerei. Sie ist viel wirklicher als das Leben.
+20251;;Betätigter Hebel (1/6).
+20252;;Betätigter Hebel (2/6).
+20253;;Betätigter Hebel (3/6).
+20254;;Betätigter Hebel (4/6).
+20255;;Betätigter Hebel (5/6).
+20256;;Betätigter Hebel (6/6).
+20257;;Vielen Dank für deine große Hilfe hierbei. Ich kann für später ein Duplikat der Karte herstellen. Falls du so was brauchst, sag Bescheid.
+20258;;Du hast ein Kartenduplikat erwähnt. Ich hätte gern eines.
+20259;;Absolut kein Problem.
+20260;;Kind, gibt es etwas, wobei ich dir helfen könnte?
+20261;;Vater, ich habe gesündigt und möchte beichten.
+20262;;Dann folge mir in den Beichtstuhl und beichte deine Sünden.
+20263;;Ich frage mich, wofür dieses Objekt ist.
+20264;;Du also bist die Person, die mich schlagen will. Ich glaube, diesen Tag werden wir nie erleben!
+20265;;Ich kann nicht glauben, dass jemand wie du mich geschlagen hat!
+20266;;Ich habe doch gesagt, dass mich keiner schlägt! Loser!
+20267;;Du bist geschickt worden, um mich zu schlagen? Hast du dieses Spiel überhaupt schon mal gespielt?
+20268;;Ich bin von deinen Fertigkeiten sehr beeindruckt.
+20269;;Du musst lange üben, um mich zu schlagen.
+20270;;Du wirst mich nie schlagen. Das hier ist Zeitverschwendung.
+20271;;Du warst ein würdiger Gegner. Ich bin beeindruckt von deinen Fertigkeiten.
+20272;;Ich wusste es, du bist eine Zeitverschwendung.
+20273;;Ich kann dir gerade nicht helfen.
+20274;;Siehst du nicht, dass ich gerade beschäftigt bin?
+20275;;Es bleibt nur wenig Zeit! Hast du dir was ausgedacht?
+20276;;Ein perfekter Plan!
+20277;;Beeil dich. Die Mädchen schöpfen langsam Verdacht.
+20278;;Es hat wieder funktioniert! Du bist ein Genie. Vielen Dank für deine Hilfe!
+20279;;Ich bin mitten in einem Date.
+20280;;Mein Date wird jeden Moment zurück sein.
+20281;;Siehst du nicht, dass ich klatschnass bin? Ich muss mich sauber machen.
+20282;;Ich bin mitten in einem Date.
+20283;;Mein Date wird jeden Moment zurück sein.
+20284;;Siehst du nicht, dass ich klatschnass bin? Ich muss mich sauber machen.
+20285;;Nimm Jones' Diagramm.
+20286;;Meine Muse hat mich verlassen! Ich kann meine Muse nicht finden!
+20287;;Dein Auftritt beginnt jeden Moment. Ich soll dir ausrichten, dass du rechtzeitig zurück sein sollst, damit dein Publikum nicht enttäuscht ist.
+20288;;Zum Glück habe ich meine Muse gefunden und bin jetzt für meinen Auftritt bereit!
+20289;;Schatzi, ich habe heute keine Lust. Tut mir leid.
+20290;;Du hast Glück. Ich habe heute Lust, fotografiert zu werden. Schieß los!
+20291;;Ich habe es eilig. Ein andermal vielleicht.
+20292;;So jemand Charmantes wie du darf mich jederzeit fotografieren.
+20293;;Ich fühle mich heute nicht so fotogen. Lieber nicht.
+20294;;Es ist mir ein Vergnügen!
+20295;;Wenn es dir nichts ausmacht, möchte ich das lieber nicht.
+20296;;Für dich mache ich eine Ausnahme. Aber verkauf es nicht auf eBay!
+20297;;Natürlich nicht! Wer bist du eigentlich?
+20298;;Zeig mich von meiner guten Seite, ja?
+20299;;Siehst du nicht, dass ich keine Lust habe?
+20300;;Ja, warum nicht? Leg los!
+20301;;Nein. Tut mir leid, Schätzchen.
+20302;;Bevorzugst du eine bestimmte Pose?
+20303;;Ich kann Ihnen nur so viel sagen: Wir suchen nach giftigen Abfällen, die möglicherweise in ganz Ironbride abgeladen worden sind. Wir sind noch nicht sicher, also erzählen Sie es niemandem.
+20304;;Es tut mir sehr leid, aber ich darf über diese Untersuchungen nichts erzählen.
+20305;;Ich bin nicht sicher, ob ich Ihnen das einfach so sagen darf. Haben Sie gute Argumente dafür, warum ich so sensible Informationen mit Ihnen teilen sollte?
+20306;;Früher oder später finden Sie es ja ohnehin heraus: In ganz Ironbride ist Sondermüll entsorgt worden. Zumindest untersuchen wir den Fall gerade.
+20307;;Wie gesagt, es tut mir schrecklich leid, aber ich darf zu unserer Arbeit keine Informationen weitergeben.
+20308;;Ich werde es nicht tun - basta!
+20309;;Du hast dich angestrengt und deinen Vorschlag gut rübergebracht. Der Deal steht.
+20310;;Ich fürchte, du musst dich mehr ins Zeug legen.
+20311;;Wenn du mich schlägst, steht der Deal!
+20312;;Schlag mich mit fairen Mitteln und der Deal steht.
+20313;;Ich bin nicht sehr beeindruckt.
+20314;;Kannst du Argumente finden, die gut genug sind?
+20315;;Ich verstehe, was du meinst. Du hast einige gute Argumente gebracht.
+20316;;Ich bin immer noch nicht überredet. Sorry, nein.
+20317;;Lass uns zocken, okay?
+20318;;Du bist eine harte Nuss! Der Deal steht.
+20319;;Ich fürchte, du musst dich mehr anstrengen. Vielleicht beim nächsten Mal.
+20320;;Scharfes Chilipulver in den Kaffee gemengt.
+20321;;Ah, Kaffee regiert meine Welt.
+20322;;Kein Kaffee? Wie konnte das passieren? Was soll ich denn jetzt machen?
+20323;;Dein Daddy schickt mich. Er möchte, dass du aufhörst herumzualbern und dass du zu deiner Mama zurückkehrst. Hier sind deine Karten, und jetzt geh!
+20324;;Oh ja, meine Pokidokie-Karten! Vielen Dank. Ich muss dann los...
+20325;;"Ich suche eine seltene LP: Trainway to the Country"". Ein Freund von mir glaubt, Sie könnten sie haben."
+20326;;Oh je, die Zeit vergeht im Fluge. Es gibt so viel zu tun. Ich weiß gar nicht, wo ich anfangen soll!
+20327;;Der Müll ist bereits ausgeschüttet worden!
+20328;;Sieht aus, als hätte 'Lil Angelo diese Leiter benutzt, um zu flüchten.
+20329;;Frank sucht dich in der ganzen Stadt! Er schickt mich, um dir zu helfen.
+20330;;Ich finde - hicks - du solltest deine Tasche erst etwas leeren - hicks.
+20331;;Was? Willst du mich berauben? - hicks - Von diesen Dingern hast du doch schon eins!
+20332;;Da ist nichts von Interesse!
+20333;;Vielen Dank! Du warst eine große Hilfe.
+20334;;Dann ist die Sache geregelt. Sag Maria, dass ich dabei bin.
+20335;;Das war schlechte Überzeugungsarbeit. Sag Maria, nächstes Mal soll jemand kommen, der fähiger ist.
+20336;;Somit hätten wir eine Bande. Sag Maria, sie kann auf mich zählen.
+20337;;Bist du sicher, dass du die richtige Person bist, um mich zu überzeugen?
+20338;;Was, ich habe verloren? Du kannst jetzt zu Maria zurück. Du hast deinen Job erledigt. Ich bin dabei.
+20339;;Ich wusste es, sobald ich dich gesehen habe. Du bist nur ein Angeber!
+20340;;Das könnte jemand bemerken.
+20341;;Das Ding geht nicht mehr aus!
+20342;;Von diesen Dingern habe ich doch schon eins! Und wie schon gesagt finde ich, das ist nicht das richtige Geschenk. Aber ich heb es für dich auf!
+20343;;Von diesen Dingern habe ich doch schon eins! Das hier ist immer noch nicht ganz richtig. Es sieht schwer aus. Am besten lässt du es bei mir.
+20344;;Na, das sieht interessant aus!
+20345;;Danke. Guten Aufenthalt.
+20346;;Oh, ich verstehe. Du bist wirklich gut. Ich bin dabei!
+20347;;Sieht so aus, als müsstest du ein bisschen trainieren, bevor du mich erneut herausforderst.
+20348;;Jetzt weiß ich, dass du ein Kämpfer bist. Sag Belle, dass sie auf mich zählen kann!
+20349;;Das nennst du Kämpfen? Ich hoffe, das war nur die Aufwärmrunde.
+20350;;Es sieht so aus, als hätte ich eine würdige Bande gefunden. Geh und sag Belle, dass ich dabei bin.
+20351;;Ich rieche vielleicht komisch, aber zumindest kann ich dieses Spiel spielen!
+20352;;Sieht so aus, als ob ein schwerer Gegenstand auf den Untersatz passt.
+20353;;Anscheinend ist ein Mechanismus ausgelöst worden.
+20354;;Klingt so, als hätte sich eine große Tür geöffnet!
+20355;;Beeil dich! Zieh den zweiten Hebel!
+20356;;Lass sie in Frieden ruhen.
+20357;;Du benötigst die sterblichen Überreste eines Linkin-Familienangehörigen.
+20358;;Du benötigst die sterblichen Überreste eines Maher-Familienangehörigen.
+20359;;Du hast schon die sterblichen Überreste eines Linkin-Familienangehörigen.
+20360;;Du hast schon die sterblichen Überreste eines Maher-Familienangehörigen.
+20361;;Du hast die Überreste in diesem Sarg schon ausgetauscht.
+20362;;Der stille Alarm ist ausgelöst worden. Nur noch $seconds, bis die Wächter eintreffen.
+20363;;Computer: Es wird nach einer Tischreservierung gesucht... Information gefunden!
+20364;;Bitte gib den korrekten vierstelligen Code ein! $digits schon eingegeben.
+20365;;Du hast $digits korrekt eingegeben.
+20366;;Dir fehlt Papier.
+20367;;Dir fehlen Streichhölzer.
+20368;;Das sollte genügen, um jemanden eine Weile abzulenken.
+20369;;Entschuldigung. Ich habe Rauch aus Ihrer Küche kommen sehen.
+20370;;Was, Rauch? Nicht schon wieder... Wenn er unsere Küche wieder in Brand gesetzt hat, feuere ich unseren Möchtegern-Koch!
+20371;;Ich suche weißen Pfeffer, aber ich habe keinen gefunden. Könntest du mir welchen besorgen?
+20372;;Natürlich. Gar kein Problem.
+20373;;Hast du deine Meinung geändert?
+20374;;Ich glaube, einer Ihrer Aufzüge ist kaputt. Die Tür geht nicht auf.
+20375;;Danke, ich kümmere mich sofort darum.
+20376;;Ich weiß nicht, ob dieses hier richtig ist.
+20377;;Entschuldigung, aber momentan sind alle Zimmer belegt.
+20378;;Das Notenblatt ist schon ausgewechselt worden.
+20379;;Erster Sicherheitscode eingegeben. Du hast jetzt $seconds, um den zweiten Code einzugeben!
+20380;;Diese Konsole ist ausgeschaltet worden.
+20381;;Sicherheitstür aufgeschlossen.
+20382;;Der korrekte vierstellige Code: $digits
+20383;;Es brennt! Ich fasse das nicht an!
+20384;;Diese Bilder sind schon ausgetauscht worden!
+20385;;Hast du die neuesten Nachrichten gelesen? Archäologen haben aromatisierte Teerklümpchen gefunden, die prähistorische Menschen gekaut und ausgespuckt haben.\nSie werden als Beweis für die Existenz einer frühen Baseball-Liga gewertet.\n\nUnglaublich, oder?
+20386;;Tut mir leid. Dieser Bereich ist gesperrt. Hier dürfen nur Mitglieder des wissenschaftlichen Teams herein. Wie sind Sie überhaupt hierhergekommen?
+20387;;Entschuldigung, aber momentan sind alle Zimmer belegt.
+20388;;Entschuldigung. Hier haben nur Gäste in Abendkleidung Zutritt.
+20389;;Du hast $minutes / $seconds Objekte zerstört.
+20390;;Muskelkraft reicht nicht aus, um das hier zu zerstören.
+20391;;Wir brauchen mehr Geld. Geh zurück und hol noch welches!
+20392;;Ah, so ist's schon besser! Das sollte genug sein. Danke für deine Hilfe.
+20393;;So weit ich sehe, hast du kein Geld dabei. Geh zurück und besorg welches, okay?
+20394;;Der Duft von Geld. Wunderbar!
+20395;;Du hast die gefälschten Seiten schon hinzugefügt.
+20396;;Du musst alle 12 Bände des Almanachs kopieren.
+20397;;Du musst alle 12 Bände des Almanachs zurückbringen.
+20398;;Dieser Kanister scheint leer zu sein.
+20399;;Welch wundervolles Kunstwerk.
+20400;;Der Van ist abgeschlossen. Such jemanden, der den Wagen für dich öffnet.
+20401;;Der Kurator hat mich wegen einer dringenden Lieferung kontaktiert. Hier ist die Bestellung.
+20402;;Ich kann den Van nur für eilige Lieferungen aufschließen. Wenn es nicht dringend ist, kann ich nichts für dich machen.
+20403;;Wenn du noch was brauchst, lass es mich wissen.
+20404;;Was machst du hier? Raus hier, sonst rufe ich die Polizei!
+20405;;Ich hatte dich doch gewarnt! Nehmt den Eindringling fest!
+20406;;Du hast die Skulptur schon ausgeschmückt.
+20407;;Wer bist du denn? Ein Niemand, der glaubt, dass ich zu schlagen bin. Pah! Auch wenn du dein Bestes gibst, hast du keine Chance.
+20408;;Bin ich die Touristeninformation? Zieh Leine.
+20409;;Dein Bestes war besser, als ich dachte! Respekt! Den hast du dir verdient.
+20410;;Das war dein Bestes? Das war schlechter, als ich dachte! Schäm dich! Und trainier ein bisschen mehr.
+20411;;Du hast wirklich Nerven, mich zu einem Spiel herauszufordern! Bist wohl ein Draufgänger, was?
+20412;;Seh ich aus wie die Heilsarmee? Geh jemand anders belästigen!
+20413;;Du elender Glückspilz! Das war eine Riesenshow für die Zuschauer. Gut gemacht!
+20414;;Ich wusste, dass du es nicht drauf hast, du Pfeife. Geh noch ein bisschen üben, bevor du mit den großen Jungs spielst, okay?
+20415;;Öffentliche Demütigung ist immer unterhaltsam, solange man nicht selbst der Gedemütigte ist. Deshalb habe ich ja nichts zu befürchten.
+20416;;Wenn Sie juristischen Rat benötigen, melden Sie sich während der Öffnungszeiten in meinem Büro.
+20417;;Es gibt wohl für alles ein erstes Mal. Du hast gut gespielt. Glückwunsch!
+20418;;Kein überraschendes Ergebnis! Ich hatte recht: Öffentliche Demütigung ist unterhaltsam. Danke für dieses Vergnügen.
+20419;;Ich bin generell für alles zu haben, womit man eine Nacht herumbringen kann, egal ob Gebet, Fusel oder Duelle!
+20420;;Lass mich dir einen guten Rat geben: Die beste Rache ist großer Erfolg!
+20421;;Jeder kann mal einen Fehler machen. Schwer zuzugeben, aber leicht zu vergessen. Du hast gegen den Besten verloren. Das war keine Überraschung.
+20422;;Die Leute behaupten oft, ich sei ein Glückspilz. Glück ist nur notwendig, um im richtigen Moment die Chance zu bekommen, sich zu verkaufen. Wenn der Moment da ist, muss man Talent haben und es beweisen. Tut mir leid. Nächstes Mal vielleicht.
+20423;;Mir tun Leute leid, die keine Herausforderungen suchen. Sie wachen morgens auf und viel spannender als das wird ihr Tag nicht mehr.
+20424;;Tut mir leid. Wir haben schon drei.
+20425;;Eigentlich glaube ich nicht an Motivation. Bei dir aber schon. Du hast mich ganz fair besiegt. Glückwunsch!
+20426;;Harte Arbeit, Ausdauer und Disziplin: Das alles ist nötig, wenn man kein Talent hat. Tut mir leid. Nächstes Mal vielleicht.
+20427;;Zum Teil ist das Geschäft wie Magie. Man versteht nicht, wie es funktioniert. Los, zeig mir, wie deine Zaubertricks funktionieren!
+20428;;Das ultimative Mysterium ist man selbst.
+20429;;Was ich habe? Kein gutes Aussehen, kein Geld, keine Erziehung. Nur Talent. Du aber scheinst mehr Talent zu haben. Gut gespielt!
+20430;;Wahrer Erfolg ist nicht ein Sieg bei einem Duell. Du hast alles gegeben und es hat nicht gereicht. Kopf hoch!
+20431;;Habe ich dich richtig verstanden? Du willst, dass ich die Stadt verlasse, wenn du gewinnst? Das wird nie passieren! Niemand sonst hat meine Fertigkeiten!
+20432;;Du musst mich mit jemand anders verwechselt haben.
+20433;;Ich habe deine Fertigkeiten unterschätzt. Dann muss ich wohl die Stadt für immer verlassen.
+20434;;Ha! Wie ich gedacht hatte: großes Mundwerk und nichts dahinter. Loser.
+20435;;Das ist nicht wenig, was du möchtest. Pass auf: Wenn du gewinnst, gebe ich dir vielleicht ein paar wertvolle Informationen.
+20436;;Entschuldigung. Ich habe Pause und schnappe etwas frische Luft. Komm nach meiner Pause wieder, okay?
+20437;;"Ich kann nur so viel sagen: ""Die Gesellschaft"" unterstützt uns sehr bei dem Immobilien-Deal, den wir vorantreiben. Das hast du aber nicht von mir gehört."
+20438;;Es hat nicht sollen sein.
+20439;;Welches Halsband? Ach so, das. Ich fürchte, es wird schwer, das wiederzubekommen. Beweise, dass du es wert bist.
+20440;;Was is? Ich war's nicht!
+20441;;Wirklich nicht schlecht. Du hast es dir verdient. Geh und bring es dieser Foxy-Lady.
+20442;;Du schleppst anscheinend zu viel Kram herum. Trenn dich von ein paar deiner kostbaren Gegenstände und komm zu einer erneuten Herausforderung zurück.
+20443;;Ich wusste, dass du es nicht schaffst. Ein bisschen Training könnte helfen. Komm zurück, wenn du besser geworden bist.
+20444;;Die S.C.H.W.I.N.D.E.L-Entwürfe. Ich kann mich vage daran erinnern. Du hast gegen mich nichts in der Hand. Oder doch?
+20445;;Such dir einen anderen Gesprächspartner.
+20446;;Ich dachte nicht, dass du Beweise hast. Aber falsch gedacht. So ein Mist!
+20447;;Nichts als heiße Luft. Ich wusste es.
+20448;;Das ist nicht wenig, was du möchtest. Unsere Datenschutzbestimmungen verbieten die Weitergabe von Informationen an Außenstehende. Wenn du mich überzeugen kannst, dass du niemandem sagst, wer deine Quelle ist, hätte ich vielleicht ein paar Infos für dich.
+20449;;Ich bin zu beschäftigt, um zu tratschen.
+20450;;Du scheinst vertrauenswürdig zu sein. Möglicherweise arbeitet die Gesellschaft beim größten Teil der Bauarbeiten mit Subunternehmen zusammen.
+20451;;Ich habe immer noch kein gutes Gefühl dabei, so vertrauliche Informationen mit dir zu teilen.
+20452;;Der Rekorder ist schon an seiner Stelle!
+20453;;Darf ich um Ihre Aufmerksamkeit bitten!
+20454;;Du solltest mit dem Ticketverkäufer reden.
+20455;;Oh, hey. Es ist nicht so, wie es aussieht. Ich bin nicht...\n\nOh, du bist nicht die Wache! Du arbeitest hier auch nicht, ich habe mir alles genau angesehen. Vielleicht können wir uns gegenseitig helfen. Falls du willens bist, mir zu helfen, hier rauszukommen, werde ich dir diese Zugangskarte geben. Lenk einfach die Wachen ab, die die Bar bewachen.
+20456;;Ok, ich helfe dir. Gib mir die Zugangskarte.
+20457;;Super. Ich wusste, wir würden uns gegenseitig behilflich sein.
+20458;;Komm schon, beeil dich! Ich kann hier nicht die ganze Nacht herumsitzen!
+20459;;Wie sieht's aus? Ist die Luft rein?
+20460;;Ja, ich konnte den Wachmann ablenken. Es sollte sicher sein, hinauszugehen.
+20461;;Großartig. Danke. Hier, nimm diese Zugangskarte. Ich brauche sie nicht mehr.
+20462;;Was willst du denn jetzt noch? Hab ich dir nicht bereits genug geholfen?
+20463;;Die Laufstege wurden gesenkt!
+20464;;Diese Rechnung wurde bereits zerstört!
+20465;;Guten Abend.\n\nWir möchten Sie heute zur großen Eröffnung eines nie zuvor aufgeführten Stücks eines jungen aufstrebenden Autors willkommen heißen. Dieser besondere Abend erfordert das Erscheinen in formeller Abendbekleidung. \n\nDanke und noch einen angenehmen Abend.
+20466;;Transit Auftrag gefälscht.
+20467;;Knopf $digits gedrückt.
+20468;;Dir fehlt der City Prison Schlüssel.
+20469;;Dir fehlt der Monastery Schlüssel.
+20470;;Dir fehlt der Casino Royale Schlüssel.
+20471;;Tresortür entsperrt.
+20472;;Erstes Sicherheitssystem umgangen. Du hast $seconds um das letzte Sicherheitssystem zu umgehen!
+20473;;Serviceglocke betätigt.
+20474;;Du hast die Serviceglocke bereits betätigt.
+20475;;Wie bin ich hier gelandet? Anderer Leute Durcheinander in Ordnung bringen...
+20476;;Sieht so aus, als bo dieser Tag nie enden wird.
+20477;;Verdammt, ich bin ein wirklich harter Kerl - ich räume hinter anderen Leuten her.
+20478;;Die Serviceglocke schon wieder. Ich mache mich besser auf den Weg.
+20479;;Muß ich denn alles allein machen hier?
+20480;;Ding! Die nächste Runde kann beginnen.
+20481;;Oh, ich fühle mich ein wenig flau im Magen.
+20482;;Abführmittel zum Tee hinzugefügt.
+20483;;Sicherheits-Hack initialisiert. Beide Sicherheitssysteme \nmüssen in einem Zeitraum von $seconds Sekunden gehacked sein.
+20484;;Willkommen im Casino Royale!\n\nUm Zugang zu den verschiedenen Bereichen des Casinos zu bekommen, brauchen Sie das jeweilige Ticket für diesen Bereich. Mit Sicherheit haben Sie es bei sich, wenn Sie zum heutigen Abend geladen wurden. Die Tickets können Sie bei mir gegen ein passendes Sakko eintauschen, welches Ihnen endgültig Zutritt gewährt.\n\nDürfte ich nun Ihr Ticket sehen?
+20485;;Mit diesem Ticket erhalten Sie von mir ein türkises Sakko, welches Ihnen Zugang zu unserem Craps-Bereich gewährt.\n\nVergessen Sie nicht, dieses bei meiner Kollegin abzugeben, bevor Sie das Casino wiederverlassen, ansonsten könnten Sie Probleme mit unserem Wachpersonal im Eingangsbereich bekommen.\n\nSie haben heute übrigens die Möglichkeit, Zugang zu den VIP-Bereichen des Casinos zu erhalten. Sollten Sie es schaffen, zusammen mit einem Freund, unsere 4 besten Croupiers aller 4 Disziplinen zu besiegen, erhalten Sie von mir ein rotes Sakko, mit dem Sie sich in allen Bereichen frei bewegen dürfen.\nDieses Privileg ist für gewöhlich den Stars vorbehalten.\n\nIch wünsche einen amüsanten Abend!
+20486;;Mit diesem Ticket bekommen Sie von mir ein grünes Sakko, welches Ihnen Zugang zu unserem Poker-Bereich gewährt.\n\nVergessen Sie nicht, dieses bei meiner Kollegin abzugeben, bevor Sie das Casino wieder verlassen, ansonsten könnten Sie Probleme mit unserem Wachpersonal im Eingangsbereich bekommen.\nSie haben heute übrigens die Möglichkeit, Zugang zu den VIP-Bereichen des Casinos zu erhalten. Sollten Sie es schaffen, zusammen mit einem Freund, unsere 4 besten Croupiers aller 4 Disziplinen zu besiegen, erhalten Sie von mir ein rotes Sakko, mit dem Sie sich in allen Bereichen frei bewegen dürfen.\nDieses Privileg ist für gewöhlich den Stars vorbehalten.\n\nIch wünsche einen amüsanten Abend!
+20487;;Mit diesem Ticket bekommen Sie von mir ein blaues Sakko, welches Ihnen Zugang zu unserem Black-Jack-Bereich gewährt.\n\nHaben Sie unsere Croupiers schon herausgefordert?\nBisher konnte sie keiner besiegen und ich denke, diesen Abend wird es wohl wieder niemand schaffen...sie sind nmlich sehr gut.
+20488;;Mit diesem Ticket bekommen Sie von mir ein violettes Sakko, welches Ihnen Zugang zu unserem Roulette Bereich gewährt.\n\nHaben Sie unsere Croupiers schon herausgefordert?\nBisher konnte sie keiner besiegen und ich denke, diesen Abend wird es wohl wieder niemand schaffen...sie sind nmlich sehr gut.
+20489;;Sie haben alle 4 Croupiers besiegt? Wie ist Ihnen das... ich meine natürlich... herzlichen Glückwunsch zum Sieg!\nHier ist Ihr rotes Sakko, mit dem Sie nun Zugang zu all unseren Bereichen erhalten, inklusive den VIP-Räumen.
+20490;;Sie glauben also, Sie können mich besiegen?
+20491;;Wie konnte das passieren? Ich bereite mich schon seit Monaten auf den heutigen Abend vor.
+20492;;Könnten wir das für uns behalten? Ich bekomme sonst keine Prämie.
+20493;;Ich könnte schwören, mit dem Tisch stimmt was nicht.
+20494;;Machen Sie das professionell?
+20495;;Bitte geben Sie Ihr Sakko bei mir ab, bevor Sie das Casino verlassen.\nMeine Kollegen am Eingang sehen es nur ungern, wenn jemand versucht, damit das Casino zu verlassen.
+20496;;Sind Sie sicher, dass sie alle ausgeliehenen Sakkos zurückgeben wollen?\nUm erneut ein Sakko zu bekommen, müssen Sie sich ein neues Ticket verschaffen.
+20497;;Vielen Dank für Ihren Besuch im Casino Royale.\nWir hoffen, Sie schon bald wieder bei uns begrüßen zu dürfen!
+20498;;Du bist sicher hier um eine Runde Black-Jack zu spielen, was? Haha, keine Angst, mein Mund ist versiegelt.
+20499;;Du? Hier? Lass bloß noch was übrig. Könnte es nicht ertragen, wenn das Casino schließen müsste, weil du wiedermal übertrieben hast.
+20500;;Hey, die haben mich hier eingesperrt, obwohl ich eigentlich ziemlich unschuldig bin. Um ehrlich zu sein, fast jeder hier ist ziemlich unschuldig.  Wie wärs damit - du findest einen Weg raus hier für mich und ich gebe dir dafür wertvolle Informationen, die du sehr wahrscheinlich brauchen wirst.Einverstanden?
+20501;;Du bist mein persönlicher Held! Ich mach mich jetzt besser aus dem Staub. Hab noch ein wunderschönes Leben und danke nochmal!
+20502;;Fast hätte ich meinen Teil der Abmachung vergessen. Du solltest dir die Zimmernummer $digits und die Sequenz $seconds merken.
+20503;;Vergiß nicht: Finde den Raum $digits und benutze die Sequenz $seconds. Viel Glück.
+20504;;Dieser Schalter ist bereits benutzt worden.
+20505;;Eine beeindruckende Maschine.
+20506;;Pass auf! Wenn all meine Anweisungen befolgt werden, sind wir hier schneller wieder draußen, als ihr „Yippiyayee“ sagen könnt.\nDie 3 Tresorräume befinden sich direkt hinter der Eingangshalle. Doch glaubt bloss nicht, dass ihr da in aller Ruhe reinspazieren und deren heilige Hallen plündern könnt. Jede der Türen ist nämlich durch 2 Sicherheitsmechanismen verriegelt. Es gilt herauszufinden, wie diese deaktiviert werden können. Dazu braucht ihr wahrscheinlich Zugang zum Kontrollraum, der so schwer bewacht ist, wie die Mona Lisa im Louvre. Aber ich wäre nicht die Beste in diesem Job, hätte ich nicht schon einen Plan, wie wir die Wachen rauslocken können.\nIn unregelmäßigen Abständen liefert ein Geldbote eine geringe Summe des Casino Royale-Gewinns im Kontrollraum ab, wo das Geld erstmal gesammelt werden.\nEine einminütige Verspätung des Boten reicht bereits aus und der stille Alarm wird von Wachen ausgelöst.\nFür gewöhnlich dauert es dann nur ein paar Minuten und schon wimmelt es dort nur so von SWAT Einsatzkräften.\nDiesmal werden jedoch WIR die Rolle des Sonderkommandos übernehmen. Dazu muss allerdings zuerst das Alarmsignal umgeleitet werden. Wir wollen ja nicht, dass hier plötzlich echte SWAT Einheiten auftauchen.\nKommt zu mir zurück sobald ihr das Alarmsignal umgeleitet und den stillen Alarm ausgelöst habt, dann werdet ihr von mir die SWAT Ausrüstung bekommen, mit denen euch die Wachen nicht nur in Ruhe lassen, sondern sogar behilflich sein werden.
+20507;;Mein PDA hat den stillen Alarm empfangen, jetzt muss alles schnell gehen. Nimm die SWAT Outfits aus dem Kofferraum...\nMacht dem Sondereinsatzkommando bloß keine Schande, haha.
+20508;;Habt ihr Beute für mich?
+20509;;Das sollte reichen. Wir wollen das Casino ja nicht in den Ruin treiben. Kehrt zurück zu Chrissy und holt euch eure Belohnung ab. Gute Arbeit!
+20510;;Viel Glück.
+20511;;Feueralarm ausgelöst!
+20512;;Erster Feueralarm-Mechanismus ausgelöst!
+20513;;Dieses Objekt wurde bereits manipuliert.
+20514;;Dieses Objekt kann jetzt gerade nicht manipuliert werden.
+20515;;Es tut mir leid. Ich kann Ihnen keine VIP Sakkos mehr geben.
+20516;;Vielen Dank.
+20517;;Halt! Sie dürfen das Casino-Gelände nicht mit einem unserer Sakkos verlassen. Sie müssen diese abgeben.
+20518;;Objekt manipuliert!
+20519;;Sie haben bereits gewonnen. Vielleicht sollten Sie Ihr Glück anderswo versuchen.
+20520;;Beeilung! Die Zeit läuft dir aus!
+20521;;Click! Eine Türe ist entriegelt worden.
+20522;;Sie haben bereits ein VIP Sakko.
+20523;;Knopf $digits von $seconds gedrückt.
+20524;;Erstes System erfolgreich manipuliert.
+20525;;Zweites System erfolgreich manipuliert.
+20526;;Drittes System erfolgreich manipuliert. Notrufe werden umgeleitet.
+20527;;Der stille Alarm ist ausgelöst worden.
+20528;;HA! Du hast einfach nur Glück gehabt dieses Mal. Du wirst mich aber nie kriegen. NIE!
+20529;;Glückspilz! Du bist nicht gewieft genug, um mich zu fangen!
+20600;;Die Korporation? Nie von denen gehört. Ich hab ehrlich keine Ahnung wovon du sprichst.
+20601;;Wieso sprichst du ständig von der Korporation? Ich gehöre wirklich nicht zu denen.
+20602;;Ja, vielleicht gehöre ich ja zu der Korporation. Na und, was jetzt?
+20603;;Verdammt, der Glockenturm, das bedeutet wohl, dass ich in einer Sackgasse stecke. Ich fürchte, ich muss zugeben, dass ihr mich besiegt habt. Ja, ich bin ein Betrüger und wurde von der Korporation eingeschleust. Wenn ihr mich laufen lasst, sag ich euch alles, was ihr wissen wollt.
+20604;;Klingt nach einer Abmachung.
+20605;;Was willst du von mir?
+20606;;Gib uns Informationen über die Korporation!
+20607;;Jemand muß den Feueralarm ausgelöst haben!
+20608;;WACHEN! Ein Eindringling!
+20609;;Ah, klingt so, als ob der stille Alarm ausgelöst wurde. Können wir irgendwie behilflich sein? Brauchst du Unterstützung?
+20610;;Ja, es gibt wirklich etwas, wo ich deine Hilfe gebrauchen könnte. Ich würde die Zugangskarte für das Sicherheitszentrum benötigen. Könnt ihr mir irgendwie helfen, die aufzutreiben?
+20611;;Nimm die. Die sollte dir Türen zum Sicherheitszentrum öffnen.
+20612;;Sieht so aus, als ob du ein wenig Platz freimachen müsstest für die Karte. Was schleppst du da alles mit dir herum?
+20613;;Können wir irgendwas für dich tun? Der stille Alarm wurde nicht ausgelöst, das heißt, wir haben eigentlich keine Aufgabe für dich.
+20614;;Tut mir leid, ich hab dir meine letzte Zugangskarte gegeben.
+20615;;Dieser Raum ist besonders geschützt. Ihr müsst beide \nSicherheitssysteme innerhalb von $seconds Sekunden deaktivieren.
+20616;;Die Tür zum Büro des Managers ist besonders geschützt. Ihr müsst \nbeide Sicherheitssysteme innerhalb von $seconds Sekunden deaktivieren.
+20617;;Verzeihung. Was wollten Sie von mir?
+20618;;Das Regal ist bereits beschädigt.
+20619;;Sekundäres Alarmsystem ausgelöst.
+20620;;Überdruck-Warnung!
+100000;;0
+100001;;1
+100002;;2
+100003;;3
+100004;;4
+100005;;5
+100006;;6
+100007;;7
+100008;;8
+100009;;9
+100010;;10
+100011;;11
+100012;;12
+100013;;13
+100014;;14
+100015;;15
+100016;;16
+100017;;17
+100018;;18
+100019;;19
+100020;;20
+100021;;21
+100022;;22
+100023;;23
+100024;;24
+100025;;25
+100026;;26
+100027;;27
+100028;;28
+100029;;29
+100030;;30
+100100;;01-10
+100101;;11-20
+100102;;21-30

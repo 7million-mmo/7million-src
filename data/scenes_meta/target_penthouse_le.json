@@ -1,0 +1,74 @@
+{
+  "sector_id": 100207,
+  "scene_name": "target_penthouse_le",
+  "category": "target",
+  "display_name": "Penthouse Le",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60020700,
+      "name": "Donna Generosa SM",
+      "stable_id": 50812,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 0.1,
+      "appearance": {
+        "body_type": 3,
+        "face": 871,
+        "skin": 755,
+        "hair": 1498,
+        "shirt_id": 2369,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60020701,
+      "name": "Donna Generosa SN",
+      "stable_id": 50813,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2020701
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 269.8,
+      "appearance": {
+        "body_type": 3,
+        "face": 919,
+        "skin": 760,
+        "hair": 1414,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2465
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020701,
+      "stable_id": 33113,
+      "title": "Donna Generosa SN has a score to settle",
+      "description": "Hit the target at target_penthouse_le.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1331057
+  ]
+}

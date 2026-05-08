@@ -1,0 +1,922 @@
+1;rejectedLoggedInAlready;You are already logged in.
+2;rejectedNotYetLoggenIn;You must login first!
+3;rejectedBadUserOrPassword;Username or password is incorrect.
+4;rejectedNotGroupLeader;You are not the leader of this crew!
+5;rejectedAlreadyInvited;$npc_name is already a member of your crew.
+6;rejectedAlreadyInOtherGroup;$npc_name is already a member of another crew.
+7;rejectedNotMemberOfAGroup;You are not a member of a crew.
+8;rejectedGroupIsAlreadyAtSizeLimit;The crew is full.
+9;rejectedUnknownObject;The server does not know about this object.
+10;rejectedInvalidAction;This action cannot be applied to this object.
+11;rejectedIllegalMove;This move is illegal.
+12;rejectedClosedPortal;This portal is closed for you.
+13;rejectedCannotLeaveGroupMiniGame;You may not leave the crew while playing a mini-game.
+14;rejectedLeaderCannotLeaveGroupBreakIn;As crew leader you may not leave the crew during a break-in.
+15;rejectedMiniGameAlreadyPlayedByOther;This game is already being played by someone else.
+16;rejectedYouAreAlreadyPlayingAnotherGame;You are already playing another game.
+17;rejectedMiniGameHasAlreadyBeenSolved;This game has already been solved.
+18;rejectedInvalidMoveItem;This item move is illegal.
+19;rejectedContainerOpenedByOtherPlayer;This container is already being looted by another player.
+20;rejectedContainedNotOpenedByYou;This container has not been opened by you.
+21;rejectedInvalidTakeLoot;You cannot take this loot. Your bags are full.
+22;rejectedNotEnoughSkillForPlayingMinigame;You cannot play this game. Your skill level is too low.
+23;rejectedPlayerHasSkillGreaterThanMaxSkill;This game does not offer a challenge for you anymore.
+24;rejectedDynamicObjectIsProtected;This object is protected.
+25;rejectedObstacleAlreadyRemoved;This object has already been removed.
+26;rejectedQuestCompletionFailedNoSpace;Quest completion failed. Your bags are full.
+27;rejectedChallengerAlreadyInDuel;You cannot start a new duel.
+28;rejectedChallengeeAlreadyInDuel;This person is busy.
+29;rejectedNotEnoughCash;You don't have enough money.
+30;rejectedDuelChallengerIsLooting;You cannot start a duel while you are looting.
+31;rejectedDuelChallengeeIsLooting;This person is busy.
+32;rejectedPlayerIsGhost;You have been caught! You are a ghost now.
+33;rejectedCantInviteSelfToGroup;You cannot invite yourself into a crew.
+34;rejectedDetectedByGuard;A guard is aware of your presence. Your alarm level has increased.
+35;rejectedDetectedByCamera;You have been detected by a camera, your alarm level has increased.
+36;rejectedLostMiniGame;You have lost a mini-game, your alarm level has increased.
+37;rejectedItemCannotBeTraded;This object may not be traded.
+38;rejectedStarAlreadyReceiver;You have already given a Star to this player.
+39;rejectedStarGivenToYourself;You cannot give a Star to yourself.
+40;rejectedInventoryIsFull;Your bags are full.
+41;rejectedRevokeStarFromSelf;You cannot revoke a Star from yourself.
+42;rejectedPlayerHasNotReceivedStarFromMe;This player didn't receive a Star from you.
+43;rejectedInvalidSellItem;You cannot sell this item.
+44;rejectedTryingToGiveHeartToYourself;You cannot give a Heart to yourself.
+45;receiverOfHeartsHasNoSpace;This player's bags are full.
+46;;Hi!.
+47;;Hi, how about some help?
+48;;What are you supposed to be? At least wear a proper jacket... Here you go, take it!
+49;;Hi, any luck at the Minimarket?
+50;;Good to see you again!
+51;;I don't have any more bags for you.
+52;;I don't have any more for you.
+53;;You have been detected.
+54;;Hi there, how about a break-in?
+55;;Welcome to Loot City!
+56;;The covered market is full of interesting ventures. Do you want to give it a try?
+57;;I don't have more plans for you.
+59;;Come back once you have found some clues...
+60;;Search for clues in the warehouse...
+61;;Hurry up... Terry is getting impatient.
+62;;Terry is searching for some items in the warehouse. Speak with her to hear more.
+64;;This tool is not good enough for you? Take the better version.
+65;;Hi there. Of course I can sell you something...
+67;;Hi you! Need a few plans?
+70;rejectedConditionsForTradingNotMet;You are not allowed to trade with the vendor.
+71;rejectedPortalNotFound;The portal has not been found.
+72;rejectedInviteeDoesntAccept;Your invitation was not accepted.
+73;rejectedNoHeartsToGive;You have no more hearts to give.
+74;rejectedObjectStillProtected;This object is protected.
+75;rejectedDuplicateUsername;This name is already in use.
+76;rejectedIllegalUsername;This name is invalid. Please try another name.
+77;rejectedBadRequest;Illegal client request - client protocol error.
+78;rejectedInternalServerError;Internal server error.
+79;rejectedNotMemberOfYourGroup;This player is not a member of your crew.
+80;rejectedMissionForQuestCannotBeDeleted;This quest cannot be abandoned. Someone's still in the target building.
+81;rejectedUserNameContainsIllegalCharacters;This name contains illegal characters.
+82;rejectedNotEnoughSpaceToCompleteTrade;You don't have enough space to complete the trade.
+83;rejectedInvalidLease;InvalidLease
+84;rejectedActivationMissing;Activation of your account is missing.
+85;rejectedRegistrationIncomplete;Your registration is incomplete.
+86;rejectedEmailVerificationFailed;Your Email address could not be verified.
+87;rejectedEmailAlreadyInUse;Your Email address is already in use.
+88;rejectedCustomerLocked;Your account has been locked.
+89;rejectedInvalidLanguageCode;Invalid language code.
+90;rejectedGameAlreadyActive;You are already playing a game.
+91;rejectedClientInQuery;This person is busy.
+92;rejectedTransctionError;Transaction Error.
+93;rejectedPaymentSystemNotWorking;The Payment System is not working.
+94;rejectedPasswordWrongSize;The password must be at least 6 characters and at most 10 characters long and must not contain special characters.
+95;rejectedNotEnoughSilverDollars;You do not have enough Deep Silver Coins.
+96;NOPLANITEMFORPORTAL;You don't have a plan to use the portal.
+97;COND_NOTICKETORSUBSCRIPTION;You require a ticket or a subscription to use the portal.
+98;COND_NOTENOUGHSKILLLEVEL;Your skill level is too low.
+99;COND_NOTENOUGHREPUTATION_CURAM;Your Curam reputation is too low.
+100;;/wave
+101;COND_NOTENOUGHREPUTATION_LAWFORD;Your Lawford reputation is too low.
+102;COND_NOTENOUGHREPUTATION_STIMATO;Your Stimato reputation is too low.
+103;COND_NOTENOUGHCOOLNESS;Your Coolness is too low.
+104;COND_NOTENOUGHPOPULARITY;Your Popularity is too low.
+105;ITEMCONDITIONSNOTMET;The conditions for buying this item are not met.
+106;rejectedCannotUseTool;This tool cannot be used now.
+107;rejectedReservedTooManyAvatars;You can only create 3 avatars.
+108;NOTALLOWEDTOENTERPORTAL;You are no longer allowed to enter this portal.
+109;rejectedDuelChallengerIsTrading;You cannot start a new trade while already in the process of trading.
+110;rejectedDuelChallengeeIsTrading;This person is busy.
+111;rejectedPlayerIsTemporary;Go to the menu below to save your avatar. You will also receive free DSC as a welcome gift!
+112;rejectedChallengerInMission;You are in a mission!
+113;rejectedPlanIsRunning;You cannot sell a running plan.
+114;rejectedPlanlessLeader;Your group leader does not have a plan to use the portal.
+115;rejectedInvalidSellQuestItem;You cannot sell a quest item.
+116;COND_NOSUBSCRIPTION;You require a subscription to enter this portal.
+130;rejectedPlayerEqualsFriend;You cannot add yourself as a friend.
+131;rejectedFriendNotExistent;The player you want to add/remove as a friend does not exist.
+132;rejectedAlreadyInFriendsList;The player you want to add as a friend is already in your friendslist.
+133;rejectedNotInFriendsList;The player you want to remove as a friend is not in your friendslist.
+134;rejectedFriendsListFull;You cannot add the player as a friend because your friendslist is full.
+135;rejectedNoUnstuckIfPlayingMinigame;You cannot unstuck while playing a minigame.
+136;rejectedNoUnstuckIfDuel;You cannot unstuck while in a duel.
+137;rejectedNoUnstuckIfTrade;You cannot unstuck while in a trade.
+138;rejectedPlayerNotActivated;This action is not legal for accounts not yet activated. Please check your email and activate your account!
+139;rejectedInvalidLookingForPlayersRequest;Your Looking for Players request has invalid search parameters!
+140;rejectedInvalidWhoIsLookingRequest;Your Who is Looking request has invalid search parameters!
+141;rejectedNoSubscriptionNoPortal;You need to be subscribed to enter this portal.
+142;rejectedCompletedMissionForQuestCannotBeDeleted;This quest cannot be completed. Someone's still in the target building.
+200;rejectedChat;The player is currently not online. Your chat message could not be delivered.
+1001;titleGroupInvitation;Crew Invitation
+1002;textGroupInvitation;$sourceName has invited you to a crew.\nDo you want to accept the invitation?
+1003;answerYes;Yes
+1004;answerNo;No
+1005;titleTradeReject;Trade Rejection
+2000;;/win Yeah!
+3000;;/win Boring life, isn't it?
+4000;;$name has looted $item.
+4001;;$name has looted $money.
+4002;;Hi Sweetie!!!
+5000;;Lorem Ipsum
+5001;;Goodbye
+5002;;Start Training
+5003;;Maybe
+5004;;Lorem ipsum dolor sit amet, consectetuer sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. \n\n\6test1\7\n\nStet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. \n\n\6test2\7\n\nAt vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+5005;;Lorem ipsum dolor sit amet, consectetuer sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+5006;;You opened me. Grats!
+5007;;This camera has auto-deactivated in awe of your skill-level!
+5008;;Ah, the grapevine says you've met Tom already?
+5009;;I can open or close that door over there for you, whatever you prefer.
+5010;;CodeCracker
+5011;;SecurityHacker
+5012;;LockCracker
+5013;;InterfaceHacker
+5014;;Electricity
+5015;;Back
+5016;;Next
+5017;;Previous
+5018;;Continue
+6000;;Goodbye
+6001;;Train
+6002;;Code Cracker Training
+6003;;Goal of the Game\n\nUnlock the correct codes before the time has run out!\n\nScore points by swapping adjacent tiles to create horizontal or vertical lines of three or more pieces of the same color.\n\n\6mg_cc_01\7\n\nTry and connect three or more tiles of the same color by swapping one tile with an adjacent piece (positioned above, below, or to the sides). When a row of three or more identical tiles is aligned, they disappear and more pieces appear to fill the gaps.\n\nControls\n\nLeft-click on the tile that needs to be swapped, then left-click on the piece it is exchanged with. Alternatively, pull the tile in the direction it should move - it automatically swaps place with the adjacent tile.\n\n\6mg_cc_02\7\n\nSpecial Stones\n\nBlocking stones cannot be moved or cleared actively. They stay in their fixed position until rows beneath the blocking stone are cleared. The blocking stones themselves cannot be moved.\n\n\6mg_cc_03\7\n\nPenalty stones can be swapped actively and also cleared but when adjacent tiles are cleared (tiles that are positioned directly beneath, above and to the sides of the penalty stone) the alarm level is raised.\n\n\6mg_cc_04\7\n\nHints\n\n#1: Four or five tiles in a row reward you with a higher score.\n#2: Think ahead! If you manage to clear more than one line in one move your score is multiplied.\n#3: Moving one stone sometimes results in the removal of two lines at once.\n#4: Always keep the time in mind!\n
+6004;;Lock Cracker Training
+6005;;Goal of the Game\n\nRemove the stones to free the captured bolts!\n\nAt least two or more adjacent tiles of the same color that are connected at the sides (not diagonally!) can be removed in order to free the bolts inside. Make sure to free all bolts in the given time. \n\n\6mg_lc_01\7\n\nControls\n\nLeft-click on a group of tiles with the same color to remove them from the screen.Left-click a column and drag it to a different position to create more connections (the position can be changed vertically and horizontally). In games of higher level this move becomes essential, since three or more tiles need to be connected in order to remove them. \n\nSpecial Stones\n\nPenalty stones appear after some time has passed. Removing them the same way as the bolts will raise the alarm level. Make sure to wait until a penalty stone has disappeared to clear a group of tiles.\n\n\6mg_lc_02\7\n\nHints\n\n#1: Move from top to bottom. Make sure to clear the top rows first in order to get to the bolts.\n#2: Think ahead! Try and create bigger groups of the same color.\n#3: The bigger the group removed at once, the fewer tiles left to remove.\n#4: Always keep the time in mind!\n#5: Columns can be re-positioned vertically!\n#6:Columns can be re-positioned horizontally!
+6006;;Interface Hacker Training
+6007;;Goal of the Game\n\nFind the password before the time runs out!\n\nMove and turn the falling pieces so that 4 or more of the same color are arranged in a group so that they disappear and clear the screen. At the upper right corner is a preview of the upcoming tile.\n\n\6mg_ih_01\7\n\nControls\n\nLeft-click the piece to turn it clockwise. Left-clicking the piece and holding the mouse button enables you to drag the piece around.\n\nAlternatively, the cursor keys on your keyboard can be used to move and turn the tiles. Left/right moves the pieces to the sides, up rotates and down slowly lowers the tiles. The spacebar quickly drops a piece.\n\nHint\n\n#1: Don't forget that you can use the keyboard!\n#2: Do not try to build lines. Connect the same colors!\n#3: Always keep the time in mind!\n
+6008;;Security Hacker Training
+6009;;Goal of the Game\n\nFill in the missing stones!\n\nThe playing field comes in three sizes - either 4x4, 6x6 or 9x9. The gaps in the field need to be filled with the additional pieces, which can be found at the bottom of the screen. Every stone can only appear once in a grid as well as in a horizontal or vertical line. The horizontal/vertical line runs across the whole playing field while the grid consists of either 2x2, 2x3 or 3x3 gems.\n\n\6mg_sh_01\7\n\nControls\n\nLeft-click on the stone you want to move in the bar below and then drag it to the gap where you want the stone positioned, then let go of the left mouse button to drop the stone.\n\n\6mg_sh_02\7\n\nIf a stone is positioned at an occupied space the new stone takes the spot while the old one moves back to the bar.\n\nHint\n\n#1: Find the line or grid with only one or two pieces missing.\n#2: If you are unsure whether the position of a stone is correct look at the other grids and lines to find out where it should not go.\n#3: Always keep the time in mind!\n
+6010;;Electricity Training
+6011;;Goal of the Game\n\nConnect the fuses by arranging the randomly spread tiles, so that electricity can flow freely. After a short countdown electricity starts flowing - so be quick!\n\nConnect the different tiles to form one uninterrupted line to enable an unobstructed flow of electricity from the start tile to the end.\n\n\6mg_e_01\7\n\nControls\n\nLeft-click the tile you want to move and drag it to the space where you want it positioned. Keep in mind that you cannot pass through other tiles - you need to move your selected pieces around them.\n\nSpecial Stones\n\nBlocking Stones are fixed, cannot be moved and require you to build your connection around them.\n\n\6mg_e_02\7\n\nFuses need to be included in the flow, so make sure not to forget them.\n\n\6mg_e_03\7\n\nHints\n\n#1: Try not to forget to connect the fuses!\n#2: Make sure that all the spare tiles are available. Do not obstruct your passage with other tiles!\n#3: Electricity keeps flowing at a constant pace - be quick to reach the end tile before it reaches you.\n#4: Always keep the time in mind!\n
+6012;;Skill Training
+6013;;Hello there, I'm offering you in detail instructions and training sessions for your skills!\n\nWhich skill do you want to learn more about?
+6100;;Code Cracker: How You Break Codes Successfully!
+6101;;Lock Cracker: Locks for Dummies
+6102;;Security Hacker: 1001 Ways to Disable a Security System
+6103;;Interface Hacker: Passwords Made Easy
+6104;;Electricity: 7 Steps to Overload a Circuit
+6500;;Continue
+6501;;Quest Challenge
+6502;;Start Challenge
+6503;;$Quest_ID
+6504;;Start Challenge
+7000;;/detectsYou
+7001;;/detectsOthers
+8000;;Server shutdown in $minutes:$seconds.
+8001;;Server reboot in $minutes:$seconds.
+8002;;You have been kicked by a game master.
+8003;;The cluster has not yet finished booting. Try again in a few minutes, please!
+8004;;Another user has logged in with your account. You are kicked from the game.
+8800;;The invitation is no longer valid.  The player is currently not online.
+8901;;HURRY UP!
+8902;;Doing Good!
+8903;;Amazing!
+8904;;CATCH UP!
+8905;;Good Job!
+8906;;Unbelievable!
+8907;;HANG IN!
+8908;;Almost There!
+8909;;Brilliant!
+9000;;Your current mini-game has been solved by another player.
+9001;;You have been removed from the server due to the detection of an excessively large player positional delta change.
+10000;lawford;/wave Quickly, get over here! Use the arrow keys \5arrowKeys\5 to move. Right click \5rightMouseClick\5 me so we can talk.
+10001;lawford;Ok, now go open the door and wait for me in the next room.
+10002;lawford;Come on. Open the door and meet me in the next room. We don't have all night!
+10003;lawford;/happy Good job. Now lets have ourselves a good look at the next room.
+10004;lawford;/wave Hey, I know where we are - I have some inside intel about this room. Right click \5rightMouseClick\5 me so we can talk.
+10005;lawford;Ok, I'll keep watch and you go look for the hidden passage.
+10006;lawford;Hurry up! I hear a guard coming this way. Find the hidden passage and right click on it!
+10007;lawford;/happy There it is! Now lets move on to the next door.
+10008;lawford;/wave Hmm, this wasn't mentioned in the briefing. We are stuck. Right click \5rightMouseClick\5 me so we can chat.
+10009;lawford;You look like you have the moves to pick this lock. Rock it, baby!
+10010;lawford;How hard can it be to pick a lock? Hurry up! If you need the instructions again you can talk to me.
+10011;lawford;/happy Fabulous! You are a star!
+10012;lawford;Hey Conor, I told you we would make it.  Now hand me those 10 bucks...
+10013;curam;Finally! I was waiting here forever fer youse two!
+10014;lawford;/wave Ok, now huddle together. We need to talk.
+10015;lawford;How much time do we have left?
+10016;curam;I reckon we are good fer now. If we don't stop for a cuppa Joe on the way, we should be fine.
+10017;lawford;So, where do we go from here?
+10018;curam;We have to split up. You go to the second security room and I'll take newby here with me.
+10019;lawford;Anything I should worry about on the way?
+10020;curam;Don't you worry, sister. We two will look out for ye.
+10021;lawford;Now I feel so much safer...
+10022;curam;/bow Glad we could be of assistance.
+10023;lawford;Ok. I'm off to do my part. Wait 'til I get in position, then talk to Conor.
+10024;lawford;/yes I'm in position. This operation is a go!
+10025;curam;/no Hey, careful with that door. Ye can't just open it or it might trigger an alarm.
+10026;curam;I told ye already. Don't touch that door!
+10027;curam;/wave Ok, now lets have a wee chat!
+10028;curam;You know what to do next? Then open the door for the lady by using the switch over there.
+10029;curam;Open the door for Cathy by using that switch.
+10030;lawford;/yes Cool. Now stand back and let the grown ups do their job.
+10031;curam;/yes Good work, now we have to wait for Cathy to do her bit.
+10032;lawford;/yes Ok, that's it. Now let's go on.
+10033;curam;As quick as she is beautiful. Let's move!
+10034;lawford;Damn it. There is a guard patrolling here. He almost saw me. Easy does it now.
+10035;curam;/wave This looks tricky. We need to chat.
+10036;curam;Timing is critical now. Wait for my signal then use the remote switch to open the door.
+10037;curam;Wait for it...wait for it...
+10038;curam;NOW, press the switch!
+10039;curam;/no Don't touch the remote switch! Wait for my signal!
+10040;lawford;The door is open, I'll take my chance.
+10041;curam;/yes Good work. Now let's hope she makes it in time.
+10042;lawford;/yes I'm through. Ah, this will only take a second.
+10043;curam;/happy There is no stopping that lady! And you, of course.
+10044;lawford;I think I am hearing noises from the next room. What's the scene?
+10045;curam;STOP! I see a couple of uniform in the next room.
+10046;lawford;So what? I use my charm and good looks on them?
+10047;curam;/no I know a way to distract these guys. Talk to me.
+10048;curam;Now ye can earn your pay! Hack the security system and trigger the sprinklers to distract the guards.
+10049;curam;Hurry up! Hack the security system and trigger the sprinkler system. If you need the instructions again you can talk to me.
+10050;lawford;/laugh Ha, looks like someone rained on their parade.
+10051;curam;/yes Great job! Cathy you need to get a move on.
+10052;lawford;/no Work, work, work. You just don't know how to have fun.
+10053;lawford;I'm on my way. Next time get a doorman, will ya?
+10054;lawford;That should do it. I hope someone is watching to see how good I am.
+10055;curam;/yes Great. We are getting close, let's move on crew.
+10056;lawford;I'll be...Lorenzo, how did you get in here?
+10057;stimato;Don't get all ruffled up, ladybird. You know I have my ways...
+10058;curam;/wave Hey, can we get back to business here?
+10059;lawford;I'm not lifting a well manicured finger before Lorenzo here tells me how he got in before us.
+10060;curam;I must admit it seems a bit unfair us going all the way round and you just strolling in.
+10061;stimato;Well, I made some calls, dropped some names. Turns out, I am a safety inspector for the security system, capisce?
+10062;lawford;Calls? You could have saved us a lot of time and effort if you called us about your new job.
+10063;curam;Reminds me of when I posed as the mayor to rob City Hall...
+10064;stimato;Save it for the papers. Let's focus and move on before someone gets wise to our little project here.
+10065;lawford;Hmm, I can almost smell the money...
+10066;curam;Looks like we need to split up again, right?
+10067;stimato;Si. Each of you has to take down one security system within 3 seconds of one another. So don't mess it up.
+10068;lawford;Ok, I'm getting into position, you guys should do the same.
+10069;stimato;On my way.
+10070;curam;Taking a gander at my spot.
+10071;curam;Talk to Mr. Wise Guy Lorenzo as soon as we are all in position.
+10072;lawford;I'm in position, but we might have a small problem here.
+10073;curam;I'm in pos...oh my...a camera. I almost got detected. Lorenzo, can you do something?
+10074;stimato;I am ready.
+10075;stimato;/yes I am sure there is a way to deactivate the cameras. Talk to me. We don't want to raise the alarmlevel!
+10076;stimato;Now remember your task! Use these consoles to deactivate the cameras for Cathy and Conor.
+10077;stimato;Hurry now and deactivate the cameras using these consoles. If you need the instructions again you can talk to me.
+10078;lawford;/yes Mine went off.
+10079;curam;/yes Mine too.
+10080;stimato;/yes Good work. Now we have to wait until they deactivate the laser barrier.
+10081;lawford;/yes I turned mine off!
+10082;curam;/yes My security system is down!
+10083;stimato;/happy Great work. The barrier is down. Another job well done!
+10084;stimato;/wave Only one more obstacle between us and the gold. Talk to me.
+10085;stimato;The job depends on you. Can you stand the pressure? Hack the security system.
+10086;stimato;Hurry up! The guards won't be fooled forever by the fake fire alarm. If you need the instructions again you can talk to me.
+10087;lawford;/happy Wohooo! It's payday!
+10088;curam;/happy I will buy me an island just fer myself.
+10089;stimato;/happy Very good, now lets meet in the vault.
+10090;stimato;/wave Now for the final task. C'me here.
+10091;stimato;Don't forget the first gold bar is mine or someone will get a swim in the river - with cement boots.
+10092;stimato;Hurry up! I need to catch my plane. Right click \5rightMouseClick\5 the gold bars to start looting, then left click \5leftMouseClick\5 the gold bar and bring it to me.
+10093;lawford;Hey, whats going on in there? What's with the light-show?
+10094;curam;Damn, the whole work for nothing... Again...
+10095;stimato;/no Mamma mia! This can't be good...
+10096;;/no Don't press the button until I tell you to!
+10097;;/no You have to wait for Cathy to open this door for us.
+10098;;/no You have to wait for Cathy and Conor to shut down the security systems.
+10099;;/no What did I tell you about trying to open doors? Right...don't. You could trigger the alarm.
+10100;;Stick to the plan, do you hear me?
+10101;;Fire! I need to get out of here...
+10102;;Fire! Everybody out of here!
+10103;;You don't have to tell me this twice.
+10104;;Hurry! We need to get out...
+10105;;/loot This shouldn't take too long.
+10106;;/no Careful Cathy, you just raised the group alarm level. You can see the group alarm level \5groupAlarmLevel\5 below your mini-map.
+10107;;/mad Don't... Damn it! You raised the group alarm level. Look below your mini-map to check the group alarm level \5groupAlarmLevel\5.
+10108;;/no No, no, no. That's not what I'd planned. I need to get out of here.
+10109;;/no Oh, whats that?
+10110;;And again...
+10111;;To tell you the truth, this doesn't look too good...
+10112;;/shrug Hm, I thought I heard something...
+10113;;/no ...
+10150;;Good day. Please enter the elevator so that I can bring you to your desired destination.
+10151;;May I be of service?\n\nSubscribed members have the privilege of entering any 'VIP Club' night and day.\n\nIf you want to buy a subscription visit the 7Million online store\nby pressing the Deep Silver Button \5deepSilverButton\5 to the left of the mini-map.\n\nYou will gain instant access to all VIP clubs, where you can meet other players,\nengage in conversation, purchase unique items and reach other key locations in Paradise City.
+10152;;May I be of service?\n\nSubscribed members have the privilege of entering any 'VIP Club' night and day.\n\nIf you want to buy a subscription visit the 7Million online store\nby pressing the Deep Silver Button \5deepSilverButton\5 to the left of the mini-map.\n\nYou will gain instant access to all VIP clubs, where you can meet other players,\nengage in conversation, purchase unique items and reach other key locations in Paradise City.
+10153;;May I be of service?\n\nSubscribed members have the privilege of entering any 'VIP Club' night and day.\n\nIf you want to buy a subscription visit the 7Million online store\nby pressing the Deep Silver Button \5deepSilverButton\5 to the left of the mini-map.\n\nYou will gain instant access to all VIP clubs, where you can meet other players,\nengage in conversation, purchase unique items and reach other key locations in Paradise City.
+10154;;Sorry, dear, but ye do nay be havin' a reputation level that allows ye t' enter ship. Why dasn't ye try an' become more popular an' then come aft.
+10155;;Haven't I already flapped me gums with ye today? Sorry kid, I can see ye be all pumped-up for plunderin', but come back to me aft the next high tide, ok?
+10156;;Sorry, your level is too low. Come back later when your level is higher.
+10157;;Cheers, mate! Be havin' fun wi' yer companion.
+10200;;Ye be heartily welcome to a world o' high adventure on our interactive seafarin' ship! \n\nEnter them thar rooms, play the games, an' experience the pirate's life first hand! \n\nI done noticed ye haven't played a game yet - don't be a yellow-bellied landlubber! Get yer booty into one o' them rooms an' face the challenge!
+10201;;Ye be doin' yerself proud! I see ye overcame yer fears an' faced the first challenges. But don't stop there - go on, cast an eyeball over the other rooms!
+10202;;I see ye done managed to solve quite a few of them thar pesky puzzles - plenty o' good pirates have fallen at this hurdle - but thar be still plenty more to crack, so go prove yer mettle!
+10203;;Ye be almost done! One more challenge an' then ye'll have proven yerself to be a mighty gentleman o' fortune! Ye might e'en find yerself some booty!
+10204;;Ye made it! Ye've done mastered all the challenges on this deck, an' found the booty. Only a truly brave buccanneer finds the booty!
+10205;;Before ye can sail yer landlubbin' arse t' th' 'Booty Isle', arrr ye be havin' to set them thar sails, unshackle the steerin' wheel, find the booty map, an' set course by usin' the sextant. We'll make a pirate outta ye yet!
+10206;;Have the sirens got ye in a trance, or be ye just punchdrunk from grog? This here sail be already hoisted!
+10207;;Be ye dizzy from seasickness or has the grog affected yer memory? This here steering wheel be already freed!
+10208;;Can't ye see I be busy? I gotta re-apply me khol an' polish me earings - can't be a real scourge of the seas unless ye be fabulous, now can ye? Arrr, come back later.
+10209;;Dizzie sent ye, eh? Did he forget to mention I be unbeatable? So now ye be shakin' in yer booties, eh? What? Ye still be wantin' to make a fool o' yersef? Fine by me, but don't be sayin' I didn't warn ye!
+10210;;I can't believe some lousy bilge rat with less piratin' experience than me grandmother beat me in a duel! Respect, swabbie!
+10211;;Hahaha! I knew from the cut of yer jib ye hadn't the guts or mastery to beat me. But a pirate can't pride himself on havin' smitten a sleeping enemy, it takes all the fun outta it! Go practice some more an' come back when ye be a proper sea dog!
+10212;;Sorry, landlubber, I can't be helpin' ye now, I be deep in thought - come back later why don't ye? Now where was I? Arr, booty or not booty, that be the question...
+10213;;Dizzie really reckons ye have a chance against me? What be he thinkin'? Well, I know what ye be thinking, but let me ask ye this: be ye feelin' lucky, pirate? Well... be ye?
+10214;;The tides be against me! This be the first time a landlubber like ye got the upper hand on me. Be ye sure ye didn't slip something into me grog...?
+10215;;I hate to say I done told ye so - not least 'cos of its grammatical incorrectness - but I done told ye so! I ain't never lost to no biscuit-eating Landlubber, an' today ain't yer lucky day. Maybe next time - if I lose a couple of limbs! Yo ho ho.
+10216;;Not now, me deary. I gotta go to a 'parle' with another pirate, a young scallywag who be tryin' to steal me pirate moniker! After all the paperwork I had to go through to register it at A.R.R.: 'Avast, Records and Registration'! Try someone else.
+10217;;I always be on fer a duel, but ye best be warned - ye've less chance o' winnin' than I do o' winnin' Miss Carribean. *sniff* They never even accepted me entry form. That be gender discrimination fer ye! Anyway, ye simply can't win. Ye don't look like a winner. More like a scurvy cur! Yarr!
+10218;;But... I be the best player in town! An' beyond! How in the name of Davy Jones' Locker could this have happened?!? I be so embarrassed I'll have to hide me pox-marked face forever, or till tomorrow. Whichever be comin' first.
+10219;;Ye can't say I didn't give ye fair warnin'. But ye were close...all ye be missin' be practice... an' skills... an' a whole load o' luck. Come aft if ye manage to get all o' them, but I ain't breaking no sweat here. Yo ho ho.
+10220;;"Sorry, can't help ye now matey, I just got meself cast on ""Misplaced""! I be playin' Black Jack Sheperd, a pirate who be havin' a dark past. I gotta learn me lines, but come back later. Now, where was I? Arr aye. 'We shouldn't never have left that accursed scurvy island. Yarrr.'"
+10221;;Have ye played this game before? On account of I don't gamble with sprogs. They break too easily, it's no fun fer me! Be ye swashbuckler enough to duel?
+10222;;I see ye done played this game before - there ain't no wet-behind-the-ears landlubber can play with THAT much skill. I didn't see that comin'! Curse yer eyes, me reputation be in ruins!
+10223;;Told ye I don't lose to tenderfoots. Don't be feelin' bad, a lot o' folks have no talent! But 'tisn't like yer failure came as a surprise. Even me poor blind granny saw it comin'!
+10224;;'Good evening ol' chap, how do you do on this fine evening?' What? Arr, I be practisin' fer international Speak like a Landubber day, so I got no time fer ye now. Maybe some other cur can be helpin' ye... I mean, 'perhaps someone else may be of assistance'. Yo ho ho, what a right funny way o' speakin'...!
+10225;;Ahh, some fresh fish! Many swabbies have tried to beat me. Can I tell ye a secret? They all failed miserably. An' so shall ye. Oh, ye don't believe me, eh? Oh, it be on!! Duel me!
+10226;;Ne'er in me whole life would I have seen this comin'! Me reputation lying in tatters, ruined by a landlubber like ye! *sob* I be wantin' me mummy!!!
+10227;;See, ye wouldn't heed me. Now ye've gone an' lost against me, makin' a fool o' yersef, an' be havin' sea dogs an' landlubbers laughin' about ye in every groghouse on the docks. Go homeport an' get some more practice, smallfry!
+10228;;Sorry me deary, at the moment I be busier than Peg Leg Pete in a booty-kicking contest! Maybe someone else can help ye.
+10229;;Another wannabe-swashbuckler with the arrogance and naivete to think they can beat ME in a duel?!? Ye must have a very low opinion o' me if ye think ye be my equal!Yarr, let's duel!
+10230;;Arrr, curse ye, ye scurvy scallywag! I didn't think a pipsqueak like ye would have a chance against a salty swab like meself. A black spot upon ye, ye lily-livered blowfish!
+10231;;Before we fought I thought ye was arrogant and naïve, but now me opinion's exactly the opposite. Now I think ye be naïve and arrogant! Ha! With skills like those ye'd be out of yer depth in a puddle! Go get yerself some more practice, wannabe.
+10232;;Other things be more important now, ye know... pirate stuff! Maybe someone else has got the time to help ye, lubber.
+10233;;Round an' round the mulberry bush \nThe monkey chased the weasel. \nThe monkey stopped to pull up his socks \nAn' Pop goes the weasel. \nYe, me hearty, be the monkey.
+10234;;I can't believe I ended up as the monkey. Ye don't look like a weasel but ye sure play like one.
+10235;;Aye, I knew I'd come out as the winnin' weasel. The monkey needs to practice a bit more, methinks, before it returns fer more duelin'.
+10236;;Ye be already carryin' an axe. One be enough, any more than that an' ye be axin' fer trouble! Yo ho ho, that be a good one!
+10237;;There still be $digits unlocked axes available.
+10238;;Ye be already carryin' a cannonball, one be enough. Ye don't wanna end up like Wobbly Roger do ye? That pirate took the lazy man's load with these cannonballs an' now he has 2 peglegs - an' 2 pegarms! But he wooden listen...
+10239;;The fishin' net be too entangled. 'Tis impossible to untangle it.
+10240;;Ahoy! Ye be tryin' to load the wrong cannon.
+10241;;Yarr, the cannon be loaded!
+10242;;Ye've already done fired this here cannon.
+10243;;They seem to be rusty, now they be as useless as rubber lips on a woodpecker.
+10244;;Ye'll be needin' an axe to destroy this crate, matey.
+10245;;Would ye forget yer head if it weren't screwed on right? - Ye be missin' a cannon ball fer loadin' this cannon!
+10246;;Ahoy, landlubber! \n\nThe gunner deck ain't fer rookies, so let me explain a few things before ye end up like me. \nSee ye these axes? They be not only sharp, but heavy, so ye can be only carryin' one at a time. The ones that be freely available be limited in number, so don't be wastin' 'em, hear ye? \n\nGet ye to the first an' take an axe thar. The ones at the fore an' at the mast be free as well. \n\nGood luck!
+10247;;Hello lad! Welcome to the Gunner Deck. Yer task be as easy as apple pie to any true pirate: just sink 'em stinkin' enemy ships by loadin' an' firin' the cannons. See? As easy as 1, 2.... um...
+10248;;Welcome to the Gunner Deck. \n\nYer task be to sink 'em enemy ships by loadin' an' firin' the cannons. \n\nSee ye 'em skulls? As soon as ye have a station unlocked, the skull turns a spooky green. Then both o' ye grab a cannon ball, make yer way through the obstacles with the aid o' yer trusty axe, till ye get to the cannon. \nRight-click to load, then right-click to fire. As soon as both cannons be fired, the next cannon station be unlocked. \n\nSame procedure until ye've done fired 'em all.
+10249;;Ahoy! Ye've done successfully fired the first cannon. Well done, matey! The first ship be down. Now on bravely to th' next cannon!
+10250;;Ye be gettin' better at this - the second ship be down! Now off to the next cannon!
+10251;;Be ye sure ye weren't a swashbuckler in yer former life? Ye be good at this! The third ship be down. Now onwards to the last cannon!
+10252;;'Fifteen men on a dead man's chest Yo ho ho yer task be done!' Ye have fired all cannons an' sunk all 'em scurvy enemy ships. Ye be quite an impressive swashbuckler - tell me this, have ye swashbuckled before?
+10253;;Many ways lead t' th' booty isle, arrr but ye chose th' wrong one. Try another door.
+10254;;
+10255;;
+10256;;
+10257;;
+10258;;
+10259;;
+20000;;
+20001;;What can I do for you?
+20002;;Are you the 'Health & Safety' inspector?
+20003;;Oh good, we were expecting you.\nI'll inform everybody about your arrival.
+20004;;Oh, never mind. I must have confused you with somebody. Enjoy your stay.
+20005;;Guys, the 'Health & Safety' just arrived. Let him do his job!
+20006;;No problem, but tell him the bosses office is off limit, even for him!
+20007;;Hey, what's wrong with the score monitors?
+20008;;FIRE! I need to get out of here...
+20009;;Oh it's you. I hope the inspection is going well so far. Feel free to check everything.
+20010;;Hey you. The office is off limit, even for you!
+20011;;Ah, the hat. Yeah, you can find the guy in room number 1.
+20012;;What can I do for you?
+20013;;Hello. So do you want to become a club member? I can get the application form right away.
+20014;;Good Choice.
+20015;;I am sorry to hear this.
+20016;;Yes, I will hurry with the application form.
+20017;;Ah, the hat. Yeah, you can find the guy in room number 2.
+20018;;"So ""Fossil"" wants to explore the Labyrinth behind Hare Green... In the name of science I will help him. Could you try to solve the riddle of this Old Contraption? I do believe that a snake is hidden inside. I hate snakes."
+20019;;No snakew were hidden in this contraption? Take this chart and give my regards to Fossil.
+20020;;There is nothing I can do for you.
+20021;;I've been waiting for ages to be served. Bring me some high-proof booze, now!
+20022;;Still here?
+20023;;You know, I came directly from the Greyhound Stadium. (Talking about Race Fixing)
+20024;;Shall I look for your friend?
+20025;;I'm looking, I'm looking.
+20026;;This is too dangerous right now!
+20027;;You get access to the labs with this ID Card, but don't touch anything!
+20028;;Sorry, but I can't let you enter the labs without an ID Card.
+20029;;I have already unlocked the door for you.
+20030;;You are missing some ingredients.
+20031;;You are missing something.
+20032;;You are missing the camera.
+20033;;You have already taken this picture.
+20034;;You are missing the recipe.
+20035;;This really is a rare LP you are looking for. You have a good taste. Let me check, maybe we have one or two somewhere in the back.
+20036;;You have to give me a little bit more time.
+20037;;Hinge missing.
+20038;;Lock missing.
+20039;;Sensor missing.
+20040;;You are missing a keycard.
+20041;;This door is protected by a card reader.
+20042;;Sorry, I need to take care of the garbage problem.
+20043;;Is there something I can do for you?
+20044;;Somebody has left a mess at your garbage cans.
+20045;;You have entered $numbers correctly.
+20046;;Is this your car that's being towed?
+20047;;I am sorry. I am quite busy right now...
+20048;;Can I see your membership card please? Otherwise I am not allowed to let you in.
+20049;;How can I help you?
+20050;;Here is my membership card.
+20051;;Frank 'Craps' sends you? Finally he sends somebody to help me. Thank you. You can go now an tell him that I'm ok.
+20052;;What do you want?
+20053;;What was that? I think I heard something!
+20054;;Did you hear something?
+20055;;I'll better check it out.
+20056;;Go and check it out!
+20057;;I think I saw some rats in the hallway, near the storage room.
+20100;;My brother Benjamin is such a loser. He never wins when playing against me.
+20101;;My brother Benjamin sent you, didn't he? You won't be able to beat me, I can assure you.
+20102;;I already told you I'm in!
+20103;;Yeah, sure, I'd love to shoot some hoops!
+20104;;Maria is really eager to have me in her gang. Convince me and I am willing to join.
+20105;;I have heard that girl wants me in her gang and she has sent you to convince me?
+20106;;Why are you even bothering me? Ok, ok, do your best...
+20107;;"Are you interested in a copy of ""One Night in..."" - what? Barton sent you?! That little...!"
+20108;;The more successful I become, the more I need a - gang. How successful are you?
+20109;;In this life, to earn your place you have to fight for it. Can you fight for it?
+20110;;Everything I buy is vintage and smells funny. Maybe that's why I don't have a gang. Hey, you smell funny too!
+20111;;I need to find out which table is the right one, first!
+20112;;1
+20113;;2
+20114;;3
+20115;;4
+20116;;5
+20117;;6
+20118;;7
+20119;;8
+20120;;9
+20121;;10
+20122;;11
+20123;;12
+20124;;13
+20125;;14
+20126;;15
+20127;;I am sorry, can't you see that I am busy? Go bother somebody else.
+20128;;What? Who are you? Maria? Macaroni?? Cheese??? You...ah..you didn't see me here, right? I don't know these ladies. We just...talked, right, just talked. You can't prove NOTHN'! We're not even having this conversation, right? Go tell Maria I told you I wasn't here, ok...?
+20129;;What? Again? Someone's messing up the trashcans all the time... someday I'll catch that person... you'll bet.
+20130;;A gig? Sheesh. Is that all he cares about. You go tell my manager that I am too busy saving the world to worry about some gig.
+20131;;This safe is secured by the key card reader.
+20132;;Computer: searching for table reservation... No information found!
+20133;;There seems to be a secret door, but it is currently locked.
+20134;;Click. A secret door has been unlocked.
+20135;;Access denied. For Members only.
+20136;;Stop bothering me, I'm not interested in your request.
+20137;;What was that?
+20138;;Give me one more minute. I am sure I can find the brochure.
+20139;;Good Evening. Welcome to Paradise Pizzas. How can I help you?
+20140;;A big party! Give me a minute to find our 'Special Event' brochure.
+20141;;I would like to book your pizzeria for a big party next week. Have you got any special offerings for that kind of event?
+20142;;There is nothing interesting to photograph.
+20143;;I placed an order before and would like to pick it up now.
+20144;;An order? I can't remember taking an order, but let me check.
+20145;;I am on my way.
+20146;;Hey there, do you, by any chance, know who is messing up the parking area every day? I will not clear this defilement anymore, I swear...
+20147;;So Guppy has found himself a replacement again. What's his excuse this time? Ah, it does not matter. I can beat anyone.
+20148;;Lost! I can't believe I lost against you, a nobody!
+20149;;I told you. I can beat anybody.
+20150;;Who are you? What, 'One Coin' sent you? He wants me to join his gang and help him get even better? Try to convince me...
+20151;;Tell 'One Coin' I'm in.
+20152;;You can tell 'One Coin' he needs somebody more convincing.
+20153;;Who does 'One Coin' think he is. Me joining his gang? Never! Or do you think you can convince me otherwise?
+20154;;What an insult - sending a rookie in his place. What does 'One Coin' see in you? Well let's see if you can stand up against the 'Button Masher'.
+20155;;-hic-\nWhat do you want with me?\n-hic-\nCan't you see I'm busy? You are looking for what - a bottle of wine.\nWhy do you think I could have something exquisite as... Oh, Bepi sent you. In that case, here you go.\nGive my greetings to Bepi when you see hi
+20156;;-hic-\nWhat do you want with me?\n-hic-\nCan't you see I'm busy?
+20157;;This object is protected by a complicated lock. I can't open it!
+20158;;So you're a friend of 'Big Sammy'. In that case I'll unlock my hidden vault for you - but you still need to find it!
+20159;;Such information will cost you dear. The mayor's procession is a big event and no-one wants you crooks crashing the party! I'll tell you my price. I collect rare stamps, partly as an investment. There is one set of stamps I would love to get my hands on. A set of stamps that were published to commemorate a famous baseball player, 'Payload' Jones. They were pulled when a scandal broke about Jones being on the take. Anyway, the barkeepers won't hand them over - they worry about selling directly to cops! Bring me all 3 stamps and I'll hand over the procession security plan. Deal?
+20160;;You're doing well so far but I know you can do even better.
+20161;;Ah, you managed to get them all for me! You're a fine fellow.
+20162;;I have found all the stamps that you've requested.
+20163;;You're a good fellow. I was trying to get my hands on these precious stamps for quite a while now. In return, you'll get the procession security plans I've promised you. Keep them safe!
+20164;;My good god, you are right, the pilgrimage occupied my mind completely and I have forgotten the scheduled mass. I will return soon, so as to not disappoint my flock.
+20165;;Are you Father Virgil? Sister Venus is desperately looking for you and has sent me to remind you of the mass that is scheduled today at the Cathedral.
+20166;;The sun was shining so brightly today and the sea has such an amazing color, did you notice? The world is a beautiful piece of art created by God.
+20167;;It's stasis that kills you off in the end, not ambition.
+20168;;As a rock star, I have two instincts, I want to have fun, and I want to change the world. I have a chance to do both but wasn't aware that there are only 30 minutes left for the gig. Thank you for reminding me.
+20169;;Pardon me, are you Bobo? In about 30 minutes your gig starts and your manager is desperately trying to find you.
+20170;;Stop the traffic!\n\nRock and Roll!
+20171;;I'm bored - standing outside this building all day. What I need is something to help me pass the time. I reckon a discreet mp3 player would fit the bill. Get me one of those and I might be in the mood to help you out.
+20172;;Nice model. This mp3 won't be spotted by my bosses. They take themselves far too seriously - saying us guards need to be ever vigilant, never distracted. What paranoia!
+20173;;Here is your mp3 player.
+20174;;Go tell your boss that I appreciated the 'gift' and am willing to cooperate.
+20175;;That rug really tied the room together.
+20176;;Okay. The old man told me to take any rug in the house. As soon as I have got the rug I will talk to Walter. But the rug, dude, it was important to find it.
+20177;;Are you Mr. Labouski? Walter sent me to find you. He is worried about you and wants you to return to him.
+20178;;The story is ludicrous.
+20179;;If you'd really like to do me a favor, get me a Strong Cocktail.
+20180;;Wonderful! You really managed to get my favorite ale in no time! Cheers mate!
+20181;;It took me a while but I've finally found your very favorite ale. Enjoy!
+20182;;Wow, this ale is really special this time. Can someone stop the world from spinning?
+20183;;Pickpocket the drugged guard.
+20184;;I can see music...
+20185;;I am an actor not a driver! It's not my fault! Ok, so I locked the keys to the armoured van inside the armoured van. But how is that my fault?!\n\nYou gotta help me! If I don't get those keys then Wave's plan will fail and I am a dead man. If you could break-in to the armoured van and retrieve the keys then everything will be just how it should be and Wave will be none the wiser.\n\nGet me those keys and then you can report to Wave that everything's cool. I am set to go on his command!
+20186;;Thank you so much! Wave would have brought my career to an abrupt end.
+20187;;It wasn't easy but here are the keys to the van.
+20188;;Thanks again, I'm off now!
+20189;;Catch me if you can!
+20190;;You're not looking hard enough!
+20191;;You have to be quicker to catch me!
+20192;;I am always one step ahead!
+20193;;Try harder!
+20194;;You almost got me!
+20195;;You've finally got me! It took you a while, though. You must be getting old.
+20196;;Pardon me, back there - one of the attractions seems to be stuck. Can you take a look at it, by any chance?
+20197;;Ah, yes, this happens from time to time. Please continue your tour, I will take care of it.
+20198;;Very well done! You are a quick learner!
+20199;;Not bad, but I know you can do better. A bit more practice and you're a pro!
+20200;;Pardon me, I think I have lost my wallet here yesterday. Can you please check if anyone has found it?
+20201;;"Let me take a look at our ""Lost&Found"" box if it is in there. I will be back in a second."
+20202;;What do you want from me? I know nothing about this Hippy Gum, you're speaking of. Go on, bother someone else.
+20203;;I know for a fact that you have valuable information on where to get the Hippy Gum. Better talk now, or else...
+20204;;Ok, ok, I might have some information for you. Check Neptune's Locker, that's all I can say. Now leave me alone.
+20205;;I've already told you everything I know!
+20206;;It is already broken!
+20207;;I am sorry to bother you but it seems that something blocked the toilet and now it's flooded.
+20208;;Oh dear! The second time this week. I will take a look. Thank you!
+20209;;I would like to place a bet over 7000000$ on the Stimato Stallions.
+20210;;A bet that high needs authorisation. I need to place a phonecall, if you could wait here? I'll be back in a minute.
+20211;;This door seems to be locked. I can't open it right now!
+20212;;Would it be possible for you to look up the name of someone who supposedly lived here in apartment 10b in 1961?
+20213;;Nothing's impossible. Impossible just takes a couple extra phone calls.
+20214;;Young citizen, I appreciate your strong devotion but the church is currently closed due to renovation work. I am afraid, I will have to ask you to leave. The church is not very safe right now.
+20215;;Are you the new member of the clergy?
+20216;;"Yes, I wanted to greet everyone here and have not said ""hello"" to the restorer yet."
+20217;;He will be delighted to meet you.
+20218;;I am sorry, I am quite occupied at the moment and can't help you. There must be some glue around here or in the storage and the workbench over there is free, so you can repair the window yourself, if it's urgent.
+20219;;Hi, dear, I am in desperate need of a present for my dad. I want to give something special to him and I need your help. Will you help me?
+20220;;Oh this looks nice but I don't think it's the right gift.
+20221;;Much better but still not quite right, I'm afraid.
+20222;;Now this is perfect! He'll be delighted!
+20223;;I am glad I could be of help.
+20224;;Thank you so much! You were a great help. Daddy's going to love this!
+20225;;Please keep looking. I am sure the right gift can be found somewhere around here.
+20226;;This object is protected by a switch.
+20227;;It seems that this object is stuck.
+20228;;I am a ghost. Boo...
+20229;;Server already hacked.
+20230;;Everything lost is meant to be found. Don't worry.
+20231;;I heard a strange rumbling noise, turned around and noticed that my only way out is blocked.
+20232;;Well, I managed to open the door, so you can finally get out of this labyrinth.
+20233;;Thanks. Not that I wouldn't have managed on my own, but thanks.
+20234;;It seems to be locked.
+20235;;The director will never let me go.
+20236;;I just asked him and he grants you a 5 minute break.
+20237;;Great, now I can go and see Jonny!
+20238;;I'm on my way to see Jonny, I don't have time for you.
+20239;;Jonny needs my full attention. I can't even go and look for the script I am supposed to be working on right now. If you could find it for me, I might be able to take a break from watching the door.
+20240;;I managed to get the script you've been looking for.
+20241;;Thank you so much! I will take a short break, read through the script...don't tell anyone I've left my position, will you?
+20242;;I'm off to read the script.
+20243;;My girls are getting ready for their next scene.
+20244;;My girl is getting ready for her next scene.
+20245;;Hansel Bedems is here to photograph the triplets. He is in a hurry and doesn't have much time for the photoshoot.
+20246;;Hansel Bedems! If that's the case, make sure the girls see him right away and give their best.
+20247;;Hansel Bedems! If that's the case, make sure she sees him right away and gives her best.
+20248;;Is the photoshoot over yet?
+20249;;I try to lie as much as I can when I'm interviewed. It's reverse psychology. I figure if you lie, they'll print the truth.
+20250;;I love acting. It is so much more real than life.
+20251;;Moved Lever (1/6).
+20252;;Moved Lever (2/6).
+20253;;Moved Lever (3/6).
+20254;;Moved Lever (4/6).
+20255;;Moved Lever (5/6).
+20256;;Moved Lever (6/6).
+20257;;Thank you for being such a great help on this one. Now I can duplicate the card for further use. If you need one - don't hesitate to ask.
+20258;;You mentioned a duplicated card. I'd like to have one.
+20259;;Absolutely no problem.
+20260;;My dear child, is there something I can help you with?
+20261;;Dear father, I have sinned and would like to confess.
+20262;;Follow me to the confession booth, my child, and confess your sins.
+20263;;I wonder what this object is for.
+20264;;So you're the person who's trying to beat me. I guess, we'll never see this day coming, eh?
+20265;;I can't believe someone like you beat me!
+20266;;I've told you it's impossible to beat me. Loser!
+20267;;You've been sent to beat me? Have you ever played this game before?
+20268;;I am quite impressed by your skills.
+20269;;You'll need a lot of practice to beat me.
+20270;;You'll never beat me, this is a waste of time.
+20271;;You have been a worthy opponent. I am impressed by your skills.
+20272;;I knew it - you are a waste of time.
+20273;;I can't help you right now.
+20274;;Can't you see that I am in the middle of something?
+20275;;Time is running out! Have you thought of something?
+20276;;A perfect plan!
+20277;;Hurry, the girls are getting suspicious.
+20278;;It worked again! You're a genius. Thank you so much for your assistance.
+20279;;I am in the middle of a date.
+20280;;My date will be back any minute.
+20281;;Can't you see I'm soaking wet? I need to get cleaned up.
+20282;;I am in the middle of a date.
+20283;;My date will be back any minute.
+20284;;Can't you see I'm soaking wet? I need to get cleaned up.
+20285;;Take Jones' Chart.
+20286;;My muse has left me! I can't find my muse!
+20287;;Your performance is starting any minute now. I was asked to tell you to return in time, otherwise your audience is going to be disappointed.
+20288;;Luckily, I have just found my muse and am ready to perform!
+20289;;Honey, I am not in the mood today. I am sorry.
+20290;;You're lucky, I feel like being photographed today. Go ahead!
+20291;;I am in a hurry, maybe next time.
+20292;;Such a charming person like you is always allowed to take a picture of me.
+20293;;I don't feel very photogenic today. I'd rather not.
+20294;;It's my pleasure!
+20295;;If you don't mind, I'd rather not.
+20296;;I will make an exception for you. Just don't sell it on eBay.
+20297;;Of course not! Who are you anyway?
+20298;;Make sure to show me from my good side.
+20299;;Can't you see I'm not in the mood?
+20300;;Yes, why not, go ahead.
+20301;;Sorry honey, but no.
+20302;;Do you prefer a specific pose?
+20303;;Alright, I can only tell you that much - we are looking for toxic deposits that we suspect have been dumped throughout Ironbride. We don't know yet, so better not tell anyone.
+20304;;I am awfully sorry but can't tell you anything about this investigation.
+20305;;I am not quite sure if I can give you this information just like that. Can you come up with valid points why I should share this delicate information with you?
+20306;;Sooner or later you'll find out anyway - toxic waste has been dumped throughout Ironbride. At least, that's what we're investigating.
+20307;;As I have told you - I am desperately sorry, but I can't give you any information on what we are working on.
+20308;;Well, all I can say is - try and make me!
+20309;;You've tried hard enough and made your point. It's a deal.
+20310;;You'll have to try harder, I'm afraid.
+20311;;If you beat me - deal!
+20312;;You beat me fair and square. Deal.
+20313;;I am not very impressed.
+20314;;Can you find arguments that are good enough?
+20315;;I can see what you mean. You've made some good points.
+20316;;I am still not persuaded. Sorry, no.
+20317;;Let's gamble, shall we?
+20318;;You're a tough one, aren't you? It's a deal.
+20319;;I am afraid, you'll have to try a little harder. Maybe next time.
+20320;;Added Hot Chilli Powder to the coffee.
+20321;;Ah, coffee makes my world go round.
+20322;;No coffee? How could this happen? What should I do now....
+20323;;Your daddy sent me. He wants you to stop fooling around and go back to your mommy. Here are your cards, now go!
+20324;;Oh yeah, my Pokidokie Cards! Thank you very much. I gotta go now...
+20325;;I am looking for this rare LP 'Trainway to the Country'. A friend told me you might have it.
+20326;;Oh my, look at the time. There is so much to do, I don't know where to start!
+20327;;The garbage has already been spilled!
+20328;;It seems Lil'Angelo used this ladder to escape. I need to continue my search for him elsewhere.
+20329;;Frank is looking for you all over town! He's sent me to help you.
+20330;;I think -hic- you should empty your bag a little bit first -hic-
+20331;;What? Do you want to rob me? -hic- You already have one of these!
+20332;;There is nothing of interest here!
+20333;;Thank you very much. You've been a great help.
+20334;;Well, it's settled then. Tell Maria I'm in.
+20335;;That was some poor convincing. Tell Maria to send somebody capable next time.
+20336;;A gang it is then. Tell Maria she can count on me.
+20337;;Are you sure that you are the right person to try convincing me?
+20338;;What, I lost?. You can go back to Maria now. You have done your job, I am in.
+20339;;I knew it the moment I saw you. You are just a bragger!
+20340;;Someone could notice this.
+20341;;It won't turn off anymore!
+20342;;I already have one of these. And as I told you before, I don't think this is the right gift. But I will keep it safe for you!
+20343;;I already have one of these. This still is not quite right. It looks heavy. You better leave it with me.
+20344;;Now this looks interesting!
+20345;;Thank you. Please enjoy your stay.
+20346;;Oh I see. You're pretty good. I'm in!
+20347;;Looks like you need to train a little bit more before challenging me again.
+20348;;I can see now that you are a fighter. Tell Belle that she can count on me!
+20349;;You call this fighting? I hope this was only a warm-up round.
+20350;;Well, it seems that I finally found a worthy gang. You can go and tell Belle that I'm in.
+20351;;I may smell funny, but at least I know how to play this game!
+20352;;Looks like some heavy item fits on top of the pedestal.
+20353;;It seems as if some mechanism has been triggered.
+20354;;Sounds like a big door has opened!
+20355;;Hurry up! Pull the second lever!
+20356;;Let them rest in peace.
+20357;;You need the mortal remains of a Linkin family member.
+20358;;You need the mortal remains of a Maher family member.
+20359;;You already have the remains of a Linkin family member.
+20360;;You already have the remains of a Maher family member.
+20361;;You already switched the remains of this coffin.
+20362;;The silent alarm has been triggered. Only $seconds seconds left before the guards arrive.
+20363;;Computer: searching for table reservation... Information found!
+20364;;Please enter the correct 4 digit code! $digits already entered.
+20365;;You have entered $digits correctly.
+20366;;You are missing some paper.
+20367;;You are missing matches.
+20368;;This should suffice to distract somebody for a while.
+20369;;Excuse me. I think I saw some smoke coming out of your kitchen.
+20370;;What, smoke? Not again... If he set the kitchen on fire again I am going to fire our wannabe cook!
+20371;;I am looking for some white pepper but couldn't find any. Could you get me some?
+20372;;Of course. White pepper it is.
+20373;;Did you change your mind?
+20374;;I think one of your elevators is broken. The door won't open.
+20375;;Thank you, I'll see to it at once.
+20376;;I am not sure if this is the right one.
+20377;;This object has already been sabotaged.
+20378;;The sheet has already been swapped.
+20379;;First security code entered. You now have $seconds to enter the second code!
+20380;;This console has been deactivated.
+20381;;Security door unlocked.
+20382;;The correct 4 digit code: $digits
+20383;;It's on fire! I'm not touching this!
+20384;;These pictures have already been switched!
+20385;;Have you read the latest news? Archeologist have found globs of flavored tar that was chewed and spat out by a prehistoric man.They say it's the first fossil evidence of Major League Baseball.Can you believe it?
+20386;;I am sorry, this is a restricted area. Access only for members of the science team.
+20387;;Sorry but all rooms are occupied at the moment.
+20388;;Excuse me. Evening attire is required if you wish to proceed.
+20389;;You have destroyed $minutes / $seconds objects.
+20390;;I will need more than manpower to trash this.
+20391;;We need more cash. Go back and bring some more!
+20392;;Ah, now we're talkin'! I'd say this is enough. Thank you for your cooperation.
+20393;;I don't see any money on you. Hurry back and deliver some cash, will ya'?
+20394;;The scent of money. Wonderful.
+20395;;You have already added the fake pages.
+20396;;You need to copy all 12 Almanac Volumes.
+20397;;You need to return all 12 Almanac Volumes.
+20398;;The canister seems to be empty.
+20399;;What a beautiful piece of art.
+20400;;The van is locked. Find someone who can open it for you.
+20401;;The curator contacted me regarding a very urgent delivery. Here's the order.
+20402;;I can only unlock the van for urgent deliveries. Unless it's not urgent I can't do anything for you.
+20403;;If you need something else, let me know.
+20404;;What are you doing in here? Get out immediately, otherwise I'll have to call the authorities!
+20405;;It's not like I haven't warned you! Arrest the intruder!
+20406;;You've already decorated the sculpture.
+20407;;Who are you? A nobody who thinks I can be beaten. Ha! Even your best won't be good enough to beat me.
+20408;;Do I look like a tourist information? Move along.
+20409;;Your best was even better than I thought! Respect - you've earned it.
+20410;;That was your best? That's even worse than I thought! Shame on you. Go practice a little more.
+20411;;You've got a fine pair of clackers on you, challenging me for a game! You're quite the chancer, eh?
+20412;;Do I look like the salvation army? Go bother someone else.
+20413;;You're a jammy hardchaw! We've put up quite a holy show for all those bystanders. Well done!
+20414;;I knew you didn't have it in you, dope. Practise a little more before you come playing with the big boys, eh?
+20415;;Public humiliation is always entertaining, if it is not oneself who is being publicly humiliated. So I have nothing to worry about.
+20416;;If you need legal advice, contact my office during work hours.
+20417;;There's a first time for everything, I guess. You played well. Congratulations.
+20418;;What an unsurprising outcome! I was right - public humiliation is very entertaining. Thank you for the good laugh.
+20419;;Basically, I'm for anything that gets you through the night - be it prayer, booze or a duel!
+20420;;Let me give you one piece of advice: The best revenge is massive success!
+20421;;Any person can make a mistake. It's hard to admit but easy to forget. You've lost against the best - no surprise there.
+20422;;People often remark that I'm pretty lucky. Luck is only important in so far as getting the chance to sell yourself at the right moment. After that you've got to have talent and know how to use it. Sorry, lad, maybe next time.
+20423;;I feel sorry for people who are not in for a challenge. They wake up in the morning and that's the best they're going to feel all day.
+20424;;Sorry, Buddy. We've already got three.
+20425;;Motivation is a lotta crap but not in your case. You beat me fair and square. Congratulations!
+20426;;Hard work, perseverance and discipline are all the things you need when you have no talent. Sorry kid, maybe next time.
+20427;;Part of the business is magic. You don't know how it happens. Come on, show me how you're working the magic!
+20428;;The ultimate mystery is one's own self.
+20429;;What have I got? No looks, no money, no education. Just talent. You seem to be more talented, though. Well played!
+20430;;Real success is not winning a duel. You gave your best - you didn't succeed. Chin up!
+20431;;Did I get you right? You want me to leave town in case you win? This'll never happen! No one can match my skills!
+20432;;You must've confused me with someone else.
+20433;;I underestimated your skills. I guess, this means I'll have to leave this town for good.
+20434;;HA! Just as I thought - big mouth and no skills at all. Loser.
+20435;;This is a lot you're asking for. Tell you what - win and I might share some valuable information with you.
+20436;;I'm sorry, I'm on my break enjoying the fresh air. Get back to me after my break, will you?
+20437;;"Can't tell you much but ""The Corporation"" is quite supportive in the property deal we're fast-tracking. You haven't heard it from me, though."
+20438;;It wasn't meant to be.
+20439;;Which necklace? Ah, that one. Getting it back won't be easy, I'm afraid. Prove you're worth it.
+20440;;Whadd'ya want? It wasn't me!
+20441;;Not bad, not bad at all. Well, you've earned it. Go bring it back to that Foxy lady.
+20442;;Seems like you're carrying too much stuff. Get rid of some of your precious items then get back to me for another challenge.
+20443;;I knew you wouldn't be worthy. Practicing might help. Come back when you've gotten better.
+20444;;The B.O.G.U.S. Designs, I vaguely remember them. You've got nothing on your hands against me. Or have you?
+20445;;Go find someone else to talk to.
+20446;;Damn, I didn't think you had any proof. I was wrong. What a shame.
+20447;;Nothing but lots of hot air. I knew it.
+20448;;This is a lot you're asking for. Any information given to an outsider means breaking our NDA. You'll need to use all your powers of persuasion to get me to share my info with you.
+20449;;Deary, I'm too busy to chat.
+20450;;You seem like a trustworthy fellow. The Corporation might be using some sub-contractors for the majority of the construction.
+20451;;I'm afraid I still don't feel good about sharing such confidential information with you.
+20452;;The tape recorder is already in place!
+20453;;May I have your attention?
+20454;;You should talk to the ticket vendor.
+20455;;Oh, hey. It's not what it looks like. I am not...\n\nOh, you're not the guard! You're not working here either, I checked the place. Maybe we can help each other out? If you're willing to help me get out of here I will give you this keycard. Just distract the guard patrolling the bar.
+20456;;Ok, I'll help you out. Give me the keycard.
+20457;;That's great. I knew we could help each other out.
+20458;;Come on, hurry up. I can't sit here all night!
+20459;;So how's it looking? Is the air clean now?
+20460;;Yes. I was able to distract the guard. You should be safe to leave now.
+20461;;Great. Thank you. Here, take this keycard. I won't need it anymore.
+20462;;What do you want now? Didn't I help you enough already?
+20463;;The footbridges have been lowered!
+20464;;This bar tab has already been destroyed!
+20465;;Good evening.\n\nThis evening our venue would like to welcome you to the grand opening of a never before performed play by a young and upcoming playwright. For this special occasion we would like to ask you to appear in evening attire.\n\nThank you and have an enjoyable evening.
+20466;;False transit order forged.
+20467;;Button $digits pressed.
+20468;;You are missing the City Prison Key.
+20469;;You are missing the Monastery Key.
+20470;;You are missing the Casino Royale Key.
+20471;;Vault door has been unlocked.
+20472;;First security system bypassed. You have only $seconds seconds to bypass the final security system!
+20473;;Service bell rung.
+20474;;Service bell already rung.
+20475;;How did I end up here? Cleaning up after other people...
+20476;;It looks like this day will never end.
+20477;;Man, I'm a real thug - cleaning up other people's mess.
+20478;;The servicebell again. I'd better get going.
+20479;;Do I have to do everything in here?
+20480;;Ding! The next round starts.
+20481;;Oh, I feel kinda strange.
+20482;;Added laxative to coffee.
+20483;;Security hack initialised. Both security systems need to be hacked within $seconds seconds.
+20484;;Welcome to the Casino Royale!\n\nTo gain access to the several areas of the casino you need a special ticket for the according area. If you were invited to this evening's event you must already have it on you.\nThe ticket can be exchanged for a fitting sports jacket, which gives you final access to the area.\n\nMay I see your ticket please?
+20485;;This ticket grants you a turquoise sports jacket, which gives you access to the Craps area only.\n\nPlease do not forget to leave your jacket with my colleague, before you leave the casino, otherwise you could get into trouble with our security personnel at the entrance area.\n\nBy the way: Tonight you have the chance to gain access to the casino's VIP area. Should you, together with a friend, be able to beat 4 of our best croupiers in all 4 disciplines, you'll receive a red sports jacket, which will allow you to move freely in all available areas.\nThis is a star's privilege.\n\nHave an entertaining evening!
+20486;;This ticket grants you a green sports jacket, which gives you access to the Poker area only.\n\nPlease do not forget to leave your jacket with my colleague, before you leave the casino, otherwise you could get into trouble with our security personnel at the entrance area.\n\nBy the way: Tonight you have the chance to gain access to the casino's VIP area. Should you, together with a friend, be able to beat 4 of our best croupiers in all 4 disciplines, you'll receive a red sports jacket, which will allow you to move freely in all available areas.\nThis is a star's privilege.\n\nHave an entertaining evening!
+20487;;This ticket grants you a blue sports jacket, which gives you access to the Black Jack area only.\n\nHave you already challenged our unbeatable croupiers?\nSo far, no one was able to beat them and I do believe that tonight, this will be unchanged...they are blessed with too much talent.
+20488;;This ticket grants you a purple sports jacket, which gives you access to the Roulette area only.\n\nHave you already challenged our unbeatable croupiers?\nSo far, no one was able to beat them and I do believe that tonight, this will be unchanged...they are blessed with too much talent.
+20489;;You have beaten all 4 croupiers? How could you...I mean...congratulations!\nHere is your red sports jacket that will allow you entrance to all areas, including the VIP area.
+20490;;So you think you can beat me?
+20491;;How could this happen? For months now I've been preparing for this event.
+20492;;Can we keep this a secret? Otherwise I won't get my bonus.
+20493;;I could swear something's wrong with the table.
+20494;;Are you a pro?
+20495;;Please leave your sports jacket with me, before you leave the casino.\nMy colleagues at the entrance area are not happy if someone tries to leave the casino with the jacket still on.
+20496;;Are you sure you want to return all your sports jackets?\nYou will have to exchange a new ticket for a sports jacket.
+20497;;Thank you for visiting Casino Royale.\nWe hope to see you back soon!
+20498;;I bet you're here to play some Black Jack, correct? Haha, don't worry, my lips are sealed.
+20499;;You? Here? Better leave something for the others. Couldn't bear it to see the casino being closed down, just because you had to take things too far again.
+20500;;Hey, they've locked me up even though I am pretty much innocent. To be honest, most of us here are pretty much innocent. Tell you what - you find a way out of here for me and I'll offer you some valuable information that might come in very handy in return. Deal?
+20501;;You are my very personal hero! I'll better get going. Have a wonderful life and thank you again!
+20502;;I almost forgot my end of the bargain. You might want to remember room number $digits and the sequence $seconds.
+20503;;Remember: Enter room number $digits and use this sequence $seconds. Good luck.
+20504;;This switch has already been used.
+20505;;An impressive machine.
+20506;;"Listen! If you follow my instructions, we're out of here faster than a speeding bullet.\nThe 3 vaults are located directly behind the entrance hall. Don't think you can wander in like that and empty their sanctuary. Each door is locked by two safety mechanisms. You need to find out where to activate them. You will probably need access to the control room, which is as heavily guarded as the Mona Lisa in the Louvre. I wouldn't be the best, though, if I hadn't figured out a way to lure the guards out.\nIn an irregular interval a money carrier delivers a small amount of the Casino Royal winnings to the control room, where the money is collected. If the carrier is one minute late a """"silent alarm"""" is triggered by the guards.\nIt usually takes a few minutes until the place is swarming with SWAT teams.\nThis time WE are taking over the role of the SWAT team. To achieve this the alarm signal needs to be re-routed. We don't want the REAL SWAT team to appear, don't we?\nCome back to me as soon as you've re-routed the alarm signal and triggered the """"silent alarm"""". Then you'll receive SWAT gear, which will make you unsuspicious for the guards. They will even offer you their help!"
+20507;;My PDA has received the silent alarm, now we need to be quick. Take the SWAT gear from the trunk...\nDon't be a disgrace to the SWAT, haha!
+20508;;Got some loot for me?
+20509;;That should be enough. We don't want to ruin the casino. Return to Chrissy and recover your reward. Good work!
+20510;;Good luck.
+20511;;Triggered fire alarm!
+20512;;First fire alarm mechanism activated!
+20513;;This object has already been manipulated.
+20514;;This object cannot be manipulated right now.
+20515;;I am sorry. I can no longer give you VIP jackets.
+20516;;Thank you very much.
+20517;;Halt! You are not allowed to leave the premises with our jackets. You need to hand them over.
+20518;;Object manipulated!
+20519;;You have already won. Maybe you should try your luck somewhere else.
+20520;;Hurry up! You're running out of time!
+20521;;Click! A door has been unlocked.
+20522;;You already have one VIP jacket.
+20523;;Button $digits of $seconds pressed.
+20524;;First system hack successfull.
+20525;;Second system hack successfull.
+20526;;Third system hack successfull. Emergency calls are being redirected.
+20527;;The silent alarm has been triggered.
+20528;;HA! You were lucky this time but you will never get me. NEVER!
+20529;;Lucky bastard! You are not clever enough to catch me!
+20600;;The Corporation? Never heard of them. Honestly, I have no idea what you're talking about.
+20601;;Why do you keep mentioning some kind of Corporation? I am not affiliated with them.
+20602;;Maybe I am affiliated with the Corporation, so what?
+20603;;Damn, the belltower, this means no escape. I guess, I will have to admit that you've defeated me. Yes, I am an imposter and was planted by the Corporation. If you let me go I'll tell you whatever you want to know.
+20604;;Sounds like we have a deal.
+20605;;What do you want from me?
+20606;;Tell us about the Corporation!
+20607;;Someone must've triggered the firealarm!
+20608;;GUARDS! An intruder!
+20609;;Ah, it seems as if the silent alarm has been triggered. Is there something we can help you with? Do you need some assistance?
+20610;;Yes, in fact, there's something you can do. I'd need the keycard for the security center. Is there any way you can help me get it?
+20611;;There you go. Here's one that should open the doors to the security center.
+20612;;Seems as if you have to make some room for the card. What are you carrying around with you?
+20613;;Is there something we can do for you? The silent alarm hasn't been triggered, so we actually have no use for you right now.
+20614;;Sorry, that was my last keycard I gave you.
+20615;;In this room the systems are highly secured. You need to hack both security systems within $seconds seconds.
+20616;;The door to the manager's office is highly secured. You need to hack both security systems within $seconds seconds.
+20617;;I am sorry. What was it that you asked me for?
+20618;;The shelf is already broken.
+20619;;Secondary alarm system triggered.
+20620;;Overpressure warning!
+100000;;0
+100001;;1
+100002;;2
+100003;;3
+100004;;4
+100005;;5
+100006;;6
+100007;;7
+100008;;8
+100009;;9
+100010;;10
+100011;;11
+100012;;12
+100013;;13
+100014;;14
+100015;;15
+100016;;16
+100017;;17
+100018;;18
+100019;;19
+100020;;20
+100021;;21
+100022;;22
+100023;;23
+100024;;24
+100025;;25
+100026;;26
+100027;;27
+100028;;28
+100029;;29
+100030;;30
+100100;;01-10
+100101;;11-20
+100102;;21-30

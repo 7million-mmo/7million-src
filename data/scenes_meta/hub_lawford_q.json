@@ -1,0 +1,118 @@
+{
+  "sector_id": 100093,
+  "scene_name": "hub_lawford_q",
+  "category": "hub",
+  "display_name": "Lawford Q",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60009300,
+      "name": "Bilgepants Bob",
+      "stable_id": 54402,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 260.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 816,
+        "hair": 480,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60009301,
+      "name": "Booty's All Saints Greeter",
+      "stable_id": 54403,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2009301
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 180.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1051,
+        "skin": 807,
+        "hair": 1573,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60009302,
+      "name": "Booty's All Saints Recruiter",
+      "stable_id": 54404,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2009302
+      ],
+      "x": 11.68,
+      "y": 7.3,
+      "h": 354.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1007,
+        "skin": 815,
+        "hair": 1567,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2009301,
+      "stable_id": 33113,
+      "title": "Help Booty's All Saints Greeter clear the corner",
+      "description": "Run an errand at hub_lawford_q.",
+      "faction": "lawford",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2009302,
+      "stable_id": 33113,
+      "title": "Help Booty's All Saints Recruiter clear the corner",
+      "description": "Run an errand at hub_lawford_q.",
+      "faction": "lawford",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2599277,
+    2632680,
+    2633353,
+    2707426,
+    2710450,
+    2722447
+  ]
+}

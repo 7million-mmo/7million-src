@@ -1,0 +1,74 @@
+{
+  "sector_id": 100161,
+  "scene_name": "target_apartment2_ld",
+  "category": "target",
+  "display_name": "Apartment2 Ld",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60016100,
+      "name": "Sammy 'Ninja'",
+      "stable_id": 52986,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2016100
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 318.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 998,
+        "skin": 808,
+        "hair": 1570,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60016101,
+      "name": "Sly 'Knuckles' Bilboa",
+      "stable_id": 52987,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 229.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 961,
+        "skin": 807,
+        "hair": 1550,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2016100,
+      "stable_id": 33113,
+      "title": "Sammy 'Ninja' has a score to settle",
+      "description": "Hit the target at target_apartment2_ld.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040977
+  ]
+}

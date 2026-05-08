@@ -1,0 +1,74 @@
+{
+  "sector_id": 100276,
+  "scene_name": "target_fishmongers_sh",
+  "category": "target",
+  "display_name": "Fishmongers Sh",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60027600,
+      "name": "Screenshot Eddie Moran",
+      "stable_id": 10399,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 180.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 961,
+        "skin": 816,
+        "hair": 1527,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60027601,
+      "name": "Screenshot Vinnie 'Man' Malovsky",
+      "stable_id": 10400,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027601
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 117.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 960,
+        "skin": 808,
+        "hair": 1519,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2027601,
+      "stable_id": 33113,
+      "title": "Screenshot Vinnie 'Man' Malovsky has a score to settle",
+      "description": "Hit the target at target_fishmongers_sh.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2263806
+  ]
+}

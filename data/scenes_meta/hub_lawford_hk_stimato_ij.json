@@ -1,0 +1,137 @@
+{
+  "sector_id": 100274,
+  "scene_name": "hub_lawford_hk_stimato_ij",
+  "category": "hub",
+  "display_name": "Lawford Hk Stimato Ij",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60027400,
+      "name": "Tournament Semi-Final's Referee",
+      "stable_id": 30545,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027400
+      ],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 322.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 985,
+        "skin": 812,
+        "hair": 1141,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60027401,
+      "name": "Twitchy' Joe Salerno",
+      "stable_id": 30546,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027401
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 246.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1053,
+        "skin": 812,
+        "hair": 1543,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60027402,
+      "name": "Dream Triplet Cindy",
+      "stable_id": 30558,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 13.83,
+      "y": 4.06,
+      "h": 88.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 749,
+        "skin": 817,
+        "hair": 1420,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2027400,
+      "stable_id": 33113,
+      "title": "Help Tournament Semi-Final's Referee clear the corner",
+      "description": "Run an errand at hub_lawford_hk_stimato_ij.",
+      "faction": "lawford",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2027401,
+      "stable_id": 33113,
+      "title": "Help Twitchy' Joe Salerno clear the corner",
+      "description": "Run an errand at hub_lawford_hk_stimato_ij.",
+      "faction": "lawford",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    288010,
+    2097396,
+    2100371,
+    2100496,
+    2108587,
+    2115121,
+    2159621,
+    2159622,
+    2284530,
+    2284639,
+    2291922,
+    2310426,
+    2333225,
+    2333226,
+    2334614,
+    2644449,
+    2644450,
+    2644451,
+    2644452,
+    2644453,
+    2644454,
+    2649736,
+    2780336,
+    2780601,
+    2783477
+  ]
+}

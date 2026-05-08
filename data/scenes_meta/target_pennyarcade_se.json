@@ -1,0 +1,74 @@
+{
+  "sector_id": 100244,
+  "scene_name": "target_pennyarcade_se",
+  "category": "target",
+  "display_name": "Pennyarcade Se",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60024400,
+      "name": "Robbie Gray",
+      "stable_id": 7367,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2024400
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 187.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1048,
+        "skin": 813,
+        "hair": 525,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60024401,
+      "name": "Robert 'Wheeler' Harris",
+      "stable_id": 7368,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 354.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1060,
+        "skin": 812,
+        "hair": 1560,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2024400,
+      "stable_id": 33113,
+      "title": "Robbie Gray has a score to settle",
+      "description": "Hit the target at target_pennyarcade_se.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1820030
+  ]
+}

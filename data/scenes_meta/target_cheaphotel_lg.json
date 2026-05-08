@@ -1,0 +1,74 @@
+{
+  "sector_id": 100174,
+  "scene_name": "target_cheaphotel_lg",
+  "category": "target",
+  "display_name": "Cheaphotel Lg",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60017400,
+      "name": "Trainer LE",
+      "stable_id": 46812,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 181.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 973,
+        "skin": 807,
+        "hair": 455,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60017401,
+      "name": "Trainer LF",
+      "stable_id": 46813,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017401
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 119.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 998,
+        "skin": 817,
+        "hair": 1555,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017401,
+      "stable_id": 33113,
+      "title": "Trainer LF has a score to settle",
+      "description": "Hit the target at target_cheaphotel_lg.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040981
+  ]
+}

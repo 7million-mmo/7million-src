@@ -1,0 +1,74 @@
+{
+  "sector_id": 100180,
+  "scene_name": "target_cinema_cf",
+  "category": "target",
+  "display_name": "Cinema Cf",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60018000,
+      "name": "Daniel 'Danny Boy' Gardner",
+      "stable_id": 7302,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 179.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 996,
+        "skin": 807,
+        "hair": 1541,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60018001,
+      "name": "David Stone",
+      "stable_id": 7305,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018001
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 38.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 998,
+        "skin": 808,
+        "hair": 1553,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018001,
+      "stable_id": 33113,
+      "title": "David Stone has a score to settle",
+      "description": "Hit the target at target_cinema_cf.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1230091
+  ]
+}

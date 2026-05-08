@@ -1,0 +1,74 @@
+{
+  "sector_id": 100328,
+  "scene_name": "target_gunnerdeck",
+  "category": "target",
+  "display_name": "Gunnerdeck",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60032800,
+      "name": "Bootleg' Lazlo",
+      "stable_id": 33239,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 106.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1028,
+        "skin": 815,
+        "hair": 480,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60032801,
+      "name": "Cahal 'Birdy' MacKenna",
+      "stable_id": 33240,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032801
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 260.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1022,
+        "skin": 808,
+        "hair": 1550,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2032801,
+      "stable_id": 33113,
+      "title": "Cahal 'Birdy' MacKenna has a score to settle",
+      "description": "Hit the target at target_gunnerdeck.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2780611
+  ]
+}

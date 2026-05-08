@@ -1,0 +1,74 @@
+{
+  "sector_id": 100289,
+  "scene_name": "target_sciencemuseum_ll",
+  "category": "target",
+  "display_name": "Sciencemuseum Ll",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60028900,
+      "name": "Dirty' Dan Rogers",
+      "stable_id": 7310,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 129.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1043,
+        "skin": 809,
+        "hair": 1312,
+        "shirt_id": 2467,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60028901,
+      "name": "Donald 'Doc' O'Keefe",
+      "stable_id": 7311,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028901
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 343.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 971,
+        "skin": 817,
+        "hair": 1449,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028901,
+      "stable_id": 33113,
+      "title": "Donald 'Doc' O'Keefe has a score to settle",
+      "description": "Hit the target at target_sciencemuseum_ll.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643761
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sector_id": 100347,
+  "scene_name": "AdWorld",
+  "category": "misc",
+  "display_name": "Adworld",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60034700,
+      "name": "Gamona Man S",
+      "stable_id": 27927,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034700
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 147.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1021,
+        "skin": 816,
+        "hair": 489,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034700,
+      "stable_id": 33113,
+      "title": "Lend Gamona Man S a hand",
+      "description": "Help out near AdWorld.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

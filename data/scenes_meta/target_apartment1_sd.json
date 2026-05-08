@@ -1,0 +1,74 @@
+{
+  "sector_id": 100233,
+  "scene_name": "target_apartment1_sd",
+  "category": "target",
+  "display_name": "Apartment1 Sd",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60023300,
+      "name": "Jack 'Joker' Costello",
+      "stable_id": 29200,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2023300
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 260.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1052,
+        "skin": 809,
+        "hair": 1375,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60023301,
+      "name": "Jackie Sparrow",
+      "stable_id": 29201,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 200.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1039,
+        "skin": 814,
+        "hair": 1528,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023300,
+      "stable_id": 33113,
+      "title": "Jack 'Joker' Costello has a score to settle",
+      "description": "Hit the target at target_apartment1_sd.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819518
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "sector_id": 100320,
+  "scene_name": "hub_easybuy",
+  "category": "hub",
+  "display_name": "Easybuy",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60032000,
+      "name": "Fiona 'Moonshine' McCarthy",
+      "stable_id": 29249,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 77.1,
+      "appearance": {
+        "body_type": 3,
+        "face": 848,
+        "skin": 752,
+        "hair": 506,
+        "shirt_id": 2369,
+        "legs_id": 2490,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60032001,
+      "name": "Natalie 'Sugar' Coleman Lawford IJ",
+      "stable_id": 30220,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2032001
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 196.6,
+      "appearance": {
+        "body_type": 3,
+        "face": 773,
+        "skin": 754,
+        "hair": 1411,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60032002,
+      "name": "Orabella 'Odds' Docente SA",
+      "stable_id": 30252,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032002
+      ],
+      "x": 8.97,
+      "y": 5.17,
+      "h": 291.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1005,
+        "skin": 817,
+        "hair": 1140,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2032001,
+      "stable_id": 33113,
+      "title": "Help Natalie 'Sugar' Coleman Lawford IJ clear the corner",
+      "description": "Run an errand at hub_easybuy.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2032002,
+      "stable_id": 33113,
+      "title": "Help Orabella 'Odds' Docente SA clear the corner",
+      "description": "Run an errand at hub_easybuy.",
+      "faction": "shared",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

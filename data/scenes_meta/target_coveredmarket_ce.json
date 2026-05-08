@@ -1,0 +1,75 @@
+{
+  "sector_id": 100057,
+  "scene_name": "target_coveredmarket_ce",
+  "category": "target",
+  "display_name": "Coveredmarket Ce",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60005700,
+      "name": "Nick Greer",
+      "stable_id": 7353,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 198.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1020,
+        "skin": 813,
+        "hair": 1400,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60005701,
+      "name": "Nicola 'Cheats' Leeson",
+      "stable_id": 7354,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2005701
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 109.6,
+      "appearance": {
+        "body_type": 3,
+        "face": 938,
+        "skin": 755,
+        "hair": 512,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2005701,
+      "stable_id": 33113,
+      "title": "Nicola 'Cheats' Leeson has a score to settle",
+      "description": "Hit the target at target_coveredmarket_ce.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040011,
+    1486365
+  ]
+}

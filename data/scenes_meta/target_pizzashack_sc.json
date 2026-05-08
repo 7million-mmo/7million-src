@@ -1,0 +1,74 @@
+{
+  "sector_id": 100205,
+  "scene_name": "target_pizzashack_sc",
+  "category": "target",
+  "display_name": "Pizzashack Sc",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60020500,
+      "name": "CIA Instructor CE",
+      "stable_id": 46809,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 250.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1049,
+        "skin": 812,
+        "hair": 1576,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60020501,
+      "name": "CIA Instructor CF",
+      "stable_id": 46810,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2020501
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 145.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 816,
+        "hair": 1562,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2020501,
+      "stable_id": 33113,
+      "title": "CIA Instructor CF has a score to settle",
+      "description": "Hit the target at target_pizzashack_sc.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819511
+  ]
+}

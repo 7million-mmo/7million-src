@@ -1,0 +1,74 @@
+{
+  "sector_id": 100237,
+  "scene_name": "target_penthouse1_sf",
+  "category": "target",
+  "display_name": "Penthouse1 Sf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60023700,
+      "name": "Tamara Crown",
+      "stable_id": 48702,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 86.8,
+      "appearance": {
+        "body_type": 3,
+        "face": 906,
+        "skin": 753,
+        "hair": 1491,
+        "shirt_id": 2446,
+        "legs_id": 2447,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60023701,
+      "name": "Tiziano 'Tiny Tim' Mazzanti",
+      "stable_id": 48703,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2023701
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 225.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1029,
+        "skin": 817,
+        "hair": 1567,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2023701,
+      "stable_id": 33113,
+      "title": "Tiziano 'Tiny Tim' Mazzanti has a score to settle",
+      "description": "Hit the target at target_penthouse1_sf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1821065
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100189,
+  "scene_name": "pub_lg",
+  "category": "pub",
+  "display_name": "Lg",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60018900,
+      "name": "Janie 'Rotten'",
+      "stable_id": 1948,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2018900
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 99.8,
+      "appearance": {
+        "body_type": 3,
+        "face": 919,
+        "skin": 753,
+        "hair": 1126,
+        "shirt_id": 2382,
+        "legs_id": 2447,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60018901,
+      "name": "Alexandria 'Lex' Sharif",
+      "stable_id": 7289,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2018901
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 112.7,
+      "appearance": {
+        "body_type": 3,
+        "face": 900,
+        "skin": 758,
+        "hair": 1458,
+        "shirt_id": 2493,
+        "legs_id": 2490,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60018902,
+      "name": "Alfred 'Dusty' Babbington",
+      "stable_id": 7290,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -5.17,
+      "y": -0.61,
+      "h": 317.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 990,
+        "skin": 816,
+        "hair": 1565,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018900,
+      "stable_id": 33113,
+      "title": "Janie 'Rotten' owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2018901,
+      "stable_id": 33113,
+      "title": "Alexandria 'Lex' Sharif owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1091462
+  ]
+}

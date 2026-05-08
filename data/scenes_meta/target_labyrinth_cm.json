@@ -1,0 +1,74 @@
+{
+  "sector_id": 100285,
+  "scene_name": "target_labyrinth_cm",
+  "category": "target",
+  "display_name": "Labyrinth Cm",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60028500,
+      "name": "Maureen 'Ice Queen' Maher HQ",
+      "stable_id": 51829,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2028500
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 101.6,
+      "appearance": {
+        "body_type": 3,
+        "face": 933,
+        "skin": 760,
+        "hair": 1468,
+        "shirt_id": 2446,
+        "legs_id": 2368,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60028501,
+      "name": "Sister Diolaim HQ",
+      "stable_id": 51836,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 119.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1072,
+        "skin": 807,
+        "hair": 495,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028500,
+      "stable_id": 33113,
+      "title": "Maureen 'Ice Queen' Maher HQ has a score to settle",
+      "description": "Hit the target at target_labyrinth_cm.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643762
+  ]
+}

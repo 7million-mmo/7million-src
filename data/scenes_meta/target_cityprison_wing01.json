@@ -1,0 +1,74 @@
+{
+  "sector_id": 100290,
+  "scene_name": "target_cityprison_wing01",
+  "category": "target",
+  "display_name": "Cityprison Wing01",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60029000,
+      "name": "Mean Fiddler",
+      "stable_id": 7343,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 120.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1024,
+        "skin": 811,
+        "hair": 486,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60029001,
+      "name": "Megan 'Goth' Mansen",
+      "stable_id": 7344,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 302.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 906,
+        "skin": 760,
+        "hair": 1501,
+        "shirt_id": 2446,
+        "legs_id": 2447,
+        "shoes_id": 2465
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029000,
+      "stable_id": 33113,
+      "title": "Mean Fiddler has a score to settle",
+      "description": "Hit the target at target_cityprison_wing01.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2714629
+  ]
+}

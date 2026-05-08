@@ -1,0 +1,97 @@
+{
+  "sector_id": 100345,
+  "scene_name": "vipclub_hkij",
+  "category": "vipclub",
+  "display_name": "Hkij",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60034500,
+      "name": "Fiona 'Moonshine' McCarthy",
+      "stable_id": 7320,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2034500
+      ],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 203.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 911,
+        "skin": 755,
+        "hair": 463,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2465
+      }
+    },
+    {
+      "oid": 60034501,
+      "name": "Fran 'Frankie' Skinner",
+      "stable_id": 7321,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "F",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 275.7,
+      "appearance": {
+        "body_type": 3,
+        "face": 773,
+        "skin": 754,
+        "hair": 1165,
+        "shirt_id": 2493,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60034502,
+      "name": "Gentleman' George Martin",
+      "stable_id": 7322,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 48.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 986,
+        "skin": 817,
+        "hair": 456,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034500,
+      "stable_id": 33113,
+      "title": "Fiona 'Moonshine' McCarthy has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "shared",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2778911,
+    2778918,
+    2783469
+  ]
+}

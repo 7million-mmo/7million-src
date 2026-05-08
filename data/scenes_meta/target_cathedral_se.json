@@ -1,0 +1,75 @@
+{
+  "sector_id": 100211,
+  "scene_name": "target_cathedral_se",
+  "category": "target",
+  "display_name": "Cathedral Se",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60021100,
+      "name": "Cuthbert 'Fossil' Darling",
+      "stable_id": 7299,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 306.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 980,
+        "skin": 815,
+        "hair": 1141,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60021101,
+      "name": "Cyndy Hugs",
+      "stable_id": 7300,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2021101
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 169.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 939,
+        "skin": 753,
+        "hair": 1489,
+        "shirt_id": 2493,
+        "legs_id": 2368,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2021101,
+      "stable_id": 33113,
+      "title": "Cyndy Hugs has a score to settle",
+      "description": "Hit the target at target_cathedral_se.",
+      "faction": "stimato",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    570083,
+    1819943
+  ]
+}

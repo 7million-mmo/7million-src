@@ -1,0 +1,53 @@
+{
+  "sector_id": 100003,
+  "scene_name": "Warehouse",
+  "category": "misc",
+  "display_name": "Warehouse",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60000300,
+      "name": "Jimmy 'Tilt' Tycho",
+      "stable_id": 25805,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2000300
+      ],
+      "x": 0.0,
+      "y": 4.0,
+      "h": 128.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1007,
+        "skin": 808,
+        "hair": 1540,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2000300,
+      "stable_id": 33113,
+      "title": "Lend Jimmy 'Tilt' Tycho a hand",
+      "description": "Help out near Warehouse.",
+      "faction": "shared",
+      "cash_reward": 25,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    188344
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sector_id": 100111,
+  "scene_name": "target_trailerhome_la",
+  "category": "target",
+  "display_name": "Trailerhome La",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60011100,
+      "name": "Brett Pitt",
+      "stable_id": 34609,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 204.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1073,
+        "skin": 812,
+        "hair": 519,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60011101,
+      "name": "Elton Joan",
+      "stable_id": 34610,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2011101
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 289.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1057,
+        "skin": 813,
+        "hair": 477,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2011101,
+      "stable_id": 33113,
+      "title": "Elton Joan has a score to settle",
+      "description": "Hit the target at target_trailerhome_la.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    822686
+  ]
+}

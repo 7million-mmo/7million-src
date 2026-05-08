@@ -1,0 +1,3334 @@
+17;u_top_dress_black01;Black Dress Top
+19;HairBrownFemale_01;HairBrownFemale_01
+20;HairBrownFemale_02;HairBrownFemale_02
+21;HairRedFemale_01;HairRedFemale_01
+22;HairRedFemale_02;HairRedFemale_02
+23;HairRedFemale_03;HairRedFemale_03
+25;HairRedFemale_05;HairRedFemale_05
+26;HairRedFemale_06;HairRedFemale_06
+27;HairRedFemale_07;HairRedFemale_07
+28;HairRedMale_04;HairRedMale_04
+29;Main Bag;Main Bag
+30;l_trousers_jeans_black_bootcut01;Black Bootcut Jeans
+31;c_top_plaid_brownlight01;Brown Plaid Top
+32;[P]Plan2;Plan2
+34;c_top_wooldress_violet01;Purple Wooldress-Top
+36;c_sweater_wool_green_slimfit01;Green Slimfit Pullover
+37;c_sweater_wool_grey_slimfit01;Grey Slimfit Pullover
+38;HairRedMale_05;HairRedMale_05
+39;HairRedMale_06;HairRedMale_06
+42;l_trousers_jeans_bluedark01;Dark Blue Jeans
+44;l_trousers_jeans_bluelight_bootcut01;Light Blue Jeans
+46;l_trousers_jeanslow_bluedark_bootcut;Blue Low Bootcut Jeans
+47;l_trousers_jeanslow_bluedark_slimfit;Slim Low Blue Jeans
+49;c_skirt_dress_turkislight01;Turquoise Skirt
+50;c_skirt_fabric_orange01;Orange Skirt
+51;c_skirt_plaid_brownlight01;Brown-Plaid Skirt
+52;c_skirt_plaid_green01;Green-Plaid Skirt
+53;c_skirt_plaid_grey01;Grey-Plaid Skirt
+54;BeardBlack02;BeardBlack02
+55;l_skirt_snake_black01;Black Snake-Skirt
+56;l_skirt_dress_blacksilver01;Black-Silver Skirt
+57;l_skirt_dress_orange01;Black-Orange Skirt
+58;l_skirt_dress_pink01;Pink Skirt
+59;l_skirt_glitter_blue01;Blue Glitter Skirt
+60;AdvancedScramblerBox;AdvancedScramblerBox
+61;[P]Covered Market;Plan: The Covered Market
+62;l_skirt_dress_purple01;Purple Skirt
+63;l_skirt_dress_red01;Red Skirt
+64;l_skirt_dress_white01;White Skirt
+65;l_skirt_fabric_beige01;Beige Skirt
+66;l_skirt_jeans_bluedark01;Darkblue Jeans Skirt
+68;u_skirt_dress_black01;Black Skirt
+69;BasicScramblerBox;BasicScramblerBox
+70;HairBrownFemale_03;HairBrownFemale_03
+72;HairBrownFemale_05;HairBrownFemale_05
+73;HairBrownFemale_06;HairBrownFemale_06
+74;HairBrownFemale_07;HairBrownFemale_07
+75;HairBrownMale_01;HairBrownMale_01
+76;HairBrownMale_02;HairBrownMale_02
+77;HairBrownMale_03;HairBrownMale_03
+80;u_shades_brigit_red01;Red Brigit Shades
+84;u_shades_disco_gold01;Gold Disco Shades
+85;[P]Minimarket;Plan: Minimarket
+86;u_shades_elvis_gold01;Gold Elvis Shades
+87;u_shades_faye_white01;White Faye Shades
+88;u_shades_gina_black01;Black Gina Shades
+89;u_shades_gina_pink01;Pink Gina Shades
+90;u_shades_lara_black01;Black Lara Shades
+91;u_shades_ray_gold01;Gold Ray-Shades
+92;u_shades_rock_black01;Black Rock Shades
+93;u_shades_sport_black01;Black Sport Shades
+94;u_shades_wayfarer_black01;Black Wayfarer Shades
+95;u_shades_wayfarer_red01;Red Wayfarer Shades
+96;u_shades_wayfarer_yellow01;Yellow Wayfarer Shades
+97;BeardBlonde02;BeardBlonde02
+98;BeardBrown02;BeardBrown02
+99;BeardRed02;BeardRed02
+100;HairBlackMale_01;HairBlackMale_01
+101;[Bag_06] XXSmall Ugly 01;Tiny Bag
+102;[2] Medium Bag;Medium Bag
+103;[4] Very Large Bag;Very Large Bag
+104;[Bag_14] Normal Ugly 01;King-Size Bag
+106;HairBrownMale_04;HairBrownMale_04
+107;HairBrownMale_05;HairBrownMale_05
+108;HairBrownMale_06;HairBrownMale_06
+109;HairBrownMale_07;HairBrownMale_07
+116;[P]Warehouse;Plan: Warehouse
+118;BeardBlack03;BeardBlack03
+119;BeardBlonde03;BeardBlonde03
+120;BeardBrown03;BeardBrown03
+121;BeardRed03;BeardRed03
+127;u_sneakers_classic_black01;Black Classic Sneakers
+128;u_sneakers_classic_white01;White Classic Sneakers
+129;u_sneakers_sport_blackblue01;Blue Sport Sneakers
+131;u_sneakers_sport_greygreen01;Green Sport Sneakers
+132;u_sneakers_sport_greyviolet01;Grey&Purple Sport Sneakers
+133;u_sneakers_sport_silver01;Grey Sport Sneakers
+135;BeardBlack04;BeardBlack04
+136;BeardBlack05;BeardBlack05
+137;BeardBlonde04;BeardBlonde04
+138;BeardBlonde05;BeardBlonde05
+139;BeardBrown04;BeardBrown04
+140;BeardBrown05;BeardBrown05
+141;BeardRed04;BeardRed04
+142;BeardRed05;BeardRed05
+145;[P]test_minigameworld;test_minigameworld
+146;u_shoe_sandal_black01;Black Sandals
+148;HairBlackFemale_01;HairBlackFemale_01
+149;HairBlackFemale_02;HairBlackFemale_02
+150;HairBlackFemale_03;HairBlackFemale_03
+152;HairBlackFemale_05;HairBlackFemale_05
+153;HairBlondFemale_02;HairBlondFemale_02
+154;HairBlondFemale_03;HairBlondFemale_03
+156;HairBlondFemale_05;HairBlondFemale_05
+157;HairBlondFemale_06;HairBlondFemale_06
+158;HairBlondFemale_07;HairBlondFemale_07
+159;u_shirt_white_slimfit01;Slim White Shirt
+168;Tool Bag;Tool Bag
+169;l_trousers_hotpants_blue01;Blue Hotpants
+174;c_sakko_closed_red;Red Jacket
+175;c_sakko_suit_beige01;Beige Jacket
+177;HairBlackMale_02;HairBlackMale_02
+178;HairBlackMale_07;HairBlackMale_07
+179;HairBlackMale_08;HairBlackMale_08
+180;HairBlondFemale_01;HairBlondFemale_01
+181;HairBlondMale_03;HairBlondMale_03
+182;HairBlondMale_07;HairBlondMale_07
+183;c_jacket_pilot_brown;Brown Pilot Jacket
+186;HairRedMale_07;HairRedMale_07
+188;HairBlackFemale_06;HairBlackFemale_06
+189;HairBlackFemale_07;HairBlackFemale_07
+190;c_jacket_pilot_green;Green Pilot Jacket
+191;c_jacket_leather_turkis;Turquoise Leather Jacket
+192;c_jacket_sailor_blue;Blue Sailor Jacket
+193;c_jacket_sailor_brown;Brown Sailor Jacket
+194;c_jacket_sailor_brownplaid01;Brown Classic Jacket
+195;c_jacket_sailor_greenplaid01;Green Classic Jacket
+203;BeardBlack01;BeardBlack01
+204;BeardBlonde01;BeardBlonde01
+205;BeardBrown01;BeardBrown01
+206;BeardRed01;BeardRed01
+208;SideburnsBlack01;SideburnsBlack01
+210;l_jacket_pilot_blue;Blue Pilot Jacket
+211;test123;test123
+212;SideburnsBlonde01;SideburnsBlonde01
+213;l_jacket_leather_white;White Pilot-Jacket
+214;l_sakko_open_black01;Open Black Jacket
+215;l_sakko_suit_rose01;Jacket-Rose
+216;l_sakko_open_white01;Open White Jacket
+217;l_sakko_open_violetdark01;Open Purple Jacket
+218;l_jacket_pilot_black;Black Pilot Jacket
+219;SideburnsBrown01;SideburnsBrown01
+220;SideburnsRed01;SideburnsRed01
+222;l_sweater_wool_blue_slimfit01;Blue Slimfit Sweater
+223;HairBlackMale_03;HairBlackMale_03
+224;HairBlackMale_04;HairBlackMale_04
+225;HairBlackMale_05;HairBlackMale_05
+226;HairBlackMale_06;HairBlackMale_06
+227;l_shirt_red_slimfit_collar;Slim Red Shirt
+229;l_shirtshort_hawaii_red;Short Red Hawaii-Shirt
+230;l_shirtshort_hawaii_bluelight;Short Blue Hawaii-Shirt
+231;l_shirt_red_collar;Red Shirt
+233;l_shirt_purple_slimfit_collar;Slim Purple Shirt
+234;l_shirt_violet_collar;Purple Shirt
+235;c_sweater_wool_black_slimfit01;Black Slimfit Pullover
+236;HairBlondMale_01;HairBlondMale_01
+237;HairBlondMale_02;HairBlondMale_02
+238;HairBlondMale_04;HairBlondMale_04
+239;HairBlondMale_05;HairBlondMale_05
+240;HairBlondMale_06;HairBlondMale_06
+241;[P]Plan1;Plan1
+242;l_sweater_wool_orange_slimfit01;Orange Slimfit Sweater
+244;l_sweater_wool_red_slimfit01;Red Slimfit Sweater
+245;c_sweater_wool_black01;Black Pullover
+247;c_tshirt_green01;Green T-Shirt
+249;c_shirt_brown_collar_slimfit01;Slim Brown Shirt
+250;c_shirt_brown_collar01;Brown Shirt
+251;l_tshirt_black01;Black T-Shirt
+252;l_tshirt_blue01;Blue T-Shirt
+253;l_tshirt_white01;White T-Shirt
+254;l_tshirt_pink01;Pink T-Shirt
+255;l_tshirt_label01_bluelight01;Blue T-Shirt with Application
+257;l_tshirt_label01_yellow01;Green T-Shirt with Application
+259;l_tshirt_red01;Red T-Shirt
+260;l_tshirt_polo_blue01;Blue Polo-Shirt
+261;l_shirt_violet_slimfit_collar;Slim Purple Shirt
+262;l_shirt_yellow_collar;Yellow Shirt
+263;l_shirt_yellow_slimfit_collar;Slim Yellow Shirt 
+264;c_sweater_wool_brown_slimfit01;Brown Slimfit Pullover
+265;u_shirt_black_collar_slimfit01;Slim Black Shirt
+266;c_sweater_wool_green01;Green Pullover
+267;l_tshirt_label01_black01;Black T-Shirt with Application
+268;u_shirt_black_collar01;Black Collared Shirt
+269;c_top_jeans_bluedark01;Jeans Top
+270;l_top_dress_blacksilver01;Black-Silver Top
+271;c_top_dress_turkis01;Turquoise Top
+272;l_top_glitter_blue01;Blue Glitter-Top
+273;HairRedMale_01;HairRedMale_01
+274;HairRedMale_02;HairRedMale_02
+275;HairRedMale_03;HairRedMale_03
+276;u_shirt_white01;White Shirt
+277;u_shirtshort_white01;White Short Shirt
+278;c_top_dress_turkislight01;Light-Turquoise Top
+279;l_top_dress_orange01;Black-Orange Top
+280;l_top_dress_pink01;Pink Top
+281;l_top_dress_purple01;Purple Top
+282;l_top_dress_red01;Red Top
+284;l_top_snake_black01;Black Snake-Top
+999;[P]QA_test_minimarket;QA_test_minimarket
+1000;[P]QA_test_warehouse;QA_test_warehouse
+1034;l_hat_cowboy01_brown01;Brown Cowboy Hat
+1035;l_shirtshort_plaid_redwhite01;Redwhite Plaid Short Shirt
+1036;l_trousers_jeanslow_bluedark;Low Bluedark Jeans
+1038;u_top_white01;White Top
+1039;u_trousers_sports_black_bootcut01;Black Sport's Trousers Bootcut
+1040;u_shoe_pump_black01_high01;Black Pumps
+1041;u_top_dress_black02;Black Dress Top
+1042;u_skirt_dress_black02;Black Dress Skirt
+1043;c_trousers_suit_black_bootcut01;Black Suit Trousers
+1044;l_sakko_suit_black01;Black Suit Jacket
+1045;u_shoe_leather_black01;Black Leather Shoes
+1050;u_shirt_dickyblack_white01;White Dicky Shirt
+1054;l_shirtshort_plaid_redwhite02;Redwhite Plaid Shirt Short
+1058;u_trousers_sports_black01;Black Sport's Trousers
+1060;c_trousers_suit_black01;Black Suit Trousers
+1065;FaceMale07_02;FaceMale07_02
+1181;SkinFemale01;SkinFemale01
+1182;SkinFemale02;SkinFemale02
+1183;SkinFemale03;SkinFemale03
+1184;SkinFemale04;SkinFemale04
+1185;SkinFemale05;SkinFemale05
+1186;SkinFemale06;SkinFemale06
+1187;SkinFemale07;SkinFemale07
+1188;SkinFemale08;SkinFemale08
+1189;SkinFemale09;SkinFemale09
+1190;SkinFemale10;SkinFemale10
+1192;FaceFemale01_01;FaceFemale01_01
+1194;FaceFemale02_02;FaceFemale02_02
+1195;FaceFemale03_12;FaceFemale03_12
+1197;FaceFemale04_11;FaceFemale04_11
+1198;FaceFemale05_03;FaceFemale05_03
+1199;FaceFemale06_04;FaceFemale06_04
+1200;FaceFemale07_05;FaceFemale07_05
+1201;FaceFemale08_06;FaceFemale08_06
+1202;FaceFemale09_07;FaceFemale09_07
+1203;FaceFemale10_08;FaceFemale09_08
+1204;c_tshirt_olivedark01;Olive Dark T-Shirt
+1205;c_tshirt_label03_grey_slimfit01;Grey T-Shirt Labeled
+1206;c_trousers_baggy_green01;Green Baggys
+1207;c_trousers_cord_brown;Brown Cord Jeans
+1208;u_shoe_leather_brown01;Brown Leather Shoes
+1209;c_skirt_cord_brown01;Brown Cord Skirt
+1210;c_trousers_brown_slimfit;Brown Trousers Slimfit
+1211;c_skirt_wooldress_blue01;Blue Woolen Skirt
+1212;c_top_wooldress_blue01;Blue Woolen Top
+1214;u_shoe_pump_brown01;Brown Pumps
+1215;u_shoe_peeptoe_silver_high01;Silver Heeled Peeptoes
+1216;l_tshirt_label01_red01;Red T-Shirt Labeled
+1217;l_tshirt_yellow01;Yellow T-Shirt
+1218;u_top_black01;Black Top
+1219;l_top_strapless_black01;Black Strapless Top
+1220;l_trousers_jeans_bluelight01;Light Blue Jeans
+1221;l_trousers_jeans_black;Black Jeans
+1222;l_skirt_jeans_bluelight01;Light Blue Jeans Skirt
+1223;l_skirt_mini_dress_red01;Red Miniskirt
+1224;l_trousers_snake_black_slimfit;Black Snake Trousers
+1225;u_sneakers_chucks_black01;Black Chucks
+1226;u_shoe_peeptoe_red_high01;Red Heeled Peeptoes
+1227;u_sneakers_sport_gold01;Gold Sport Sneakers
+1228;u_sneakers_sport_greyred01;Grey&Red Sport Sneakers
+1229;u_shoe_peeptoe_blackred01;Black&Red Peeptoes
+1230;c_sweater_pullunder_blue01;Blue Pullunder
+1231;c_sweater_wool_grey01;Grey Woolen Sweater
+1232;l_jacket_jeans_bluedark01;Blue-Dark Denim Jacket
+1233;l_coat_closed_redlight01;Lightred Closed Coat
+1235;l_cap_label02_black01;Black Cap Labelled
+1236;l_cap_plaid_grey01;Grey Plaid Cap
+1237;SkinMale01;SkinMale01
+1238;SkinMale02;SkinMale02
+1239;SkinMale03;SkinMale03
+1244;SkinMale04;SkinMale04
+1245;SkinMale05;SkinMale05
+1246;SkinMale06;SkinMale06
+1247;SkinMale07;SkinMale07
+1248;SkinMale08;SkinMale08
+1249;SkinMale09;SkinMale09
+1250;SkinMale10;SkinMale10
+1361;c_sweater_wool_brown;Brown Woolen Sweater
+1362;c_trousers_plaid_grey01;Grey Plaid Trousers
+1364;c_cap_blue01;Blue Cap
+1365;c_hat_sailor_blue01;Blue Sailor Hat
+1366;c_hat_sailor_brown01;Brown Sailor Hat
+1367;u_hat_sailor_black01;Black Sailor Hat
+1368;c_cap_plaid_brown01;Brown Plaid Cap
+1369;c_cap_plaid_grey01;Grey Plaid Cap
+1370;c_hat_vintage_brown01;Brown Vintage Hat
+1371;u_hat_vintage_black01;Black Vintage Hat
+1372;c_hat_vintage_grey01;Grey Vintage Hat
+1373;c_shirtshort_plaid_grey_slimfit01;Grey Plaid Short Shirt
+1374;c_sakko_open_brown01;Brown Open Sakko
+1375;c_shirtshort_bluedark_slimfit01;Darkblue Short Shirt
+1376;c_trousers_baggy_black01;Black Baggys
+1377;u_shoe_peeptoe_red01;Red Peeptoes
+1382;test123;test123
+1388;u_shirt_worker_green01;Green Worker Shirt
+1389;u_trousers_worker_green01;Green Worker Trousers
+1390;u_trousers_worker_green_bootcut01;Green Bootcut Trousers
+1391;g_trousers_bluedark01;Darkblue Trousers
+1392;g_shirt_bluedark01;Darkblue Shirt
+1393;g_cap_bluedark01;Darkblue Cap
+1425;FaceFemale01_02;FaceFemale01_02
+1426;FaceFemale01_03;FaceFemale01_03
+1427;FaceFemale01_04;FaceFemale01_04
+1428;FaceFemale01_05;FaceFemale01_05
+1429;FaceFemale01_06;FaceFemale01_06
+1430;FaceFemale01_07;FaceFemale01_07
+1431;FaceFemale01_08;FaceFemale01_08
+1432;FaceFemale01_09;FaceFemale01_09
+1433;FaceFemale01_10;FaceFemale01_10
+1434;FaceFemale01_11;FaceFemale01_11
+1435;FaceFemale01_12;FaceFemale01_12
+1436;FaceFemale02_01;FaceFemale02_01
+1437;FaceFemale02_03;FaceFemale02_03
+1438;FaceFemale02_04;FaceFemale02_04
+1439;FaceFemale02_05;FaceFemale02_05
+1440;FaceFemale02_06;FaceFemale02_06
+1441;FaceFemale02_07;FaceFemale02_07
+1442;FaceFemale02_08;FaceFemale02_08
+1443;FaceFemale02_09;FaceFemale02_09
+1444;FaceFemale02_10;FaceFemale02_10
+1445;FaceFemale02_11;FaceFemale02_11
+1446;FaceFemale02_12;FaceFemale02_12
+1447;FaceFemale03_01;FaceFemale03_01
+1448;FaceFemale03_02;FaceFemale03_02
+1449;FaceFemale03_03;FaceFemale03_03
+1450;FaceFemale03_04;FaceFemale03_04
+1451;FaceFemale03_05;FaceFemale03_05
+1452;FaceFemale03_06;FaceFemale03_06
+1453;FaceFemale03_07;FaceFemale03_07
+1454;FaceFemale03_08;FaceFemale03_08
+1455;FaceFemale03_09;FaceFemale03_09
+1456;FaceFemale03_10;FaceFemale03_10
+1457;FaceFemale03_11;FaceFemale03_11
+1458;FaceFemale04_01;FaceFemale04_01
+1459;FaceFemale04_02;FaceFemale04_02
+1460;FaceFemale04_03;FaceFemale04_03
+1461;FaceFemale04_04;FaceFemale04_04
+1462;FaceFemale04_05;FaceFemale04_05
+1463;FaceFemale04_06;FaceFemale04_06
+1464;FaceFemale04_07;FaceFemale04_07
+1465;FaceFemale04_08;FaceFemale04_08
+1466;FaceFemale04_09;FaceFemale04_09
+1467;FaceFemale04_10;FaceFemale04_10
+1468;FaceFemale04_12;FaceFemale04_12
+1469;FaceFemale05_01;FaceFemale05_01
+1470;FaceFemale05_02;FaceFemale05_02
+1471;FaceFemale05_04;FaceFemale05_04
+1472;FaceFemale05_05;FaceFemale05_05
+1473;FaceFemale05_06;FaceFemale05_06
+1474;FaceFemale05_07;FaceFemale05_07
+1475;FaceFemale05_08;FaceFemale05_08
+1476;FaceFemale05_09;FaceFemale05_09
+1477;FaceFemale05_10;FaceFemale05_10
+1478;FaceFemale05_11;FaceFemale05_11
+1479;FaceFemale05_12;FaceFemale05_12
+1480;FaceFemale06_01;FaceFemale06_01
+1481;FaceFemale06_02;FaceFemale06_02
+1482;FaceFemale06_03;FaceFemale06_03
+1483;FaceFemale06_05;FaceFemale06_05
+1484;FaceFemale06_06;FaceFemale06_06
+1485;FaceFemale06_07;FaceFemale06_07
+1486;FaceFemale06_08;FaceFemale06_08
+1487;FaceFemale06_09;FaceFemale06_09
+1488;FaceFemale06_10;FaceFemale06_10
+1489;FaceFemale06_11;FaceFemale06_11
+1490;FaceFemale06_12;FaceFemale06_12
+1491;FaceFemale07_01;FaceFemale07_01
+1492;FaceFemale07_02;FaceFemale07_02
+1493;FaceFemale07_03;FaceFemale07_03
+1494;FaceFemale07_04;FaceFemale07_04
+1495;FaceFemale07_06;FaceFemale07_06
+1496;FaceFemale07_07;FaceFemale07_07
+1497;FaceFemale07_08;FaceFemale07_08
+1498;FaceFemale07_09;FaceFemale07_09
+1499;FaceFemale07_10;FaceFemale07_10
+1500;FaceFemale07_11;FaceFemale07_11
+1501;FaceFemale07_12;FaceFemale07_12
+1502;FaceFemale08_01;FaceFemale08_01
+1503;FaceFemale08_02;FaceFemale08_02
+1504;FaceFemale08_03;FaceFemale08_03
+1505;FaceFemale08_04;FaceFemale08_04
+1506;FaceFemale08_05;FaceFemale08_05
+1507;FaceFemale08_07;FaceFemale08_07
+1508;FaceFemale08_08;FaceFemale08_08
+1509;FaceFemale08_09;FaceFemale08_09
+1510;FaceFemale08_10;FaceFemale08_10
+1511;FaceFemale08_11;FaceFemale08_11
+1512;FaceFemale08_12;FaceFemale08_12
+1513;FaceFemale09_01;FaceFemale09_01
+1514;FaceFemale09_02;FaceFemale09_02
+1515;FaceFemale09_03;FaceFemale09_03
+1516;FaceFemale09_04;FaceFemale09_04
+1517;FaceFemale09_05;FaceFemale09_05
+1518;FaceFemale09_06;FaceFemale09_06
+1519;FaceFemale09_08;FaceFemale09_08
+1520;FaceFemale09_09;FaceFemale09_09
+1521;FaceFemale09_10;FaceFemale09_10
+1522;FaceFemale09_11;FaceFemale09_11
+1523;FaceFemale09_12;FaceFemale09_12
+1524;FaceFemale10_01;FaceFemale10_01
+1525;FaceFemale10_02;FaceFemale10_02
+1526;FaceFemale10_03;FaceFemale10_03
+1527;FaceFemale10_04;FaceFemale10_04
+1528;FaceFemale10_05;FaceFemale10_05
+1529;FaceFemale10_06;FaceFemale10_06
+1530;FaceFemale10_07;FaceFemale10_07
+1531;FaceFemale10_09;FaceFemale10_09
+1532;FaceFemale10_10;FaceFemale10_10
+1533;FaceFemale10_11;FaceFemale10_11
+1534;FaceFemale10_12;FaceFemale10_12
+1535;FaceMale01_01;FaceMale01_01
+1536;FaceMale01_02;FaceMale01_02
+1537;FaceMale01_03;FaceMale01_03
+1538;FaceMale01_04;FaceMale01_04
+1539;FaceMale01_05;FaceMale01_05
+1540;FaceMale01_06;FaceMale01_06
+1541;FaceMale01_07;FaceMale01_07
+1542;FaceMale01_08;FaceMale01_08
+1543;FaceMale01_09;FaceMale01_09
+1544;FaceMale01_10;FaceMale01_10
+1545;FaceMale01_11;FaceMale01_11
+1546;FaceMale01_12;FaceMale01_12
+1547;FaceMale02_01;FaceMale02_01
+1548;FaceMale02_02;FaceMale02_02
+1549;FaceMale02_03;FaceMale02_03
+1550;FaceMale02_04;FaceMale02_04
+1551;FaceMale02_05;FaceMale02_05
+1552;FaceMale02_06;FaceMale02_06
+1553;FaceMale02_07;FaceMale02_07
+1554;FaceMale02_08;FaceMale02_08
+1555;FaceMale02_09;FaceMale02_09
+1556;FaceMale02_10;FaceMale02_10
+1557;FaceMale02_11;FaceMale02_11
+1558;FaceMale02_12;FaceMale02_12
+1559;FaceMale03_01;FaceMale03_01
+1560;FaceMale03_02;FaceMale03_02
+1561;FaceMale03_03;FaceMale03_03
+1562;FaceMale03_04;FaceMale03_04
+1563;FaceMale03_05;FaceMale03_05
+1564;FaceMale03_06;FaceMale03_06
+1565;FaceMale03_07;FaceMale03_07
+1566;FaceMale03_08;FaceMale03_08
+1567;FaceMale03_09;FaceMale03_09
+1568;FaceMale03_10;FaceMale03_10
+1569;FaceMale03_11;FaceMale03_11
+1570;FaceMale03_12;FaceMale03_12
+1571;FaceMale04_01;FaceMale04_01
+1572;FaceMale04_02;FaceMale04_02
+1573;FaceMale04_03;FaceMale04_03
+1574;FaceMale04_04;FaceMale04_04
+1575;FaceMale04_05;FaceMale04_05
+1576;FaceMale04_06;FaceMale04_06
+1577;FaceMale04_07;FaceMale04_07
+1578;FaceMale04_08;FaceMale04_08
+1579;FaceMale04_09;FaceMale04_09
+1580;FaceMale04_10;FaceMale04_10
+1581;FaceMale04_11;FaceMale04_11
+1582;FaceMale04_12;FaceMale04_12
+1583;FaceMale05_01;FaceMale05_01
+1584;FaceMale05_02;FaceMale05_02
+1585;FaceMale05_03;FaceMale05_03
+1586;FaceMale05_04;FaceMale05_04
+1587;FaceMale05_05;FaceMale05_05
+1588;FaceMale05_06;FaceMale05_06
+1589;FaceMale05_07;FaceMale05_07
+1590;FaceMale05_08;FaceMale05_08
+1591;FaceMale05_09;FaceMale05_09
+1592;FaceMale05_10;FaceMale05_10
+1593;FaceMale05_11;FaceMale05_11
+1594;FaceMale05_12;FaceMale05_12
+1595;FaceMale06_01;FaceMale06_01
+1596;FaceMale06_02;FaceMale06_02
+1597;FaceMale06_03;FaceMale06_03
+1598;FaceMale06_04;FaceMale06_04
+1599;FaceMale06_05;FaceMale06_05
+1600;FaceMale06_06;FaceMale06_06
+1601;FaceMale06_07;FaceMale06_07
+1602;FaceMale06_08;FaceMale06_08
+1603;FaceMale06_09;FaceMale06_09
+1604;FaceMale06_10;FaceMale06_10
+1605;FaceMale06_11;FaceMale06_11
+1606;FaceMale06_12;FaceMale06_12
+1607;FaceMale07_01;FaceMale07_01
+1608;FaceMale07_03;FaceMale07_03
+1609;FaceMale07_04;FaceMale07_04
+1610;FaceMale07_05;FaceMale07_05
+1611;FaceMale07_06;FaceMale07_06
+1612;FaceMale07_07;FaceMale07_07
+1613;FaceMale07_08;FaceMale07_08
+1614;FaceMale07_09;FaceMale07_09
+1615;FaceMale07_10;FaceMale07_10
+1616;FaceMale07_11;FaceMale07_11
+1617;FaceMale07_12;FaceMale07_12
+1618;FaceMale08_01;FaceMale08_01
+1619;FaceMale08_02;FaceMale08_02
+1620;FaceMale08_03;FaceMale08_03
+1621;FaceMale08_04;FaceMale08_04
+1622;FaceMale08_05;FaceMale08_05
+1623;FaceMale08_06;FaceMale08_06
+1624;FaceMale08_07;FaceMale08_07
+1625;FaceMale08_08;FaceMale08_08
+1626;FaceMale08_09;FaceMale08_09
+1627;FaceMale08_10;FaceMale08_10
+1628;FaceMale08_11;FaceMale08_11
+1629;FaceMale08_12;FaceMale08_12
+1630;FaceMale09_01;FaceMale09_01
+1631;FaceMale09_02;FaceMale09_02
+1632;FaceMale09_03;FaceMale09_03
+1633;FaceMale09_04;FaceMale09_04
+1634;FaceMale09_05;FaceMale09_05
+1635;FaceMale09_06;FaceMale09_06
+1636;FaceMale09_07;FaceMale09_07
+1637;FaceMale09_08;FaceMale09_08
+1638;FaceMale09_09;FaceMale09_09
+1639;FaceMale09_10;FaceMale09_10
+1640;FaceMale09_11;FaceMale09_11
+1641;FaceMale09_12;FaceMale09_12
+1642;FaceMale10_01;FaceMale10_01
+1643;FaceMale10_02;FaceMale10_02
+1644;FaceMale10_03;FaceMale10_03
+1645;FaceMale10_04;FaceMale10_04
+1646;FaceMale10_05;FaceMale10_05
+1647;FaceMale10_06;FaceMale10_06
+1648;FaceMale10_07;FaceMale10_07
+1649;FaceMale10_08;FaceMale10_08
+1650;FaceMale10_09;FaceMale10_09
+1651;FaceMale10_10;FaceMale10_10
+1652;FaceMale10_11;FaceMale10_11
+1653;FaceMale10_12;FaceMale10_12
+1654;u_shirt_tieblack_white01;White Shirt, Black Tie
+1655;u_shirt_tiered_white01;White Shirt, Red Tie
+1657;u_boot_brownmid01;Brown Midhigh Boots
+1658;u_boots_chelsea_brown01;Brown Chelsea Boots
+1659;u_shoe_sandal_green01;Green Sandals
+1660;u_shoe_worker_black01;Black Worker Shoes
+1661;u_boot_black01;Black High Boots
+1663;u_shoe_sandal_blue01;Blue Sandals
+1664;u_shoe_sandal_leopard01;Leopard Sandals
+1665;u_sneakers_chucks_beige01;Beige Chucks
+1666;u_sneakers_chucks_blue01;Blue Chucks
+1667;u_sneakers_chucks_green01;Green Chucks
+1668;u_sneakers_chucks_purple01;Purple Chucks
+1669;u_sneakers_chucks_red01;Red Chucks
+1670;u_sneakers_chucks_yellow01;Yellow Chucks
+1671;u_shoe_ballerina_pink_high01;Pink Heeled Ballerinas
+1672;u_shoe_peeptoe_gold_high01;Gold Heeled Peeptoes
+1674;u_shoe_peeptoe_gold01;Gold Peeptoes
+1675;u_shoe_ballerina_pink01;Pink Ballerinas
+1676;u_shoe_peeptoe_silver01;Silver Peeptoes
+1677;u_shoe_pump_red01_high01;Red Heeled Pumps
+1678;u_shoe_sandal_black01;Black Sandals
+1679;u_shoe_sandal_green02;Green Sandals
+1680;u_shoe_sandal_white01;White Sandals
+1681;u_shoe_classic_blackwhite01;Black&White Classic Shoes
+1683;c_shirt_green_collar01;Green Collared Shirt
+1684;c_shirt_green_collar_slimfit01;Green Collared Shirt
+1685;c_shirt_olive_collar01;Olive Collared Shirt
+1686;c_shirt_olive_collar_slimfit01;Olive Collared Shirt
+1687;c_shirt_reddark_collar01;Darkred Collared Shirt
+1688;c_shirt_reddark_collar_slimfit01;Darkred Collared Shirt
+1689;c_shirtshort_brown_slimfit01;Brown Short Shirt
+1690;c_shirtshort_plaid_brown_slimfit01;Brown Plaid Short Shirt
+1691;maxValuableTest;maxValuableTest
+1692;c_tshirt_label01_brown_slimfit01;Brown Labelled T-Shirt
+1693;c_tshirt_label02_green_slimfit01;Green Labelled T-Shirt
+1708;[P]Bowling Alley;Plan: Bowling Alley
+1709;[P]Sleazy Trailer A;Plan: Trailer No. 3
+1710;u_boot_brownmid_high01;Brown Midhigh Heeled Boots
+1711;u_boot_black_high01;Black Heeled Boots
+1712;u_tights_black01;Black Tights
+1713;u_pantyhose_blue01;Blue Pantyhose
+1715;u_pantyhose_green01;Green Pantyhose
+1716;u_pantyhose_pink01;Pink Pantyhose
+1717;u_pantyhose_violet01;Purple Pantyhose
+1718;u_pantyhose_yellow_wool01;Yellow Woolen Pantyhose
+1733;peterValuaableTest;peterValuaableTest
+1734;peterValuaableTest (Copy);peterValuaableTest (Copy)
+1735;HairGreyFemale_01;HairGreyFemale_01
+1736;HairGreyFemale_02;HairGreyFemale_02
+1737;HairGreyFemale_03;HairGreyFemale_03
+1739;HairGreyFemale_05;HairGreyFemale_05
+1740;HairGreyFemale_06;HairGreyFemale_06
+1741;HairGreyFemale_07;HairGreyFemale_07
+1743;HairGreyFemale_04;HairGreyFemale_09
+1744;HairGreyMale_01;HairGreyMale_01
+1745;HairGreyMale_02;HairGreyMale_02
+1746;HairGreyMale_03;HairGreyMale_03
+1747;HairGreyMale_04;HairGreyMale_04
+1748;HairGreyMale_05;HairGreyMale_05
+1749;HairGreyMale_06;HairGreyMale_06
+1750;HairGreyMale_07;HairGreyMale_07
+1752;c_trousers_jeans_grey_slimfit;Grey Slim Jeans
+1754;[QI]Trailer1A_BartonPinksCamera;Barton Pink's Camera
+1755;[QI]Trailer2A_StrangersIDCard;Strangers ID Card
+1756;[QI]BowlingAlleyA_OldBowlingShoes;Hooker Harris' Old Bowling Shoes
+1757;[QI]BowlingAlleyA_Clue01;Hooker Harris' Clue
+1758;[QI]BowlingAlleyA_Clue02;Hooker Harris' Clue
+1759;[QI]BowlingAlleyA_Clue03;Hooker Harris' Clue
+1760;[QI]Trailer3B_RemoteHackingGadget;Remote Control Gadget
+1761;[QI]CheapHouse3B_DiamondCache;Largo Brothers' Cache
+1762;[QI]BartonPinksFilm;Special Camera Film
+1763;[QI]TanningSalonB_GymBag;Dave Koslowski's Bag
+1764;[QI]TanningSalonB_ListeningBug01;Listening Bug
+1765;[QI]Trailer3B_ShufflesBook;Shuffles Book
+1766;[QI]GasStationC_Ledger;Gas Station Ledger
+1767;[QI]MotelC_LawyersBriefcase;Lawyer's Briefcase
+1769;[QI]GasStationC_CashBox;Gas Station Cash Box
+1770;[QI]MotelC_SurveillanceCamera;Surveillance Camera
+1771;[QI]TanningSalonB_EightballSignetRing;Eightball's Signet Ring
+1772;[QI]DinerC_CashBox;Just Desert Diner Diner's Cash
+1773;[QI]MotelC_StashBag;Stash Bag
+1774;[QI]CheapHouse1B_ListeningBug_01;Listening Bug
+1775;[QI]Apartment1D_GallanosDesigns;Gallano's Designs
+1776;[QI]DinerC_ListeningBug;Listening Bug
+1777;[QI]CheapHouse2B_DaisysEarring;Daisy's Earring
+1779;[QI]DinerC_HappysOrder;Happy's Order
+1780;[QI]GasStationC_SecuritySystemMotherboard;Security System Motherboard
+1782;[QI]PavillionA_Package;Kim's Package
+1783;[QI]PrintworksA_ScottysPrintPlates;Scotty's Print Plates
+1785;[QI]FlowerShopA_RosiesFlowers;Rosie's Flowers
+1786;[QI]PipeShopB_PipeTobacco;Pipeshop Tobacco
+1787;[QI]FlowerShopB_EmeraldIrisBouquet;Emerald Iris Bouquet
+1788;[QI]PipeShopB_SmokysDiamonds;Smoky's Diamonds
+1789;[QI]CurtComainShirt;Curt's Shirt
+1790;[QI]OffLicenseC_CaseOfPistolBeer;Pistol Beer Bottle
+1791;[QI]RecordStoreC_BassMatlockLP;Bass Matlock LP
+1792;[QI]BoxingClubC_SaleDocuments;Sale Documents
+1793;[QI]OffLicenseC_CashBox;Off License Cash Box
+1794;[QI]RecordStoreC_LoveDivisionLP;Love Division LP
+1795;[QI]BoxingClubC_RomeosLoveLetters;Romeo's Love Letters
+1796;[QI]OffLicenseC_ConorsCoat;TO BE DELETED
+1797;[QI]RecordStoreC_Cashbox;Record Shop Cash Box
+1799;[QI]FreightBarge1D_CashBox;Freight Barge Cash Box
+1800;[QI]PrintWorksD_FrontPage;Tomorrows Front Page
+1801;TBD [QI]TinningPlantD_JackpotTin;Jackpot Tin
+1802;[QI]FreightBarge1D_FalseEvidence;False Evidence
+1803;[QI]FreightBarge2D_BullsLoot_01;Bull's Loot
+1804;TBD [QI]TanningSalonB_PammysBlackmailPhotos;Pammy's Blackmail Photos
+1805;[QI]TinningPlantD_BigmouthsLabel;Bigmouth's Label
+1806;[QI]FreightBarge3D_MoonshinesRareItem;Moonshine Item
+1807;[QI]FreightBarge3D_CrateOfJalapenoPeppers;Crate of Jalapeno Peppers
+1808;[QI]PrintWorksD_CashBox;TO BE DELETED
+1809;[QI]TinningPlantD_JalapenoExtract;Jalapeno Extract
+1823;[QI]PrintWorksA_TomorrowsPrintPlate;Tomorrows Print Plates
+1824;jPaperClip;Paper Clip
+1825;jBallpointPen;Ballpoint Pen
+1826;jBottleOpener;Bottle Opener
+1827;jPlayingCards;Playing Cards
+1828;jMusicCD;Music CD
+1840;HairBlackFemale_04;HairBlackFemale_09
+1843;HairBlondFemale_04;HairBlondFemale_09
+1845;HairBrownFemale_04;HairBrownFemale_09
+1846;HairRedFemale_04;HairRedFemale_09
+1847;c_trousers_velvet_red_slimfit;Red Velvet Trousers
+1848;c_trousers_velvet_blue_slimfit;Blue Velvet Trousers
+1849;u_shoe_sandal_white_high01;White Heeled Sandals
+1850;u_shoe_sandal_black_high01;Black Heeled Sandals
+1851;u_shoe_sandal_green_high01;Green Heeled Sandals
+1852;u_shoe_sandal_blue_high01;Blue Heeled Sandals
+1853;u_shoe_peeptoel_violet_high01;Purple Heeled Sandals
+1854;u_shoe_sandal_leopard_high01;Leopard Heeled Sandals
+1855;u_shoe_sandal_green_high02;Green Heeled Sandals
+1866;c_shirtshort_plaid_blackred_slimfit01;Blackred Short Plaid Shirt
+1867;c_trousers_bermuda_grey01;Grey Bermuda Trousers
+1884;HairBlackFemale_08;HairBlackFemale_08
+1982;[P]Pavillion;Plan: Pavillion
+1983;[P]Flowershop A;Plan: Green Man Florists
+1984;[P]Printworks A;Plan: The Press Printworks
+1985;[P]Pipeshop B;Plan: Smoky's Pipes
+2007;[P]Tanning Salon G;Plan: 'Empire Of The Sun' Tanning Salon
+2072;rBadgeBronze;rBadgeBronze
+2073;rBadgeSilver;rBadgeSilver
+2074;rBadgeGold;rBadgeGold
+2149;[H] AnyGender_AnyFaction;Heart
+2152;l_tshirt_polo_red01;Red Polo Shirt
+2153;l_tshirt_polo_turkis01;Turqoise Polo Shirt
+2154;u_top_rustred01;Rustred Top
+2155;u_gloves_leather_beige01;Beige Leather Gloves
+2156;u_gloves_leather_brown01;Brown Leather Gloves
+2157;u_gloves_leather_green01;Green Leather Gloves
+2158;u_gloves_long_black01;Long Black Gloves
+2159;u_gloves_long_purple01;Long Purple Gloves
+2160;u_gloves_leather_black01;Black Leather Gloves
+2161;u_gloves_leather_grey01;Grey Leather Gloves
+2162;u_gloves_leather_white01;White Leather Gloves
+2163;[H] Male_Curam;Male Cúram Heart
+2164;l_cap_label01_red01;Red Labelled Cap
+2165;l_cap_bluelight01;Lightblue Cap
+2166;l_hat_vintage_beige01;Beige Vintage Hat
+2167;l_hat_vintage_snake01;Snake Vintage Hat
+2168;l_hat_vintage_white01;White Vintage Hat
+2194;[H] AnyGender_Curam;Cúram Heart
+2197;[H] Female_Curam;Female Cúram Heart
+2198;[H] Female_Lawford;Female Lawford Heart
+2199;[H] Male_Lawford;Male Lawford Heart
+2200;[H] AnyGender_Lawford;Lawford Heart
+2201;[H] Male_Stimato;Male Stimato Heart
+2202;[H] Female_Stimato;Female Stimato Heart
+2203;[H] AnyGender_Stimato;Stimato Heart
+2204;[H] Male_AnyFaction;Male Heart
+2205;[H] Female_AnyFaction;Female Heart
+2873;[P]VIPRetirement_LJ;Plan: Elysium Fields Retirement Home
+2874;[P]Trailer Home A;Plan: Trailer No. 7
+2875;[P]Trailer Home B;Plan: Stakeout Trailer
+2878;[P]Tinning Plant D;Plan: Chunks
+2881;[P]RnD_LI;Plan: Cool Chemicals Groundfloor
+2883;[P]Pipeshop;Plan: Fine Oak Pipeshop
+2885;[P]Off License C;Plan: Cam's Cornershop
+2886;[P]Office01 LM;Plan: Crane & Gable Offices
+2889;[P]Music Workshop;Plan: 'Fine Tuned' Music Workshop
+2890;[P]Music Palace;Plan: Music Palace
+2892;[P]Multiplex Cinema;Plan: 'Stars' Movie Multiplex
+2893;[P]Motel;Plan: Cashville Motel
+2894;[P]The Mausoleum;Plan: City Mausoleum
+2896;[P]The City Bank;Plan: The City Bank
+2897;[P]Machine Factory;Plan: Ironbride Works - Unit 1
+2899;[P]Labyrinth_CI;Plan: Hare Green Labyrinth
+2901;[P]Grandstand_CI;Plan: The Dogs' Stadium
+2902;[P]Gas Station C;Plan: Staroil Gas Station
+2903;[P]Freight Barge 1 D;Plan: Freight BargeNo 1-482
+2904;[P]Flowershop Plus;Plan: Croft Flowers Shop
+2906;[P]Filmstudio1_LH;Plan: Studio A
+2908;[P]Diner;Plan: Just Desert Diner
+2909;[P]Condo_LI;Plan: Gardners' Residence
+2910;[P]Cityprison_Core;Plan: McKenzie's Lair
+2911;[P]Citylibrary01_CL;Plan: The City Library 
+2912;[P]Cheap Hotel LawF;Plan: The Strip Hotel
+2914;[P]Casino;Plan: Coconuts Casino
+2916;[P]BoxingClubPlus_CI;Plan: 'The March Hares' Club
+2917;[P]Boxing Club C;Plan: Boxing Club
+2918;[P]Bowling Alley Plus;Plan: 'Big Strike' Bowling Alley
+2919;[P]Bank_CJ;Plan: Hare Green Bank
+3405;[cityPrison]perimeterKey;City Prison Key
+3420;[cityPrison]lairKey;City Prison Lair Key
+3951;[II]RecordStoreC_Keycard01;Record Store Keycard
+3952;[P]Record Store C;Plan: Guitar Rockstar Record Store
+3971;[II]Pipeshop_Keycard01;First Pipeshop Keycard
+3972;[II]Pipeshop_Keycard02;Second Pipeshop Keycard
+3973;[II]Pipeshop_Keycard03;Third Pipeshop Keycard
+3974;[II]Pipeshop_Keycard04;Fourth Pipeshop Keycard
+3975;[II]OffLicenseC_Keycard01;Off License Keycard
+3997;[P]Locksmith F;Plan: Casey's Keys
+4115;[II]FreightBarge1D_Keycard01;Freight Barge Keycard
+4239;[II]CheapHotelLF_Keycard01;Strip Hotel Reception Keycard
+5051;[II]DinerC_Keycard01;Diner Keycard
+5170;[P]Cheap House 2 B;Plan: Desert Drive 241
+5205;[QI]BigPaperNews;Big Paper News
+5228;[QI]PrintWorksD_BlackfingersMemoryStick;Blackfingers Memory Stick
+5283;[P]Cheap House 1 B;Plan: Desert Drive 250
+5284;[QI]DesignerGlasses;Designer Glasses
+5309;[II]CheapHouse2B_Keycard01;Bedroom Keycard
+5445;[II]BoxingClubC_Keycard01;Boxing Club Storage Keycard
+5446;[II]BoxingClubC_Keycard02;Boxing Club Office Keycard
+5447;[II]CheapHouse1B_Keycard01;Bedroom Keycard
+5931;[P]Freight Barge 2 D;Plan: Freight Barge No 2-531
+5932;[P]Freight Barge 3 D;Plan: Freight Barge No 3-960
+5936;[II]FreightBarge3D_Keycard01;First Freight Barge Keycard
+5937;[II]FreightBarge3D_Keycard02;Second Freight Barge Keycard
+6018;[QI]CheapHotelLF_FakeCasinoChips;Fake Casino Chips
+6019;[QI]CheapHotelLG_ThreeBandidosStash;Three Bandidos' Stash
+6241;[II]MusicWorkshop1G_Keycard01;Music Workshop Keycard
+6246;[QI]MusicWorkshop1G_LegendaryGuitar;Legendary Guitar
+6247;[QI]MusicWorkshop1G_WodensTrumpet;Wodens Trumpet
+6248;[QI]MusicWorkshop1G_Corrosive Polish;Corrosive Polish
+6331;[II]MusicWorkshop2G_Keycard01;Music Workshop Keycard
+6334;[II]MusicWorkshop2G_Index01;First Music Workshop Index
+6335;[II]MusicWorkshop2G_Vinyl01;First Music Workshop Vinyl
+6336;[II]MusicWorkshop2G_Vinyl02;Second Music Workshop Vinyl
+6337;[QI]MusicWorkshop2G_McHovensSymphony;McHovens Symphony
+6338;[QI]MusicWorkshop2G_FiddlerStrings;Fiddler Strings
+6351;[II]PrintworksD_Keycard01;Printworks Keycard
+6357;[P]Printworks D;Plan: Paradise City Times
+6413;[II]MusicWorkshop2G_Index02;Second Music Workshop Index
+8461;[P]Apartment 2 D;Plan: Desert Gardens Apartment No. 2
+8462;[P]Apartment 3 D;Plan: Desert Gardens Apartment No. 7
+8463;[P]Apartment 4 D;Plan: Desert Gardens Apartment No. 4
+8519;[II]BowAlleyPlusF_Keycard01;Bowling Alley Keycard
+8552;[QI]BowlingAlleyF_CashBox;Bowling Alley Cash Box
+8553;[QI]BowlingAlleyF_TenPinMachineOperatingManual;Operating Manual
+8554;TBD [QI]BowlingAlleyF_BigmouthsBalls;Bigmouth's Balls
+8631;[QI]Apartment4D_FalseEvidence;False Evidence
+8632;[P]test_minigameworld_fast;Plan: test_minigameworld_fast
+8769;[QI]BoxingHareSeal;Boxing Hare Seal
+8770;[QI]BoxingHareSeal_Piece01;Boxing Hare Seal Piece
+8771;[QI]BoxingHareSeal_Piece02;Boxing Hare Seal Piece
+8772;[QI]BoxingHareSeal_Piece03;Boxing Hare Seal Piece
+8773;[QI]Apartment1CF_BlackDot;Black Dot
+8774;[QI]CheapHotelCE_ClanLohanBagpipes;Clan Lohan Bagpipes
+8775;[QI]CheapHotelCE_CustomerList;Customer List
+8776;[QI]CoveredMarketE_BrokenWatch;Broken Watch
+8777;[QI]CoveredMarketE_CorrosivePolish;Corrosive Polish
+8778;[QI]CoveredMarketE_MoonstoneNecklace;Moonstone Necklace
+8779;[QI]FlowerShopF_Crown;Crown
+8780;[QI]AcidAnalysis;Acid Analysis
+8781;[QI]CheapHotelCF_TouristWallet01;Tourist Wallet
+8782;[QI]CheapHotelCF_TouristWallet02;Tourist Wallet
+8783;[QI]CheapHotelCF_TouristWallet03;Tourist Wallet
+8784;[QI]FlowerShopF_BigmouthsCallingCard01;Bigmouth's Calling Card
+8787;[QI]FlowerShopG_DiamondStash;Diamond Stash
+8788;[QI]LocksmithF_CashBox;Locksmith Cash Box
+8789;[QI]PipeshopF_CrateOfTobacco;Crate of Tobacco
+8844;[QI]CasinoE_CashBox01;Casino Cash Box
+8845;TBD [QI]CasinoE_MiniEMP;Mini EMP
+8846;[QI]CasinoE_RiggedDice01;Rigged Dice
+8855;[QI]CheapHotelLF_ListeningBug_01;Listening Bug
+8856;[QI]CheapHotelLG_Photos;Snapshots
+8858;[QI]MusicPalaceF_AutographedTShirt;Autographed T-Shirt
+8860;[QI]MusicPalaceF_RollingBonesTapes;Rolling Bones Tapes
+8866;[QI]MultiplexG_CashBox;Stars Movie Cash Box
+8867;[QI]Penthouse_LuckyShirt;Lucky Shirt
+8932;[II]CasinoE_Keycard01;First Coconuts Casino Keycard
+8933;[II]CasinoE_Keycard02;Second Coconuts Casino Keycard
+8934;[II]CasinoE_Keycard03;Third Coconuts Casino Keycard
+8935;[II]CasinoE_Keycard04;Fourth Coconuts Casino Keycard
+8936;[II]CasinoE_Keycard05;Fifth Coconuts Casino Keycard
+9014;[QI]TanningSalonG_MembershipCard;Membership Card
+9079;[II]MusicPalaceF_Keycard01;First Music Palace Keycard
+9080;[II]MusicPalaceF_Keycard02;Second Music Palace Keycard
+9081;[II]MusicPalaceF_Keycard03;Third Music Palace Keycard
+9082;TBD [QI]MusicPalaceF_BlueEyesHat;Blue Eyes Hat
+9094;[II]MusicPalaceF_Keycard04;Fourth Music Palace Keycard
+9098;u_glasses_round;Round Glasses
+9100;BeardGrey01;BeardGrey01
+9101;BeardGrey02;BeardGrey02
+9102;BeardGrey03;BeardGrey03
+9103;BeardGrey04;BeardGrey04
+9104;BeardGrey05;BeardGrey05
+9105;c_coat_closed_brown;Brown Closed Coat
+9106;c_coat_closed_beige;Beige Closed Coat
+9107;c_coat_closed_black;Closed Black Coat
+9108;c_coat_open_brownfur;Open Brown Coat with Fur
+9109;c_coat_open_green;Green Open Coat
+9110;c_coat_open_bluedark;Darkblue Open Coat
+9111;c_jacket_parka_camo_grey;Grey Camo Parka
+9112;c_jacket_parka_camo_green;Green Camo Parka
+9113;c_jacket_parka_camo_black;Black Camo Parka
+9115;u_socks_black;Black Socks
+9116;u_socks_blue;Blue Socks
+9117;u_socks_green;Green Socks
+9119;u_socks_red;Red Socks
+9121;[II]TanningSalonB_Keycard01;First Tanning Salon Keycard
+9122;[II]TanningSalonB_Keycard02;Second Tanning Salon Keycard
+9144;l_coat_closed_leather_apps;Closed Leather Coat with Applications
+9145;l_coat_closed_bluelight;Lightblue Closed Coat
+9146;l_coat_closed_yellow;Closed Yellow Coat
+9147;l_coat_closed_white;Closed White Coat
+9148;l_coat_open_black;Open Black Coat
+9149;l_coat_open_leopard;Open Leopard Coat
+9150;l_coat_open_pinkpard;Open Pinkpard Coat
+9151;l_coat_open_bluedark;Open Darkblue Coat
+9153;l_jacket_baseball_redw;Red&White Baseball Jacket
+9154;l_jacket_baseball_blackw;Black&White Baseball Jacket
+9155;l_jacket_baseball_bluew;Blue&White Baseball Jacket
+9157;l_jacket_jeans_black;Black Denim Jacket
+9160;c_sakko_suit_beigepattern;Beige Patterned Suit Sakko 
+9161;c_sakko_suit_brownplaid;Brown Plaid Suit
+9162;c_sakko_open_greyplaid;Open Grey Plaid Sakko
+9166;c_sakko_open_jeans;Open Denim Sakko
+9167;c_sakko_open_brownplaid;Open Brown Plaid Sakko
+9168;c_sakko_open_grey;Grey Open Sakko
+9169;c_trousers_suit_beigepattern_slimfit;Beige Patterned Slimfit Trousers
+9171;c_trousers_fabric_greyplaid;Grey Plaid Fabric Trousers
+9172;c_trousers_fabric_stripeviolet;Green Fabric Trousers
+9173;c_trousers_green_slimfit;Green Fabric Trousers
+9175;c_trousers_azur_slimfit;Blue Fabric Trousers
+9178;c_trousers_fabric_brownplaid;Brown Plaid Fabric Trousers
+9179;l_trousers_jeans_white;White Jeans
+9180;The Winner Takes It All;The Winner Takes It All
+9181;l_trousers_fabric_pink;Pink Fabric Trousers
+9182;l_trousers_fabric_lightblue;Lightblue Fabric Trousers
+9183;l_trousers_fabric_beige;Beige Fabric Trousers
+9184;c_trousers_suit_grey;Grey Suit Trousers
+9185;c_sakko_suit_grey;Grey Suit
+9355;c_tshirt_red01_punk;Red Punk T-Shirt
+9356;c_tshirt_black01_punk ;Black Punkt T-Shirt
+9364;[II]CoveredMarketE_Keycard01;Keycard Jeweler (Covered Market)
+9377;HairRedMale_10;Hair_punk_red
+9378;HairBlondMale_10;Hair_punk_green
+9379;HairBrownMale_10;Hair_punk_blue
+9380;HairBlackMale_10;Hair_punk_black
+9382;[P]Cheap Hotel CurE;Plan: Market Hotel
+9383;[II]CheapHotelCE_Keycard01;Market Hotel Reception Keycard
+9384;l_jacket_trainer_red;Red Trainer Jacket
+9385;l_jacket_trainer_blue;Blue Trainer Jacket
+9387;l_trousers_trainer_red_bootcut01;Red Trainers Bootcut
+9388;l_trousers_trainer_red;Red Trainers
+9389;l_trousers_trainer_blue_bootcut;Blue Trainers Bootcut
+9390;l_trousers_trainer_blue;Blue Trainers
+9397;l_sakko_suit_red;Red Sakko
+9398;l_sakko_suit_bluelight;Lightblue Sakko
+9406;l_skirt_glitter_silver;Silver Glitter Skirt
+9407;l_top_glitter_silver;Silver Glitter Top
+9408;l_top_dress_sixties01;Sixties Top
+9409;l_top_dress_sixties02;Sixties Top
+9411;l_skirt_dress_sixties01;Sixties Skirt
+9412;l_skirt_dress_sixties02;Sixties Skirt
+9417;l_coat_parka_leather_black;Black Leather Parka
+9418;c_jacket_parka_leather_brown;Brown Leather Parka
+9419;c_jacket_parka_black;Black Parka
+9547;[QI]FlowerShopF_BigmouthsCallingCard03;Third Bigmouth's Calling Card
+9548;[QI]FlowerShopF_BigmouthsCallingCard02;Second Bigmouth's Calling Card
+9551;TBD [QI]FlowerShopF_BigmouthsCallingCard01;First Bigmouth's Calling Card
+9552;TBD [QI]FlowerShopF_BigmouthsCallingCard02;Second Bigmouth's Calling Card
+9553;TBD [QI]FlowerShopF_BigmouthsCallingCard03;Third Bigmouth's Calling Card
+9651;[P]Cheap Hotel CurF;Plan: Market Inn
+9652;[II]CheapHotelCF_Keycard01;Market Inn Reception Keycard
+9812;u_trousers_worker_blue01;Blue Worker Trousers
+9823;l_shirt_frills_purple_slimfit_collar;Purple Shirt with Frills
+9824;l_shirt_frills_turkis_slimfit_collar;Turquoise Shirt with Frills
+9825;c_tshirt_striped_green;Green Striped T-Shirt
+9826;c_tshirt_striped_blue;Blue Striped T-Shirt
+9827;c_tshirt_striped_grey;Grey Striped T-Shirt
+9828;c_tshirt_polo_olive;Olive Polo Shirt
+9829;c_shirt_collar_bluelight;Lightblue Shirt
+9830;l_top_overall_blue;Blue Overall Top
+9832;l_trousers_overall_blue;Blue Overall Trousers
+9833;c_trousers_baggy_camouflage;Camo Baggy Trousers
+9834;l_trousers_suit_red;Red Suit Trousers
+9835;l_trousers_suit_bluelight;Lightblue Suit Trousers
+9836;[II]FlowershopG_Keycard01;Flower Shop Keycard
+9837;l_trousers_suit_rose;Rose Suit Trousers
+9838;l_trousers_suit_violet;Purple Suit Trousers
+9840;l_shirt_striped_long_blackwhite;Long Striped Shirt
+9843;u_shoe_classic_brownbeige;Brown&Beige Classic Choes
+9844;[P]Flowershop G;Plan: LeFleur's Flowers
+9920;[P]Cheap Hotel LawG;Plan: The Moviewalk Hotel
+9921;[II]CheapHotelLG_Keycard01;Movie Walk Hotel Office Keycard
+9930;c_sakko_striped_blue;Blue Striped Sakko
+9931;u_shirt_worker_blue01;Blue Worker Shirt
+9949;[II]PipeshopF_Keycard01;First Pipeshop Keycard
+9951;l_trousers_suit_white;White Suit Trousers
+9952;l_sakko_suit_white;White Sakko
+9956;[II]PipeshopF_Keycard02;Second Pipeshop Keycard
+9965;[QI]Apartment2D_HookerHarrisLuckyCharm;Hooker Harris Lucky Charm
+10092;u_shirt_tieblue_white01;White Shirt, Blue Tie
+10093;u_shirt_tiered_white_gilet01;White Shirt, Red Tie, Vest
+10095;u_socks_grey;Grey Socks
+10100;c_trousers_jeans_blue_relic_slimfit;Skinny Relic Jeans
+10101;c_trousers_jeans_black_relic_slimfit;Black Relic Jeans Slimfit
+10102;u_pantyhose_greywool;Grey Woolen Pantyhose
+10103;u_pantyhose_black;Black Pantyhose
+10104;u_pantyhose_white;White Pantyhose
+10105;u_pantyhose_orange;Orange Pantyhose
+10107;u_tights_white;White Tights
+10115;u_overknees_black;Black Overknees
+10116;u_overknees_white;White Overknees
+10123;[II]TanningSalonG_Keycard01;First Tanning Salon Keycard
+10124;[II]TanningSalonG_Keycard03;Third Tanning Salon Keycard
+10125;[II]TanningSalonG_Keycard02;Second Tanning Salon Keycard
+10126;[II]TanningSalonG_Keycard04;Fourth Tanning Salon Keycard
+10208;HairBlondMale_09;HairBlondMale_09
+10209;HairRedMale_09;HairRedMale_09
+10210;HairBlackMale_09;HairBlackMale_09
+10211;HairBrownMale_09;HairBrownMale_09
+10212;HairGreyMale_09;HairGreyMale_09
+10214;HairBlackFemale_11;HairBlackFemale_11
+10215;HairRedFemale_11;HairRedFemale_11
+10216;HairBlondFemale_11;HairBlondeFemale_11
+10217;HairBrownFemale_11;HairBrownFemale_11
+10218;HairGreyFemale_11;HairGreyFemale_11
+10287;HairGreyFemale_09;HairGreyFemale_12
+10288;HairBlackFemale_09;HairBlackFemale_12
+10289;HairBlondFemale_09;HairBlondeFemale_12
+10290;HairBrownFemale_09;HairBrownFemale_12
+10292;HairRedFemale_09;HairRedFemale_12
+10293;HairBlackMale_11;HairBlackMale_11
+10294;HairRedMale_11;HairRedMale_11
+10295;HairBlondMale_11;HairBlondeMale_11
+10296;HairGreyMale_11;HairGreyMale_11
+10297;HairBrownMale_11;HairBrownMale_11
+10301;c_skirt_wooldress_violet;Purple Woolen Skirt
+10304;l_trousers_catsuit_yellow_bootcut;Yellow Catsuit Trousers Bootcut
+10305;c_trousers_catsuit_green_bootcut;Green Catsuit Trousers Bootcut
+10306;l_jacket_catsuit_yellow;Yellow Catsuit Jacket
+10307;c_jacket_catsuit_green;Green Catsuit Jacket
+10308;u_jacket_catsuit_black;Black Catsuit Jacket
+10309;s_trousers_catsuit_black_bootcut;Black Catsuit Trousers
+10310;u_sneakers_onimono_yellow;Yellow Onimono Sneakers
+10311;u_sneakers_onimono_green;Green Onimono Sneakers
+10312;u_sneakers_onimono_black;Black Onimono Sneakers
+10321;u_shoe_ankleboot_brown;Brown Ankleboots
+10322;u_shoe_ankleboot_black;Black Ankleboots
+10323;u_shoe_ankleboot_violet;Purple Ankleboots
+10324;u_shoe_ankleboot_turkis;Turquoise Ankleboots
+10402;l_trousers_jeans_bluelight02_skinny;Skinny Blue Jeans
+10403;l_trousers_jeans_black02_skinny;Skinny Black Jeans
+10404;c_trousers_fabric_brown_skinny;Skinny Brown Fabric Trousers
+10405;c_trousers_fabric_black_skinny;Skinny Black Fabric Trousers
+10407;c_trousers_jeans_green_skinny;Skinny Green Jeans
+10408;c_trousers_jeans_grey_skinny;Skinny Grey Jeans
+10409;c_trousers_velvet_red_skinny;Skinny Red Velvet Trousers
+10410;c_trousers_velvet_blue_skinny;Skinny Blue Velvet Trousers
+10411;l_trousers_jeans_bluedark_skinny;Skinny Darkblue Jeans
+10412;l_trousers_jeans_bluelight_skinny;Skinny Lightblue jeans
+10413;l_trousers_velvet_violet_skinny;Skinny Purple Velvet Trousers
+10414;l_trousers_snake_black_skinny;Skinny Black Snake Trousers
+10415;l_trousers_suit_red_skinny;Skinny Red Trousers
+10416;l_trousers_jeans_blue_skinny;Skinny Blue Jeans
+10418;u_leggins_black;Black Leggins
+10421;u_leggins_violet;Purple Leggins
+10423;u_boot_red_high01;Red Heeled Boots
+10424;u_mask_black;Black Mask
+10425;s_trousers_catsuit_black;Black Catsuit Trousers
+10426;c_trousers_catsuit_green;Green Catsuit Trousers
+10428;l_trousers_catsuit_yellow;Yellow Catsuit Trousers
+10441;u_hat_mariachi_black;Black Mariachi Hat
+10446;u_trousers_mariachi_black;Black Mariachi Trousers
+10447;u_jacket_mariachi_black;Black Mariachi Jacket
+10448;u_shirt_mariachi_white;White Mariachi Shirt
+10466;HairBrownMale_13;Hair_short
+10486;l_tshirt_label02_blue;Blue Labelled T-Shirt
+10487;l_tshirt_label03_black;Black Labelled T-Shirt
+10488;l_tshirt_label04_red;Red Labelled T-Shirt
+10489;l_tshirt_label05_green;Red-Green Labelled T-Shirt
+10517;u_hat_zylinder_black01;Black Top Hat
+10677;u_trousers_1900_grey;Grey 1900 Trousers
+10678;u_shirt_1900_white;White Shirt
+10679;u_shoe_1900_black;1900 Black Shoes
+10680;u_sakko_1900_black;1900 Black Sakko
+10691;[II]MultiplexG_Keycard01;Stars Movie Multiplex Keycard
+10692;HairBlackFemale_10;HairBlackFemale_10
+10693;HairRedFemale_10;HairRedFemale_10
+10694;HairBrownFemale_10;HairBrownFemale_10
+10695;HairBlondFemale_10;HairBlondFemale_10
+10717;HairRedFemale_08;HairRedFemale_08
+10718;HairBrownFemale_08;HairBrownFemale_08
+10719;HairGreyFemale_08;HairGreyFemale_08
+10722;HairBlondFemale_08;HairBlondeFemale_08
+10723;HairRedMale_08;HairRedMale_08
+10724;HairBlondMale_08 ;HairBlondeMale_08 
+10725;HairBrownMale_08;HairBrownMale_08
+10726;HairGreyMale_08;HairGreyMale_08
+10727;SideburnsGrey01;SideburnsGrey01
+10728;HairGreyMale_10;HairGreyMale_10
+10730;HairGreyFemale_10;HairGreyfemale_10
+10731;BeardBlack06;Beard_3day
+10732;HairBlondMale_13;HairBlondMale_13
+10733;HairRedMale_13;HairRedMale_13
+10734;HairGreyMale_13;HairGreyMale_13
+10735;HairBlackMale_13;HairBlackMale_13
+10736;HairBlondFemale_13;HairBlondFemale_13
+10737;HairRedFemale_13;HairRedFemale_13
+10738;HairGreyFemale_13;HairGreyFemale_13
+10739;HairBlackFemale_13;HairBlackFemale_13
+10740;HairBrownFemale_13;HairBrownFemale_13
+10741;HairBlackFemale_12;HairBlackFemale_12
+10742;HairBlondFemale_12;HairBlondFemale_12
+10743;HairBrownFemale_12;HairBrownFemale_12
+10744;HairRedFemale_12;HairRedFemale_12
+10745;HairGreyFemale_12;HairGreyFemale_12
+10746;HairBlackMale_12;HairBlackMale_12
+10747;HairBlondMale_12;HairBlondMale_12
+10748;HairBrownMale_12;HairBrownMale_12
+10749;HairRedMale_12;HairRedMale_12
+10750;HairGreyMale_12;HairGreyMale_12
+10751;HairBlackFemale_14;HairBlackFemale_14
+10752;HairRedFemale_14;HairRedFemale_14
+10753;HairBrownFemale_14;HairBrownFemale_14
+10754;HairBlondFemale_14;HairBlondFemale_14
+10755;HairGreyFemale_14;HairGreyFemale_14
+10756;HairBlackMale_14;HairBlackMale_14
+10757;HairRedMale_14;HairRedMale_14
+10758;HairBrownMale_14;HairBrownMale_14
+10759;HairBlondMale_14;HairBlondMale_14
+10760;HairGreyMale_14;HairGreyMale_14
+10762;c_trousers_black_slimfit;Black Slimfit Trousers
+10763;c_trousers_suit_black_slimfit;Black Slimsuit Trousers
+10798;l_trousers_rapper_grey;Grey Rapper Trousers
+10799;l_top_tank_white;White Tank Top
+10803;l_chains_gangstar;Gangstar Chains
+10840;[P]Off License G;Plan: 7-7 Corner Store
+10841;[II]OffLicenseG_Keycard01;Off License Keycard
+10856;l_jacket_hoodie_blue;Blue Hoodie
+10859;l_jacket_hoodie_red;Red Hoodie
+10860;u_sweater_panzerknacker_red;Panzerknacker Sweater
+10861;u_cap_panzerknacker_blue;Panzerknacker Cap 
+10873;HairBlackFemale_15;HairBlackFemale_15
+10874;HairBlackMale_15;HairBlackMale_15
+10875;HairRedMale_15;HairRedMale_15
+10876;HairRedFemale_15;HairRedFemale_15
+10886;HairBrownFemale_15;HairBrownFemale_15
+10887;HairBrownMale_15;HairBrownMale_15
+10888;HairBlondFemale_15;HairBlondFemale_15
+10889;HairBlondMale_15;HairBlondMale_15
+10890;HairGreyMale_15;HairGreyMale_15
+10891;HairGreyFemale_15;HairGreyFemale_15
+11057;[P]Cinema F;Plan: The Market Cinema
+11058;[II]CinemaF_Keycard01;Market Cinema Keycard
+11059;[QI]CinemaF_CullodenFilmReels;Culloden Film Reels
+11060;[QI]CinemaF_HalfEmptyCorrosivePolish;Half Empty Corrosive Polish
+11097;HairhatBlackFemale_01;HairhatBlackFemale_01
+11098;HairhatBlackFemale_03;HairhatBlackFemale_03
+11099;HairhatBlackFemale_04;HairhatBlackFemale_04
+11100;HairhatBlackFemale_05;HairhatBlackFemale_05
+11101;HairhatBlackFemale_02;HairhatBlackFemale_02
+11102;HairhatBlackFemale_06;HairhatBlackFemale_06
+11103;HairhatBlackFemale_07;HairhatBlackFemale_07
+11104;HairhatBlackFemale_08;HairhatBlackFemale_08
+11105;HairhatBlackFemale_09;HairhatBlackFemale_09
+11106;HairhatBlackFemale_10;HairhatBlackFemale_10
+11107;HairhatBlackFemale_11;HairhatBlackFemale_11
+11108;HairhatBlackFemale_14;HairhatBlackFemale_14
+11109;HairhatBlackFemale_15;HairhatBlackFemale_15
+11110;HairhatBlondFemale_01;HairhatBlondFemale_01
+11111;HairhatBlondFemale_02;HairhatBlondFemale_02
+11112;HairhatBlondFemale_03;HairhatBlondFemale_03
+11113;HairhatBlondFemale_04;HairhatBlondFemale_04
+11114;HairhatBlondFemale_05;HairhatBlondFemale_05
+11115;HairhatBlondFemale_06;HairhatBlondFemale_06
+11116;HairhatBlondFemale_07;HairhatBlondFemale_07
+11117;HairhatBlondFemale_08;HairhatBlondFemale_08
+11118;HairhatBlondFemale_09;HairhatBlondFemale_09
+11119;HairhatBlondFemale_10;HairhatBlondFemale_10
+11120;HairhatBlondFemale_11;HairhatBlondFemale_11
+11121;HairhatBlondFemale_14;HairhatBlondFemale_14
+11122;HairhatBlondFemale_15;HairhatBlondFemale_15
+11123;HairhatBrownFemale_01;HairhatBrownFemale_01
+11124;HairhatBrownFemale_02;HairhatBrownFemale_02
+11125;HairhatBrownFemale_03;HairhatBrownFemale_03
+11126;HairhatBrownFemale_04;HairhatBrownFemale_04
+11127;HairhatBrownFemale_05;HairhatBrownFemale_05
+11128;HairhatBrownFemale_06;HairhatBrownFemale_06
+11129;HairhatBrownFemale_07;HairhatBrownFemale_07
+11130;HairhatBrownFemale_08;HairhatBrownFemale_08
+11131;HairhatBrownFemale_09;HairhatBrownFemale_09
+11132;HairhatBrownFemale_10;HairhatBrownFemale_10
+11133;HairhatBrownFemale_11;HairhatBrownFemale_11
+11134;HairhatBrownFemale_14;HairhatBrownFemale_14
+11135;HairhatBrownFemale_15;HairhatBrownFemale_15
+11136;HairhatRedFemale_01;HairhatRedFemale_01
+11137;HairhatRedFemale_02;HairhatRedFemale_02
+11138;HairhatRedFemale_03;HairhatRedFemale_03
+11139;HairhatRedFemale_04;HairhatRedFemale_04
+11140;HairhatRedFemale_05;HairhatRedFemale_05
+11141;HairhatRedFemale_06;HairhatRedFemale_06
+11142;HairhatRedFemale_07;HairhatRedFemale_07
+11143;HairhatRedFemale_08;HairhatRedFemale_08
+11144;HairhatRedFemale_09;HairhatRedFemale_09
+11145;HairhatRedFemale_10;HairhatRedFemale_10
+11146;HairhatRedFemale_11;HairhatRedFemale_11
+11147;HairhatRedFemale_14;HairhatRedFemale_14
+11148;HairhatRedFemale_15;HairhatRedFemale_15
+11149;HairhatGreyFemale_01;HairhatGreyFemale_01
+11150;HairhatGreyFemale_02;HairhatGreyFemale_02
+11151;HairhatGreyFemale_03;HairhatGreyFemale_03
+11152;HairhatGreyFemale_04;HairhatGreyFemale_04
+11153;HairhatGreyFemale_05;HairhatGreyFemale_05
+11154;HairhatGreyFemale_06;HairhatGreyFemale_06
+11155;HairhatGreyFemale_07;HairhatGreyFemale_07
+11156;HairhatGreyFemale_08;HairhatGreyFemale_08
+11157;HairhatGreyFemale_09;HairhatGreyFemale_09
+11158;HairhatGreyFemale_10;HairhatGreyFemale_10
+11159;HairhatGreyFemale_11;HairhatGreyFemale_11
+11160;HairhatGreyFemale_14;HairhatGreyFemale_14
+11161;HairhatGreyFemale_15;HairhatGreyFemale_15
+11162;HairhatBlackMale_01;HairhatBlackMale_01
+11163;HairhatBlackMale_02;HairhatBlackMale_02
+11164;HairhatBlackMale_03;HairhatBlackMale_03
+11165;HairhatBlackMale_04;HairhatBlackMale_04
+11166;HairhatBlackMale_05;HairhatBlackMale_05
+11167;HairhatBlackMale_06;HairhatBlackMale_06
+11168;HairhatBlackMale_07;HairhatBlackMale_07
+11169;HairhatBlackMale_08;HairhatBlackMale_08
+11170;HairhatBlackMale_09;HairhatBlackMale_09
+11171;HairhatBlackMale_10;HairhatBlackMale_10
+11172;HairhatBlackMale_11;HairhatBlackMale_11
+11173;HairhatBlackMale_14;HairhatBlackMale_14
+11174;HairhatBlackMale_15;HairhatBlackMale_15
+11175;HairhatBlondMale_01;HairhatBlondMale_01
+11177;HairhatBlondMale_02;HairhatBlondMale_02
+11178;HairhatBlondMale_03;HairhatBlondMale_03
+11179;HairhatBlondMale_04;HairhatBlondMale_04
+11180;HairhatBlondMale_05;HairhatBlondMale_05
+11181;HairhatBlondMale_06;HairhatBlondMale_06
+11182;HairhatBlondMale_07;HairhatBlondMale_07
+11183;HairhatBlondMale_08;HairhatBlondMale_08
+11184;HairhatBlondMale_09;HairhatBlondMale_09
+11185;HairhatBlondMale_10;HairhatBlondMale_10
+11186;HairhatBlondMale_11;HairhatBlondMale_11
+11187;HairhatBlondMale_14;HairhatBlondMale_14
+11188;HairhatBlondMale_15;HairhatBlondMale_15
+11189;HairhatBrownMale_01;HairhatBrownMale_01
+11190;HairhatBrownMale_02;HairhatBrownMale_02
+11191;HairhatBrownMale_03;HairhatBrownMale_03
+11192;HairhatBrownMale_04;HairhatBrownMale_04
+11193;HairhatBrownMale_05;HairhatBrownMale_05
+11194;HairhatBrownMale_06;HairhatBrownMale_06
+11195;HairhatBrownMale_07;HairhatBrownMale_07
+11196;HairhatBrownMale_08;HairhatBrownMale_08
+11197;HairhatBrownMale_09;HairhatBrownMale_09
+11198;HairhatBrownMale_10;HairhatBrownMale_10
+11199;HairhatBrownMale_11;HairhatBrownMale_11
+11200;HairhatBrownMale_14;HairhatBrownMale_14
+11201;HairhatBrownMale_15;HairhatBrownMale_15
+11202;HairhatRedMale_01;HairhatRedMale_01
+11203;HairhatRedMale_02;HairhatRedMale_02
+11204;HairhatRedMale_03;HairhatRedMale_03
+11205;HairhatRedMale_04;HairhatRedMale_04
+11206;HairhatRedMale_05;HairhatRedMale_05
+11207;HairhatRedMale_06;HairhatRedMale_06
+11208;HairhatRedMale_07;HairhatRedMale_07
+11209;HairhatRedMale_08;HairhatRedMale_08
+11210;HairhatRedMale_09;HairhatRedMale_09
+11211;HairhatRedMale_10;HairhatRedMale_10
+11212;HairhatRedMale_11;HairhatRedMale_11
+11213;HairhatRedMale_14;HairhatRedMale_14
+11214;HairhatRedMale_15;HairhatRedMale_15
+11215;HairhatGreyMale_01;HairhatGreyMale_01
+11216;HairhatGreyMale_02;HairhatGreyMale_02
+11217;HairhatGreyMale_03;HairhatGreyMale_03
+11218;HairhatGreyMale_04;HairhatGreyMale_04
+11219;HairhatGreyMale_05;HairhatGreyMale_05
+11220;HairhatGreyMale_06;HairhatGreyMale_06
+11221;HairhatGreyMale_07;HairhatGreyMale_07
+11222;HairhatGreyMale_08;HairhatGreyMale_08
+11223;HairhatGreyMale_09;HairhatGreyMale_09
+11224;HairhatGreyMale_10;HairhatGreyMale_10
+11225;HairhatGreyMale_11;HairhatGreyMale_11
+11226;HairhatGreyMale_14;HairhatGreyMale_14
+11227;HairhatGreyMale_15;HairhatGreyMale_15
+11230;[QI]CheapHotelCF_CrateOfTobacco;Crate of Tobacco
+11231;TBD [QI]CheapHotelCE_BlackMarketBillysSuitcase;Black Market Billy's Suitcase
+11232;[QI]OffLicenseG_LuckyEdisTalisman;Lucky Edi's Talisman
+11233;[QI]CinemaF_BraveheadFilmReels;Bravehead Film Reels
+11235;[QI]Apartment2CF_Toolbox01;Toolbox
+11236;[QI]Apartment2CF_Toolbox02;Toolbox
+11237;[QI]Apartment2CF_Toolbox03;Toolbox
+11249;u_hat_sailor_rasta;Sailor Hat
+11253;u_trousers_rasta_green;Green Rasta Trousers
+11254;u_jacket_hoodie_rasta;Rasta Hoodie Jacket
+11256;[P]Tanning Salon;Plan: Sun Fun Salon
+11259;l_trousers_thriller_red_slimfit;Red Thriller Trousers
+11260;l_jacket_thriller_red;Red Thriller Jacket
+11261;u_shoe_thriller_black;Black Thriller Shoes
+11263;u_socks_white;White Socks
+11288;[P]Test Level B 5MIN;Plan: Test Level B 5MIN
+11289;[P]Test Level B 100MIN;Plan: Test Level B 100MIN
+11290;[P]Test Level C 100MIN;Plan: Test Level C 100MIN
+11291;[P]Test Level C 5MIN;Plan: Test Level C 5MIN
+11300;u_top_manga_white;White Manga Top
+11302;u_skirt_mini_manga_bluewhite;Blue&White Mini Manga Skirt
+11303;u_boot_manga_red_high01;Red Heeled Manga Boots
+11304;u_gloves_manga_whitered;White-Red Manga Gloves
+11306;[QI]DinerC_EightballsSignetRing;Eighball's Signet Ring
+11318;l_skirt_mini_jeans_bluedark;Darkblue Denim Mini Skirt
+11319;c_skirt_mini_cord_brown;Brown Cord Mini Skirt
+11320;c_skirt_mini_fabric_orange;Orange Fabric Mini Skirt
+11321;c_skirt_mini_plaid_green;Green Plaid Mini Skirt
+11331;c_skirt_mini_wooldress_blue;Blue Woolen Mini Skirt
+11332;c_skirt_mini_wooldress_violet;Purple Woolen Mini Skirt
+11333;l_skirt_mini_jeans_bluelight;Lightblue Denim Mini Skirt
+11334;l_skirt_mini_snake_black;Black Snake Mini Skirt
+11335;l_skirt_mini_fabric_beige;Beige Fabric Mini Skirt
+11336;l_skirt_mini_dress_sixties01;Sixties Mini Skirt
+11337;l_skirt_mini_dress_sixties02;Sixties Mini Skirt
+11379;u_wings_angel_white;White Angel Wings
+11380;u_ribbon_hair_red;Red Hair Ribbon
+11381;u_ribbon_hair_blue;Blue Hair Ribbon
+11411;[P]Apartment 1 CF;Plan: Mr. Rogers' Apartment
+11412;[P]Apartment 2 CG;Plan: Cloverfield Apartment
+11413;u_wings_angel_black;Black Angel Wings
+11432;l_trousers_34jeans_bluedark;Darkblue 3/4 Jeans
+11433;l_top_red_fifties;Red Fifties Top
+11434;u_aliceband_pattern_red;Red Patterned Band
+11455;[II]Apartment2CG_Keycard01;Power Room Keycard
+11479;u_trousers_rocker_bluedark_slimfit;Darkblue Slimfit Rocker Trousers
+11480;u_jacket_rocker_black;Black Rocker Jacket
+11481;u_tshirt_rocker_white;White Rocker T-Shirt
+11482;u_shoe_rocker_black;Black Rocker Shoes
+11484;u_shades_elvis_silver01;Silver Elvis Shades
+11485;g_shirtshort_police;Police Uniform Shirt
+11486;g_cap_police;Police Uniform Cap
+11487;g_trousers_police;Police Uniform Trousers
+11488;g_belt_police;Police Uniform Belt
+11556;[P]Music Workshop L;Plan: Guitar Rockstar Music Store
+11563;c_trousers_purple_slimfit;Purple Slimfit Trousers
+11564;c_trousers_olive_slimfit;Olive Slimfit Trousers
+11565;c_trousers_cord_bluedark;Darkblue Cord Trousers
+11566;c_trousers_cord_grey_slimfit;Grey Cord Trousers
+11567;c_trousers_cord_greendark;Darkgreen Cord Trousers
+11568;l_trousers_hotpants_blue02;Blue Hotpants
+11569;l_trousers_hotpants_green;Green Hotpants
+11570;l_trousers_hotpants_red;Red Hotpants
+11571;l_trousers_hotpants_black;Black Hotpants
+11572;c_trousers_turkis_slimfit;Turquoise Slimfit Trousers
+11573;c_trousers_yellow_slimfit;Yellow Slimfit Trousers
+11575;c_skirt_cord_blue;Blue Cord Skirt
+11576;c_skirt_cord_black;Black Cord Skirt
+11577;c_skirt_cord_greendark;Darkgreen Cord Skirt
+11578;c_trousers_violet_slimfit;Purple Slim Trousers
+11579;c_trousers_red_slimfit;Red Slimfit Trousers
+11580;[II]MusicWorkshopL_Keycard01;First Music Workshop Keycard
+11581;[II]MusicWorkshopL_Keycard02;Second Music Workshop Keycard
+11582;[II]MusicWorkshopL_Keycard03;Third Music Workshop Keycard
+11593;c_tshirt_marine;Marine T-Shirt
+11594;c_tshirt_khaki;Khaki T-Shirt
+11595;c_tshirt_brown;Brown T-Shirt
+11596;c_tshirt_rustred;Rustred T-Shirt
+11597;l_tshirt_violet;Purple T-Shirt
+11598;l_tshirt_turkis;Turquoise T-Shirt
+11599;c_tshirt_mustard;Mustard T-Shirt
+11600;l_tshirt_blue02;Blue T-Shirt
+11601;l_tshirt_kiwi;Kiwi T-Shirt
+11602;l_tshirt_orange;Orange T-Shirt
+11603;c_skirt_wooldress_green;Green Woolen Skirt
+11604;c_skirt_wooldress_red;Red Woolen Skirt
+11605;c_skirt_fabric_blue;Blue Fabric Skirt
+11606;c_skirt_fabric_brown;Brown Fabric Skirt
+11607;c_skirt_fabric_olive;Olive Fabric Skirt
+11608;c_skirt_fabric_purple;Purple Fabric Skirt
+11609;c_skirt_mini_fabric_blue;Blue Fabric Mini Skirt
+11610;c_skirt_mini_fabric_brown;Brown Fabric Mini Skirt
+11611;c_skirt_mini_fabric_olive;Olive Fabric Mini Skirt
+11612;c_skirt_mini_fabric_purple;Purple Fabric Mini Skirt
+11614;c_trousers_baggy_brown;Brown Baggy Trousers
+11615;c_trousers_baggy_blue;Blue Baggy Trousers
+11616;l_trousers_rapper_blue;Blue Rapper Trousers
+11617;l_trousers_rapper_black;Black Rapper Trousers
+11619;l_trousers_fabric_turkis;Turquoise Fabric Trousers
+11620;l_trousers_fabric_yellow;Yellow Fabric Trousers
+11621;l_trousers_fabric_kiwi;Kiwi Fabric Trousers
+11622;c_top_wooldress_green;Green Woolen Dress Top
+11623;c_jacket_leather_brown02;Brown Pilot Jacket
+11624;c_jacket_leather_purple;Purple Pilot Jacket
+11625;l_jacket_leather_black;Black Pilot Jacket
+11626;l_jacket_leather_yellow;Yellow Pilot Jacket
+11627;l_jacket_leather_pink;Pink Pilot Jacket
+11628;l_jacket_leather_bluelight;Lightblue Pilot Jacket
+11629;l_jacket_leather_cream;Cream Pilot Jacket
+11630;u_jacket_rocker_brown;Brown Rocker Jacket
+11631;c_jacket_pilot_bluedark;Darkblue Pilot Jacket
+11634;u_trousers_bib_blue01;Blue Overall
+11635;u_trousers_bib_green;Green Overall
+11637;u_boot_turkis_high;Turquoise Heeled Boots
+11638;u_boot_violet_high;Purple Heeled Boots
+11639;u_boot_white_high;White Heeled Boots
+11664;l_sweater_cardigan_striped_red;Striped Red Cardigan
+11665;l_sweater_cardigan_striped_blue;Striped Blue Cardigan 
+11666;l_sweater_cardigan_pink;Pink Cardigan
+11667;l_sweater_cardigan_grey;Grey Cardigan
+11668;l_sweater_wool_red;Red Woolen Sweater
+11669;l_sweater_wool_blue;Blue Woolen Sweater
+11670;l_sweater_wool_orange;Orange Woolen Sweater
+11671;l_sweater_jersey_violet_slimfit;Purple Jersey Sweater
+11672;l_sweater_jersey_white_slimfit;White Jersey Sweater
+11673;l_sweater_striped_red_slimfit;Red Striped Sweater
+11674;l_sweater_striped_beige_slimfit;Beige Striped Slimfit Sweater
+11675;l_sweater_striped_blue_slimfit;Blue Striped Sweater
+11676;l_sweater_striped_yellow_slimfit;Yellow Striped Sweater
+11677;c_sweater_striped_red;Red Striped Sweater
+11678;c_sweater_striped_violet;Purple Striped Sweater
+11679;c_sweater_wool_brown02;Brown Woolen Sweater
+11680;c_sweater_wool_reddark;Reddark Woolen Sweater
+11681;c_sweater_wool_blue;Blue Woolen Sweater
+11685;l_sweater_twocolor_red_slimfit;Red 2-color Sweater
+11686;l_sweater_twocolor_green_slimfit;Green 2-color Sweater
+11687;l_sweater_twocolor_blue_slimfit;Blue 2-color Sweater
+11688;l_sweater_twocolor_black_slimfit;Black 2-color Sweater
+11714;c_sweater_wool_reddark_slimfit01;Reddark Woolen Sweater Slimfit
+11715;c_pullunder_pattern01_grey01;Grey Patterned Pullunder
+11716;c_pullunder_pattern01_green01;Green Patterned Pullunder
+11717;c_pullunder_pattern01_brown;Brown Patterned Pullunder
+11718;c_sweater_pattern01_brown;Brown Patterned Sweater
+11719;c_sweater_pattern01_turkis;Turquoise Patterned Sweater
+11720;c_sweater_pattern01_green;Green Patterned Sweater
+11721;l_sweater_pullunder_pattern02_blue;Blue Patterned Pullunder
+11722;l_sweater_pullunder_pattern02_violet;Purple Patterned Pullunder
+11723;l_sweater_pullunder_pattern02_yellow;Yellow Patterned Pullunder
+11724;u_gilet_black_open01;Black Open Gilet
+11725;l_sweater_pattern01_black;Black Patterned Sweater
+11726;u_sakko_smoking_black;Black Smoking Sakko
+11730;[II]TinningPlantD_Keycard01;Tinning Plant Keycard
+11734;c_sweater_app_blue;Blue Sweater with Application
+11735;c_sweater_app_brown;Brown Sweater with Application
+11736;c_sweater_app_military;Military Sweater
+11737;c_sweater_app_blue_slimfit;Blue Sweater with Application Slimfit
+11739;c_sweater_app_military_slimfit;MilitarySweater Slimfit
+11740;c_sweater_app_brown_slimfit;Brown Sweater with Application Slimfit
+11741;c_sweater_wool_blue_slimfit;Blue Woolen Sweater Slimfit
+11742;c_sweater_wool_brown02_slimfit;Brown Woolen Sweater Slimfit
+11743;c_sweater_wool_grey01_slimfit;Grey Woolen Sweater Slimfit
+11744;l_sweater_cardigan_yellow;Yellow Cardigan
+11745;c_sweater_wool_greying;Grey Woolen Sweater
+11746;c_sweater_wool_greying_slimfit;Grey Woolen Sweater Slimfit
+11747;c_sweater_wool_greening;Green Woolen Sweater
+11748;c_sweater_wool_greening_slimfit;Green Woolen Sweater Slimfit
+11749;c_sweater_wool_bluing_slimfit;Blue Woolen Sweater Slimfit
+11750;c_sweater_wool_bluing;Blue Woolen Sweater
+11772;c_shirt_plaid_yellow;Yellow Plaid Shirt
+11773;c_shirt_plaid_bluered;Bluered Plaid Shirt
+11774;c_shirt_striped_blue;Blue Striped Shirt
+11775;l_shirt_pattern02_green_slimfit_collar;Green Patterned Shirt
+11776;l_shirt_pattern02_violet_slimfit_collar;Purple Patterned Shirt
+11777;l_shirt_pattern01_red_slimfit_collar;Red Patterned Shirt
+11782;c_skirt_pattern03_brown;Brown Patterned Skirt
+11783;c_skirt_pattern03_green;Green Patterned Skirt
+11784;l_skirt_fabric_black;Black Fabric Skirt
+11785;c_skirt_pattern01_black;Black Patterned Skirt
+11790;l_skirt_fabric_beigegold;Beige-Gold Fabric Skirt
+11792;c_skirt_mini_cord_blue;Blue Cord Mini Skirt
+11793;c_skirt_mini_cord_black;Black Cord Mini Skirt
+11794;c_skirt_mini_cord_greendark;Darkgreen Cord Mini Skirt
+11795;c_skirt_mini_pattern01_black;Black Patterned Mini Skirt
+11798;c_skirt_mini_pattern03_brown;Brown Patterned Mini Skirt
+11799;c_skirt_mini_pattern03_green;Green Patterned Mini Skirt
+11800;l_skirt_mini_fabric_beigegold;Beige-Gold Fabric Mini Skirt
+11801;u_skirt_manga_bluewhite;Blue&White Manga Skirt
+11802;l_shirt_long_print01_cream;Cream Long Printed Shirt
+11808;l_shirt_long_print02_white;White Long Printed Shirt
+11809;l_shirt_striped_long_blackyellow;Blackyellow Long Striped Shirt
+11810;l_shirt_striped_long_blackgreen;Blackgreen Long Striped Shirt
+11811;l_shirt_long_print01_black;Black Long Printed Shirt
+11813;c_shirt_print_collar_slimfit_darkgrey;Darkgrey Print Shirt
+11815;c_shirt_long_print03_black;Black Long Printed Shirt
+11843;[P]Test Level D 30 MIN;Plan: Test Level D 30 MIN
+11846;u_socks_long_greywool;Long Grey Woolen Socks
+11848;u_shoe_ankleboot_brownlight;Lightbrown Ankleboots
+11853;l_jacket_hells_kitty;Hell's Kitty Jacket
+11854;u_shoe_ankleboot_grey;Grey Ankleboots
+11855;u_shoe_ankleboot_red;Red Ankleboots
+11859;u_socks_long_whitered;Long White&Red Socks
+11860;u_socks_long_whiteblue;Long White&Blue Socks
+11866;c_jacket_leather_brown02_sticker;Brown Leather Jacket with Stickers
+11869;l_jacket_leather_black_sticker;Black Leather Jacket with Stickers
+11870;c_jacket_hoodie_brown;Brown Hoodie
+11871;c_jacket_hoodie_black;Black Hoodie
+11872;c_jacket_hoodie_green;Green Hoodie
+11887;[QI]Fishingtrawler1SA_GarupasFishingRod;Garupas Fishing Rod
+11911;[QI]UnusablePlanItem;Special Blueprint
+12071;[II]PenthouseLE_Keycard01;First Penthouse Keycard
+12072;[II]PenthouseLE_Keycard02;Second Penthouse Keycard
+12073;[P]Penthouse LE;Plan: Ingot's Casino Penthouse
+12074;[P]Casino 2;Plan: Zeus Casino
+12077;[P]Locksmith G;Plan: McLaughlin's Locks
+12078;[QI]CasinoE2_CasinoAward01;Casino Award
+12079;[II]CasinoE2_Keycard01;First Zeus Casino Keycard
+12080;[II]CasinoE2_Keycard02;Second Zeus Casino Keycard
+12081;[II]CasinoE2_Keycard03;Third Zeus Casino Keycard
+12083;[QI]PenthouseLE_DustysDemoTapes;Dusty's Demo Tapes
+12084;[QI]PenthouseLE_Award01;Award
+12085;[QI]PenthouseLE_Award02;Award
+12086;[QI]LocksmithG_Plans;Prototype Lock Plans
+12317;[II]CasinoE2_Keycard04;Fourth Zeus Casino Keycard
+12394;[QI]CasinoE2_MiniEMP_01;Mini EMP
+12398;[QI]CasinoE2_CasinoAward02;Casino Award
+12399;[QI]CasinoE2_SafeLoot_01;Casino Vault Loot
+12400;[QI]CasinoE2_SafeLoot_02;Casino Vault Loot
+12401;[QI]CasinoE2_SafeLoot_03;Casino Vault Loot
+12402;[QI]CasinoE2_SafeLoot_04;Casino Vault Loot
+12461;[P]Pennyarcade_SB;Plan: Paradise Amusements
+12462;[P]Pennyarcade_SC;Plan: Funwalk Penny Arcade
+12463;[P]Fishmongers_SA;Plan: Captain Fishy's
+12464;[P]Fishingtrawler1_SA;Plan: Sea Queen
+12465;[P]Fishingtrawler2_SA;Plan: Paulie Shark
+12467;[II]PennyArcadeC_Keycard01;Penny Arcade Keycard
+12514;[P]Pizzashack_SC;Plan: Paradise Pizzas
+12532;u_skirt_christmas_red;Red Christmas Skirt
+12533;u_trousers_christmas_red;Red Christmas Trousers
+12534;u_jacket_christmas_red;Red Christmas Jacket
+12535;u_hat_christmas_red;Red Christmas Hat
+12536;u_shirt_christmas_red;Red Christmas Shirt
+12537;u_boot_christmas_black;Black Christmas Boots
+12576;[P]Pizzashack_SD;Plan: Funwalk Pizzas
+13623;[II]MusicWorkshop1G_Keycard02;Second Music Workshop Keycard
+14546;[Bag_10] Small Ugly 01;Small Bag
+14710;[QI]MusicWorkshopL_RecordingSessionTape;Recording Session Tape
+14784;[QI]MusicWorkshopL_LexCardDeck;Lex Card Deck
+14787;[QI]MusicWorkshopL_SurveillanceDevice01;First Surveillance Device
+14788;[QI]MusicWorkshopL_SurveillanceDevice02;Second Surveillance Device
+14965;[QI]MusicPalaceF_CindysTShirt;Cindy's T-Shirt
+14966;[QI]TanningSalonG_ItchingPowder;Itching Powder
+14983;[II]Penthouse_Keycard01;Club 7 Penthouse Keycard
+14997;[P]Penthouse;Plan: Club 7 Penthouse
+15307;[QI]RobertHarrisMessage;Robert Harris' Message
+15332;[QI]LuckyUnderpants;Lucky Underpants
+15335;[QI]PinkDiamond;Pink Diamond
+15336;[QI]LexCardDeck;Lex Card Deck
+15342;[TEST] CC_BasicSwapper;BasicSwapper
+15343;[TEST] CC_BasicShortCircuit;BasicShortCircuit
+15344;[TEST] CC_Unblocker;[TEST]CC_Unblocker
+15352;[QI]ShufflesRecordings;Shuffles Recordings
+15353;[QI]McCluskyClues;McClusky's Clues
+15463;[QI]EinsteinsPrintout;Einsteins Printout
+15545;[QI]Grandstand_TubbsAudioConfession;Tubbs Audio Confession
+15594;[II]VipRetirementJ_Keycard01;First VIP Retirement Keycard
+15595;[II]VipRetirementJ_Keycard02;Second VIP Retirement Keycard
+15596;[II]VipRetirementJ_Keycard03;Third VIP Retirement Keycard
+15604;[QI]VipRetirementJ_TruthSerum;Truth Serum
+15605;TBD [QI]VipRetirementJ_TubbsAudioConfession;Tubb's Drink
+15606;[QI]VipRetirementJ_TruthDrink;Adulteraded Drink
+15607;[QI]VipRetirementJ_JonesChart;Jones Chart
+15718;[II]GrandstandI_Keycard01;The Dogs' Stadium Keycard
+15720;s_hat_mafia_brown01;Brown Mafia Hat
+15721;s_hat_mafia_white;White Mafia Hat
+15722;s_hat_mafia_black;Black Mafia Hat
+15723;s_sakko_mafia_brown;Brown Mafia Sakko
+15725;s_sakko_mafia_blue;Blue Mafia Sakko
+15726;s_sakko_mafia_white;White Mafia Sakko
+15727;s_trousers_mafia_brown;Brown Mafia Trousers
+15728;s_trousers_mafia_blue;Blue Mafia Trousers
+15729;s_trousers_mafia_white;White Mafia Trousers
+15730;s_shirt_tiewhite_black_collar;Black Shirt, White Tie
+15731;s_shirt_tiered_black_collar;Black Shirt, Red Tie
+15732;s_top_strapless_gold;Gold Glitter Top
+15733;s_top_dress_zebra;Zebra Dress Top
+15734;s_top_belly_pattern01;Patterned Top
+15735;s_trousers_hotpants_pattern01;Patterned Hotpants
+15736;s_skirt_dress_zebra;Zebra Dress Skirt
+15737;s_skirt_glitter_gold;Gold Glitter Skirt
+15738;[QI]VipRetirementJ_OldFedora;Old Fedora
+15768;[QI]Grandstand_HealthAndSafetyPass;Health And Safety Pass
+15769;[QI]Grandstand_TransmissionJammer;Transmission Jammer
+15770;[QI]Grandstand_JimmysGPSTransmitters;Jimmy's GPS Transmitters
+15777;[QI]Grandstand_JimmysGPSReceiver;Jimmy's GPS Receiver
+15797;s_top_dress_black01;Black Dress Top
+15798;s_top_dress_black02;Black Dress Top
+15799;s_top_pattern_black01;Black Patterned Top
+15800;s_skirt_pattern_black01;Black Patterned Skirt
+15801;s_shirt_striped_pink_slimfit_collar;Pink Striped Shirt
+15802;s_shirt_striped_apricot_slimfit_collar;Apricot Slimfit Collared Shirt
+15803;s_sakko_suit_golden;Golden Sui Sakko
+15804;s_trousers_suit_golden;Golden Suit Trousers
+15805;s_tshirt_pink01;Pink T-Shirt
+15806;s_tshirt_green01;Green T-Shirt
+15807;s_tshirt_blue01;Blue T-Shirt
+15808;s_tshirt_beige01;Beige T-Shirt
+15809;s_shirt_striped_white_slimfit_collar;White Striped Shirt
+15810;s_jacket_hoodie_striped_blue;Blue Striped Hoodie
+15811;s_jacket_hoodie_striped_yellow;Yellow Striped Hoodie
+15812;s_trousers_leather_black01;Black Leather Trousers
+15813;s_trousers_leather_turkis;Turquoise Leather Trousers
+15814;s_top_asym_red01;Red Top
+15815;s_top_asym_gold;Black Top
+15816;s_jacket_leather_black01;Black Leather Jacket
+15817;s_jacket_leather_grey01;Grey Leather Jacket
+15818;s_jacket_leather_brown01;Brown Leather Jacket
+15819;s_jacket_leather_green01;Green Leather Jacket
+15822;[QI]BoxingClubI_DrPillsKitbag;Dr. Pill's Kitbag
+15823;s_skirt_dress_long_black01;Long Black Dress Skirt
+15824;[QI]BoxingclubCI_Donovans_MaskingAgent;Donovans Masking Agent
+15825;s_skirt_dress_long_red01;Long Red Dress Skirt
+15826;l_skirt_dress_long_white;White Long Skirt
+15827;[QI]Daniels_MaskingAgent;Masking Agent
+15828;s_top_dress_red;Red Dress Top
+15829;[QI]RnDFacilityl_MaskingAgent;Masking Agent
+15830;[II]BoxingClubI_Keycard01;First Boxing Club Keycard
+15831;[II]BoxingClubI_Keycard02;Second Boxing Club Keycard
+15832;[II]BoxingClubI_Keycard03;Third Boxing Club Keycard
+15833;[II]BoxingClubI_Keycard04;Fourth Boxing Club Keycard
+15834;[QI]BoxingClubI_FakeEmerald;Fake Emerald
+15835;s_top_leather_black01;Black Leather Top
+15836;u_gauntlets_violet01;Purple Gauntlets
+15837;u_gauntlets_green01;Green Gauntlets
+15838;u_gauntlets_blue01;Blue Gauntlets
+15839;u_gauntlets_black01;Black Gauntlets
+15878;[QI]VipRetirementJ_Martini;Tubbs Drink
+15889;u_boot_beige_ad_high01;Brown Midhigh Heeled Boots
+15890;u_boot_black_ad_high01;Black Heeled Boots
+15891;u_shoe_peeptoe_green_high;Green Heeled Peeptoes
+15892;u_shoe_pump_brownbeige_high;Brown&Beige Heeled Pumps
+15893;u_shoe_peeptoe_pattern_blackwhite_high;B&W Patterned Peeptoes
+15894;u_shoe_peeptoe_black_high;Black Heeled Peeptoes
+15895;s_shirt_black_slimfit_collar;Black Shirt
+15896;s_shirt_beige_slimfit_collar;Beige Slimfit Collared Shirt
+15897;s_trousers_fabric_grey_bootcut01;Grey Fabric Trousers Bootcut
+15898;s_trousers_fabric_brown_bootcut01;Brown Fabric Trousers Bootcut
+15899;s_shirt_long_striped_blackwhite;B&W Long Striped Shirt
+15900;s_coat_closed_blue01;Closed Blue Coat
+15901;s_coat_closed_grey01;Closed Green Coat
+15902;s_coat_closed_green01;Closed Green Coat
+15904;s_coat_closed_red;Closed Red Coat
+15905;s_coat_closed_pattern_yellow;Closed Yellow Patterned Coat
+15906;s_coat_closed_pattern_white;Closed White Patterned Coat
+15908;s_coat_closed_pattern_red;Closed Red Patterned Coat
+15912;s_trousers_jeans_denim_bootcut;Jeans Bootcut
+15913;s_trousers_jeans_denim_slimfit;Slimfit Jeans
+15914;s_trousers_jeans_denim;Jeans
+15915;s_trousers_jeans_denim_skinny;Skinny Jeans
+15958;[QI]VipRetirementJ_TubbsAudioConfession;Tubbs Audio Confession
+15959;[QI]VipRetirementJ_Recorder;Recorder
+15979;s_coat_open_pattern01_blackwhite;B&W Patterned Coat
+15980;s_coat_open_pattern02_beige;Open Beige Patterned Coat
+15981;s_tshirt_vneck_blue;Blue V-Neck
+15982;s_tshirt_vneck_red;Red V-Neck
+15983;s_tshirt_vneck_green;Green V-Neck
+15984;s_tshirt_label01_beige;Beige Labelled T-Shirt
+15985;s_tshirt_label03_violet;Purple Labelled T-Shirt
+15986;s_shirt_tieblue_yellow_collar;Yellow Shirt, Blue Tie
+15987;s_shirt_tiered_blue_collar;Blue Shirt, Red Tie
+15988;s_shirt_tieviolet_green_collar;Green Shirt, Purple Tie
+15989;s_shirt_red_slimfit_collar;Red Shirt
+15990;s_shirt_blue_slimfit_collar;Blue Shirt
+15991;s_sakko_open_white01;Open White Sakko
+15996;s_trousers_jeans_denimlight_slimfit;Light Slimfit Jeans
+15998;s_trousers_jeans_denimlight_skinny;Light Skinny Jeans
+15999;s_trousers_jeans_denimlight_bootcut;Light Bootcut Jeans
+16000;s_trousers_jeans_denimlight;Light Jeans
+16004;s_tshirt_label02_pink;Pink Labelled T-Shirt
+16005;s_tshirt_label04_beige;Beige Labelled T-Shirt
+16006;s_sweater_cardigan_black;Black Cardigan
+16007;s_sweater_wool_turkis;Turquoise Woolen Sweater
+16008;s_sweater_wool_turkis_slimfit;Turquoise Woolen Sweater
+16009;s_sweater_wool_violet_slimfit;Purple Woolen Sweater
+16010;s_sweater_wool_violet;Purple Woolen Sweater
+16011;u_shoe_sandal_brown_high01;Brown Peeptoes
+16012;u_shoe_pump_blackwhite_high01;B&W Pumps
+16013;s_trousers_fabric_white_bootcut01;White Fabric Trousers Bootcut
+16014;s_jacket_tworow_black;Black Tworow Jacket
+16061;s_sweater_yacht_white_slimfit;White Yacht Sweater
+16062;s_sweater_yacht_black_slimfit;Black Yacht Sweater
+16063;s_trousers_34jeans_denim02;3/4 Jeans
+16207;[QI]RnDFacilityLi_MaskedSteroids;Masked Steroids
+16208;[QI]RnDFacilityLi_FacilityIDCard;R&D ID Card
+16209;[QI]RnDFacilityLi_PassportPhoto;Passport Photo
+16210;[QI]RnDFacilityLi_FakeFacilityID;Fake R&D ID Card
+16211;[QI]RnDFacilityLi_PrototypeSteroids;Prototype Steroids
+16212;[II]RnDFacilityLi_Keycard01;First R&D Facility Keycard
+16213;[II]RnDFacilityLi_Keycard02;Second R&D Facility Keycard
+16226;[II]RnDFacilityLi_HotChiliPowder;Hot Chili Powder
+16532;[QI]BankbranchCJ_RealEmerald;Real Emerald
+16534;[II]BankbranchCJ_Keycard01;First Bankbranch Keycard
+16535;[II]BankbranchCJ_Keycard02;Second Bankbranch Keycard
+16536;[QI]BankBranchCJ_StashBag;Stash Bag
+16595;[QI]CondoLi_AngelsEarrings;Angel's Earrings
+16596;[QI]CondoLi_DannyboysCufflinks;Dannyboys Cufflinks
+16701;[QI]_RestaurantCC_Flour;Flour
+16702;[QI]_RestaurantCC_Tomato;Tomatoes
+16703;[QI]_RestaurantCC_Wine;Wine
+16706;[QI]_RestaurantCC_Food;Cooked Dinner
+16711;s_sweater_cardigan_red;Red Cardigan
+16712;s_sweater_cardigan_blue;Blue Cardigan
+16713;s_sweater_pullunder_pattern01_red;Red Patterned Pullunder
+16714;s_sweater_pullunder_pattern01_green;Green Patterned Pullunder
+16715;s_sweater_pullunder_pattern01_black;Black Patterned Pullunder
+16717;s_sweater_pullunder_grey;Grey Pullunder
+16718;s_trousers_wide_blue;Blue Wide Trousers
+16719;s_trousers_wide_brown;Brown Wide Trousers
+16720;s_trousers_wide_green;Green Wide Trousers
+16721;s_trousers_wide_black;Black Wide Trousers
+16722;u_shoe_sandal_black_high02;Black Heeled Sandals
+16723;u_shoe_peeptoe_violet_high02;Purple Heeled Peeptoes
+16726;u_sneakers_blue01;Blue Sneakers
+16727;u_sneakers_green01;Green Sneakers
+16728;u_sneakers_red01;Red Sneakers
+16729;u_sneakers_black;Black Sneakers
+16731;s_shirt_striped_yellow_slimfit_collar;Yellow Striped Shirt
+16732;s_shirt_striped_black_slimfit_collar;Black Striped Shirt
+16733;u_shoe_moccasin_brown;Brown Moccasins
+16734;u_shoe_moccasin_black;Black Moccasins
+16759;[QI]OffLicenseC_Daily;Cam's Cornershop Daily Cash
+16760;[QI]OffLicenseC_Register;Cam's Cornershop Register Cash
+16765;[QI]PrintWorksD_Gossip;Tomorrows Gossip Column
+16766;[QI]PrintWorksD_Sports;Tomorrows Sports Column
+16790;[QI]FreightBarge1D_Evidence_01;First Snapshot
+16791;[QI]FreightBarge1D_Evidence_02;Second Snapshot
+16792;[QI]FreightBarge1D_Evidence_03;Third Snapshot
+16793;[QI]FreightBarge1D_Camera;Camera
+16800;[QI]Pipeshop_Tobacco_01;Brand Tobacco A
+16801;[QI]Pipeshop_Tobacco_02;Brand Tobacco B
+16802;[QI]Pipeshop_Tobacco_03;Brand Tobacco C
+16803;[QI]Pipeshop_Tobacco_Recipe;Best Grade Tobacco Recipe
+16804;[QI]Pipeshop_Tobacco_Mix;Best Grade Tobacco
+16887;[P]target_restaurant_cc;Plan: The Restaurant
+16913;u_sneakers_fans_blackwhite;Black&White Fans
+16914;u_sneakers_fans_blackred;Black&Red Fans
+16915;s_sweater_wool_yellow;Yellow Woolen Sweater
+16916;s_sweater_wool_green;Green Woolen Sweater
+16917;s_sweater_wool_blue;Blue Woolen Sweater
+16918;s_sweater_pattern02_blue;Blue Patterned Sweater
+16919;s_sweater_pattern01_turkis;Turquoise Patterned Sweater
+16920;s_jacket_pilot_red;Red Pilot Jacket
+16921;s_jacket_pilot_blue;Blue Pilot Jacket
+16922;s_jacket_pilot_olive;Olive Pilot Jacket
+16969;[QI]BoxingClubC_RomeosRing;Romeos Ring
+16992;s_trousers_wide_striped_grey;Grey Wide Striped Trousers
+16993;s_trousers_wide_striped_red;Red Wide Striped Trousers
+16994;s_trousers_slim_striped_grey;Grey Wide Striped Trousers
+16997;s_trousers_striped_red;Red Striped Trousers
+16999;s_trousers_striped_grey;Grey Striped Trousers
+17004;l_jacket_lawford_tigers_red;Red Lawford Tigers Jacket
+17006;s_jacket_stimato_giants_blue;Blue Stimato Giants Jacket
+17007;c_jacket_curam_celtics_green;Green Curam Celtics Jacket
+17008;s_skirt_leather_black01;Black Leather Skirt
+17009;s_skirt_leather_multicolor;Multicolor Leather Mini Skirt
+17010;s_skirt_leather_brown01;Brown Leather Mini Skirt
+17012;s_skirt_leather_mini_black01;Black Leather Mini Skirt
+17013;s_skirt_leather_mini_brown01;Brown Leather Mini Skirt
+17014;s_skirt_leather_mini_multicolor;Multicolor Leather Mini Skirt
+17015;s_skirt_pattern03_olive;Olive Patterned Skirt
+17016;s_skirt_pattern02_brown;Brown Patterned Skirt
+17017;s_skirt_pattern03_red;Red Patterned Skirt
+17018;s_skirt_pattern03_black;Black Patterned Skirt
+17019;s_skirt_pattern04_black;Black Patterned Skirt
+17020;s_skirt_pattern04_brown;Brown Patterned Skirt
+17023;s_sweater_wool_pink;Pink Wool-Sweater
+17024;s_jacket_leather_slim_black01;Black Leather Slimcut Jacket
+17025;s_jacket_leather_slim_brown01;Brown Leather Jacket
+17026;s_jacket_leather_slim_green01;Green Leather Jacket
+17027;s_jacket_leather_slim_grey01;Grey Leather Jacket
+17028;s_jacket_pilot_slim_blue;Slim Blue Pilot Jacket
+17029;s_jacket_pilot_slim_olive;Slim Olive Pilot Jacket
+17030;s_jacket_pilot_slim_red;Slim Red Pilot Jacket
+17051;[P] target_cityquestsinstance;Cityquest Instance
+17079;[QI]FreightBarge2D_BullsLoot_02;Bull's Loot
+17080;[QI]FreightBarge2D_BullsLoot_03;Bull's Loot
+17176;[QI]LocksmithF_Lock;Low Quality Lock
+17177;[QI]LocksmithF_Sensor;Low Quality Sensor
+17178;[QI]LocksmithF_Hinge;Low Quality Hinge
+17186;[QI]FlowerShopG_RareFlower_01;First Advanced Flower
+17189;[QI]FlowerShopG_RareFlower_02;Second Advanced Flower
+17190;[QI]FlowerShopG_RareFlower_03;Third Advanced Flower
+17199;u_hat_cook;Cook Hat
+17200;u_trousers_cook;Cook Trousers
+17201;u_jacket_cook01;Cook Jacket
+17202;u_shoe_cook01;Cook Shoes
+17204;s_jacket_adventure_grey01;Grey Adventure Jacket
+17212;s_jacket_adventure_brown01;Brown Adventure Jacket
+17213;s_jacket_adventure_green01;Green Adventure Jacket
+17214;s_jacket_adventure_black01;Black Adventure Jacket
+17215;u_sneakers_benzin_white;White Sneakers
+17216;u_sneakers_benzin_black;Black Benzin Sneakers
+17217;u_sneakers_basket_greyred01;Red&Grey Sneakers
+17218;u_sneakers_basket_greyyellow01;Yellow&Grey Sneakers
+17219;s_tshirt_vneck_black;Black V-Neck
+17220;s_tshirt_label05_grey;Grey Labelled T-Shirt
+17221;s_tshirt_label06_black;Black Labelled T-Shirt
+17222;s_cap_label01_black;Black Labelled Cap
+17223;s_cap_label01_pink;Pink Labelled Cap
+17224;u_shoe_pump_yellow_high01;Yellow Heeled Pumps
+17225;u_shoe_ballerina_yellow;Yellow Ballerinas
+17226;u_shoe_sandal_black02_high01;Black Heeled Sandals
+17227;[QI]LocksmithG_Acid;Acid
+17233;u_trousers_bobo_u3_black01;Black Bobo Trousers
+17234;u_jacket_bobo_u3_black01;Black Bobo Jacket
+17239;[QI]GasStationC_Screwdriver;Screwdriver
+17282;u_trousers_shorts_lobowski_beige01;Beige Lobowski Shorts
+17283;u_coat_open_lobowski_brown01;Brown Lobowski Coat
+17284;u_tshirt_lobowski_beige01;Beige Lobowski Shirt
+17285;u_shades_ray_black01;Black Ray Bans
+17312;s_hat_grande_pink;Pink Grande Hat
+17313;s_hat_grande_black;Black Grande Hat
+17314;s_hat_grande_white;White Grande Hat
+17315;u_aliceband_red;Red Band
+17316;u_aliceband_pink;Pink Band
+17317;u_aliceband_green;Green Band
+17318;u_aliceband_yellow;Yellow Band
+17319;u_aliceband_blue;Blue Band
+17320;u_aliceband_turkis;Turquoise Band
+17321;u_aliceband_white;White Band
+17322;u_aliceband_black;Black Band
+17352;[QI]Apartment3D_Lipstick;Lipstick
+17353;[QI]Apartment3D_Loveletter;Loveletter
+17354;[QI]Apartment3D_Bra;Bra
+17359;[QI]BowlingAlleyA_NewBowlingShoes;New Bowling Shoes
+17365;[QI]TanningSalonB_ListeningBug02;Listening Bug
+17389;u_bandana_red;Red Bandana
+17390;u_bandana_black;Black Bandana
+17391;u_bandana_white;White Bandana
+17392;u_bandana_blue;Blue Bandana
+17395;s_tshirt_label07_rustred;Rustred Labelled T-Shirt
+17396;s_tshirt_label08_red;Red Labelled T-Shirt
+17397;s_tshirt_label08_grey;Grey Labelled T-Shirt
+17398;s_tshirt_label09_green;Green Labelled T-Shirt
+17399;s_tshirt_label09_violet;Purple Labelled T-Shirt
+17400;s_shirt_yellow_slimfit_collar;Yellow Shirt
+17401;s_shirt_green_slimfit_collar;Green Shirt
+17402;s_shirt_violet_slimfit_collar;Purple Shirt
+17403;s_trousers_shorts_grey;Grey Shorts
+17421;s_tshirt_label04_blue;Blue Labelled T-Shirt
+17534;[QI]CheapHotelLF_ListeningBug_02;Listening Bug
+17535;[QI]CheapHotelLF_ListeningBug_03;Listening Bug
+17536;s_jacket_windbreaker_white01;White Windbreaker
+17537;s_jacket_windbreaker_yellow;Yellow Windbreaker
+17538;s_jacket_windbreaker_blue;Blue Windbreaker
+17539;u_shoe_sandal_turkis_high01;Turquoise Heeled Sandals
+17540;u_shoe_sandal_red_high01;Red Heeled Sandals
+17541;s_cap_cabbie_black01;Black Cabbie Cap
+17542;s_cap_cabbie_brown01;Brown Cabbie Cap
+17543;s_cap_cabbie_blue01;Blue Cabbie Cap
+17544;u_hat_cowboy01_straw01;Straw Cowboy Hat
+17593;u_cap_conductor_striped_white01;White Striped Conductor Cap
+17594;u_cap_conductor_striped_blue;Blue Striped Conductor Cap
+17595;u_cap_conductor_striped_brown;Brown Striped Conductor Cap
+17648;s_top_dress_pattern02_brown;Brown Patterned Dress
+17649;u_tshirt_bellyfree_black;Black Bare Midriff Top
+17650;u_tshirt_bellyfree_white;White Bare Midriff Top
+17651;u_shoe_flipflop_green;Green FlipFlops
+17652;u_shoe_flipflop_red;Red FlipFlops
+17653;u_shoe_flipflop_blue;Blue FlipFlops
+17654;u_shoe_flipflop_white;White FlipFlops
+17655;u_shoe_flipflop_black;Black FlipFlops
+17656;u_shoe_flipflop_yellow;Yellow FlipFlops
+17657;u_shoe_sandal_red;Red Sandals
+17658;u_shoe_sandal_turkis;Turquoise Sandals
+17659;u_shoe_peeptoel_violet;Purple Peeptoes
+17660;u_shoe_sandal_black;Black Sandals
+17661;u_shoe_peeptoe_pattern_blackwhite;Black&White Patterned Peeptoes
+17662;u_shoe_ballerina_red01;Red Ballerinas
+17663;u_shoe_ballerina_black01;Black Ballerinas
+17664;u_shoe_sandal_brown01;Brown Sandals
+17665;u_shoe_sandal_black02;Black Sandals
+17733;[QI]Penthouse_LuckyJacket;Lucky Jacket
+17734;[QI]Penthouse_LuckyPants;Lucky Pants
+17794;[QI]CasinoE_RiggedDice02;Rigged Dice
+17795;[QI]CasinoE_RiggedDice03;Rigged Dice
+17799;[QI]CasinoE_CashBox02;Casino Cash Box
+17800;[QI]CasinoE_CashBox03;Casino Cash Box
+17806;[QI]DinerC_Register;Just Desert Diner Register
+17807;[QI]DinerC_Daily;Diner's Daily Cash
+17811;[QI]DinerC_Reservation;Just Desert Diner Reservation
+17842;[QI]DinerC_Order;Just Desert Diner Order
+17950;[II]CheapHotelLG_Uniform_Jacket;Jacket
+17951;[II]CheapHotelLG_Uniform_Pants;Pants
+18195;[QI]MultiplexG_CashBox2;Stars Movie Cash Box
+18196;[QI]MultiplexG_Tongs;Tongs
+18209;[QI]PrintWorksA_CashBox;Cash Box
+18420;[QI]DinerC_Calculations;Just Desert Diner Calculations
+18423;[QI]DinerC_BugPlantingDevice;Tongs
+18478;[CQI]Basketball;Basketball
+18479;[CQI]Brannigan's Stout;Brannigan's Stout
+18480;[CQI]Canalside Heavy;Canalside Heavy
+18481;[CQI]OBreedyAle;O'Breedy Ale
+18483;[CQI]BlueprintLawford;Blueprint
+18484;[CQI]SpecialEquipment;Special Equipment
+18493;[CQI]Martini01;Swimming Pool
+18496;[CQI]Martini02;Strawberry Daiquiri
+18497;[CQI]Martini03;Tequila Sunrinse
+18519;[CQI]ElectronicalDevice01;Electronical Device
+18520;[CQI]ElectronicalDevice03;Electronical Device
+18521;[CQI]ElectronicalDevice02;Electronical Device
+18522;[CQI]ElectronicalDevice04;Electronical Device
+18523;[CQI]ElectronicalDevice05;Electronical Device
+18525;[CQI]DrivingLicense;Driving License
+18526;[CQI]EmpDevice;EMP Device
+18540;[CQI]SpecialChemical01;Cure Substance A
+18541;[CQI]SpecialChemical02;Cure Substance B
+18542;[CQI]SpecialChemical01+02;Guinea Pig Cure
+18652;[CQI]SickMakingSubstance;Nauseant
+21392;[QI]CheapHouse1LB_Documents;Documents
+21414;[CQI]Memento;Memento
+21418;s_top_strapless_red;Red Strapless Top
+21419;s_top_glitter_gold;Gold Glitter Top
+21421;s_top_dress_yellow;Yellow Dress Top
+21427;s_top_tank_olive;Olive Tank Top
+21430;s_tshirt_violet;Purple T-Shirt
+21432;s_tshirt_red;Red T-Shirt
+21433;s_shirt_long_striped_redwhite;Striped Redwhite Shirt
+21434;s_shirt_long_striped_bluewhite;Striped Bluewhite Shirt
+21435;s_shirt_bluedark_slimfit_collar;Darkblue Shirt
+21436;s_shirt_turkis_slimfit_collar;Turquoise Shirt
+21437;c_top_tank_olive;Olive Tank Top
+21438;c_top_dress_green;Green Dress Top
+21439;c_top_dress_brown;Brown Dress Top
+21440;c_top_dress_greendark;Darkgreen Dress Top
+21441;c_top_dress_olive;Olive Dress Top
+21442;c_top_strapless_blue;Strapless Blue Top
+21443;c_top_turkis02;Turquoise Top
+21444;c_top_glitter_red;Red Glitter Top
+21445;c_shirt_blue;Blue Shirt
+21446;c_shirt_brown_slimfit01;Brown Slimfit Shirt with Collar
+21546;c_shirt_brown_slimfit_collar01;Brown Slimfit Shirt with Collar
+21547;c_shirt_greendark_slimfit_collar01;Darkgreen Slimfit Shirt with Collar
+21548;c_shirt_greendark_slimfit01;Darkgreen Slimfit Shirt
+21549;c_shirt_violet;Purple Shirt
+21550;c_shirt_camouflage;Camouflage Shirt
+21551;c_shirt_violet_slimfit;Purple Slimfit Shirt
+21552;c_shirt_violet_collar01;Purple Shirt
+21553;c_shirt_long_blackgreen;Blackgreen Long T-Shirt
+21555;c_shirt_long_blackred;Blackred Long T-Shirt
+21556;c_shirt_long_blackbrown;Blackbrown Long T-Shirt
+21557;c_tshirt_label04_beige;Beige Labelled T-Shirt
+21558;c_tshirt_label05_violet;Purple Labelled T-Shirt
+21561;c_tshirt_label05_blue;Blue Labelled T-Shirt
+21562;c_tshirt_label08_violet;Purple Labelled T-Shirt
+21563;[CQI]Snapshot01;First Snapshot
+21564;[CQI]Snapshot02;Second Snapshot
+21565;[CQI]Snapshot03;Third Snapshot
+21581;c_tshirt_label08_turkis;Turquoise Labelled T-Shirt
+21585;[CQI]Snapshot04;Fourth Snapshot
+21884;[QI]TanningSalonG_BillysCashBag;Billy'sCash Bag
+21893;s_sakko_glitter_red;Red Glitter Sakko
+21894;s_sakko_glitter_silver;Silver Glitter Sakko
+21895;s_jacket_pilot_yellow;Yellow Pilot Jacket
+21896;s_jacket_pilot_orange;Orange Pilot Jacket
+21897;s_jacket_adventure_blue;Blue Adventure Jacket
+21898;s_jacket_adventure_red;Red Adventure Jacket
+21899;s_coat_closed_brown;Closed Brown Sakko
+21900;s_sakko_open_bluelight;Lightblue Open Sakko
+21901;s_sakko_open_yellow;Open Yellow Sakko
+21902;s_jacket_tworow_olive;Olive Tworow Jacket
+21903;s_jacket_windbreaker_green;Green Windbreaker
+21904;s_jacket_windbreaker_red;Red Windbreaker
+21905;s_sakko_open_pink;Open Pink Sakko
+21906;s_jacket_hoodie_striped_red;Striped Red Hoodie
+21907;c_sakko_open_greenplaid;Open Green Plaid Sakko
+21908;c_sakko_closed_greendark;Darkgreen Closed Sakko
+21909;c_sakko_closed_turkisdark;Closed Darkturquoise Sakko
+21910;c_sakko_open_green;Open Green Sakko
+21911;c_jacket_pilot_plaid_brown;Brown Plaid Jacket
+21912;c_jacket_pilot_violet;Purple Pilot Jacket
+21913;c_jacket_parka_leather_green;Green Leather Parka
+21914;c_trousers_plaid_greylight;Lightgrey Plaid Trousers
+21915;c_trousers_plaid_greylight_slimfit;Lightgrey Plaid Trousers Slimfit
+21916;c_trousers_plaid_greylight_bootcut;Lightgrey Plaid Trousers
+21917;c_trousers_cord_brown_bootcut;Brown Cord Trousers
+21918;c_trousers_plaid_green;Green Plaid Trousers
+21919;c_trousers_plaid_yellow;Yellow Plaid Trousers
+21920;l_skirt_fabric_blue;Blue Fabric Skirt
+21921;l_skirt_fabric_red;Red Fabric Skirt
+21922;s_skirt_leather_black02;Black Leather Skirt
+21923;s_skirt_floral_red01;Floral Red Skirt
+21925;s_skirt_floral_red02;Floral Red Skirt
+21926;s_skirt_floral_red02_mini;Floral Red Mini Skirt
+21927;s_skirt_floral_red01_mini;Floral Red Mini Skirt
+21929;s_skirt_floral_blue01;Floral Blue Skirt
+21930;s_skirt_floral_blue02;Floral Blue Skirt
+21931;s_skirt_floral_blue01_mini;Floral Blue Mini Skirt
+21961;s_skirt_floral_blue02_mini;Floral Blue Mini Skirt
+21962;s_skirt_floral_violet;Floral Purple Skirt
+21963;s_skirt_floral_violet_mini;Floral Purple Mini Skirt
+21964;s_trousers_mafia_bluelight;Lightblue Mafia Trousers
+21965;s_trousers_mafia_bluelight_bootcut;Lightblue Mafia Trousers Bootcut
+21966;s_trousers_mafia_red_bootcut;Red Mafia Trousers Bootcut
+21996;s_trousers_mafia_red;Red Mafia Trousers
+21997;s_trousers_mafia_white_bootcut;White Mafia Trousers Bootcut
+21998;s_trousers_mafia_brown_bootcut;Brown Mafia Trousers Bootcut
+21999;s_trousers_mafia_blue_bootcut;Blue Mafia Trousers Bootcut
+22000;s_trousers_mafia_beige;Beige Mafia Trousers
+22001;s_trousers_mafia_beige_bootcut;Beige Mafia Trousers Bootcut
+22002;s_trousers_mafia_green;Green Mafia Trousers
+22003;s_trousers_mafia_green_bootcut;Green Mafia Trousers Bootcut
+22190;s_trousers_jeans_bluelight;Lightblue Jeans
+22191;s_trousers_jeans_bluelight_bootcut;Lightblue Jeans Bootcut
+22192;s_trousers_jeans_green;Green Jeans
+22193;s_trousers_jeans_green_bootcut;Green Jeans Bootcut
+22194;s_trousers_jeans_red;Red Jeans
+22195;s_trousers_jeans_red_bootcut;Red Jeans Bootcut
+22196;s_trousers_jeans_violet;Purple Jeans Bootcut
+22197;s_trousers_jeans_violet_bootcut;Purple Jeans Bootcut
+22198;s_trousers_leather_red;Red Leather Trousers
+22199;s_trousers_leather_bluedark;Darkblue Leather Trousers
+22200;s_trousers_leather_violet;Purple Leather Trousers
+22201;s_trousers_fabric_black;Black Fabric Trousers
+22202;s_trousers_fabric_black_bootcut;Black Fabric Trousers Bootcut
+22203;s_trousers_fabric_green;Green Fabric Trousers
+22204;s_trousers_fabric_green_bootcut;Green Fabric Trousers Bootcut
+22205;s_trousers_fabric_blue;Blue Fabric Trousers
+22206;s_trousers_fabric_blue_bootcut;Blue Fabric Trousers Bootcut
+22208;s_trousers_hotpants_brown;Brown Hotpants
+22209;s_trousers_hotpants_blue;Blue Hotpants
+22211;s_trousers_fabric_yellow;Yellow Fabric Trousers
+22212;s_trousers_fabric_yellow_bootcut;Yellow Fabric Trousers Bootcut
+22213;s_trousers_jeans_bluelight_slimfit;Lightblue Jeans Slimfit
+22214;s_trousers_jeans_green_slimfit;Green Jeans Slimfit
+22244;s_trousers_jeans_violet_slimfit;Red Jeans Slimfit
+22245;s_trousers_jeans_red_slimfit;Red Jeans Slimfit
+22246;s_trousers_jeans_bluelight_skinny;Skinny Lightblue Jeans
+22247;s_trousers_jeans_red_skinny;Skinny Red Jeans
+22248;s_trousers_jeans_violet_skinny;Skinny Purple Jeans
+22249;s_trousers_jeans_green_skinny;Skinny Green Jeans
+22309;c_trousers_azur_bootcut;Azure Jeans Bootcut
+22339;c_trousers_jeans_grey_bootcut;Grey Jeans Bootcut
+22370;c_trousers_black;Black Trousers
+22371;c_trousers_black_bootcut;Black Trousers Bootcut
+22403;s_sweater_wool_black;Black Woolen Sweater
+22404;s_sweater_wool_yellow02;Yellow Woolen Sweater
+22405;s_sweater_cardigan_beige;Beige Cardigan
+22406;c_jacket_pilot_plaid_green;Plaid Green Pilot Jacket
+22407;l_trousers_fabric_turkis_slimfit;Turquoise Fabric Trousers
+22408;l_trousers_fabric_pink_slimfit;Pink Fabric Trousers
+22409;l_trousers_fabric_yellow_slimfit;Yellow Fabric Trousers
+22410;l_trousers_fabric_beige_slimfit;Beige Fabric Trousers
+22411;l_trousers_fabric_kiwi_slimfit;Kiwi Fabric Trousers
+22412;l_trousers_fabric_lightblue_slimfit;Lightblue Fabric Trousers Slimfit
+22413;l_trousers_jeans_black_slimfit;Black Slimfit Jeans
+22414;l_trousers_jeans_bluedark_slimfit;Darkblue Jeans Slimfit
+22415;l_trousers_jeans_bluelight_slimfit;Lightblue Jeans Slimfit
+22416;l_trousers_suit_red_slimfit;Red Suit Trousers Slimfit
+22417;l_trousers_suit_rose_slimfit;Rose Suit Trousers Slimfit
+22418;l_trousers_suit_violet_slimfit;Purple Suit Trousers Slimfit
+22419;l_trousers_suit_white_slimfit;White Suit Trousers
+22420;l_trousers_suit_bluelight_slimfit;Lightblu Jeans Slimfit
+22421;l_trousers_jeans_white_slimfit;White Jeans Slimfit
+22422;c_trousers_azur;Azure Trousers
+22424;c_trousers_purple;Purple Trousers
+22425;c_trousers_cord_bluedark_slimfit;Darkblue Cord Trousers
+22426;c_trousers_cord_brown_slimfit;Brown Cord Trousers
+22427;c_trousers_cord_grey;Grey Cord Trousers
+22428;c_trousers_suit_beigepattern;Beige Patterned Suit Trousers
+22429;c_trousers_plaid_green_slimfit;Plaid Green Trousers
+22430;c_trousers_plaid_yellow_slimfit;Plaid Yellow Trousers
+22431;c_trousers_olive;Olive Trousers
+22432;c_trousers_brown;Brown Trousers
+22462;c_trousers_brown_bootcut;Brown Bootcut Trousers
+22492;c_trousers_cord_greendark_slimfit;Darkgreen Cord Trousers Slimfit
+22522;c_trousers_cord_greendark_bootcut;Darkgreen Cord Trousers
+22582;c_trousers_velvet_blue_bootcut;Blue Velvet Trousers Bootcut
+22612;c_trousers_velvet_blue;Blue Velvet Trousers
+22613;c_trousers_velvet_red_bootcut;Red Velvet Trousers Bootcut
+22614;c_trousers_velvet_red;Red Velvet Trousers
+22615;c_trousers_purple_bootcut;Purple Trousers
+22617;l_shirt_purple_collar;Purple Shirt
+22618;l_shirt_pattern01_red_collar;Red Patterned Shirt
+22619;l_shirt_pattern02_green_collar;Green Patterned Shirt
+22620;l_shirt_pattern02_violet_collar;Purple Patterned Shirt
+22621;l_shirt_frills_turkis_collar;Turquoise Shirt with Frills
+22622;l_shirt_bluelight_collar;Lightblue Shirt
+22623;l_shirt_bluelight_slimfit_collar;Lightblue Slimfit Shirt
+22625;s_shirt_striped_apricot_collar;Striped Apricot Shirt
+22626;s_shirt_striped_black_collar;Striped Black Shirt
+22627;s_shirt_striped_pink_collar;Striped Pink Shirt
+22628;s_shirt_striped_white_collar;Striped White Shirt
+22629;s_shirt_striped_yellow_collar;Striped Yellow Shirt
+22630;s_shirt_tieblue_yellow_slimfit_collar;Yellow Shirt, Blue Tie
+22631;s_shirt_tiered_black_slimfit_collar;Black Shirt, Red Tie
+22632;s_shirt_tiered_blue_slimfit_collar;Blue Shirt, Red Tie
+22633;s_shirt_tieviolet_green_slimfit_collar;Green Shirt, Purple Tie
+22634;s_shirt_tiewhite_black_slimfit_collar;Black Shirt, White Tie
+22636;l_sweater_jersey_violet;Purple Jersey Sweater
+22637;l_sweater_jersey_white;White Jersey Sweater
+22638;l_sweater_pattern01_black_slimfit;Black Patterned Sweater
+22639;l_sweater_striped_beige;Beige Striped Sweater
+22640;l_sweater_striped_blue;Blue Striped Sweater
+22641;l_sweater_striped_red;Red Striped Sweater
+22642;l_sweater_striped_yellow;Yellow Striped Sweater
+22643;s_sweater_wool_black_slimfit;Black Woolen Sweater
+22644;s_sweater_wool_blue_slimfit;Blue Woolen Sweater
+22645;s_sweater_wool_green_slimfit;Green Woolen Sweater
+22646;s_sweater_wool_pink_slimfit;Pink Woolen Sweater
+22647;s_sweater_pattern01_turkis_slimfit;Turquoise Patterned Sweater
+22648;s_sweater_pattern02_blue_slimfit;Blue Patterned Sweater
+22649;s_sweater_yacht_black;Black Yacht Sweater
+22650;s_sweater_yacht_white;White Yacht Sweater
+22654;[J] Wine;Bottle of Wine
+22656;[J] Champagne;Champagne
+22657;[J] Sparkling;Wine
+22658;[J] Drink 1;Small Cocktail
+22659;[J] Drink 2;Strong Cocktail
+22660;[J] Drink 3;Virgin Cocktail
+22661;[J] Beer 1;Stout
+22662;[J] Beer 2;Lager
+22663;[J] Beer 3;Ale
+22664;u_cape_sevenman;Sevenman Cape
+22665;u_trousers_sevenman;Sevenman Trousers
+22666;u_shirt_sevenman;Sevenman Shirt
+22667;u_shoe_sevenman;Sevenman Shoes
+22672;l_trousers_jeans_white_bootcut;White Jeans
+22673;l_trousers_suit_red_bootcut;Red Suit Trousers
+22674;l_trousers_suit_rose_bootcut;Rose Suit Trousers
+22675;l_trousers_suit_violet_bootcut;Purple Suit Trousers
+22676;l_trousers_suit_white_bootcut;White Suit Trousers
+22677;l_trousers_fabric_turkis_bootcut;Turquoise Fabric Trousers
+22678;l_trousers_fabric_yellow_bootcut;Yellow Bootcut Jeans
+22679;l_trousers_jeans_black02;Black Jeans
+22680;l_trousers_jeans_black02_bootcut;Black Bootcut Jeans
+22682;l_sakko_suit_violet;Purple Sakko
+22685;l_coat_closed_black;Closed Black Coat
+22686;l_sakko_open_green;Open Green Sakko
+22687;l_sakko_open_red;Open Red Sakko
+22688;l_sakko_open_blue;Open Blue Sakko
+22689;l_jacket_baseball_green;Green Baseball Jacket
+22690;l_jacket_baseball_turkis;Turquoise Baseball Jacket
+22691;l_jacket_baseball_yellow;Yellow Baseball Jacket
+22692;l_jacket_baseball_violet;Purple Baseball Jacket
+22699;u_trousers_gamona;Gamona Trousers
+22700;u_cap_gamona;Gamona Cap
+22701;u_jacket_gamona;Gamona Jacket
+22702;u_sneakers_gamona;Gamona Sneakers
+22703;u_tshirt_gamona;Gamona T-Shirt
+22716;u_boot_cowboy_brown;Brown Cowboy Boots
+22717;u_boot_cowboy_black;Black Cowboy Boots
+22718;u_boot_cowboy_red;Red Cowboy Boots
+22719;u_boot_cowboy_blue;Blue Cowboy Boots
+22726;[QI]PennyArcadeSB_Cashbox;Cashbox
+22729;u_shades_freak80_red;Red Freak80 Shades
+22731;u_shades_freak80_pink;Pink Freak80 Shades
+22732;u_shades_freak80_green;Green Freak80 Shades
+22733;u_shades_freak80_turkis;Turquoise Freak80 Shades
+22735;u_shades_freak80_blue;Blue Freak80 Shades
+22737;u_skirt_sevengirl_red;Sevengirl Skirt
+22738;u_boot_sevengirl_red;Sevengirl Boots
+22814;[TEST] Time Bonus (Basic 5);[TEST] Time-Bonus (Basic 5)
+22817;[TEST] Time Bonus (Advanced 20);[TEST] Time-Bonus (Advanced 20)
+22818;[TEST] Score Enhancer (Basic 4 10);[TEST] Score-Enhancer (Basic 4 10)
+22819;[TEST] Score Enhancer (Advanced 20 5);[TEST] Score-Enhancer (Advanced 20 5)
+22824;[TEST] Alarm Manipulator (Basic 1);[TEST] Alarm Manipulator (Basic 1)
+22825;[TEST] Alarm Manipulator (Advanced 2);[TEST] Alarm Manipulator (Advanced 2)
+22873;[QI]PizzashackSC_CollectableCards01;Collectible Card
+22874;[QI]PizzashackSC_CollectableCards02;Collectible Card 2
+22875;[QI]PizzashackSC_CollectableCards03;Collectible Card 3
+22876;[QI]PizzashackSC_CollectableCards04;Collectible Card 4
+22877;[QI]PizzashackSC_CollectableCards05;Collectible Card 5
+22878;[QI]PizzashackSC_CollectableCards06;Collectible Card 6
+22879;[QI]PizzashackSC_CollectableCards07;Collectible Card 7
+22880;[QI]PizzashackSC_CollectableCards08;Collectible Card 8
+22881;[QI]PizzashackSC_CollectableCards09;Collectible Card 9
+22882;[QI]PizzashackSC_CollectableCards10;Collectible Card 10
+22883;[QI]PizzashackSC_CollectableCards11;Collectible Card 11
+22884;[QI]PizzashackSC_CollectableCards12;Collectible Card 12
+22907;u_pants_bunny_black;Black Bunny Pants
+22908;u_top_bunny_black;Black Bunny Top
+22909;u_bunny_accessories_black;Black Bunny Accessories
+22910;u_trousers_starcrew_black01;Black Starcrew Trousers
+22911;u_shirt_starcrew_red;Red Starcrew Shirt
+22912;u_shirt_starcrew_blue;Blue Starcrew Shirt
+22913;u_shirt_starcrew_yellow;Yellow Starcrew Shirt
+22916;u_makeup_joker;Joker Make Up
+22917;u_makeup_darkness;Darkness Make Up
+23000;[QI]PennyArcadeSC_AntiqueCoins;Antique Coin
+23001;[QI]PennyArcadeSC_AntiqueCoins02;Antique Coin
+23002;[QI]PennyArcadeSC_AntiqueCoins03;Antique Coin
+23003;[QI]PennyArcadeSC_AntiqueCoins04;Antique Coin
+23017;[QI]OffLicenseSC_CuttySarkWhiskey;Cutty Sark Whiskey
+23027;[QI]OffLicenseSC_VoudiniPotion;Voudini Potion
+23028;[QI]OffLicenseSC_TamperedCuttySark;Tampered CuttySark Whiskey
+23104;[QI]Fishingtrawler2A_MoetJambon;Moet&Jambon
+23106;[QI]FishmongersSA_ChowderRecipe;Chowder Recipe
+23107;[QI]TheatreSD_ClownNose;Clown's Nose
+23108;[QI]Icecreamparlour1SD_Laxative;Laxative
+23109;[QI]Icecreamparlour1SD_LaxativeIceCreamTub;Ice Cream Tub with Laxatives
+23110;[QI]Icecreamparlour2D_Cockroaches;Cockroaches
+23111;[QI]Apartment1D_TreasureChest;Treasure Chest
+23113;[QI]AuctioneersSF_PaciniAntique;Pacini Antique
+23114;[QI]AuctioneersSF_BaseballBat;Baseball Bat
+23115;[QI]AuctioneersSF_LegendaryBaseball;Legendary Baseball
+23116;[QI]CathedralSE_VerettisAshes;Veretti's Ashes
+23117;[QI]CathedralSE_FakeVerettisAshes;Fake Veretti's Ashes
+23118;[QI]Bettingshop1G_VitosBookDebtors;Vito's Book of Debtors
+23119;[QI]CheaphotelSE_Guestbook;Guestbook
+23120;[QI]IcecreamparlourSF_VinniesSundaeRecipe;Vinnies Sundae Recipe
+23123;[QI]PennyArcadeSB_FortuneTellingSlips;Fortune Telling Slips
+23124;[QI]PizzashackSD_Contraband1;First Contraband
+23125;[QI]PizzashackSD_Contraband2;Second Contraband
+23126;[QI]PizzashackSD_Contraband3;Third Contraband
+23127;[QI]CathedralSE_ApostolicEmissaryCorrespondence;Apostolic Emissary Correspondence
+23128;[QI]CathedralSE_AllRoseWindowShard;All Rose Window
+23129;[QI]ArenaBasementSG_StimatoRose;Bunch of Stimato Roses
+23133;[QI]Bettingshop1G_BettingLedger;First Betting Ledger
+23134;[QI]Bettingshop2G_BettingLedger;Second Betting Ledger
+23135;[QI]Bettingshop3G_BettingLedger;Third Betting Ledger
+23136;[QI]CheaphotelSE_CCTVFootage;CCTVFootage
+23137;[QI]Penthouse2SF_FinalRoseWindowShard;Final Rose Window Shard
+23138;[QI]FishmongersSE_ImportedAnchovyTinsPhoto;Photo of Imported Anchovy Tins
+23139;[QI]FishmongersSE_OpenedAnchovyTinsPhoto;Photo of Opened Anchovy Tins
+23140;[QI]FishmongersSE_ExtractedHippyGumSachetsPhoto;Photo of Extracted Hippy Gum Sachets
+23141;[QI]IcecreamparlourSF_FavoriteIceCreamCombo;Favorite Ice Cream Combo
+23142;[QI]HauntedHouseSC_Bible;Bible
+23143;[QI]HauntedHouseSC_HolyWater;Holy Water
+23581;[P]target_junkshop_ld;Plan: The Junk Shop
+23928;[II]FishmongersSE_Keycard01;Fishmongers Keycard
+23977;[QI]PennyArcadeSE_Cashbox01;First Cashbox
+23978;[QI]PennyArcadeSE_Cashbox02;Second Cashbox
+24295;[P]Icecreamparlour1_SD;Plan: Cones Corlione's Ice Cream Parlour
+24296;[P]Icecreamparlour2_SD;Plan: Scoops Sarpico's Ice Cream Parlour
+24297;[P]Bettingshop1_SG;Plan: Bigga Bets
+24298;[P]Bettingshop2_SG;Plan: Brazza Bookie
+24299;[P]Bettingshop3_SG;Plan: Fortuna
+24300;[P]Pennyarcade_SE;Plan: All Slots
+24302;TBD [QI]ArenaBasementSG_StimatoRose2;Stimato Rose 2
+24303;TBD [QI]ArenaBasementSG_StimatoRose3;Stimato Rose 3
+24412;[QI]ArenaVIPSG_VerettisVideo;Veretti's Video
+24413;[QI]ArenaVIPSG_VerettisFanfare;Veretti's Fanfare
+24414;[QI]ArenaVIPSG_VerettisAshes1;Veretti's Ashes
+24415;[QI]ArenaVIPSG_VerettisAshes2;Veretti's Ashes
+24416;[QI]ArenaVIPSG_VerettisAshes3;Veretti's Ashes
+24463;[II]ArenaVIPSG_VIPKeycard_01;First Arena VIP Keycard
+24466;[II]ArenaVIPSG_VIPKeycard_02;Second Arena VIP Keycard
+24588;[QI]IcecreamparlourSF_IceCreamTub01;Ice Cream Tub
+24589;[QI]IcecreamparlourSF_IceCreamTub02;Ice Cream Tub
+24590;[QI]IcecreamparlourSF_IceCreamTub03;Ice Cream Tub
+24622;[II]IcecreamparlourSF_Keycard01;Icecream Parlour Keycard
+24700;[II]ArenaGroundFloorSG_Keycard_01;First Arena Groundfloor Keycard
+24701;[II]ArenaGroundFloorSG_Keycard_02;Second Arena Groundfloor Keycard
+24707;[TEST] Clue Effect;[TEST] Clue Effect
+24724;[TEST] LifeSaver Effect;[TEST] LifeSaver Effect
+24727;[TEST] Master Alarm Manipulator (Basic 1);[TEST] Master Alarm Manipulator (Basic 1)
+24728;[TEST] Master Alarm Manipulator (Advanced 2);[TEST] Master Alarm Manipulator (Advanced 2)
+24729;[TEST] Joker Effect;[TEST] Joker Effect
+24775;[II]ArenaGroundFloorSG_Keycard_03;Third Arena Groundfloor Keycard
+24999;[QI]ArenaVIPSG_VerettisAudio;Audio Track
+25030;[II]PizzashackSD_Keycard01;Pizzashack Keycard
+25229;[QI]Fishingtrawler2A_DeadRat;Dead Rat
+25231;[QI]Icecreamparlour1SD_IceCreamTub01;Ice Cream Tub
+25232;[QI]Icecreamparlour1SD_IceCreamTub02;Ice Cream Tub
+25252;[QI]RoseShard01;Rose Shard 1
+25253;[TEST] IH Recolor Effect (Star);[TEST] Recolor Effect (Star)
+25254;[TEST] IH Scrambler (Star);[TEST] IH Scrambler (Star)
+25255;[TEST] IH Deep Scan (Cross);[TEST] IH Deep Scan (Cross)
+25256;[TEST] SH Radar (medium);[TEST] SH Radar (medium)
+25257;[TEST] SH Radar (short);[TEST] SH Radar (short)
+25261;[QI]RoseShard02;Rose Shard 2
+25262;[QI]RoseShard03;Rose Shard 3
+25263;[QI]RoseShard04;Rose Shard 4
+25264;[QI]RoseShard05;Rose Shard 5
+25265;[QI]RoseShard06;Rose Shard 6
+25332;face_ghost01;FaceGhost01
+25335;cap_ghost01;Ghost Cap
+25336;SkinGhost01;Ghost's Skin
+25419;[QI]AuctioneersSF_JudysKeycard;Judy's Keycard
+25423;[QI]AuctioneersSF_RarePainting1;Advanced Painting
+25424;[QI]AuctioneersSF_RarePainting2;Advanced Painting
+25425;[QI]AuctioneersSF_RarePainting3;Advanced Painting
+25426;[QI]AuctioneersSF_RarePainting4;Advanced Painting
+25427;[QI]AuctioneersSF_RarePainting5;Advanced Painting
+25428;[QI]AuctioneersSF_RarePainting6;Advanced Painting
+25429;[QI]AuctioneersSF_RarePainting7;Advanced Painting
+25430;[QI]AuctioneersSF_RarePainting8;Advanced Painting
+25431;[QI]AuctioneersSF_RarePainting9;Advanced Painting
+25432;[QI]AuctioneersSF_FireAxe1;Fire Axe
+25433;[QI]AuctioneersSF_FireAxe2;Fire Axe
+25434;[QI]AuctioneersSF_FireAxe3;Fire Axe
+25435;[II]AuctioneersSF_KeycardWest1;Auctioneers West Wing Keycard
+25436;[II]AuctioneersSF_KeycardEast1;Auctioneers East Wing Keycard
+25437;[II]AuctioneersSF_KeycardBackstage;Auctioneers Backstage Keycard
+25438;[II]AuctioneersSF_KeycardVault1;Auctioneers First Vault Keycard
+25439;[II]AuctioneersSF_KeycardVault2;Auctioneers Second Vault Keycard
+25440;[II]AuctioneersSF_KeycardVault3;Auctioneers Third Vault Keycard
+25441;[II]AuctioneersSF_KeycardAlarmbox;Auctioneers Alarmbox Keycard
+25529;[QI]TheatreSD_CashBox1;Cashbox
+25530;[QI]TheatreSD_CashBox2;Cashbox
+25595;[QI]FishmongersSE_Camera;Camera
+25596;[QI]CathedralSE_Glue;Glue
+25607;[QI]CathedralSE_ListeningBug;Listening Bug
+25910;[P]Theatre_SD;Plan: Funwalk Theatre
+25924;[P]Hauntedhouse_SC;Plan: Funwalk Spooky Mansion
+25925;[P]Offlicense_SC;Plan: Off-License
+25926;[P]Icecreamparlour_SF;Plan: Cone's Parlour
+25927;[P]Apartment1_SD;Plan: Donny Dampo's Apartment
+25928;[P]Cheaphotel_SE;Plan: All Saints Hotel
+25929;[P]Arenabasement_SG;Plan: Arena Basement
+25930;[P]Arenagroundfloor_SG;Plan: Arena Ground Floor
+25931;[P]Arenavip_SG;Plan: Arena VIP Floor
+25933;[P]Penthouse1_SF;Plan: Tycoon's Penthouse
+25934;[P]Cathedral_SE;Plan: All Saints Cathedral
+25935;[P]Auctioneers_SF;Plan: House of Deco
+25936;[P]Fishmongers_SE;Plan: Neptune's Locker
+25937;[P]Penthouse2_SF;Plan: DiNero's Penthouse
+25952;[QI]Icecreamparlour2D_Camera;Camera
+25956;[QI]Icecreamparlour2D_Photo01;Photo of Serving Counter
+25957;[QI]Icecreamparlour2D_Photo02;Photo of Freezer Room
+25958;[QI]Icecreamparlour2D_Photo03;Photo of Kitchen
+26116;[QI]BettingLedgerBriefcase;Betting Ledger Briefcase
+26119;[CQI]PostinaLoveLetter;Postina Love Letter
+26120;[CQI]ParcelofLetters;Parcel of Letters
+26121;[CQI]SealedMessage;Sealed Message
+26122;[CQI]BackstageKey;Backstage Key
+26123;[CQI]ProcessionSecurityPlans;Procession Security Plans
+26124;[CQI]JuniorsFlowers;Junior's Flowers
+26125;[CQI]BaritonesLetter;Baritone's Letter
+26126;[CQI]FloatDesigns;Float Designs
+26176;[CQI]HippyGumSmugglingRingPhotos;Hippy Gum Smuggling Ring
+26270;[II]HauntedhouseSC_Keycard01;First Haunted House Keycard
+26271;[II]HauntedhouseSC_Keycard02;Second Haunted House Keycard
+26323;[CQI]Valpolicella Superiore 2003;Valpolicella Superiore 2003
+26324;[CQI]Chianti Classico Riserva 1999;Chianti Classico Riserva 1999
+26325;[CQI]Nero d'Avola 1984;Nero d'Avola 1984
+26346;[CQI]Dart 1;Dart 1
+26347;[CQI]Dart 2;Dart 2
+26348;[CQI]Dart 3;Dart 3
+26349;[CQI]MP3Player;MP3 Player
+26350;[CQI]BlueprintCuram;Blueprint
+26351;[CQI]Special Toolbox;Special Toolbox
+26352;[CQI]Keycard01;Keycard01
+26353;[CQI]Keycard02;Keycard02
+26354;[CQI]Keycard03;Keycard03
+26356;[CQI]DriverLicense;Driver License
+26357;[CQI]EMP;EMP
+26396;[CQI]RemoteDevice;Remote Device
+26739;s_shirt_priest_black;Black Priest Shirt
+26878;[CQI]RareStamp01;Advanced Stamp 1
+26879;[CQI]RareStamp02;Advanced Stamp 2
+26880;[CQI]RareStamp03;Advanced Stamp 3
+26918;[CQI]Crystal01;Crystal
+26919;Delete[CQI]Crystal02;Crystal
+26920;Delete[CQI]Crystal03;Crystal
+26921;Delete[CQI]Crystal04;Crystal
+26922;Delete[CQI]Crystal05;Crystal
+26993;[CQI]Drug;Drug
+27001;[CQI]VanKeys;Van Keys
+27018;u_makeup_mime;Mime's Makeup
+27019;npc_shirt_ice_redwhite;Redwhite Shirt
+27020;npc_shirt_ice_bluewhite;Bluewhite Shirt
+27021;npc_hat_nun;Nun's Hat
+27022;s_shirt_nun_black;Black Nun's Shirt
+27023;npc_mask_nun01;Nun's Mask
+28064;[QI] Gamona Icon 1;First Gamona Icon
+28065;[QI] Gamona Icon 2;Second Gamona Icon
+28066;[QI] Gamona Icon 3;Third Gamona Icon
+28067;[QI] Gamona Icon 4;Fourth Gamona Icon
+28068;[QI] Gamona Icon 5;Fifth Gamona Icon
+28069;[QI] Gamona Icon 6;Sixth Gamona Icon
+28769;[TEST] E_Turner CW;[TEST] E_Turner CW
+28770;[TEST] E_DeFuser;[TEST] E_DeFuser
+28771;[TEST] E_SlowDown Weak;[TEST] E_SlowDown Weak
+28772;[TEST] E_Turner CCW;[TEST] E_Turner CCW
+28773;[TEST] E_Turner CW Fuse;[TEST] E_Turner CW Fuse
+28774;[TEST] E_Turner CCW Fuse;[TEST] E_Turner CCW Fuse
+28775;[TEST] E_SlowDown Normal;[TEST] E_SlowDown Normal
+28776;[TEST] E_SlowDown Strong;[TEST] E_SlowDown Strong
+28873;[QI]MultiplexLI_ManagerStudioPass;Manager's Studio Pass
+29100;[QI]Filmstudio1LH_PropsInventoryForm;Props Inventory Form
+29241;[II]LabyrinthCI_Keycard01;Labyrinth Keycard
+29242;[QI]LabyrinthCI_HareGreenArtefact01;Hare Green Artefact
+29243;[QI]LabyrinthCI_HareGreenArtefact02;Hare Green Artefact
+29244;[QI]LabyrinthCI_HareGreenArtefact03;Hare Green Artefact
+30266;c_skirt_f_reputation;Curam's Best-Skirt
+30267;c_gilet_f_reputation;Curam's Best-Gilet
+30268;c_shirt_f_reputation;Curam's Best-Shirt
+30269;c_shoe_f_reputation;Curam's Best-Shoes
+30270;c_shirt_m_reputation;Curam's Best-Shirt
+30271;c_kilt_m_reputation;Curam's Best-Kilt
+30272;c_gilet_m_reputation;Curam's Best-Gilet
+30273;c_socks_m_reputation;Curam's Best-Socks
+30274;l_top_f_reputation;Lawford's Best-Top
+30275;l_skirt_f_reputation;Lawford's Best-Skirt
+30276;l_hat_reputation;Lawford's Best-Hat
+30277;l_boot_reputation;Lawford's Best-Boots
+30278;l_sakko_m_reputation;Lawford's Best-Sakko
+30279;l_trousers_m_reputation;Lawford's Best-Trousers
+30280;s_sakko_m_reputation;Stimato's Best-Sakko
+30281;s_shirt_m_reputation;Stimato's Best-Shirt
+30282;s_trousers_m_reputation;Stimato's Best-Trousers
+30283;s_flower_f_reputation;Stimato's Best-Flower
+30284;s_skirt_f_reputation;Stimato's Best-Skirt
+30285;s_top_f_reputation;Stimato's Best-Top
+30286;s_shoe_f_reputation;Stimato's Best-Shoes
+30332;[QI]Filmstudio1LH_Gunslinger_Hat_01;Gunslinger Hat
+30333;[QI]Filmstudio1LH_Gunslinger_Boots_02;Gunslinger Boots 
+30334;[QI]Filmstudio1LH_Gunslinger_Vest_03;Gunslinger Vest
+30335;[QI]Filmstudio1LH_Cowboy_Vest_01;Cowboy Vest
+30336;[QI]Filmstudio1LH_Cowboy_Hat_02;Cowboy Hat
+30348;[II]Filmstudio1LH_Keycard_01;Filmstudio Keycard
+30349;[QI]Filmstudio1LH_DirectorScript;Director Script
+30389;[QI]Filmstudio1LH_JonnyHerbalMedicine;Jonny Herbal Medicine
+30580;[QI]Condo3K_Feather;Feathers
+31470;cr7_jacket_elvis_black03;The King's Jacket
+31471;cr7_trousers_elvis_black03;The King's Trousers
+31473;cr7_boot_elvis_gold03;The King's Boots
+31474;cr7_cape_guitar_elvis03;The King's Guitar & Cape
+31489;[QI]rndsecondfloor_li_usbdongle;Manager's USB Dongle
+31550;[P]RnDSecondFloor_LI;Plan: Cool Chemicals 2nd Floor
+31551;[P]Multiplex_LI;Plan: Palmview Pictures
+31616;cr7_skirt_monroe03;Bombshell's Skirt
+31617;cr7_top_monroe03;Bombshell's Top
+31618;cr7_gloves_monroe03;Bombshell's Gloves
+31620;cr7_accessories_monroe03;Bombshell's Bow Tie
+31621;cr7_peeptoes_monroe03;Bombshell's Peeptoes
+31623;cr7_wig_monroe03;Bombshell's Wig
+31732;cr2_top_like_a_virgin01;Virgin's Top
+31733;cr3_shoe_like_a_virgin01;Virgin's Shoes
+31734;cr4_skirt_like_a_virgin01;Virgin's Skirt
+31735;cr5_gloves_like_a_virgin02;Virgin's Gloves
+31737;cr6_wig_like_a_virgin02;Virgin's Wig
+31742;cr6_accessories_like_a_virgin02;Virgin's Jewellery
+31763;[II]Condo2LK_Keycard01;Keycard01
+31773;[QI]Condo2LK_CalendarPhotos;Calendar Photos
+31774;[QI]Condo2LK_PhotoCamera;Photocamera
+31827;[QI]Grandhotel01SI_InflatablePig;Inflatable Pig
+31837;[QI]FishingtrawlerSI_Cesar'sBriefing;Cesar's Briefing
+31838;[II]Grandhotel01SI_JonnyKeycard;Jonny's Hotel Room Keycard
+31844;[QI]OperahouseSJ_ItchingPowder;Itching Powder
+31847;[QI]OperahouseSJ_FaultyFuse01;Faulty Fuse01
+31848;[QI]OperahouseSJ_FaultyFuse02;Faulty Fuse02
+31849;[QI]OperahouseSJ_SheetMusic;Sheetmusic
+31851;[QI]OperahouseSJ_FaultySheetMusic;Faulty Sheetmusic
+31852;[II]Grandhotel02SI_Keycard01;Grandhotel Keycard
+31853;[QI]Grandhotel02SI_SmokeBomb01;Smoke Bomb
+31854;[QI]Grandhotel02SI_SmokeBomb02;Smoke Bomb
+31867;[QI]Grandhotel02SI_BlingAccessories;Bling Accessories
+31881;[QI]Grandhotel01SI_TVSet;TV Set
+31883;[QI]Grandhotel01SI_IHateCupolaPhoto;I Hate Cupola-Photo
+31886;dr2_jacket01;Novice Jacket
+31887;dr3_shoes01;Novice Shoes
+31888;dr4_trousers01;Novice Trousers
+31889;dr5_jacket02;Apprentice Jacket
+31890;dr6_shoes02;Apprentice Shoes
+31891;dr7_trousers02;Apprentice Trousers
+31893;dr8_jacket03;The Master's Jacket
+31894;dr8_shoes03;The Master's Shoes
+31898;dr8_trousers03;The Master's Trousers
+31899;dr8_mask03;The Master's Mask
+31915;dr8_acc03;The Master's Sword
+31916;dr8_gloves03;The Master's Gloves
+31919;[QI]Garmentfactory1SK_FashionDesignPhotos;Fashiondesign Photos
+31921;[QI]Garmentfactory1SK_DressPrototype;Dress Prototype
+31922;[QI]Garmentfactory1SK_VersacciTemplate;Versacci Template
+31931;[QI]PrintworksCH_ConspiracyArticle;Conspiracy Article
+31935;[QI]DistilleryCK_RedHerring;Red Herring
+31936;[QI]DistilleryCK_Riddle;Riddle
+31937;[QI]FishmongersSH_Clue;Clue
+31938;[QI]FishmongersSH_Riddle;Riddle
+31939;[QI]Garmentfactory2SK_Garment;Garment
+31945;[QI]Garmentfactory2SK_BigmouthGarment;Bigmouth Garment
+31953;[QI]ChapelSH_TapePlayer;Tape Player
+31957;[QI]ChapelSH_HolyChalice;Holy Chalice
+31958;[QI]ChapelSH_Angel'sEarring;Angel's Earring
+31959;[QI]DistilleryCK_OriginalSmokey;Original Smokey
+31964;[QI]DistilleryCK_DannyBoy'sCufflinks;DannyBoy's Cufflinks
+31982;[QI]StimatoAngelCake;Angelcake
+31983;[QI]Tinker'sConfession;Tinker's Confession
+31989;[CQI]FishStewIngredients;Fishstew Ingredients
+31992;[CQI]SilkShawl;Silk Shawl
+31995;[CQI]Rosary;Rosary
+31998;[QI]ScriptExcerpt;Script Excerpt
+32000;[QI]PedigreeForm;Pedigree Form
+32257;[QI]Condo3K_Parrot;Parrot
+32434;[QI]Machinefactory1CH_OrderSheet;Order Sheet
+32435;[QI]Machinefactory1CH_DeliverySheet;Delivery Sheet
+32442;[II]DistilleryCK_Keycard01;Distillery Keycard
+32501;[QI]TinningplantCK_DeliverySheet;Delivery Sheet
+32502;[QI]TinningplantCK_OrderSheet;Order Sheet
+32554;Ticket;Gold Ticket
+32731;[II]ChapelSH_Keycard01;First Chapel Keycard
+32732;[II]ChapelSH_Keycard02;Second Chapel Keycard
+32750;[QI]ChapelSH_Note;Notes
+32763;pr2_trousers_male01;Prince Trousers
+32765;pr2_skirt_female01;Princess Skirt
+32766;pr3_top_female01;Princess Top
+32767;pr3_jacket_male01;Prince Jacket
+32773;pr4_shoes_female01;Princess Shoes
+32774;pr4_shoes_male01;Prince Shoes
+32775;pr5_gloves_male02;Prince Gloves
+32776;pr5_gloves_female02;Princess Gloves
+32777;pr6_overknees_female02;Princess Overknees
+32778;pr6_crown02;Heir's Crown
+32779;pr6_cape_male02;Prince Cape
+32944;[II]Garmentfactory1SK_Keycard01;First Garment Factory Keycard
+32945;[II]Garmentfactory1SK_Keycard02;Second Garment Factory Keycard
+32951;[P]Garmentfactory1_SK;Plan: Bolce & Gabanna Garment Factory
+32970;[QI]Grandhotel01SI_Sedative;Sedative
+33027;[QI]Garmentfactory1SK_PhotoCamera;Camera
+33374;[QI]Grandhotel01SI_SnapshotPig;Snapshot with Inflatable Pig
+33375;[QI]Grandhotel01SI_SnapshotDart;Snapshot of TV in Jacuzzi
+33376;[QI]Grandhotel01SI_SnapshotTV;Snapshot of Picture on Dartboard
+33409;pr7_top_female03;Her Majesty's Top
+33410;pr7_skirt_female03;Her Majesty's Skirt
+33411;pr7_acc01_female03;Her Majesty's Necklace
+33412;pr7_crown_female03;Her Majesty's Crown
+33449;[QI]Grandhotel01SI_Camera;Camera
+33463;[II]FishmongersSH_Keycard01;First Fishmongers Keycard
+33464;[II]FishmongersSH_Keycard02;Second Fishmongers Keycard
+33561;pr7_jacket_male03;His Majesty's Jacket
+33562;pr7_trousers_male03;His Majesty's Trousers
+33563;pr7_shoes_male03;His Majesty's Shoes
+33564;pr7_crown_male03;His Majesty's Crown
+33565;pr7_cape_male03;His Majesty's Cape
+33570;[II]Garmentfactory2SK_Keycard01;First Garment Factory Keycard
+33571;[II]Garmentfactory2SK_Keycard02;Second Garment Factory Keycard
+33576;[P]Garmentfactory2_SK;Plan: Versacci Garment Factory
+33596;[II]Garmentfactory2SK_SheetsOfPaper;Sheets of Paper
+33597;[II]Garmentfactory2SK_Matches;Matches
+33677;[II]PrintworksCH_Keycard01;Printworks Keycard
+33711;[QI]BankBranchCJ_StashBag02;Stash Bag
+33770;[CQI]Car Beeper;Car Beeper
+33771;[CQI]Memory Stick;Memory Stick
+33772;[CQI]Map Fragment;Map Fragment
+33774;[CQI]Briefcase;Briefcase
+33780;[CQI]Testing Kit;Testing Kit
+33884;[CQI]ContestTicket;Contest Ticket
+33948;[CQI]WigCase;Vivaldi's Wigs
+33982;[II]OperahouseSJ_Keycard01;Operahouse Keycard Props
+33983;[II]OperahouseSJ_Keycard02;Operahouse Keycard Sound & Lighting
+34106;[TEST] LC_Redye_Green;[TEST] LC_Redye_Green
+34107;[TEST] LC_Redye_Blue;[TEST] LC_Redye_Blue
+34108;[TEST] LC_Redye_Red;[TEST] LC_Redye_Red
+34109;[TEST] LC_Pinup;[TEST] LC_Pin-Up
+34110;[TEST] LC_Pinsaver_Advanced;[TEST] LC_Pin-Saver_Advanced
+34111;[TEST] LC_Pinsaver_Normal;[TEST] LC_Pin-Saver_Normal
+34112;[TEST] LC_Pinsaver_Basic;[TEST] LC_Pin-Saver_Basic
+34113;[CQI]HuntersPressPass;Hunter's Press Pass
+34167;[CQI]Camera;Camera
+34398;[CQI]UncleFranksBag;Uncle Franks Bag
+34400;[CQI]WaterSample;Water Sample
+34401;[CQI]ExtractorKit;Extractor Kit
+34412;[CQI]Garment;Garment
+34413;[CQI]ToxicDepositDropping;Toxic Deposit Dropping
+34624;[II]MultiplexLI_Keycard01;First Multiplex Keycard
+34651;[P]Operahouse_SJ;Plan: Bel Canto Opera House
+34652;[P]Tinning Plant_CK;Plan: Ironbride Tinning Plant
+34653;[P]Distillery_CK;Plan: Smokey's Whiskey Distillery
+34654;[P]Condo2_LK;Plan: 'Twin Palms' Residence
+34655;[P]Condo3_LK;Plan: Cupola's Residence
+34656;[P]Grandhotel01_SI;Plan: Hotel Grande Groundfloor
+34665;[P]Grandhotel02_SI;Plan: Hotel Grande 2nd Floor
+34667;[P]Fishingtrawler_SI;Plan: SS Barbarossa
+34670;u_jacket_toxic;Protective Jacket
+34671;u_trousers_toxic;Protective Trousers
+34672;u_helmet_toxic;Protective Helmet
+34673;u_gloves_toxic;Protective Gloves
+34674;[TEST]Conditions;[TEST]Conditions
+34685;[TEST]SilverDollars;[TEST]SilverCoins
+34698;u_shades_movieville;Muvieville Shades
+34699;u_tshirt_movieville;Movieville T-Shirt
+34710;wig_opera;Opera Wig
+34723;vest_gunslinger;Gunslinger Vest
+34724;vest_sheriff;Sheriff Vest
+34725;hat_gunslinger;Gunslinger Hat
+34727;[Bag_16] Large Ugly 01;Very Big Bag
+34734;[P]Chapel_SH;Plan: Saint Peter's Chapel
+34735;[P]Fishmongers_SH;Plan: Brazza Fish Market
+34736;[P]Printworks_CH;Plan: The Daily Post
+34852;[QI]HauntedHouseSC_PokidokieCards;'Lil Angelos Pokidokie Cards
+34902;[QI]RatHead;Rathead
+34917;[CQI]BriefcasewithBugs;Briefcase with Bugs
+34920;[QI]ConspiracyArticle;Conspiracy Article
+34921;[QI]MacCainsClues;MacCain's Clues
+34997;[QI]Stock;Stock
+42792;codecracker.swapper.basic.26;Common Swapper [CC]
+42794;lockcracker.redye.blue.27;Common Redye [LC]
+42796;lockcracker.redye.cyan.28;Common Redye [LC]
+42798;lockcracker.redye.green.29;Common Redye [LC]
+42800;lockcracker.redye.magenta.30;Common Redye [LC]
+42802;lockcracker.redye.red.31;Common Redye [LC]
+42804;lockcracker.redye.yellow.32;Common Redye [LC]
+42806;codecracker.shortcircuit.smallcross_blue.33;Short-Circuit [CC]
+42808;codecracker.shortcircuit.smallcross_brown.34;Short-Circuit [CC]
+42810;codecracker.shortcircuit.smallcross_green.35;Short-Circuit [CC]
+42812;codecracker.shortcircuit.smallcross_grey.36;Short-Circuit [CC]
+42814;codecracker.shortcircuit.smallcross_red.37;Short-Circuit [CC]
+42816;codecracker.shortcircuit.smallcross_violet.38;Short-Circuit [CC]
+42818;codecracker.shortcircuit.smallcross_yellow.39;Short-Circuit [CC]
+42820;electricity.turner.normalccw.40;Common Turner [E]
+42822;electricity.turner.normalcw.41;Common Turner [E]
+42824;generic.scoreenhancer.codecracker_basic_a.42;Common Score-Enhancer [CC]
+42826;generic.scoreenhancer.interfacehacker_basic_a.43;Common Score-Enhancer [IH]
+42828;generic.timebonus.codecracker_5.44;Time-Bonus [CC]
+42830;generic.timebonus.electricity_5.45;Time-Bonus [E]
+42832;generic.timebonus.interfacehacker_5.46;Time-Bonus [IH]
+42834;generic.timebonus.lockcracker_5.47;Time-Bonus [LC]
+42836;generic.timebonus.securityhacker_5.48;Time-Bonus [SH]
+42878;lockcracker.pinsaver.flawed.69;Powerful Pin-Saver [LC]
+42880;securityhacker.clue.one.70;Super Clue [SH]
+42882;codecracker.swapper.basic.71;Advanced Bonus Swapper [CC]
+42888;lockcracker.pinsaver.basic.74;Common Powerful Pin-Saver [LC]
+42894;codecracker.shortcircuit.bigcross_blue.77;Short-Circuit [CC]
+42896;codecracker.shortcircuit.bigcross_brown.78;Short-Circuit [CC]
+42898;codecracker.shortcircuit.bigcross_green.79;Short-Circuit [CC]
+42900;codecracker.shortcircuit.bigcross_grey.80;Short-Circuit [CC]
+42902;codecracker.shortcircuit.bigcross_red.81;Short-Circuit [CC]
+42904;codecracker.shortcircuit.bigcross_violet.82;Short-Circuit [CC]
+42906;codecracker.shortcircuit.bigcross_yellow.83;Short-Circuit [CC]
+42936;codecracker.shortcircuit.smallcross_blue_safe.98;Short-Circuit [CC]
+42938;codecracker.shortcircuit.smallcross_brown_safe.99;Short-Circuit [CC]
+42940;codecracker.shortcircuit.smallcross_green_safe.100;Short-Circuit [CC]
+42942;codecracker.shortcircuit.smallcross_grey_safe.101;Short-Circuit [CC]
+42944;codecracker.shortcircuit.smallcross_red_safe.102;Short-Circuit [CC]
+42946;codecracker.shortcircuit.smallcross_violet_safe.103;Short-Circuit [CC]
+42948;codecracker.shortcircuit.smallcross_yellow_safe.104;Short-Circuit [CC]
+42950;codecracker.swapper.basic.105;Common Bonus Swapper [CC]
+42952;codecracker.unblocker.basicblockingstonedestroyer.106;Common Unblocker [CC]
+42954;codecracker.unblocker.basicsecuritystonedestroyer.107;Common Unblocker [CC]
+42956;electricity.slowdown.very_weak.108;Slow-Down [E]
+42958;generic.scoreenhancer.codecracker_basic_b.109;Common Score-Enhancer [CC]
+42960;generic.scoreenhancer.interfacehacker_basic_b.110;Common Score-Enhancer [IH]
+42962;generic.timebonus.codecracker_10.111;Super Time-Bonus [CC]
+42964;generic.timebonus.electricity_10.112;Super Time-Bonus [E]
+42966;generic.timebonus.interfacehacker_10.113;Super Time-Bonus [IH]
+42968;generic.timebonus.lockcracker_10.114;Super Time-Bonus [LC]
+42970;generic.timebonus.securityhacker_10.115;Super Time-Bonus [SH]
+42972;interfacehacker.recolor.cross_black.116;Recolor [IH]
+42974;interfacehacker.recolor.cross_blue.117;Amazing Recolor [IH]
+42976;interfacehacker.recolor.cross_orange.118;Amazing Recolor [IH]
+42978;interfacehacker.recolor.cross_purple.119;Amazing Recolor [IH]
+42980;interfacehacker.recolor.cross_red.120;Amazing Recolor [IH]
+42982;interfacehacker.recolor.cross_turq.121;Amazing Recolor [IH]
+42984;interfacehacker.recolor.cross_white.122;Amazing Recolor [IH]
+42986;interfacehacker.recolor.cross_yellow.123;Amazing Recolor [IH]
+42988;interfacehacker.recolor.smallcross_black.124;Recolor [IH]
+42990;interfacehacker.recolor.smallcross_blue.125;Recolor [IH]
+42992;interfacehacker.recolor.smallcross_green.126;Recolor [IH]
+42994;interfacehacker.recolor.smallcross_orange.127;Recolor [IH]
+42996;interfacehacker.recolor.smallcross_purple.128;Recolor [IH]
+42998;interfacehacker.recolor.smallcross_red.129;Recolor [IH]
+43000;interfacehacker.recolor.smallcross_turq.130;Recolor [IH]
+43002;interfacehacker.recolor.smallcross_white.131;Recolor [IH]
+43004;interfacehacker.recolor.smallcross_yellow.132;Recolor [IH]
+43006;interfacehacker.recolor.smallsquare_black.133;Amazing Recolor [IH]
+43008;interfacehacker.recolor.smallsquare_blue.134;Amazing Recolor [IH]
+43010;interfacehacker.recolor.smallsquare_green.135;Amazing Recolor [IH]
+43012;interfacehacker.recolor.smallsquare_orange.136;Amazing Recolor [IH]
+43014;interfacehacker.recolor.smallsquare_purple.137;Amazing Recolor [IH]
+43016;interfacehacker.recolor.smallsquare_red.138;Amazing Recolor [IH]
+43018;interfacehacker.recolor.smallsquare_turq.139;Amazing Recolor [IH]
+43020;interfacehacker.recolor.smallsquare_white.140;Amazing Recolor [IH]
+43022;interfacehacker.recolor.smallsquare_yellow.141;Amazing Recolor [IH]
+43024;interfacehacker.scrambler.smallcross.142;Cunningly Scrambler [IH]
+43026;interfacehacker.recolor.cross_green.143;Amazing Recolor [IH]
+43028;lockcracker.pinsaver.standard.144;Super Powerful Pin-Saver [LC]
+43030;lockcracker.pinup.normal.145;Pin-Up [LC]
+43032;securityhacker.joker.normal.146;Jolly Joker [SH]
+43034;electricity.slowdown.very_weak_special.147;Advanced Slow-Down [E]
+43036;interfacehacker.deepscan.column.148;Advanced Bonus Deep-Scan [IH]
+43038;interfacehacker.deepscan.row.149;Advanced Bonus Deep-Scan [IH]
+43040;securityhacker.clue.one.150;Advanced Clue [SH]
+43042;interfacehacker.deepscan.smallcross.151;Deep-Scan [IH]
+43044;interfacehacker.scrambler.smallcross.152;Bonus Cunningly Scrambler [IH]
+43046;lockcracker.pinsaver.improved.153;Advanced Powerful Pin-Saver [LC]
+43048;lockcracker.redye.blue.154;Common Redye [LC]
+43050;lockcracker.redye.cyan.155;Common Redye [LC]
+43052;lockcracker.redye.green.156;Common Redye [LC]
+43054;lockcracker.redye.magenta.157;Common Redye [LC]
+43056;lockcracker.redye.red.158;Common Redye [LC]
+43058;lockcracker.redye.yellow.159;Common Redye [LC]
+43060;codecracker.shortcircuit.bigcross_blue_safe.160;Short-Circuit [CC]
+43062;codecracker.shortcircuit.bigcross_brown_safe.161;Short-Circuit [CC]
+43064;codecracker.shortcircuit.bigcross_green_safe.162;Short-Circuit [CC]
+43066;codecracker.shortcircuit.bigcross_grey_safe.163;Short-Circuit [CC]
+43068;codecracker.shortcircuit.bigcross_red_safe.164;Short-Circuit [CC]
+43070;codecracker.shortcircuit.bigcross_violet_safe.165;Short-Circuit [CC]
+43072;codecracker.shortcircuit.bigcross_yellow_safe.166;Short-Circuit [CC]
+43130;codecracker.swapper.basic.195;Bonus Common Swapper [CC]
+43132;codecracker.unblocker.smallcrossblockingstonedestroyer.196;Unblocker [CC]
+43134;codecracker.unblocker.smallcrosssecuritystonedestroyer.197;Unblocker [CC]
+43136;electricity.slowdown.weak.198;Moderately Slow-Down [E]
+43138;generic.lifesaver.basic_1.199;Common Life-Saver
+43140;generic.scoreenhancer.codecracker_basic_c.200;Common Score-Enhancer [CC]
+43142;generic.scoreenhancer.interfacehacker_basic_c.201;Common Score-Enhancer [IH]
+43144;interfacehacker.deepscan.smallcross.202;Bonus Advanced Deep-Scan [IH]
+43146;interfacehacker.recolor.kite_black.203;Jaw-Dropping Recolor [IH]
+43148;interfacehacker.recolor.kite_blue.204;Jaw-Dropping Recolor [IH]
+43150;interfacehacker.recolor.kite_green.205;Jaw-Dropping Recolor [IH]
+43152;interfacehacker.recolor.kite_orange.206;Jaw-Dropping Recolor [IH]
+43154;interfacehacker.recolor.kite_purple.207;Jaw-Dropping Recolor [IH]
+43156;interfacehacker.recolor.kite_red.208;Jaw-Dropping Recolor [IH]
+43158;interfacehacker.recolor.kite_turq.209;Jaw-Dropping Recolor [IH]
+43160;interfacehacker.recolor.kite_white.210;Jaw-Dropping Recolor [IH]
+43162;interfacehacker.recolor.kite_yellow.211;Jaw-Dropping Recolor [IH]
+43164;interfacehacker.scrambler.smallsquare.212;Scrambler [IH]
+43166;securityhacker.clue.two.213;Clue [SH]
+43168;electricity.slowdown.weak_special.214;Advanced Moderately Slow-Down [E]
+43170;electricity.turner.withfusesccw.215;Advanced Turner [E]
+43172;electricity.turner.withfusescw.216;Advanced Turner [E]
+43174;generic.scoreenhancer.codecracker_advanced_a.217;Advanced Score-Enhancer [CC]
+43176;generic.scoreenhancer.interfacehacker_advanced_a.218;Advanced Score-Enhancer [IH]
+43178;codecracker.shortcircuit.star_blue.219;Enchanting Short-Circuit [CC]
+43180;codecracker.shortcircuit.star_brown.220;Enchanting Short-Circuit [CC]
+43182;codecracker.shortcircuit.star_green.221;Enchanting Short-Circuit [CC]
+43184;codecracker.shortcircuit.star_grey.222;Enchanting Short-Circuit [CC]
+43186;codecracker.shortcircuit.star_red.223;Enchanting Short-Circuit [CC]
+43188;codecracker.shortcircuit.star_violet.224;Enchanting Short-Circuit [CC]
+43190;codecracker.shortcircuit.star_yellow.225;Enchanting Short-Circuit [CC]
+43192;electricity.turner.normalccw.226;Turner [E]
+43194;electricity.turner.normalcw.227;Turner [E]
+43196;interfacehacker.deepscan.smallsquare.228;Deep-Scan [IH]
+43198;interfacehacker.scrambler.smallsquare.229;Bonus Barking Scrambler [IH]
+43200;lockcracker.pinsaver.good.230;Solid Powerful Pin-Saver [LC]
+43202;generic.scoreenhancer.advanced_a.231;Advanced Score-Enhancer
+43204;codecracker.shortcircuit.smallcross_blue.232;Bonus Short-Circuit [CC]
+43206;codecracker.shortcircuit.smallcross_brown.233;Bonus Short-Circuit [CC]
+43208;codecracker.shortcircuit.smallcross_green.234;Bonus Short-Circuit [CC]
+43210;codecracker.shortcircuit.smallcross_grey.235;Bonus Short-Circuit [CC]
+43212;codecracker.shortcircuit.smallcross_red.236;Bonus Short-Circuit [CC]
+43214;codecracker.shortcircuit.smallcross_violet.237;Bonus Short-Circuit [CC]
+43216;codecracker.shortcircuit.smallcross_yellow.238;Bonus Short-Circuit [CC]
+43218;codecracker.shortcircuit.star_blue_safe.239;Fantastic Short-Circuit [CC]
+43220;codecracker.shortcircuit.star_brown_safe.240;Fantastic Short-Circuit [CC]
+43222;codecracker.shortcircuit.star_green_safe.241;Fantastic Short-Circuit [CC]
+43224;codecracker.shortcircuit.star_grey_safe.242;Fantastic Short-Circuit [CC]
+43226;codecracker.shortcircuit.star_red_safe.243;Fantastic Short-Circuit [CC]
+43228;codecracker.shortcircuit.star_violet_safe.244;Fantastic Short-Circuit [CC]
+43230;codecracker.shortcircuit.star_yellow_safe.245;Fantastic Short-Circuit [CC]
+43232;codecracker.swapper.basic.246;Bonus Common Swapper [CC]
+43234;codecracker.unblocker.basicdestroyer.247;Common Unblocker [CC]
+43236;codecracker.unblocker.smallcrossdestroyer.248;Advanced Unblocker [CC]
+43238;electricity.slowdown.normal.249;Slow-Down [E]
+43240;generic.scoreenhancer.codecracker_basic_d.250;Common Score-Enhancer [CC]
+43242;generic.scoreenhancer.interfacehacker_basic_d.251;Common Score-Enhancer [IH]
+43244;interfacehacker.deepscan.smallsquare.252;Bonus Jaw-Dropping Deep-Scan [IH]
+43246;interfacehacker.recolor.bigsquare_black.253;Phasing Recolor [IH]
+43248;interfacehacker.recolor.bigsquare_blue.254;Phasing Recolor [IH]
+43250;interfacehacker.recolor.bigsquare_green.255;Phasing Recolor [IH]
+43252;interfacehacker.recolor.bigsquare_orange.256;Phasing Recolor [IH]
+43254;interfacehacker.recolor.bigsquare_purple.257;Phasing Recolor [IH]
+43256;interfacehacker.recolor.bigsquare_red.258;Phasing Recolor [IH]
+43258;interfacehacker.recolor.bigsquare_turq.259;Phasing Recolor [IH]
+43260;interfacehacker.recolor.bigsquare_white.260;Phasing Recolor [IH]
+43262;interfacehacker.recolor.bigsquare_yellow.261;Phasing Recolor [IH]
+43266;lockcracker.pinup.normal.263;Pin-Up [LC]
+43268;securityhacker.radar.very_short.264;Radar [SH]
+43270;electricity.slowdown.normal_special.265;Advanced Slow-Down [E]
+43272;electricity.turner.withfusesccw.266;Advanced Turner [E]
+43274;electricity.turner.withfusescw.267;Advanced Turner [E]
+43276;generic.scoreenhancer.codecracker_advanced_b.268;Advanced Score-Enhancer [CC]
+43278;generic.scoreenhancer.interfacehacker_advanced_b.269;Advanced Score-Enhancer
+43280;generic.timebonus.codecracker_15.270;Advanced Time-Bonus [CC]
+43282;generic.timebonus.electricity_15.271;Advanced Time-Bonus [E]
+43284;generic.timebonus.interfacehacker_15.272;Advanced Time-Bonus [IH]
+43286;generic.timebonus.lockcracker_15.273;Advanced Time-Bonus [LC]
+43288;generic.timebonus.securityhacker_15.274;Advanced Time-Bonus [SH]
+43290;generic.lifesaver.basic_1.275;Common Life-Saver 
+43292;interfacehacker.deepscan.cross.276;Deep-Scan [IH]
+43294;interfacehacker.scrambler.cross.277;Bonus Scrambler [IH]
+43296;lockcracker.pinsaver.very_good.278;Jaw-Dropping Powerful Pin-Saver [LC]
+43298;codecracker.unblocker.smallareablockingstonedestroyer.279;Advanced Unblocker [CC]
+43300;codecracker.unblocker.smallareasecuritystonedestroyer.280;Advanced Unblocker [CC]
+43302;generic.alarmlevelmanipulator.codecracker.281;Advanced Alarm-Level-Manipulator [CC]
+43304;generic.alarmlevelmanipulator.electricity.282;Advanced Alarm-Level-Manipulator [E]
+43306;generic.alarmlevelmanipulator.interfacehacker.283;Advanced Alarm-Level-Manipulator [IH]
+43308;generic.alarmlevelmanipulator.lockcracker.284;Advanced Alarm-Level-Manipulator [LC]
+43310;generic.alarmlevelmanipulator.securityhacker.285;Advanced Alarm-Level-Manipulator [SH]
+43312;codecracker.shortcircuit.bigcross_blue.286;Bonus Short-Circuit [CC]
+43314;codecracker.shortcircuit.bigcross_brown.287;Bonus Short-Circuit [CC]
+43316;codecracker.shortcircuit.bigcross_green.288;Bonus Short-Circuit [CC]
+43318;codecracker.shortcircuit.bigcross_grey.289;Bonus Short-Circuit [CC]
+43320;codecracker.shortcircuit.bigcross_red.290;Bonus Short-Circuit [CC]
+43322;codecracker.shortcircuit.bigcross_violet.291;Bonus Short-Circuit [CC]
+43324;codecracker.shortcircuit.bigcross_yellow.292;Bonus Short-Circuit [CC]
+43326;codecracker.shortcircuit.smallcross_blue_safe.293;Bonus Short-Circuit [CC]
+43328;codecracker.shortcircuit.smallcross_brown_safe.294;Bonus Short-Circuit [CC]
+43330;codecracker.shortcircuit.smallcross_green_safe.295;Bonus Short-Circuit [CC]
+43332;codecracker.shortcircuit.smallcross_grey_safe.296;Bonus Short-Circuit [CC]
+43334;codecracker.shortcircuit.smallcross_red_safe.297;Bonus Short-Circuit [CC]
+43336;codecracker.shortcircuit.smallcross_violet_safe.298;Bonus Short-Circuit [CC]
+43338;codecracker.shortcircuit.smallcross_yellow_safe.299;Bonus Short-Circuit [CC]
+43340;codecracker.shortcircuit.star_blue.300;Bonus Short-Circuit [CC]
+43342;codecracker.shortcircuit.star_brown.301;Bonus Short-Circuit [CC]
+43344;codecracker.shortcircuit.star_green.302;Bonus Short-Circuit [CC]
+43346;codecracker.shortcircuit.star_grey.303;Bonus Short-Circuit [CC]
+43348;codecracker.shortcircuit.star_red.304;Bonus Short-Circuit [CC]
+43350;codecracker.shortcircuit.star_violet.305;Bonus Short-Circuit [CC]
+43352;codecracker.shortcircuit.star_yellow.306;Bonus Short-Circuit [CC]
+43354;codecracker.swapper.basic.307;Bonus Common Swapper [CC]
+43356;codecracker.unblocker.starblockingstonedestroyer.308;Unblocker [CC]
+43358;codecracker.unblocker.starsecuritystonedestroyer.309;Unblocker [CC]
+43360;electricity.slowdown.strong.310;Slow-Down [E]
+43362;electricity.turner.normalccw.311;Turner [E]
+43364;electricity.turner.normalcw.312;Turner [E]
+43366;generic.scoreenhancer.codecracker_advanced_c.313;Score-Enhancer [CC]
+43368;interfacehacker.deepscan.cross.314;Bonus Deep-Scan [IH]
+43388;interfacehacker.recolor.cross_blue.324;Bonus Recolor [IH]
+43390;interfacehacker.recolor.cross_orange.325;Bonus Recolor [IH]
+43392;interfacehacker.recolor.cross_purple.326;Bonus Recolor [IH]
+43394;interfacehacker.recolor.cross_red.327;Bonus Recolor [IH]
+43396;interfacehacker.recolor.cross_turq.328;Bonus Recolor [IH]
+43398;interfacehacker.recolor.cross_white.329;Bonus Recolor [IH]
+43400;interfacehacker.recolor.cross_yellow.330;Bonus Recolor [IH]
+43420;interfacehacker.recolor.smallcross_black.340;Bonus Amazing Recolor [IH]
+43422;interfacehacker.recolor.smallcross_blue.341;Bonus Amazing Recolor [IH]
+43424;interfacehacker.recolor.smallcross_green.342;Bonus Amazing Recolor [IH]
+43426;interfacehacker.recolor.smallcross_orange.343;Bonus Amazing Recolor [IH]
+43428;interfacehacker.recolor.smallcross_purple.344;Bonus Amazing Recolor [IH]
+43430;interfacehacker.recolor.smallcross_red.345;Bonus Amazing Recolor [IH]
+43432;interfacehacker.recolor.smallcross_turq.346;Bonus Amazing Recolor [IH]
+43434;interfacehacker.recolor.smallcross_white.347;Bonus Amazing Recolor [IH]
+43436;interfacehacker.recolor.smallcross_yellow.348;Bonus Amazing Recolor [IH]
+43438;interfacehacker.recolor.smallsquare_black.349;Bonus Recolor [IH]
+43440;interfacehacker.recolor.smallsquare_blue.350;Bonus Recolor [IH]
+43442;interfacehacker.recolor.smallsquare_green.351;Bonus Recolor [IH]
+43444;interfacehacker.recolor.smallsquare_orange.352;Bonus Recolor [IH]
+43446;interfacehacker.recolor.smallsquare_purple.353;Bonus Recolor [IH]
+43448;interfacehacker.recolor.smallsquare_red.354;Bonus Recolor [IH]
+43450;interfacehacker.recolor.smallsquare_turq.355;Bonus Recolor [IH]
+43452;interfacehacker.recolor.smallsquare_white.356;Bonus Recolor [IH]
+43454;interfacehacker.recolor.smallsquare_yellow.357;Bonus Recolor [IH]
+43456;interfacehacker.scrambler.kite.358;Scrambler [IH]
+43458;interfacehacker.recolor.cross_green.359;Bonus Recolor [IH]
+43460;securityhacker.joker.normal.360;Jolly Joker [SH]
+43462;securityhacker.radar.short.361;Radar [SH]
+43464;electricity.slowdown.stop_very_weak.362;Advanced Slow-Down [E]
+43466;electricity.slowdown.strong_special.363;Advanced Slow-Down [E]
+43468;generic.scoreenhancer.interfacehacker_advanced_c.364;Advanced Score-Enhancer [IH]
+43470;generic.timebonus.all_15.365;Advanced Time-Bonus
+43472;generic.timebonus.codecracker_20.366;Advanced Time-Bonus [CC]
+43474;generic.timebonus.electricity_20.367;Advanced Time-Bonus [E]
+43476;generic.timebonus.interfacehacker_20.368;Advanced Time-Bonus [IH]
+43478;generic.timebonus.lockcracker_20.369;Advanced Time-Bonus [LC]
+43480;generic.timebonus.securityhacker_20.370;Advanced Time-Bonus [SH]
+43482;interfacehacker.recolor.cross_black.371;Bonus Advanced Amazing Recolor [IH]
+43484;securityhacker.clue.two.372;Advanced Clue [SH]
+43486;interfacehacker.deepscan.kite.373;Deep-Scan [IH]
+43488;lockcracker.pinsaver.nearly_perfect.374;Powerful Pin-Saver [LC]
+43490;codecracker.unblocker.smallareadestroyer.375;Advanced Unblocker [CC]
+43492;generic.scoreenhancer.advanced_b.376;Advanced Score-Enhancer
+43494;interfacehacker.scrambler.kite.377;Bonus Advanced Scrambler [IH]
+43496;codecracker.unblocker.stardestroyer.378;Unblocker [CC]
+43498;electricity.slowdown.very_strong.379;Slow-Down [E]
+43500;generic.lifesaver.basic_1.380;Common Life-Saver
+43502;generic.scoreenhancer.codecracker_advanced_d.381;Score-Enhancer [CC]
+43506;securityhacker.clue.three.383;Clue [SH]
+43508;securityhacker.radar.medium.384;Radar [SH]
+43510;codecracker.shortcircuit.bigcross_blue_safe.385;Advanced Bonus Short-Circuit [CC]
+43512;codecracker.shortcircuit.bigcross_brown_safe.386;Advanced Bonus Short-Circuit [CC]
+43514;codecracker.shortcircuit.bigcross_green_safe.387;Advanced Bonus Short-Circuit [CC]
+43516;codecracker.shortcircuit.bigcross_grey_safe.388;Advanced Bonus Short-Circuit [CC]
+43518;codecracker.shortcircuit.bigcross_red_safe.389;Advanced Bonus Short-Circuit [CC]
+43520;codecracker.shortcircuit.bigcross_violet_safe.390;Advanced Bonus Short-Circuit [CC]
+43522;codecracker.shortcircuit.bigcross_yellow_safe.391;Advanced Bonus Short-Circuit [CC]
+43524;codecracker.shortcircuit.star_blue_safe.392;Advanced Bonus Short-Circuit [CC]
+43526;codecracker.shortcircuit.star_brown_safe.393;Advanced Bonus Short-Circuit [CC]
+43528;codecracker.shortcircuit.star_green_safe.394;Advanced Bonus Short-Circuit [CC]
+43530;codecracker.shortcircuit.star_grey_safe.395;Advanced Bonus Short-Circuit [CC]
+43532;codecracker.shortcircuit.star_red_safe.396;Advanced Bonus Short-Circuit [CC]
+43534;codecracker.shortcircuit.star_violet_safe.397;Advanced Bonus Short-Circuit [CC]
+43536;codecracker.shortcircuit.star_yellow_safe.398;Advanced Bonus Short-Circuit [CC]
+43538;codecracker.swapper.basic.399;Advanced Bonus Swapper [CC]
+43540;electricity.removefuse.normal.400;Advanced Fuse-Remover [E]
+43542;electricity.slowdown.stop_weak.401;Advanced Moderately Slow-Down [E]
+43544;electricity.slowdown.very_strong_special.402;Advanced Slow-Down [E]
+43546;electricity.turner.withfusesccw.403;Advanced Turner [E]
+43548;electricity.turner.withfusescw.404;Advanced Turner [E]
+43550;generic.scoreenhancer.interfacehacker_advanced_d.405;Advanced Score-Enhancer [IH]
+43552;interfacehacker.deepscan.kite.406;Advanced Bonus Deep-Scan [IH]
+43554;interfacehacker.recolor.kite_black.407;Advanced Bonus Recolor [IH]
+43556;interfacehacker.recolor.kite_blue.408;Advanced Bonus Recolor [IH]
+43558;interfacehacker.recolor.kite_green.409;Advanced Bonus Recolor [IH]
+43560;interfacehacker.recolor.kite_orange.410;Advanced Bonus Recolor [IH]
+43562;interfacehacker.recolor.kite_purple.411;Advanced Bonus Recolor [IH]
+43564;interfacehacker.recolor.kite_red.412;Advanced Bonus Recolor [IH]
+43566;interfacehacker.recolor.kite_turq.413;Advanced Bonus Recolor [IH]
+43568;interfacehacker.recolor.kite_white.414;Advanced Bonus Recolor [IH]
+43570;interfacehacker.recolor.kite_yellow.415;Advanced Bonus Recolor [IH]
+43572;lockcracker.redye.blue.416;Advanced Redye [LC]
+43574;lockcracker.redye.cyan.417;Advanced Redye [LC]
+43576;lockcracker.redye.green.418;Advanced Redye [LC]
+43578;lockcracker.redye.magenta.419;Advanced Redye [LC]
+43580;lockcracker.redye.red.420;Advanced Redye [LC]
+43582;lockcracker.redye.yellow.421;Advanced Redye [LC]
+43584;interfacehacker.deepscan.bigsquare.422;Deep-Scan [IH]
+43586;lockcracker.pinsaver.perfect.423;Powerful Pin-Saver [LC]
+43588;generic.scoreenhancer.advanced_c.424;Advanced Score-Enhancer
+43592;codecracker.shortcircuit.smallcross_blue.426;Bonus Short-Circuit [CC]
+43594;codecracker.shortcircuit.smallcross_brown.427;Bonus Short-Circuit [CC]
+43596;codecracker.shortcircuit.smallcross_green.428;Bonus Short-Circuit [CC]
+43598;codecracker.shortcircuit.smallcross_grey.429;Bonus Short-Circuit [CC]
+43600;codecracker.shortcircuit.smallcross_red.430;Bonus Short-Circuit [CC]
+43602;codecracker.shortcircuit.smallcross_violet.431;Bonus Short-Circuit [CC]
+43604;codecracker.shortcircuit.smallcross_yellow.432;Bonus Short-Circuit [CC]
+43606;electricity.slowdown.freeze.433;Slow-Down [E]
+43608;codecracker.swapper.basic.434;Advanced Bonus Common Swapper [CC]
+43610;electricity.slowdown.freeze_special.435;Advanced Slow-Down [E]
+43612;electricity.slowdown.stop_normal.436;Advanced Slow-Down [E]
+43614;electricity.turner.normalccw.437;Advanced Turner [E]
+43616;electricity.turner.normalcw.438;Advanced Turner [E]
+43618;electricity.removefuse.normal.439;Advanced Fuse-Remover [E]
+43620;generic.alarmlevelmanipulator.all.440;Advanced Alarm-Level-Manipulator
+43622;generic.masteralarmmanipulator.all_basic.441;Advanced Master Alarm Manipulator
+43624;generic.timebonus.all_20.442;Advanced Time-Bonus
+43626;interfacehacker.deepscan.bigsquare.443;Advanced Bonus Deep-Scan [IH]
+43628;interfacehacker.recolor.bigsquare_black.444;Advanced Bonus Recolor [IH]
+43630;interfacehacker.recolor.bigsquare_blue.445;Advanced Bonus Recolor [IH]
+43632;interfacehacker.recolor.bigsquare_green.446;Advanced Bonus Recolor [IH]
+43634;interfacehacker.recolor.bigsquare_orange.447;Advanced Bonus Recolor [IH]
+43636;interfacehacker.recolor.bigsquare_purple.448;Advanced Bonus Recolor [IH]
+43638;interfacehacker.recolor.bigsquare_red.449;Advanced Bonus Recolor [IH]
+43640;interfacehacker.recolor.bigsquare_turq.450;Advanced Bonus Recolor [IH]
+43642;interfacehacker.recolor.bigsquare_white.451;Advanced Bonus Recolor [IH]
+43644;interfacehacker.recolor.bigsquare_yellow.452;Advanced Bonus Recolor [IH]
+43646;lockcracker.pinsaver.good.453;Advanced Solid Powerful Pin-Saver [LC]
+43648;securityhacker.clue.three.454;Advanced Clue [SH]
+43650;securityhacker.joker.normal.455;Advanced Jolly Joker [SH]
+43652;codecracker.unblocker.bigareablockingstonedestroyer.456;Rare Unblocker [CC]
+43654;codecracker.unblocker.bigareasecuritystonedestroyer.457;Rare Unblocker [CC]
+43656;generic.lifesaver.basic_1.458;Advanced Common Life-Saver 
+43658;generic.scoreenhancer.advanced_d.459;Advanced Score-Enhancer
+43660;lockcracker.pinsaver.very_good.460;Advanced Jaw-Dropping Powerful Pin-Saver [LC]
+43662;lockcracker.pinup.normal.461;Advanced Pin-Up [LC]
+43664;codecracker.shortcircuit.bigcross_blue.462;Bonus Short-Circuit [CC]
+43666;codecracker.shortcircuit.bigcross_blue_safe.463;Bonus Short-Circuit [CC]
+43668;codecracker.shortcircuit.bigcross_brown.464;Bonus Short-Circuit [CC]
+43670;codecracker.shortcircuit.bigcross_brown_safe.465;Bonus Gobsmacking Short-Circuit [CC]
+43672;codecracker.shortcircuit.bigcross_green.466;Bonus Short-Circuit [CC]
+43674;codecracker.shortcircuit.bigcross_green_safe.467;Bonus Gobsmacking Short-Circuit [CC]
+43676;codecracker.shortcircuit.bigcross_grey.468;Bonus Short-Circuit [CC]
+43678;codecracker.shortcircuit.bigcross_grey_safe.469;Bonus Gobsmacking Short-Circuit [CC]
+43680;codecracker.shortcircuit.bigcross_red.470;Bonus Short-Circuit [CC]
+43682;codecracker.shortcircuit.bigcross_red_safe.471;Bonus Gobsmacking Short-Circuit [CC]
+43684;codecracker.shortcircuit.bigcross_violet.472;Bonus Short-Circuit [CC]
+43686;codecracker.shortcircuit.bigcross_violet_safe.473;Bonus Gobsmacking Short-Circuit [CC]
+43688;codecracker.shortcircuit.bigcross_yellow.474;Bonus Short-Circuit [CC]
+43690;codecracker.shortcircuit.bigcross_yellow_safe.475;Bonus Gobsmacking Short-Circuit [CC]
+43692;codecracker.shortcircuit.smallcross_blue_safe.476;Bonus Short-Circuit [CC]
+43694;codecracker.shortcircuit.smallcross_brown_safe.477;Bonus Short-Circuit [CC]
+43696;codecracker.shortcircuit.smallcross_green_safe.478;Bonus Short-Circuit [CC]
+43698;codecracker.shortcircuit.smallcross_grey_safe.479;Bonus Short-Circuit [CC]
+43700;codecracker.shortcircuit.smallcross_red_safe.480;Bonus Short-Circuit [CC]
+43702;codecracker.shortcircuit.smallcross_violet_safe.481;Bonus Short-Circuit [CC]
+43704;codecracker.shortcircuit.smallcross_yellow_safe.482;Bonus Short-Circuit [CC]
+43706;codecracker.shortcircuit.star_blue.483;Advanced Bonus Short-Circuit [CC]
+43708;codecracker.shortcircuit.star_blue_safe.484;Advanced Bonus Short-Circuit [CC]
+43710;codecracker.shortcircuit.star_brown.485;Advanced Bonus Short-Circuit [CC]
+43712;codecracker.shortcircuit.star_brown_safe.486;Advanced Bonus Short-Circuit [CC]
+43714;codecracker.shortcircuit.star_green.487;Advanced Bonus Short-Circuit [CC]
+43716;codecracker.shortcircuit.star_green_safe.488;Advanced Bonus Short-Circuit [CC]
+43718;codecracker.shortcircuit.star_grey.489;Advanced Bonus Short-Circuit [CC]
+43720;codecracker.shortcircuit.star_grey_safe.490;Advanced Bonus Short-Circuit [CC]
+43722;codecracker.shortcircuit.star_red.491;Advanced Bonus Short-Circuit [CC]
+43724;codecracker.shortcircuit.star_red_safe.492;Advanced Bonus Short-Circuit [CC]
+43726;codecracker.shortcircuit.star_violet.493;Advanced Bonus Short-Circuit [CC]
+43728;codecracker.shortcircuit.star_violet_safe.494;Advanced Bonus Short-Circuit [CC]
+43730;codecracker.shortcircuit.star_yellow.495;Advanced Bonus Short-Circuit [CC]
+43732;codecracker.shortcircuit.star_yellow_safe.496;Bonus Short-Circuit [CC]
+43734;electricity.slowdown.deep_freeze.497;Advanced Slow-Down [E]
+43736;electricity.turner.withfusesccw.498;Advanced Turner [E]
+43738;electricity.turner.withfusescw.499;Advanced Turner [E]
+43740;generic.masteralarmmanipulator.all_advanced.500;Advanced Master-Alarm-Level-Manipulator
+43742;generic.timebonus.all_25.501;Advanced Time-Bonus
+43744;lockcracker.pinsaver.nearly_perfect.502;Advanced Powerful Pin-Saver [LC]
+43746;securityhacker.clue.all.503;Advanced Clue [SH]
+43748;securityhacker.radar.long.504;Advanced Radar [SH]
+43750;codecracker.swapper.basic.505;Rare Bonus Swapper [CC]
+43752;generic.alarmlevelmanipulator.codecracker.506;Rare Alarm-Level-Manipulator [CC]
+43754;generic.alarmlevelmanipulator.electricity.507;Rare Alarm-Level-Manipulator [E]
+43756;generic.alarmlevelmanipulator.interfacehacker.508;Rare Alarm-Level-Manipulator [IH]
+43758;generic.alarmlevelmanipulator.lockcracker.509;Rare Alarm-Level-Manipulator [LC]
+43760;generic.alarmlevelmanipulator.securityhacker.510;Rare Alarm-Level-Manipulator [SH]
+43762;generic.scoreenhancer.special_a.511;Rare Score-Enhancer
+43764;interfacehacker.deepscan.cross.512;Rare Bonus Deep-Scan [IH]
+43766;interfacehacker.recolor.bigsquare_black.513;Rare Bonus Recolor [IH]
+43768;interfacehacker.recolor.bigsquare_blue.514;Rare Bonus Recolor [IH]
+43770;interfacehacker.recolor.bigsquare_green.515;Rare Bonus Recolor [IH]
+43772;interfacehacker.recolor.bigsquare_orange.516;Rare Bonus Recolor [IH]
+43774;interfacehacker.recolor.bigsquare_purple.517;Rare Bonus Recolor [IH]
+43776;interfacehacker.recolor.bigsquare_red.518;Rare Bonus Recolor [IH]
+43778;interfacehacker.recolor.bigsquare_turq.519;Rare Bonus Recolor [IH]
+43780;interfacehacker.recolor.bigsquare_white.520;Rare Bonus Recolor [IH]
+43782;interfacehacker.recolor.bigsquare_yellow.521;Rare Bonus Recolor [IH]
+43784;interfacehacker.recolor.kite_black.522;Rare Jaw-Dropping Bonus Recolor [IH]
+43786;interfacehacker.recolor.kite_blue.523;Rare Bonus Recolor [IH]
+43788;interfacehacker.recolor.kite_green.524;Rare Bonus Recolor [IH]
+43790;interfacehacker.recolor.kite_orange.525;Rare Bonus Recolor [IH]
+43792;interfacehacker.recolor.kite_purple.526;Rare Bonus Recolor [IH]
+43794;interfacehacker.recolor.kite_red.527;Rare Bonus Recolor [IH]
+43796;interfacehacker.recolor.kite_turq.528;Rare Bonus Recolor [IH]
+43798;interfacehacker.recolor.kite_white.529;Rare Bonus Recolor [IH]
+43800;interfacehacker.recolor.kite_yellow.530;Rare Bonus Recolor [IH]
+43802;interfacehacker.scrambler.cross.531;Rare Bonus Scrambler [IH]
+43804;lockcracker.redye.blue.532;Rare Redye [LC]
+43806;lockcracker.redye.cyan.533;Rare Redye [LC]
+43808;lockcracker.redye.green.534;Rare Redye [LC]
+43810;lockcracker.redye.magenta.535;Rare Redye [LC]
+43812;lockcracker.redye.red.536;Rare Redye [LC]
+43814;lockcracker.redye.yellow.537;Rare Redye [LC]
+43816;generic.scoreenhancer.special_b.538;Rare Score-Enhancer
+43818;generic.lifesaver.advanced_2.539;Life-Saver
+43820;generic.masteralarmmanipulator.all_special.540;Advanced Master-Alarm-Level-Manipulator
+43822;lockcracker.pinsaver.perfect.541;Advanced Powerful Pin-Saver [LC]
+43824;securityhacker.radar.very_long.542;Advanced Radar [SH]
+43826;codecracker.shortcircuit.star_blue.543;Rare Bonus Short-Circuit [CC]
+43828;codecracker.shortcircuit.star_blue_safe.544;Rare Bonus Short-Circuit [CC]
+43830;codecracker.shortcircuit.star_brown.545;Rare Bonus Short-Circuit [CC]
+43832;codecracker.shortcircuit.star_brown_safe.546;Rare Bonus Short-Circuit [CC]
+43834;codecracker.shortcircuit.star_green.547;Rare Bonus Short-Circuit [CC]
+43836;codecracker.shortcircuit.star_green_safe.548;Rare Bonus Short-Circuit [CC]
+43838;codecracker.shortcircuit.star_grey.549;Rare Bonus Short-Circuit [CC]
+43840;codecracker.shortcircuit.star_grey_safe.550;Rare Bonus Short-Circuit [CC]
+43842;codecracker.shortcircuit.star_red.551;Rare Bonus Short-Circuit [CC]
+43844;codecracker.shortcircuit.star_red_safe.552;Rare Bonus Short-Circuit [CC]
+43846;codecracker.shortcircuit.star_violet.553;Rare Bonus Short-Circuit [CC]
+43848;codecracker.shortcircuit.star_violet_safe.554;Rare Bonus Short-Circuit [CC]
+43850;codecracker.shortcircuit.star_yellow.555;Rare Bonus Short-Circuit [CC]
+43852;codecracker.shortcircuit.star_yellow_safe.556;Rare Bonus Short-Circuit [CC]
+43854;codecracker.swapper.basic.557;Rare Bonus Swapper [CC]
+43856;codecracker.unblocker.bigareadestroyer.558;Rare Unblocker [CC]
+43858;electricity.slowdown.stop_strong.559;Rare Slow-Down [E]
+43860;electricity.turner.normalccw.560;Rare Turner [E]
+43862;electricity.turner.normalcw.561;Rare Turner [E]
+43864;electricity.removefuse.normal.562;Rare Fuse-Remover [E]
+43866;generic.alarmlevelmanipulator.all.563;Rare Master-Alarm-Level-Manipulator
+43868;generic.masteralarmmanipulator.all_basic.564;Rare Master-Alarm-Level-Manipulator
+43870;generic.scoreenhancer.special_c.565;Rare Score-Enhancer
+43872;generic.timebonus.all_30.566;Rare Time-Bonus
+43874;interfacehacker.deepscan.bigsquare.567;Rare Bonus Deep-Scan [IH]
+43876;interfacehacker.deepscan.kite.568;Rare Bonus Deep-Scan [IH]
+43878;interfacehacker.scrambler.bigsquare.569;Rare Bonus Scrambler [IH]
+43880;interfacehacker.scrambler.kite.570;Rare Bonus Scrambler [IH]
+43882;lockcracker.pinsaver.nearly_perfect.571;Rare Powerful Pin-Saver [LC]
+43884;lockcracker.pinup.normal.572;Rare Pin-Up [LC]
+43886;securityhacker.clue.all.573;Rare Clue [SH]
+43888;securityhacker.joker.normal.574;Rare Jolly Joker [SH]
+43890;generic.masteralarmmanipulator.all_advanced.575;Rare Master-Alarm-Level-Manipulator
+43892;codecracker.swapper.basic.576;Rare Bonus Swapper [CC]
+43894;electricity.slowdown.stop_very_strong.577;Rare Slow-Down [E]
+43896;electricity.turner.withfusesccw.578;Rare Turner [E]
+43898;electricity.turner.withfusescw.579;Rare Turner [E]
+43900;electricity.removefuse.normal.580;Rare Fuse-Remover [E]
+43902;generic.lifesaver.special_3.581;Rare Life-Saver
+43904;generic.masteralarmmanipulator.all_special.582;Rare Master-Alarm-Level-Manipulator
+43906;generic.scoreenhancer.special_d.583;Rare Score-Enhancer
+43908;lockcracker.pinsaver.perfect.584;Rare Powerful Pin-Saver [LC]
+43910;securityhacker.clue.all.585;Rare Clue [SH]
+43912;securityhacker.radar.special.586;Rare Radar [SH]
+44072;[II]CityhallSN_Keycard01;First Keycard
+44073;[II]CityhallSN_Keycard02;Second Keycard
+44074;[QI]CityhallSN_EastsideDevelopmentFile;Eastside Development File
+44075;[QI]CityhallSN_CopyofEastsideDevelopmentFile;Copy of Eastside Development file
+44076;[QI]CityhallSN_FalsePatents;False Patents
+44243;[II]CityhallSN_Keycard03;Keycard
+44244;[II]CityhallSN_Keycard04;Keycard
+44435;[QI]CityhallSN_ClerkFile;Clerk's File
+44465;[II]LabyrinthCM_BatStatue;Bat Statue
+44466;[QI]ArtmuseumSL_BlankTransitOrder;Blank Transit Order
+44469;[QI]LabyrinthCM_Crown;Crown
+44471;[QI]LabyrinthCM_Ring;Ring
+44472;[QI]ArtmuseumSL_FalseTransitOrder;False Transit Order
+44473;[QI]ArtmuseumSL_ArtPainting;Art Painting
+44474;[QI]ArtmuseumSL_HeadCuratorsLoanRecord;Headcurator's Loan-Record
+44587;[II]ArtmuseumSL_Keycard01;First Keycard
+44588;[II]ArtmuseumSL_Keycard02;Second Keycard
+44956;[QI]MausoleumCN_PoemCollection;Poem Collection
+44957;[QI]MausoleumCN_MaherSKeleton;Maher Skeleton
+44958;[QI]MausoleumCN_LinkinSKeleton;Linkin Skeleton
+45324;[II]MausoleumCN_Keycard01;First Keycard
+45325;[II]MausoleumCN_Keycard02;Second Keycard
+45341;[QI]CitylibraryCL_Almanac;Almanac
+45342;[QI]CitylibraryCL01_CopyofAlmanac;Copy of Almanac
+45343;[II]Citylibrary02CL_MobileBookshelfKeycard01;First Mobile Bookshelf Keycard
+45344;[QI]Citylibrary02CL_FolderofFakePages;Fake Page
+45345;[QI]Citylibrary02CL_AncestralRecord;Ancestral Record
+45346;[QI]Citylibrary02CL_AlteredAncestralRecord;Altered Ancestral Record
+45437;u_skirt_monk_brown;Brown Monk's Skirt
+45438;u_jacket_monk_brown;Brown Monk's Jacket
+45439;hood_monk_brown;Brown Monk's Hood
+45584;c_coat_engineer_white;White Engineer's Coat
+45617;u_coat_engineer_white;White Engineer's Coat
+45618;[QI]SciencemuseumLL_Relic;Relic
+45668;[P]Sciencemuseum_LL;Plan: Science & Technology Museum
+45677;[II]Citylibrary02CL_MobileBookshelfKeycard02;Second Mobile Bookshelf Keycard
+45770;[QI]Citylibrary01CL_Almanac;Almanac
+45819;[QI]Nightclub1LL_Matches;Matches
+45820;[QI]Nightclub1LL_GuestSnapshots;GuestSnapshots
+45821;[QI]Nightclub1LL_Guestbook;Guestbook
+45822;[II]Nightclub1LL_Keycard01;Keycard01
+46006;[II]Office02LM_Keycard01;First Keycard
+46011;[II]Office02LM_FireAxe;Fire Axe
+46053;[II]Nightclub1LL_Keycard02;Second Keycard
+46054;[II]Nightclub1LL_Keycard03;Third Keycard
+46057;[II]Nightclub1LL_Keycard04;Fourth Keycard
+46260;[QI]Nightclub1LL_GardnersSnapshots;Gardner's Snapshots
+46587;[II]MainbankSM_Keycard01;First Keycard
+46588;[II]MainbankSM_Keycard02;Second Keycard
+46589;[QI]MainbankSM_StashBag1;Stash Bag
+46590;[QI]MainbankSM_StimatoRose;Stimato Rose
+46591;[QI]MainbankSM_StashBag3;Third Stash Bag
+46592;[QI]MainbankSM_StashBag4;Fourth Stash Bag
+46758;[QI]GrandhotelCL_Laptop;Laptop
+46759;[II]GrandhotelCL_Keycard01;First Keycard
+46760;[II]GrandhotelCL_Matches;Matches
+46761;[II]GrandhotelCL_Paper;Paper
+46796;[CQI]PacinisLetter;Pacini's Letter
+47905;[CQI]MysteriousKey;Mysterious Key
+49196;[QI]Monastery_Wing01_DeChapelleDiary;DeChapelle's Diary
+49673;[P]Grandhotel_CL;Plan: Grand Hotel
+49674;[P]Nightclub1_LN;Plan: Snake Pit
+49675;[P]Labyrinth_CM;Plan: Seal Of The Rose Labyrinth
+49860;camera_reporter;Reporter's Camera
+49861;helmet_safety_yellow;Yellow Safety Helmet
+49953;hat_Reporter;Reporter's Hat
+50054;sakko_1900_ghost;Ghost Jacket
+50057;face_ghost02;Ghost Face
+50058;hat_zylinder_ghost02;Ghost Top Hat
+50060;SkinGhost02;Ghost Skin
+50111;[II]Monastery_Wing02_Keycard_01;First Keycard
+50112;[II]Monastery_Wing02_Keycard_02;Second Keycard
+50113;[II]Monastery_Wing02_Keycard_03;Third Keycard
+50114;[II]Monastery_Wing02_Keycard_04;Fourth Keycard
+50155;[QI]_office01_lm_surveillancekit;Surveillance Kit
+50244;[QI]_office01_lm_spybotsoftware;Spybot Software
+50295;[P]Office02 LM;Plan: Dice Enterprises Offices
+50405;[QI]ArtmuseumSL_BigmoutBalloon;Bigmouth Balloons
+50406;[QI]ArtmuseumSL_BigmoutBalloonInflated;Inflated Bigmouth Balloons
+50430;[QI]LabyrinthCM_Photo;Photos
+50435;[QI]LabyrinthCM_Camera;Camera
+50452;[P]CityHall_SN;Plan: City Hall
+50453;[P]Mainbank_SM;Plan: City Bank
+50454;[P]Citylibrary02_CL;Plan: City Library Archive Department
+50455;[P]Artmuseum_SL;Plan: Art Museum
+50456;[P]Cityprison_Wing1;Plan: City Prison Watchtower
+50457;[P]Cityprison_Wing2;Plan: City Prison Cell Block
+50458;[P]Monastery_Wing1;Plan: Monastery Scriptorium
+50459;[P]Monastery_Wing2;Plan: Monastery Winery
+50461;[P]Monastery_Core;Plan: Monastery Emissary's Quarters
+50462;[P]Casinoroyale_Wing1;Plan: Casino Royale Public Area 
+50463;[P]Casinoroyale_Wing2;Plan: Casino Royale Closed Area 
+50464;[P]Casinoroyale_Core;Plan: Casino Royale Vaults 
+50497;[CQI]PaparazziCamera;Paparazzi Camera
+50508;[CQI]Leprechaun;Leprechaun
+50509;[CQI]Vinnie'sRelish;Vinnie's Relish
+50510;[CQI]StandardRelish(MUSTARD);Standard Relish
+50515;[CQI]Foxy'sNecklace;Foxy's Necklace
+50516;[CQI]CourtOrder;Court Order
+50535;[CQI]Bug;Set of GPS Transmitters
+50536;[CQI]StockmarketTip-Off;Stockmarket Tip-Off
+50568;[CQI]WatchingtheLawyers_MemoryStick;Memory Stick
+50591;[CQI]PosterCampaign_SprayPaint;Spraypaint
+50788;[QI]SealOfTheRoseFragment01;First Seal Fragment
+50789;[QI]SealOfTheRoseFragment02;Second Seal Fragment
+50790;[QI]SealOfTheRoseFragment03;Third Seal Fragment
+50792;[QI]Cat'sPaws;Cat's Paws
+50793;[QI]ScandalFiles;Scandal Files
+50840;[monastery]perimeterKey;Monastery Key
+50841;[casinoRoyale]perimeterKey;Casino Royale Key
+50866;[casinoRoyale]perimeterBag;Croupier's Bag
+50867;[cityPrison]perimeterBag;McKenzie's Bag
+50868;[monastery]perimeterBag;Monk's Bag
+51078;[CQI]Tournament_PocketDragon;Pocket Dragon
+51502;BeardBlonde06;Blonde Beard
+51503;BeardBrown06;Brown Beard
+51504;BeardGrey06;Grey Beard
+51505;BeardRed06;Red Beard
+51506;[Bag_18] XLarge Ugly 01;King-Size Bag
+51507;[Bag_24] XXLarge Ugly 01;Giant Bag
+51508;[Bag_08] XSmall Nice 01;Very Small Bag
+51509;[Bag_12] Medium Nice 01;Medium Bag
+51513;[Bag_16] Large Nice 01;Very Big Bag
+51514;[Bag_18] XLarge Nice 01;King-Size Bag
+51515;[Bag_24] XXLarge Nice 01;Giant Bag
+51516;[Bag_08] XSmall Nice 02;Very Small Bag
+51517;[Bag_12] Medium Nice 02;Medium Bag
+51518;[Bag_16] Large Nice 02;Very Big Bag
+51519;[Bag_18] XLarge Nice 02;King-Size Bag
+51520;[Bag_24] XXLarge Nice 02;Giant Bag
+51521;[Bag_08] XSmall Nice 03;Very Small Bag
+51522;[Bag_12] Medium Nice 03;Medium Bag
+51523;[Bag_16] Large Nice 03;Very Big Bag
+51524;[Bag_18] XLarge Nice 03;King-Size Bag
+51525;[Bag_24] XXLarge Nice 03;Giant Bag
+51629;cr2_shoe_black03;Thriller's Shoes
+51630;cr6_jacket_red;Thriller's Jacket
+51631;cr4_trousers_red_slimfit;Thriller's Trousers
+51635;cr7_shades_elvis;The King's Shades
+52064;[II]Cityprison_Wing01_Laxative;Laxative
+52072;[QI]Cityprison_Mapfragment01;McKenzie's First Mapfragment
+52074;[QI]Cityprison_Mapfragment02;McKenzie's Second Mapfragment
+52075;[QI]Cityprison_Mapfragment03;McKenzie's Third Mapfragment
+52076;[QI]Cityprison_Mapfragment04;McKenzie's Fourth Mapfragment
+52077;[QI]Cityprison_Mapfragment05;McKenzie's Fifth Mapfragment
+52694;[QI]CasinoRoyale_DailySecurityPlan01;Casino Royale: First Daily Security Plan
+52695;[QI]CasinoRoyale_DailySecurityPlan02;Casino Royale: Second Daily Security Plan
+52696;[QI]CasinoRoyale_DailySecurityPlan03;Casino Royale: Third Daily Security Plan
+52697;[QI]CasinoRoyale_DailySecurityPlan04;Casino Royale: Fourth Daily Security Plan
+52698;[QI]CasinoRoyale_DailySecurityPlan05;Casino Royale: Fifth Daily Security Plan
+52699;[QI]Monastery_DailySecurityPlan01;Monastery: First Daily Security Plan
+52700;[QI]Monastery_DailySecurityPlan02;Monastery: Second Daily Security Plan
+52701;[QI]Monastery_DailySecurityPlan03;Monastery: Third Daily Security Plan
+52702;[QI]Monastery_DailySecurityPlan04;Monastery: Fourth Daily Security Plan
+52703;[QI]Monastery_DailySecurityPlan05;Monastery: Fifth Daily Security Plan
+52770;[QI]Cityprison_FloorTile01;First Floor Tile
+52771;[QI]Cityprison_FloorTile02;Second Floor Tile
+52772;[QI]Cityprison_FloorTile03;Third Floor Tile
+52968;jacket_fmmo01;Free MMO Gamer Jacket
+52969;trousers_fmmo01;Free MMO Gamer Trousers
+52970;hat_fmmo01;Free MMO Gamer Hat
+52971;sneakers_fmmo01;Free MMO Gamer Sneakers
+52972;tshirt_fmmo01;Free MMO Gamer T-Shirt
+52973;helmet_swat;SWAT Helmet
+52974;jacket_swat;SWAT Jacket
+52976;trousers_swat;SWAT Trousers
+52977;shades_swat;SWAT Shades
+52978;[QI]Cityprison_Cauldron;Cauldron
+52988;[II]CasinoRoyale_Keycard01;First Keycard
+52989;[II]CasinoRoyale_Keycard02;Second Keycard
+52990;[II]CasinoRoyale_InvitationTicket01;Invitation for Craps Room
+52991;shirt_daredevils;Daredevils Shirt
+52992;trousers_daredevils;Daredevils Trousers
+52993;mask_daredevil;Daredevils Mask
+52994;[II]CasinoRoyale_InvitationTicket02;Invitation for Poker Room
+52995;[II]CasinoRoyale_InvitationTicket03;Invitation for Black Jack Room
+52996;[II]CasinoRoyale_InvitationTicket04;Invitation for Roulette Room
+53023;[II]CasinoRoyale_Keycard03;Third Keycard
+53029;[II]CasinoRoyale_InvitationTicket05;Invitation for VIP Room
+53052;sakko_casino_royal_red;Casino Royale VIP Sakko
+53053;sakko_casino_royal_blue;Casino Royale Black Jack Sakko
+53054;sakko_casino_royal_green;Casino Royale Poker Sakko
+53055;sakko_casino_royal_turkis;Casino Royale Craps Sakko
+53056;sakko_casino_royal_violet;Casino Royale Roulette Sakko
+53165;[QI]CasinoRoyale_Loot01;Loot
+53166;[QI]CasinoRoyale_Loot02;Loot
+53167;[QI]CasinoRoyale_Loot03;Loot
+53182;acc_swat_rucksack01;SWAT Backpack
+53221;[II]Cityprison_Wing02_Keycard01;First Keycard
+53222;[II]Cityprison_Wing02_Keycard02;Second Keycard
+53223;[II]Cityprison_Wing02_Keycard03;Third Keycard
+53224;[II]Cityprison_Wing02_Keycard04;Fourth Keycard
+53228;[QI]Monastery_DailySecurityPlan_Complete;Monastery Security Plan
+53229;[QI]CasinoRoyale_DailySecurityPlan_Complete;Casino Royale Security Plan
+53230;[QI]Cityprison_Mapfragment_Complete;Cityprison Map
+53231;[QI] IceQueen_Dossier;IceQueen's Dossier
+53232;[QI] GentlemanGeorge_Dossier;Gentleman George's Dossier
+53233;[QI] Enrica_Dossier (Copy);Enrica's Dossier
+53274;[QI]Monastery_Wing01_Correspondance_01;Correspondance
+53448;[II]CasinoRoyale_Core_Keycard01;Casino Royale Vault Keycard
+53461;u_trousers_panzerknacker;Panzerknacker Trousers
+53462;u_mask_panzerknacker;Panzerknacker Mask
+53463;sneakers_daredevil;Daredevils Sneakers
+53464;skirt_daredevil;Daredevils Skirt
+53522;interfacehacker.scrambler.cross.262;Scrambler
+53524;interfacehacker.scrambler.bigsquare.382;Scrambler
+53526;interfacehacker.scrambler.bigsquare.425;Bonus Advanced Scrambler [IH]
+53543;[INTRO]_GoldBars;Gold Bar
+53547;[iP]INTRO_casino;Plan: INTRO_casino
+53576;arch_hair_female_lawford;arch_hair_female_lawford
+53577;arch_top_female_lawford;arch_top_female_lawford
+53578;arch_trousers_female_lawford;arch_trousers_female_lawford
+53580;arch_shoes_female_lawford;arch_shoes_female_lawford
+53583;face_arch_female_lawford;face_arch_female_lawford
+53609;arch_sakko_stimato;arch_sakko_stimato
+53610;arch_trousers_stimato;arch_trousers_stimato
+53611;arch_shoes_stimato;arch_shoes_stimato
+53612;face_arch_male_stimato;face_arch_male_stimato
+53613;arch_shades_stimato;arch_shades_stimato
+53614;arch_jacket_curam;arch_jacket_curam
+53615;arch_cap_curam;arch_cap_curam
+53616;face_arch_male_curam;face_arch_male_curam
+53617;arch_trousers_curam;arch_trousers_curam
+53618;arch_tshirt_curam;arch_tshirt_curam
+53619;arch_shoes_curam;arch_shoes_curam
+53828;s_flower_m_reputation;Stimato's Best-Flower
+53991;skirt_pirate01_black_level05;Black Pirate Skirt
+53992;shirt_pirate01_female_white_red_level05;Red-White Pirate Shirt
+53993;boots_pirate01_female_black_level05;Black Pirate Boots
+54100;shirt_pirate01_male_white_level05;White Pirate Shirt
+54101;trousers_pirate01_male_brown_level05;Brown Pirate Trousers
+54102;boots_pirate02_male_brown_level05;Brown Pirate Boots
+54105;bandana_pirate_red_level05;Red Pirate Bandana
+54162;bandana_pirate_gold_leve14_r3;Gold Pirate Bandana
+54163;skirt_pirate02_black_level14_r3;Black Pirate Skirt
+54164;jacket_pirate01_red_female_level14_r3;Red Pirate Jacket
+54179;shoe_peeptoe_pirates_leve14_r3;Pirate Peeptoes
+54290;shirt_pirate01_male_level14_r3;Pirate Shirt
+54291;trousers_pirate01_male_stripe_level14_r3;Striped Pirate Trousers
+54292;unique_wigpirate_level14_r5;Pirate Wig
+54293;belt_bandana_pirate_male_leve14_r3;Pirate Belt
+54294;boots_pirate_male_black_level14_r3;Black Pirate Boots
+54300;[II]GunnerDeck_CannonBall;Cannon Ball
+54301;[II]GunnerDeck_Axe;Axe
+54302;[QI]BlackPearl;Black Pearl
+54303;[QI]CrystalSkull;Crystal Skull
+54304;[CQI]PirateCoins;Pirate Coins
+54305;[CQI]StuffedParrotPhotos;Stuffed Parrot Photos
+54306;[CQI]Rat;Rat
+54307;[CQI]GoodGrogLadle;Good Grog Sample
+54308;[CQI]Shovel;Shovel
+54309;[CQI]JollyRogerFlagPart1;Jolly Roger Flag - Part 1
+54310;[CQI]JollyRogerFlagPart2;Jolly Roger Flag - Part 2
+54311;[CQI]JollyRogerFlagPart3;Jolly Roger Flag - Part 3
+54312;[CQI]JollyRogerFlag;Jolly Roger Flag
+54320;skirt_pirate03_white_level14_r4;White Pirate Skirt
+54321;jacket_pirate02_brown_female_level14_r4;Brown Pirate Jacket
+54322;top_pirate_white_level14_r4;White Pirate Top
+54323;[II]SailingDeck_Sextant;Sextant
+54324;[II]SailingDeck_Map;Map
+54330;hat_pirate_female_level14_r4;Black Pirate Hat
+54331;boots_pirate_female_level14_r4;BLack Pirate Boots
+54333;TBD [Bag_12] Medium Pirate 01;Medium Pirate Bag
+54334;TBD [Bag_16] Large Pirate 01;Large Pirate Bag
+54336;[CQI]ParrotCamera;Camera
+54337;coat_pirate_brown_male_level14_r4;Brown Pirate Coat
+54338;hat_pirate_male_level14_r4;Pirate Hat
+54339;trousers_pirate_male_level14_r4;Pirate Trousers
+54340;shirt_pirate_male_level14_r4;Pirate Shirt
+54341;boots_pirate_male_level14_r4;Pirate Boots
+54483;trousers_pirate01_female_level17_r5;Pirate Trousers
+54484;jacket_pirate01_female_level17_r5;Pirate Jacket
+54485;hat_pirate_female_level17_r5;Pirate Hat
+54486;shirt_pirate01_female_level17_r5;Pirate Shirt
+54487;boots_pirate_buckle_level17_r5;Pirate Buckled Boots
+54502;hat_pirate_male_level17_r5;Pirate Hat
+54503;trousers_pirate01_male_level17_r5;Pirate Trousers
+54504;coat_pirate_male_level17_r5;Pirate Coat
+54505;shirt_pirate01_male_level17_r5;Pirate Shirt
+54573;unique_jacket_pirate_red_level14_r4;Red Pirate Jacket
+54574;unique_tshirt_pirate_black_level14_r4;Black Pirate T-Shirt
+54576;unique_saber_pirate_17_r4;Pirate Saber
+54577;unique_earrings_pirate_17_r4;Pirate Earrings
+54578;unique_clamp_pirate_17_r5;Pirate Hook
+54579;unique_parrot_pirate_19_r5;Pirate Parrot
+54580;unique_patch_pirate_19_r5;Pirate Eyepatch
+54581;unique_trousers_pirate_level19_r5;Pirate Trousers
+54683;[P]Sailingdeck_Pirates;Plan: Sailing Deck
+54684;[P]Gunnerdeck_Pirates;Plan: Gunner Dack
+54688;[Bag_06] XXSmall Ugly Pirate 01;Tiny Pirate Bag
+54689;[Bag_10] Small Ugly Pirate 01;Small Pirate Bag
+54690;[J] ParrotFeathers;Parrot Feathers
+54691;[J] CaptainsLog;Captains Log
+54692;[J] FakeTreasureMap;Fake Treasure Map
+54693;[J] WetTobacco;Wet Tobacco
+54694;[J] BottleOfRum;Bottle of Rum
+54910;[CQI]BadGrogLadle;Bad Grog Sample
+55012;[QI]Pet_Collectable_Item_Curam;Antique Curam Silver Coins
+55013;[QI]Pet_Collectable_Item_Lawford;Antique Lawford Silver Coins
+55014;[QI]Pet_Collectable_Item_Stimato;Antique Stimato Silver Coins
+55028;pet_fairy;Fairy Toy
+55029;pet_bat;Bat Toy
+55030;pet_robot;Robot Toy
+55031;vip_01_lady_accessories01;VIP Stylish Bracelets and Pearl Necklace
+55032;vip_02_lady_accessories01;VIP Stylish Bracelets and Scarf
+55033;vip_01_lady_shades_timlord;VIP Timlord Shades
+55034;vip_02_lady_shades_moodoo;VIP Moodoo Shades
+55035;vip_02_lady_boots_brown01;VIP Brown Knee-high Leather Boots
+55036;vip_01_lady_shoes_black01;VIP Black Red-Heeled High Heels 
+55037;vip_01_lady_jacket_fur01;VIP Faux Fur Jacket
+55038;vip_02_lady_jacket_brown01;VIP Brown Sporty Jacket
+55039;vip_01_lady_top_black01;VIP Black Lace Shirt
+55040;vip_02_lady_top_cream01;VIP Cream Silk Top
+55041;vip_02_lady_skirt_cream02;VIP Cream Silk Skirt
+55042;vip_01_lady_leggins_black01;VIP Black Wetlook Leggins
+55043;vip_01_lady_gloves_black01;VIP Black Leather Gloves
+55046;[QI]_white_sakko;Concierge Jacket
+55048;[QI]_white_trousers;Concierge Trousers
+55071;[P]test_level_waypoints;[P]test_level_waypoints
+55072;vip_01_man_accessories01;VIP Grez Scarf
+55073;vip_01_man_jeans01;VIP Dark Jeans
+55074;vip_01_man_jacket01;VIP Brown Leather Jacket
+55075;vip_01_man_shirt_tie01;VIP Silk Shirt with Tie
+55076;vip_01_man_shoes_black01;VIP Black Leather Boots
+55077;vip_01_man_shades_kurt_langenfels;VIP Kurt Langenfels Shades
+55078;vip_01_man_gloves_brown;VIP Brown Leather Gloves
+55084;concierge_sakko_white;Concierge Jacket
+55085;concierge_trousers_white;Concierge Trousers
+55092;vip_02_man_trousers_cream01;VIP Cream Creased Trousers
+55093;vip_02_man_shirt_cream01;VIP Cream Silk Shirt
+55094;vip_02_man_sakko_cream01;VIP Cream Sports Jacket
+55095;vip_02_man_shades_grant;VIP Grant Shades
+55096;vip_02_man_accessories01;VIP Cravat
+55097;vip_02_man_shoes_brown02;VIP Brown Leather Shoes
+55100;pet_dragon;Dragon Toy
+55184;[J] Chalice;Chalice
+55185;[J] Crystal;Crystal
+55186;[J] DeadRat;Dead Rat
+55187;[J] OldViolin;Old Violin
+55189;[J] Bones;Bones
+55190;[J] Cockroaches;Cockroaches
+55214;promo_gmx01_gloves;GMX Gloves
+55215;promo_webde01_gloves;WEB.DE Gloves
+55236;TBD [Bag_30] Testbag 30 slots;[Bag_30] Testbag 30 slots
+55237;TBD [Bag_32] Testbag 32 slots;[Bag_32] Testbag 32 slots
+55238;TBD [Bag_28] Testbag 28 slots;[Bag_28] Testbag 28 slots
+55239;[Bag_26] XXXLarge Christmas 01;Gigantic Christmas Bag
+55240;II_operahouse_sj_skirt_01;Long Black Dress Skirt
+55241;II_operahouse_sj_top_01;Black Dress Top
+55242;II_operahouse_sj_sakko_01;Black Suit Jacket
+55243;II_operahouse_sj_trousers_01;Black Slimsuit Trousers
+55339;[II]CoveredMarketE_Keycard02;Keycard Maintenance-Area (Covered Market)
+55340;[II]CoveredMarketE_Keycard03;Keycard Antiquary (Covered Market)

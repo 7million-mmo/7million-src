@@ -1,0 +1,93 @@
+{
+  "sector_id": 100336,
+  "scene_name": "vipclub_curamstimatHK_01",
+  "category": "vipclub",
+  "display_name": "Curamstimathk 01",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60033600,
+      "name": "Tournament Final's Referee",
+      "stable_id": 30543,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 214.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1066,
+        "skin": 807,
+        "hair": 1517,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60033601,
+      "name": "Tournament Opener's Referee",
+      "stable_id": 30544,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 53.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 958,
+        "skin": 816,
+        "hair": 1136,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60033602,
+      "name": "Tournament Semi-Final's Referee",
+      "stable_id": 30545,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2033602
+      ],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 189.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1038,
+        "skin": 817,
+        "hair": 1315,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2033602,
+      "stable_id": 33113,
+      "title": "Tournament Semi-Final's Referee has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "curam",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

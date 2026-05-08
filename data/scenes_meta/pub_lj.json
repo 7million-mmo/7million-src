@@ -1,0 +1,113 @@
+{
+  "sector_id": 100264,
+  "scene_name": "pub_lj",
+  "category": "pub",
+  "display_name": "Lj",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60026400,
+      "name": "Booty's Outskirts Recruiter",
+      "stable_id": 54412,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 142.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 993,
+        "skin": 815,
+        "hair": 1538,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60026401,
+      "name": "Booty's Sprawl Greeter",
+      "stable_id": 54413,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026401
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 45.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1057,
+        "skin": 816,
+        "hair": 1375,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60026402,
+      "name": "Booty's Sprawl Recruiter",
+      "stable_id": 54414,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2026402
+      ],
+      "x": -0.55,
+      "y": -1.93,
+      "h": 66.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 814,
+        "hair": 521,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2026401,
+      "stable_id": 33113,
+      "title": "Booty's Sprawl Greeter owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2026402,
+      "stable_id": 33113,
+      "title": "Booty's Sprawl Recruiter owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1998383
+  ]
+}

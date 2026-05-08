@@ -1,0 +1,213 @@
+{
+  "sector_id": 100124,
+  "scene_name": "cc_scene_lawford2",
+  "category": "district",
+  "display_name": "Lawford2",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60012400,
+      "name": "Emily 'Einstein' DeChapelle",
+      "stable_id": 1317,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2012400
+      ],
+      "x": 0.0,
+      "y": 18.0,
+      "h": 52.3,
+      "appearance": {
+        "body_type": 3,
+        "face": 886,
+        "skin": 751,
+        "hair": 1323,
+        "shirt_id": 2369,
+        "legs_id": 2368,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60012401,
+      "name": "Archibald Loach",
+      "stable_id": 1318,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 22.0,
+      "y": -10.0,
+      "h": 297.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 999,
+        "skin": 809,
+        "hair": 1546,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60012402,
+      "name": "Dave 'Pics' Koslowski",
+      "stable_id": 1319,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2012402
+      ],
+      "x": -22.0,
+      "y": -10.0,
+      "h": 284.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1067,
+        "skin": 814,
+        "hair": 1562,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60012403,
+      "name": "Britney Smears",
+      "stable_id": 1320,
+      "role": "vendor",
+      "title_stable_id": 5,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": -22.0,
+      "h": 77.3,
+      "appearance": {
+        "body_type": 3,
+        "face": 859,
+        "skin": 753,
+        "hair": 1324,
+        "shirt_id": 2493,
+        "legs_id": 2447,
+        "shoes_id": 2371
+      }
+    },
+    {
+      "oid": 60012404,
+      "name": "Joey 'Fingers' Arakas",
+      "stable_id": 1321,
+      "role": "vendor",
+      "title_stable_id": 2,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.86,
+      "y": 20.15,
+      "h": 21.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1030,
+        "skin": 815,
+        "hair": 1550,
+        "shirt_id": 2488,
+        "legs_id": 2468,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60012405,
+      "name": "Gilda Vamp",
+      "stable_id": 1322,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2012405
+      ],
+      "x": 21.47,
+      "y": -12.6,
+      "h": 191.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 912,
+        "skin": 753,
+        "hair": 509,
+        "shirt_id": 2446,
+        "legs_id": 2383,
+        "shoes_id": 2484
+      }
+    },
+    {
+      "oid": 60012406,
+      "name": "Stinger Bell",
+      "stable_id": 1323,
+      "role": "vendor",
+      "title_stable_id": 1,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -23.12,
+      "y": -8.79,
+      "h": 317.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1006,
+        "skin": 817,
+        "hair": 1516,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2012400,
+      "stable_id": 33113,
+      "title": "Emily 'Einstein' DeChapelle needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford2 and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2012402,
+      "stable_id": 33113,
+      "title": "Dave 'Pics' Koslowski needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford2 and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2012405,
+      "stable_id": 33113,
+      "title": "Gilda Vamp needs eyes on the streets",
+      "description": "Patrol cc_scene_lawford2 and report any trouble.",
+      "faction": "lawford",
+      "cash_reward": 75,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

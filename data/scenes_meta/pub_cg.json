@@ -1,0 +1,113 @@
+{
+  "sector_id": 100177,
+  "scene_name": "pub_cg",
+  "category": "pub",
+  "display_name": "Cg",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60017700,
+      "name": "Questgiver A",
+      "stable_id": 11803,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 172.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1072,
+        "skin": 809,
+        "hair": 1313,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60017701,
+      "name": "Questgiver B",
+      "stable_id": 11804,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017701
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 307.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1009,
+        "skin": 817,
+        "hair": 479,
+        "shirt_id": 2498,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60017702,
+      "name": "Chen 'Mr. Fixit' Dao",
+      "stable_id": 13590,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2017702
+      ],
+      "x": -0.66,
+      "y": -0.81,
+      "h": 47.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 817,
+        "hair": 1575,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2017701,
+      "stable_id": 33113,
+      "title": "Questgiver B owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2017702,
+      "stable_id": 33113,
+      "title": "Chen 'Mr. Fixit' Dao owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1060798
+  ]
+}

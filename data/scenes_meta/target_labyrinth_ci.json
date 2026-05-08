@@ -1,0 +1,74 @@
+{
+  "sector_id": 100212,
+  "scene_name": "target_labyrinth_ci",
+  "category": "target",
+  "display_name": "Labyrinth Ci",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60021200,
+      "name": "Lump' Adams",
+      "stable_id": 7334,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2021200
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 326.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 975,
+        "skin": 808,
+        "hair": 1528,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60021201,
+      "name": "Lynda Lohan",
+      "stable_id": 7335,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 57.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 884,
+        "skin": 756,
+        "hair": 501,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2021200,
+      "stable_id": 33113,
+      "title": "Lump' Adams has a score to settle",
+      "description": "Hit the target at target_labyrinth_ci.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1998552
+  ]
+}

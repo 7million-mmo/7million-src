@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<Clusters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:///e:/landc/Documentation/Server/ClusterDirectory/ClientResponse.xsd">
+<Cluster Name="Beta-Server" Language="EN" Load="0.10" Address="beta.7m.e-eis.net" Port="2342" IsActive="true"/>
+</Clusters>

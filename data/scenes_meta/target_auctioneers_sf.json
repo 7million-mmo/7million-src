@@ -1,0 +1,75 @@
+{
+  "sector_id": 100243,
+  "scene_name": "target_auctioneers_sf",
+  "category": "target",
+  "display_name": "Auctioneers Sf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60024300,
+      "name": "Jonny Nail",
+      "stable_id": 7331,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2024300
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 45.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 985,
+        "skin": 812,
+        "hair": 1572,
+        "shirt_id": 2467,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60024301,
+      "name": "Lucien Fox",
+      "stable_id": 7332,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 113.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1047,
+        "skin": 813,
+        "hair": 1449,
+        "shirt_id": 2498,
+        "legs_id": 2468,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2024300,
+      "stable_id": 33113,
+      "title": "Jonny Nail has a score to settle",
+      "description": "Hit the target at target_auctioneers_sf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1819977,
+    1819978
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100187,
+  "scene_name": "pub_le",
+  "category": "pub",
+  "display_name": "Le",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60018700,
+      "name": "Powder Monkey",
+      "stable_id": 54430,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018700
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 204.5,
+      "appearance": {
+        "body_type": 0,
+        "face": 1036,
+        "skin": 811,
+        "hair": 1535,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60018701,
+      "name": "Quartermaster Hornswoggle",
+      "stable_id": 54431,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018701
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 163.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1034,
+        "skin": 807,
+        "hair": 457,
+        "shirt_id": 2467,
+        "legs_id": 2468,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60018702,
+      "name": "Master Gibbet",
+      "stable_id": 54531,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -4.43,
+      "y": -3.81,
+      "h": 240.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 2453,
+        "skin": 814,
+        "hair": 1244,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018700,
+      "stable_id": 33113,
+      "title": "Powder Monkey owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2018701,
+      "stable_id": 33113,
+      "title": "Quartermaster Hornswoggle owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "lawford",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1091464
+  ]
+}

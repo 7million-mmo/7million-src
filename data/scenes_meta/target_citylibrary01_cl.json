@@ -1,0 +1,74 @@
+{
+  "sector_id": 100070,
+  "scene_name": "target_citylibrary01_cl",
+  "category": "target",
+  "display_name": "Citylibrary01 Cl",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60007000,
+      "name": "Maria Lopez",
+      "stable_id": 1330,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 41.6,
+      "appearance": {
+        "body_type": 3,
+        "face": 882,
+        "skin": 752,
+        "hair": 506,
+        "shirt_id": 2464,
+        "legs_id": 2447,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60007001,
+      "name": "Jane Galliano",
+      "stable_id": 1331,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2007001
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 241.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 917,
+        "skin": 758,
+        "hair": 466,
+        "shirt_id": 2382,
+        "legs_id": 2490,
+        "shoes_id": 2448
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2007001,
+      "stable_id": 33113,
+      "title": "Jane Galliano has a score to settle",
+      "description": "Hit the target at target_citylibrary01_cl.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643764
+  ]
+}

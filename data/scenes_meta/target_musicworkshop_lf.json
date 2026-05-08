@@ -1,0 +1,74 @@
+{
+  "sector_id": 100181,
+  "scene_name": "target_musicworkshop_lf",
+  "category": "target",
+  "display_name": "Musicworkshop Lf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60018100,
+      "name": "Mario Mullet",
+      "stable_id": 7337,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2018100
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 1.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1072,
+        "skin": 808,
+        "hair": 1566,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60018101,
+      "name": "Martin 'Bull' O'Connor",
+      "stable_id": 7338,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 253.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 974,
+        "skin": 816,
+        "hair": 1534,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2018100,
+      "stable_id": 33113,
+      "title": "Mario Mullet has a score to settle",
+      "description": "Hit the target at target_musicworkshop_lf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1232671
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "sector_id": 100344,
+  "scene_name": "vipclub_lmn",
+  "category": "vipclub",
+  "display_name": "Lmn",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60034400,
+      "name": "Red O'Dare",
+      "stable_id": 1352,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 319.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 1069,
+        "skin": 816,
+        "hair": 1573,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60034401,
+      "name": "Lucky Eddie",
+      "stable_id": 1354,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 280.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 811,
+        "hair": 479,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60034402,
+      "name": "Shirley 'Reborn' McLane",
+      "stable_id": 1356,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2034402
+      ],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 317.0,
+      "appearance": {
+        "body_type": 3,
+        "face": 765,
+        "skin": 757,
+        "hair": 1145,
+        "shirt_id": 2382,
+        "legs_id": 2368,
+        "shoes_id": 2484
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034402,
+      "stable_id": 33113,
+      "title": "Shirley 'Reborn' McLane has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "shared",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2778914,
+    2778915,
+    2780175
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "sector_id": 100340,
+  "scene_name": "vipclub_stimato",
+  "category": "vipclub",
+  "display_name": "Stimato",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60034000,
+      "name": "Sister Diolaim CM",
+      "stable_id": 50797,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2034000
+      ],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 145.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1068,
+        "skin": 808,
+        "hair": 456,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60034001,
+      "name": "Sister Diolaim CN",
+      "stable_id": 50798,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 108.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1029,
+        "skin": 808,
+        "hair": 1139,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60034002,
+      "name": "Barkeeper LM",
+      "stable_id": 50799,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 102.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 807,
+        "hair": 1138,
+        "shirt_id": 2488,
+        "legs_id": 2367,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2034000,
+      "stable_id": 33113,
+      "title": "Sister Diolaim CM has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "stimato",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

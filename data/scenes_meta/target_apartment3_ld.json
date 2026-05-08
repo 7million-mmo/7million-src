@@ -1,0 +1,74 @@
+{
+  "sector_id": 100163,
+  "scene_name": "target_apartment3_ld",
+  "category": "target",
+  "display_name": "Apartment3 Ld",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60016300,
+      "name": "Joey 'Fingers' Arakas",
+      "stable_id": 1321,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2016300
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 26.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 969,
+        "skin": 817,
+        "hair": 489,
+        "shirt_id": 2498,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60016301,
+      "name": "Gilda Vamp",
+      "stable_id": 1322,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "F",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 105.7,
+      "appearance": {
+        "body_type": 3,
+        "face": 762,
+        "skin": 753,
+        "hair": 1465,
+        "shirt_id": 2464,
+        "legs_id": 2490,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2016300,
+      "stable_id": 33113,
+      "title": "Joey 'Fingers' Arakas has a score to settle",
+      "description": "Hit the target at target_apartment3_ld.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1040978
+  ]
+}

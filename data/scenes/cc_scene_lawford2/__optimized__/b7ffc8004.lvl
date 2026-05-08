@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_7ffc8004' '' StaticModel 'data/scenes/cc_scene_lawford2/__optimized__/collision_7ffc8004.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8004_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8004_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}

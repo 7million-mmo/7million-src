@@ -1,0 +1,113 @@
+{
+  "sector_id": 100282,
+  "scene_name": "pub_ck",
+  "category": "pub",
+  "display_name": "Ck",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60028200,
+      "name": "Shirley 'Reborn' McLane",
+      "stable_id": 1356,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2028200
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 9.4,
+      "appearance": {
+        "body_type": 3,
+        "face": 773,
+        "skin": 757,
+        "hair": 1394,
+        "shirt_id": 2493,
+        "legs_id": 2368,
+        "shoes_id": 2371
+      }
+    },
+    {
+      "oid": 60028201,
+      "name": "Shane 'No-Tooth' McGowan",
+      "stable_id": 1357,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2028201
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 14.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1043,
+        "skin": 814,
+        "hair": 1428,
+        "shirt_id": 2475,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60028202,
+      "name": "Sailor O Donell",
+      "stable_id": 1358,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -0.57,
+      "y": -3.61,
+      "h": 104.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 2453,
+        "skin": 811,
+        "hair": 1137,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2028200,
+      "stable_id": 33113,
+      "title": "Shirley 'Reborn' McLane owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2028201,
+      "stable_id": 33113,
+      "title": "Shane 'No-Tooth' McGowan owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "curam",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2263803
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "sector_id": 100259,
+  "scene_name": "hub_stimato_p",
+  "category": "hub",
+  "display_name": "Stimato P",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60025900,
+      "name": "Lawford Referee",
+      "stable_id": 33108,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025900
+      ],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 303.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1066,
+        "skin": 809,
+        "hair": 1446,
+        "shirt_id": 2467,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60025901,
+      "name": "Master Of The Tournament",
+      "stable_id": 33109,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 83.1,
+      "appearance": {
+        "body_type": 0,
+        "face": 982,
+        "skin": 816,
+        "hair": 1572,
+        "shirt_id": 2488,
+        "legs_id": 2476,
+        "shoes_id": 2469
+      }
+    },
+    {
+      "oid": 60025902,
+      "name": "Stimato Referee",
+      "stable_id": 33110,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2025902
+      ],
+      "x": 10.35,
+      "y": 3.95,
+      "h": 268.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1057,
+        "skin": 814,
+        "hair": 1247,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2025900,
+      "stable_id": 33113,
+      "title": "Help Lawford Referee clear the corner",
+      "description": "Run an errand at hub_stimato_p.",
+      "faction": "stimato",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2025902,
+      "stable_id": 33113,
+      "title": "Help Stimato Referee clear the corner",
+      "description": "Run an errand at hub_stimato_p.",
+      "faction": "stimato",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2544143,
+    2544144,
+    2602485,
+    2615785,
+    2617800,
+    2636397,
+    2636398,
+    2636399,
+    2641598,
+    2683370,
+    2722290,
+    2730315
+  ]
+}

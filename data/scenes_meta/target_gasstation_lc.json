@@ -1,0 +1,74 @@
+{
+  "sector_id": 100103,
+  "scene_name": "target_gasstation_lc",
+  "category": "target",
+  "display_name": "Gasstation Lc",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60010300,
+      "name": "Joey Hammer",
+      "stable_id": 7329,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 335.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 1064,
+        "skin": 815,
+        "hair": 527,
+        "shirt_id": 2498,
+        "legs_id": 2487,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60010301,
+      "name": "Jolina 'Angel' Gardner",
+      "stable_id": 7330,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2010301
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 220.5,
+      "appearance": {
+        "body_type": 3,
+        "face": 899,
+        "skin": 752,
+        "hair": 1393,
+        "shirt_id": 2493,
+        "legs_id": 2368,
+        "shoes_id": 2371
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2010301,
+      "stable_id": 33113,
+      "title": "Jolina 'Angel' Gardner has a score to settle",
+      "description": "Hit the target at target_gasstation_lc.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1091410
+  ]
+}

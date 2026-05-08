@@ -1,0 +1,74 @@
+{
+  "sector_id": 100301,
+  "scene_name": "target_casinoroyale_wing02",
+  "category": "target",
+  "display_name": "Casinoroyale Wing02",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60030100,
+      "name": "Curam male",
+      "stable_id": 53620,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 344.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 984,
+        "skin": 814,
+        "hair": 1548,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60030101,
+      "name": "Stimato male",
+      "stable_id": 53624,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2030101
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 80.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1053,
+        "skin": 816,
+        "hair": 1140,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2030101,
+      "stable_id": 33113,
+      "title": "Stimato male has a score to settle",
+      "description": "Hit the target at target_casinoroyale_wing02.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2712364
+  ]
+}

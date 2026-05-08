@@ -1,0 +1,74 @@
+{
+  "sector_id": 100060,
+  "scene_name": "target_mausoleum_cn",
+  "category": "target",
+  "display_name": "Mausoleum Cn",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60006000,
+      "name": "Little Angelo",
+      "stable_id": 25317,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2006000
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 336.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1061,
+        "skin": 815,
+        "hair": 1443,
+        "shirt_id": 2475,
+        "legs_id": 2468,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60006001,
+      "name": "Bepi Bacchus",
+      "stable_id": 25796,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 251.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1013,
+        "skin": 812,
+        "hair": 1550,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2006000,
+      "stable_id": 33113,
+      "title": "Little Angelo has a score to settle",
+      "description": "Hit the target at target_mausoleum_cn.",
+      "faction": "curam",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643766
+  ]
+}

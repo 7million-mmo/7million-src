@@ -1,0 +1,74 @@
+{
+  "sector_id": 100066,
+  "scene_name": "target_casino1_lg",
+  "category": "target",
+  "display_name": "Casino1 Lg",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60006600,
+      "name": "Tiziano 'Tiny Tim' Mazzanti",
+      "stable_id": 48703,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2006600
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 315.0,
+      "appearance": {
+        "body_type": 0,
+        "face": 956,
+        "skin": 812,
+        "hair": 1563,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60006601,
+      "name": "Chrissy's Henchwoman",
+      "stable_id": 48937,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 300.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 1025,
+        "skin": 808,
+        "hair": 1535,
+        "shirt_id": 2475,
+        "legs_id": 2387,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2006600,
+      "stable_id": 33113,
+      "title": "Tiziano 'Tiny Tim' Mazzanti has a score to settle",
+      "description": "Hit the target at target_casino1_lg.",
+      "faction": "lawford",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1229650
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sector_id": 100307,
+  "scene_name": "pub_sn",
+  "category": "pub",
+  "display_name": "Sn",
+  "faction": "stimato",
+  "npcs": [
+    {
+      "oid": 60030700,
+      "name": "Anastasia Jolie",
+      "stable_id": 34617,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2030700
+      ],
+      "x": -3.0,
+      "y": -3.0,
+      "h": 293.3,
+      "appearance": {
+        "body_type": 0,
+        "face": 1047,
+        "skin": 811,
+        "hair": 1398,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    },
+    {
+      "oid": 60030701,
+      "name": "Megan Foxx",
+      "stable_id": 34619,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "F",
+      "quest_ids": [
+        2030701
+      ],
+      "x": 4.0,
+      "y": 2.0,
+      "h": 245.3,
+      "appearance": {
+        "body_type": 3,
+        "face": 887,
+        "skin": 754,
+        "hair": 1463,
+        "shirt_id": 2369,
+        "legs_id": 2368,
+        "shoes_id": 2448
+      }
+    },
+    {
+      "oid": 60030702,
+      "name": "Sal's Driver",
+      "stable_id": 34627,
+      "role": "vendor",
+      "title_stable_id": 6,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -1.27,
+      "y": -3.78,
+      "h": 114.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 985,
+        "skin": 812,
+        "hair": 1311,
+        "shirt_id": 2498,
+        "legs_id": 2387,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2030700,
+      "stable_id": 33113,
+      "title": "Anastasia Jolie owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": true,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2030701,
+      "stable_id": 33113,
+      "title": "Megan Foxx owes a favour",
+      "description": "Settle a small debt at the bar.",
+      "faction": "stimato",
+      "cash_reward": 40,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2644403
+  ]
+}

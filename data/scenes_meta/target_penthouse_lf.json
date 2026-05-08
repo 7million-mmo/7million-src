@@ -1,0 +1,74 @@
+{
+  "sector_id": 100192,
+  "scene_name": "target_penthouse_lf",
+  "category": "target",
+  "display_name": "Penthouse Lf",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60019200,
+      "name": "Orabella 'Odds' Docente HQ",
+      "stable_id": 51856,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2019200
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 88.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 967,
+        "skin": 807,
+        "hair": 1315,
+        "shirt_id": 2475,
+        "legs_id": 2367,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60019201,
+      "name": "Dante Pacini HQ",
+      "stable_id": 51857,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 83.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 981,
+        "skin": 814,
+        "hair": 1419,
+        "shirt_id": 2475,
+        "legs_id": 2496,
+        "shoes_id": 2469
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2019200,
+      "stable_id": 33113,
+      "title": "Orabella 'Odds' Docente HQ has a score to settle",
+      "description": "Hit the target at target_penthouse_lf.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1232239
+  ]
+}

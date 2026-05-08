@@ -1,0 +1,74 @@
+{
+  "sector_id": 100292,
+  "scene_name": "target_nightclub1_ln",
+  "category": "target",
+  "display_name": "Nightclub1 Ln",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60029200,
+      "name": "Questgiver B",
+      "stable_id": 11804,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2029200
+      ],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 113.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1072,
+        "skin": 807,
+        "hair": 1314,
+        "shirt_id": 2498,
+        "legs_id": 2476,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60029201,
+      "name": "Chen 'Mr. Fixit' Dao",
+      "stable_id": 13590,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 51.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1028,
+        "skin": 817,
+        "hair": 1568,
+        "shirt_id": 2467,
+        "legs_id": 2367,
+        "shoes_id": 2388
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2029200,
+      "stable_id": 33113,
+      "title": "Questgiver B has a score to settle",
+      "description": "Hit the target at target_nightclub1_ln.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    2643760
+  ]
+}

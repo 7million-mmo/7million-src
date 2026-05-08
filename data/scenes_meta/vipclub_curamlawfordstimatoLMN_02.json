@@ -1,0 +1,93 @@
+{
+  "sector_id": 100334,
+  "scene_name": "vipclub_curamlawfordstimatoLMN_02",
+  "category": "vipclub",
+  "display_name": "Curamlawfordstimatolmn 02",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60033400,
+      "name": "Paolo 'Paulie' DiNero",
+      "stable_id": 25814,
+      "role": "vendor",
+      "title_stable_id": 9,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 6.0,
+      "h": 69.4,
+      "appearance": {
+        "body_type": 0,
+        "face": 968,
+        "skin": 816,
+        "hair": 1574,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60033401,
+      "name": "Roberto 'Nose' Ferella",
+      "stable_id": 25815,
+      "role": "trainer",
+      "title_stable_id": 4,
+      "gender": "M",
+      "quest_ids": [],
+      "x": -6.0,
+      "y": -3.0,
+      "h": 86.8,
+      "appearance": {
+        "body_type": 0,
+        "face": 1009,
+        "skin": 809,
+        "hair": 1535,
+        "shirt_id": 2475,
+        "legs_id": 2476,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60033402,
+      "name": "Roxanne 'Letters' Amoretti",
+      "stable_id": 25816,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2033402
+      ],
+      "x": 6.0,
+      "y": -3.0,
+      "h": 237.9,
+      "appearance": {
+        "body_type": 0,
+        "face": 1041,
+        "skin": 812,
+        "hair": 457,
+        "shirt_id": 2488,
+        "legs_id": 2487,
+        "shoes_id": 2479
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2033402,
+      "stable_id": 33113,
+      "title": "Roxanne 'Letters' Amoretti has a discreet job",
+      "description": "Handle a private matter for the club.",
+      "faction": "curam",
+      "cash_reward": 120,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}

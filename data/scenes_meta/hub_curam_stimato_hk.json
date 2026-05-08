@@ -1,0 +1,141 @@
+{
+  "sector_id": 100273,
+  "scene_name": "hub_curam_stimato_hk",
+  "category": "hub",
+  "display_name": "Curam Stimato Hk",
+  "faction": "curam",
+  "npcs": [
+    {
+      "oid": 60027300,
+      "name": "Gamona Lady C",
+      "stable_id": 27931,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 12.0,
+      "y": 4.0,
+      "h": 62.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1067,
+        "skin": 814,
+        "hair": 1429,
+        "shirt_id": 2467,
+        "legs_id": 2387,
+        "shoes_id": 2489
+      }
+    },
+    {
+      "oid": 60027301,
+      "name": "Benedetta 'Black Betty' D'Alimonte",
+      "stable_id": 27950,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027301
+      ],
+      "x": -12.0,
+      "y": -4.0,
+      "h": 289.6,
+      "appearance": {
+        "body_type": 0,
+        "face": 1056,
+        "skin": 814,
+        "hair": 495,
+        "shirt_id": 2467,
+        "legs_id": 2476,
+        "shoes_id": 2388
+      }
+    },
+    {
+      "oid": 60027302,
+      "name": "Speakeasy' Mancini",
+      "stable_id": 27951,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2027302
+      ],
+      "x": 10.54,
+      "y": 1.69,
+      "h": 212.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 959,
+        "skin": 808,
+        "hair": 1135,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2027301,
+      "stable_id": 33113,
+      "title": "Help Benedetta 'Black Betty' D'Alimonte clear the corner",
+      "description": "Run an errand at hub_curam_stimato_hk.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2027302,
+      "stable_id": 33113,
+      "title": "Help Speakeasy' Mancini clear the corner",
+      "description": "Run an errand at hub_curam_stimato_hk.",
+      "faction": "curam",
+      "cash_reward": 50,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": [
+    1147496,
+    1147497,
+    2113417,
+    2132934,
+    2132942,
+    2135704,
+    2142431,
+    2148497,
+    2148499,
+    2153935,
+    2153936,
+    2284641,
+    2284642,
+    2306657,
+    2306658,
+    2334607,
+    2334608,
+    2334609,
+    2334613,
+    2644447,
+    2644448,
+    2648999,
+    2649318,
+    2649319,
+    2649320,
+    2649321,
+    2649322,
+    2780333,
+    2783478
+  ]
+}

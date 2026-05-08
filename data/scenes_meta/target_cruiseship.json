@@ -1,0 +1,72 @@
+{
+  "sector_id": 100329,
+  "scene_name": "target_cruiseship",
+  "category": "target",
+  "display_name": "Cruiseship",
+  "faction": "shared",
+  "npcs": [
+    {
+      "oid": 60032900,
+      "name": "Sal's Driver",
+      "stable_id": 34627,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 0.0,
+      "y": 8.0,
+      "h": 238.7,
+      "appearance": {
+        "body_type": 0,
+        "face": 1014,
+        "skin": 816,
+        "hair": 1520,
+        "shirt_id": 2488,
+        "legs_id": 2387,
+        "shoes_id": 2372
+      }
+    },
+    {
+      "oid": 60032901,
+      "name": "Andrea 'Agita' Bellaci",
+      "stable_id": 34628,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2032901
+      ],
+      "x": 8.0,
+      "y": -4.0,
+      "h": 12.2,
+      "appearance": {
+        "body_type": 0,
+        "face": 1047,
+        "skin": 817,
+        "hair": 477,
+        "shirt_id": 2488,
+        "legs_id": 2496,
+        "shoes_id": 2372
+      }
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2032901,
+      "stable_id": 33113,
+      "title": "Andrea 'Agita' Bellaci has a score to settle",
+      "description": "Hit the target at target_cruiseship.",
+      "faction": "shared",
+      "cash_reward": 90,
+      "skill_required": 1,
+      "is_repeatable": false,
+      "is_daily": false,
+      "is_social": false,
+      "suggested_players": 1,
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "inbound_portals": []
+}
