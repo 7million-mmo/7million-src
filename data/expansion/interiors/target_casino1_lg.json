@@ -1,0 +1,819 @@
+{
+  "_comment": "Floorplan for 'Coconuts Casino' (canonical stub sector target_casino1_lg / 100066; door names gameobjectName 11078/11079 and inbound portal oid 1229650 are canonical). The door sits on the gold-window casino frontage right beside the Lawford spawn (facade x=-1, normal -X, y 15..39; render-verified). Built by tools/expansion/interior_builder.py with kit_lawford_casino.",
+  "sector_id": 100066,
+  "scene_name": "target_casino1_lg",
+  "display_name": "Coconuts Casino",
+  "kit": "kit_lawford_casino",
+  "wall_thickness": 0.4,
+  "outer": {
+    "sector_id": 100124,
+    "scene_name": "cc_scene_lawford2",
+    "_facade": "casino frontage east of spawn: two 12-unit collision segments at x=-1 (normal -X), y 15..27 and 27..39, 7.5 high; door on the pilaster line y=27",
+    "door": {
+      "x": -0.75,
+      "y": 27.0,
+      "z": 0.0,
+      "h": 270.0,
+      "piece": "door_leaf_double_4x5",
+      "frame": false
+    },
+    "sign": {
+      "x": -0.9,
+      "y": 27.0,
+      "z": 5.6,
+      "h": 270.0,
+      "piece": "sign_neon_4x1"
+    },
+    "dressing": [
+      {
+        "piece": "rope_barrier_4",
+        "x": -3.5,
+        "y": 21.5,
+        "z": 0.0,
+        "h": 0.0,
+        "_why": "flanking queue rail, parallel to the facade, clear of the door"
+      },
+      {
+        "piece": "rope_barrier_4",
+        "x": -3.5,
+        "y": 32.5,
+        "z": 0.0,
+        "h": 0.0
+      }
+    ],
+    "exit_spawn": {
+      "pos": [
+        -5.0,
+        27.0,
+        0.0
+      ],
+      "h": 90.0
+    }
+  },
+  "entry_spawn": {
+    "pos": [
+      0.0,
+      3.0,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 1229650,
+    "exit": 90100066
+  },
+  "text_ids": {
+    "enter": 11078,
+    "exit": 11079
+  },
+  "lighting": {
+    "ambient": [
+      0.32,
+      0.26,
+      0.24
+    ],
+    "lamp_color": [
+      1.0,
+      0.86,
+      0.62
+    ],
+    "auto_room_light": true,
+    "extra": [
+      {
+        "pos": [
+          -9.0,
+          14.0,
+          8.0
+        ],
+        "color": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "intensity": 0.7,
+        "radius": 12,
+        "_note": "pink neon spill over the slot bank"
+      },
+      {
+        "pos": [
+          9.0,
+          14.0,
+          8.0
+        ],
+        "color": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "intensity": 0.7,
+        "radius": 12
+      },
+      {
+        "pos": [
+          0.0,
+          26.0,
+          8.0
+        ],
+        "color": [
+          1.0,
+          0.9,
+          0.7
+        ],
+        "intensity": 1.0,
+        "radius": 14,
+        "_note": "stage wash"
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "hall",
+      "x0": -16.0,
+      "y0": 0.0,
+      "x1": 16.0,
+      "y1": 30.0,
+      "height": 9.0,
+      "wall": "wall_panel",
+      "skirting": "vinyl_red",
+      "cornice": "cornice_vegas",
+      "floor": "floor_carpet",
+      "ceiling": "wall_blue",
+      "light_intensity": 1.0
+    },
+    {
+      "id": "bar",
+      "x0": 16.4,
+      "y0": 4.0,
+      "x1": 26.0,
+      "y1": 18.0,
+      "height": 6.5,
+      "wall": "wall_cream",
+      "skirting": "wall_trim",
+      "cornice": "cornice_chrome",
+      "floor": "floor_checker",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    },
+    {
+      "id": "cashier",
+      "x0": -26.0,
+      "y0": 4.0,
+      "x1": -16.4,
+      "y1": 12.0,
+      "height": 6.0,
+      "wall": "wall_concrete",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_tile",
+      "ceiling": "wall_light",
+      "light_intensity": 0.8
+    },
+    {
+      "id": "vip",
+      "x0": -26.0,
+      "y0": 14.0,
+      "x1": -16.4,
+      "y1": 26.0,
+      "height": 6.5,
+      "wall": "wall_panel",
+      "skirting": "vinyl_red",
+      "cornice": "cornice_vegas",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_blue",
+      "light_intensity": 0.8
+    },
+    {
+      "id": "backstage",
+      "x0": -8.0,
+      "y0": 30.4,
+      "x1": 8.0,
+      "y1": 36.0,
+      "height": 6.0,
+      "wall": "wall_old_white_worn",
+      "skirting": "wall_trim",
+      "cornice": null,
+      "floor": "floor_concrete_worn",
+      "ceiling": "wall_light",
+      "light_intensity": 0.6
+    }
+  ],
+  "openings": [
+    {
+      "rooms": [
+        "hall",
+        "bar"
+      ],
+      "at": 11.0,
+      "width": 4.0,
+      "height": 5.5,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "hall",
+        "cashier"
+      ],
+      "at": 8.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "hall",
+        "vip"
+      ],
+      "at": 20.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "hall",
+        "backstage"
+      ],
+      "at": -6.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    }
+  ],
+  "portals": [
+    {
+      "name": "exit_lawford",
+      "room": "hall",
+      "side": "S",
+      "at": 0.0,
+      "width": 4.0,
+      "height": 5.0,
+      "piece": "door_leaf_double_4x5",
+      "oid_key": "exit",
+      "text_key": "exit",
+      "dest_sector_id": 100124
+    }
+  ],
+  "objects": [
+    {
+      "name": "slot_jackpot",
+      "oid": 70040021,
+      "kind": "minigame",
+      "minigame": "codecracker",
+      "text_id": 40005,
+      "piece": "slot_machine_1x1x4",
+      "x": -9.0,
+      "y": 13.0,
+      "z": 0.0,
+      "h": 90.0,
+      "duration_s": 120,
+      "_why": "quest 2040004 'House Edge' bit 0 — the progressive machine at the end of the west slot bank"
+    }
+  ],
+  "props": [
+    {
+      "piece": "casino_pillar_1p2x9",
+      "x": -8.0,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "casino_pillar_1p2x9",
+      "x": 8.0,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "casino_pillar_1p2x9",
+      "x": -8.0,
+      "y": 22.0,
+      "h": 0
+    },
+    {
+      "piece": "casino_pillar_1p2x9",
+      "x": 8.0,
+      "y": 22.0,
+      "h": 0
+    },
+    {
+      "piece": "chandelier_3x3",
+      "x": 0.0,
+      "y": 8.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "chandelier_3x3",
+      "x": 0.0,
+      "y": 16.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "chandelier_3x3",
+      "x": 0.0,
+      "y": 24.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -12.0,
+      "y": 6.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 12.0,
+      "y": 6.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -12.0,
+      "y": 24.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 12.0,
+      "y": 24.0,
+      "z": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -9.0,
+      "y": 10.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -9.0,
+      "y": 11.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -9.0,
+      "y": 12.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -11.2,
+      "y": 10.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -11.2,
+      "y": 11.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -11.2,
+      "y": 12.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": -11.2,
+      "y": 13.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 9.0,
+      "y": 10.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 9.0,
+      "y": 11.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 9.0,
+      "y": 12.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 9.0,
+      "y": 13.0,
+      "h": 270
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 11.2,
+      "y": 10.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 11.2,
+      "y": 11.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 11.2,
+      "y": 12.0,
+      "h": 90
+    },
+    {
+      "piece": "slot_machine_1x1x4",
+      "x": 11.2,
+      "y": 13.0,
+      "h": 90
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -7.8,
+      "y": 10.0,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -7.8,
+      "y": 12.0,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 7.8,
+      "y": 11.0,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 7.8,
+      "y": 13.0,
+      "h": 0
+    },
+    {
+      "piece": "card_table_4x2p4",
+      "x": -4.0,
+      "y": 18.0,
+      "h": 180
+    },
+    {
+      "piece": "card_table_4x2p4",
+      "x": 4.0,
+      "y": 18.0,
+      "h": 180
+    },
+    {
+      "piece": "roulette_table_6x2p6",
+      "x": 0.0,
+      "y": 12.5,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -5.2,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -4.0,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -2.8,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 2.8,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 4.0,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 5.2,
+      "y": 16.2,
+      "h": 0
+    },
+    {
+      "piece": "stage_platform_8x4",
+      "x": 0.0,
+      "y": 27.5,
+      "h": 0
+    },
+    {
+      "piece": "rope_barrier_4",
+      "x": -6.0,
+      "y": 24.8,
+      "h": 0
+    },
+    {
+      "piece": "rope_barrier_4",
+      "x": 6.0,
+      "y": 24.8,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": -15.0,
+      "y": 1.0,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": 15.0,
+      "y": 1.0,
+      "h": 0
+    },
+    {
+      "piece": "bar_counter_8x1p2",
+      "x": 21.0,
+      "y": 16.5,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 18.5,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 20.0,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 21.5,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": 23.0,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": 19.0,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 19.0,
+      "y": 6.5,
+      "h": 180
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 19.0,
+      "y": 9.5,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": 23.5,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 23.5,
+      "y": 6.5,
+      "h": 180
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 23.5,
+      "y": 9.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 21.0,
+      "y": 11.0,
+      "z": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "cashier_cage_4x1p2",
+      "x": -21.2,
+      "y": 10.5,
+      "h": 0
+    },
+    {
+      "piece": "strongbox_1x1",
+      "x": -24.5,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -21.2,
+      "y": 8.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "card_table_4x2p4",
+      "x": -21.2,
+      "y": 20.0,
+      "h": 180
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -22.4,
+      "y": 18.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -21.2,
+      "y": 18.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -20.0,
+      "y": 18.2,
+      "h": 0
+    },
+    {
+      "piece": "bench_3x1",
+      "x": -24.0,
+      "y": 25.4,
+      "h": 0
+    },
+    {
+      "piece": "chandelier_3x3",
+      "x": -21.2,
+      "y": 20.0,
+      "z": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": -4.0,
+      "y": 33.0,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": -4.0,
+      "y": 31.5,
+      "h": 180
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 4.0,
+      "y": 35.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 0.0,
+      "y": 33.0,
+      "z": 6.0,
+      "h": 0
+    }
+  ],
+  "npcs": [
+    {
+      "oid": 60006600,
+      "name": "Tiziano 'Tiny Tim' Mazzanti",
+      "role": "quest_giver",
+      "x": 0.0,
+      "y": 21.5,
+      "h": 180.0,
+      "_where": "pit boss between the card tables",
+      "quest_ids": [
+        2006600,
+        2040004
+      ]
+    },
+    {
+      "oid": 60006601,
+      "name": "Chrissy's Henchwoman",
+      "role": "vendor",
+      "x": 21.0,
+      "y": 17.7,
+      "h": 180.0,
+      "_where": "behind the bar"
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2040004,
+      "stable_id": 40102,
+      "title": "House Edge",
+      "description": "Crack the progressive slot machine, then square up with the bartender.",
+      "faction": "lawford",
+      "cash_reward": 250,
+      "skill_required": 1,
+      "objectives": [
+        {
+          "flag": 40013,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "solve",
+              "object": 70040021
+            },
+            {
+              "type": "talk",
+              "npc": 60006601
+            }
+          ]
+        }
+      ],
+      "reward_items": [
+        {
+          "stable_id": 6018,
+          "price": 25,
+          "rarity": 2,
+          "icon_id": 101658,
+          "item_type": 5
+        }
+      ],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "texts": [
+    {
+      "topic": "gameobjectName",
+      "id": 40005,
+      "key": "target_casino1_lg",
+      "eng": "Progressive Slot Machine",
+      "ger": "Jackpot-Spielautomat"
+    },
+    {
+      "topic": "quest",
+      "id": "",
+      "key": "40102.title",
+      "eng": "House Edge",
+      "ger": "Der Hausvorteil"
+    },
+    {
+      "topic": "quest",
+      "id": "",
+      "key": "40102.description",
+      "eng": "Tiny Tim, pit boss, at your service. See that progressive at the end of the west bank? It's been eating Chrissy's regulars alive all week and I want to know why. Crack its code panel, and when you've got the readout, go tell the lady behind the bar what you found. She pours for the house - she'll know what it means.",
+      "ger": "Tiny Tim, Pit Boss, zu Ihren Diensten. Siehst du den Jackpot-Automaten am Ende der Westreihe? Der frisst seit einer Woche Chrissys Stammgäste bei lebendigem Leib, und ich will wissen, warum. Knack sein Code-Panel, und wenn du die Anzeige hast, sag der Dame hinter der Bar, was du gefunden hast. Sie schenkt fürs Haus aus - sie weiß, was es bedeutet."
+    },
+    {
+      "topic": "quest",
+      "id": "",
+      "key": "40102.objective",
+      "eng": "Crack the progressive slot machine in the west slot bank, then speak with Chrissy's Henchwoman at the bar.",
+      "ger": "Knacke den Jackpot-Spielautomaten in der Westreihe und sprich dann mit Chrissys Handlangerin an der Bar."
+    },
+    {
+      "topic": "quest",
+      "id": "",
+      "key": "40102.completion",
+      "eng": "Rigged from the inside, huh? Somebody on my floor is skimming. You did good, kid - here's a stack of the house chips they were feeding it. Don't spend them all in one machine.",
+      "ger": "Von innen manipuliert, was? Jemand auf meiner Etage zweigt ab. Gut gemacht, Kleiner - hier ist ein Stapel der Hauschips, mit denen sie ihn gefüttert haben. Verspiel sie nicht alle an einem Automaten."
+    },
+    {
+      "topic": "flag",
+      "id": "",
+      "key": "40102.40013",
+      "eng": "Find out why the progressive pays out.",
+      "ger": "Finde heraus, warum der Jackpot auszahlt."
+    },
+    {
+      "topic": "flag",
+      "id": "",
+      "key": "40102.40013.0",
+      "eng": "Crack the progressive slot machine's code panel.",
+      "ger": "Knacke das Code-Panel des Jackpot-Automaten."
+    },
+    {
+      "topic": "flag",
+      "id": "",
+      "key": "40102.40013.1",
+      "eng": "Report to Chrissy's Henchwoman at the bar.",
+      "ger": "Melde dich bei Chrissys Handlangerin an der Bar."
+    }
+  ]
+}

@@ -50,7 +50,7 @@ from client.libs.network.ProtocolDatatypes import (
     Array,
 )
 
-from server import config, db, quests, minigames, world_npcs, vendor_catalog
+from server import config, db, quests, minigames, world_npcs, vendor_catalog, objectives
 from server.handlers import (
     Session,
     GAME_HANDLERS,
@@ -226,15 +226,42 @@ async def _move_to_sector(session: Session, new_sector_id: int) -> None:
 def _quest_state_map(avatar_oid: int) -> dict[int, int]:
     """Map ``quest_id -> raw state byte`` for one avatar.
 
-    We treat any accepted quest as ``QS_ReadyForCompletion`` (no in-world
-    objectives are wired yet — see ``_send_quest_log``). Quests that are
-    not in the DB at all are absent from the map (= "offered, not yet
-    accepted").
+    Quests with ``objectives`` are ``QS_InProgress`` until every flag bit is
+    set; objective-less quests are ``QS_ReadyForCompletion`` right away.
+    Quests not in the DB are absent (= "offered, not yet accepted").
     """
     return {
-        int(r["quest_id"]): P.QS_ReadyForCompletion
-        for r in db.quests_of(int(avatar_oid))
+        qid: objectives.state_for(qid, prog)
+        for qid, prog in objectives.player_quests(int(avatar_oid)).items()
     }
+
+
+def _quest_desc(avatar_oid: int, quest_id: int, state: int | None = None):
+    """questDescription tuple with this avatar's objective progress."""
+    prog = objectives.player_quests(avatar_oid).get(int(quest_id), {})
+    if state is None:
+        state = objectives.state_for(quest_id, prog)
+    return quests.build_description(int(quest_id), int(state), objectives.wire_flags(quest_id, prog))
+
+
+async def _fire_objective_event(session: Session, etype: str, target: int) -> None:
+    """Advance every accepted quest that waits for ``etype``/``target`` and
+    push the native progress / finished messages."""
+    if session.avatar_oid is None:
+        return
+    advances = objectives.apply_event(session.avatar_oid, etype, int(target), session.sector_id)
+    if not advances:
+        return
+    finished: set[int] = set()
+    for a in advances:
+        await send_packet(session, P.questObjectiveFlagProgressMsg,
+                          QuestID(a.quest_id), _SID(a.flag), ProgressInt(a.bits, a.maximum))
+        if a.finished:
+            finished.add(a.quest_id)
+    for qid in finished:
+        await send_packet(session, P.questFinishedMsg, QuestID(qid), _B(True))
+    await _refresh_npc_categories(session)
+    await _send_world_objects(session)
 
 
 def _npc_category_bits(npc: world_npcs.NpcDef, qstate: dict[int, int]) -> int:
@@ -323,6 +350,61 @@ async def _spawn_npcs_for_sector(session: Session) -> None:
         return
     for npc in world_npcs.npcs_in_sector(session.sector_id):
         await _spawn_one_npc(session, npc)
+    await _send_world_objects(session)
+    await _fire_objective_event(session, "enter_sector", session.sector_id)
+
+
+def _mg_trigger_status(session: Session, oid: int, obj: dict) -> tuple:
+    """One ``worldObjectsNotificationMsg`` minigame-trigger record."""
+    active = session.extra.get("active_trigger")
+    solved = oid in session.extra.get("solved_triggers", set())
+    if active == oid:
+        status, players = objectives.MG_PLAYED_BY, [ObjectID(int(session.avatar_oid))]
+    elif solved:
+        status, players = objectives.MG_SOLVED_BY, [ObjectID(int(session.avatar_oid))]
+    else:
+        status, players = objectives.MG_NOT_PLAYED, []
+    return (ObjectID(int(oid)), Byte(status),
+            _SID(objectives.relevance_for(session.avatar_oid, oid)), players, [], [])
+
+
+async def _send_world_objects(session: Session) -> None:
+    """Status + quest relevance of every interactive object in the sector
+    (drives the client's trigger particles / cursors / minimap icons)."""
+    if session.avatar_oid is None:
+        return
+    objs = objectives.objects_in_sector(session.sector_id)
+    if not objs:
+        return
+    mg = [_mg_trigger_status(session, oid, o) for oid, o in objs if o.get("kind") == "minigame"]
+    looted = db.looted_set(session.avatar_oid)
+    loot = []
+    for oid, o in objs:
+        if o.get("kind") != "container":
+            continue
+        status = objectives.LOOT_INACTIVE if oid in looted else objectives.LOOT_LOCKED
+        # lootTriggerStati record: [ObjectID, Byte, StableID, [ObjectID], [StableID]]
+        loot.append((ObjectID(int(oid)), Byte(status), _SID(objectives.relevance_for(session.avatar_oid, oid)), [], []))
+    await _send_safe(session, P.worldObjectsNotificationMsg, mg, loot, [], [])
+
+
+def _valuable_fields(item: dict) -> tuple:
+    """``_itemCommonPart`` for an IT_VALUABLE entry (dict from plans/catalog)."""
+    from client.libs.network.ProtocolDatatypes import (
+        Price as _Price, CoinPrice as _CoinPrice,
+        RequiredSkill as _ReqSkill, Stacking as _Stack, Rarity as _Rarity,
+        IsQuestRelevant as _IsQR, Binding as _Binding,
+        IsBound as _IsBound, IsLocked as _IsLocked,
+        IsPlaceHolder as _IsPH, IsNew as _IsNew, IconID as _IconID,
+    )
+    return (
+        _SID(int(item.get("stable_id", 0))),
+        _Price(int(item.get("price", 0))), _CoinPrice(0), _ReqSkill(1), _Stack(1),
+        _Rarity(int(item.get("rarity", 3))),
+        _IsQR(bool(item.get("quest_relevant", False))), _Binding(0), _IsBound(False), _IsLocked(False),
+        _IsPH(False), _IsNew(True), _IconID(int(item.get("icon_id", 0))),
+        [],
+    )
 
 
 async def _refresh_npc_categories(session: Session) -> None:
@@ -550,9 +632,7 @@ async def _send_quest_log(session: Session, av) -> None:
         rows = db.quests_of(int(av["object_id"]))
     for row in rows:
         qid = int(row["quest_id"])
-        # Without in-world objective triggers, treat every accepted quest
-        # as immediately ready for completion.
-        desc = quests.build_description(qid, P.QS_ReadyForCompletion)
+        desc = _quest_desc(int(av["object_id"]), qid)
         if desc is None:
             logging.warning("[quests] orphan quest_id=%d in player log", qid)
             continue
@@ -689,13 +769,24 @@ async def _on_portal(session: Session, reader: ByteBufferReader, serial: int) ->
     if dest_sector is None or session.avatar_oid is None:
         await send_reject(session, serial, 0, "unknown portal")
         return
+    # Authored spawn point (data/expansion/portal_spawns.json); otherwise the
+    # destination origin.  Never reuse the *source* sector coordinates — the
+    # interiors built by tools/expansion live in their own coordinate space.
+    authored = world_npcs.portal_spawn(portal_oid)
+    if authored is not None:
+        spawn, heading = authored
+    else:
+        spawn, heading = (0.0, 0.0, 0.0), 0.0
+    # Persist before the handoff so peers in the destination see us at the
+    # spawn point, not at our old exterior coordinates.
+    db.update_position(session.avatar_oid, spawn[0], spawn[1], spawn[2], heading)
+    db.update_sector(session.avatar_oid, int(dest_sector))
+    session.position = spawn
+    session.heading = heading
     # Honour the portal even if the destination sector has no local
     # scene file — the client falls back to a black background but the
     # server-side sector tracking and NPC spawning stay consistent.
     await _move_to_sector(session, dest_sector)
-    av = db.get_avatar(session.avatar_oid)
-    spawn = (float(av["pos_x"]), float(av["pos_y"]), float(av["pos_z"])) if av else (0.0, 0.0, 0.0)
-    heading = float(av["heading"]) if av else 0.0
     # PortalSystem matches the answer back to the request via the body
     # ``Serial`` field of ``enterSectorMsg`` (must equal ``serial`` of the
     # incoming ``activatePortalMsg``).
@@ -723,9 +814,10 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
         return
     npc = world_npcs.get(target_oid)
     if npc is None:
-        await send_ack(session, serial)
+        await _on_world_object_action(session, serial, target_oid, action)
         return
     role = getattr(npc, "role", "quest_giver")
+    await _fire_objective_event(session, "talk", target_oid)
 
     # Vendor: open the in-game vendor dialog by streaming the wares as a
     # ``placeBagItemWithItemListMsg`` answer. The client's
@@ -779,7 +871,7 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
     descs: list = []
     for qid in npc.quest_ids:
         st = qstate.get(int(qid), P.QS_Offered)
-        d = quests.build_description(int(qid), int(st))
+        d = _quest_desc(session.avatar_oid, int(qid), int(st))
         if d is not None:
             descs.append(d)
     if not descs:
@@ -797,6 +889,95 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
         session, P.questDescriptionMsg,
         ObjectID(int(npc.oid)), descs,
     )
+
+
+# ---------------------------------------------------------------------------
+# Interactive world objects (MiniGameTrigger etc. placed by tools/expansion)
+# ---------------------------------------------------------------------------
+
+async def _on_world_object_action(session: Session, serial: int, oid: int, action: int) -> None:
+    obj = objectives.world_object(oid)
+    if obj is None:
+        await send_ack(session, serial)
+        return
+    kind = obj.get("kind")
+    if kind == "minigame" and action == P.AC_StartMiniGame:
+        if oid in session.extra.get("solved_triggers", set()):
+            await send_reject(session, serial, 0, "already solved")
+            return
+        mg_type = int(obj.get("minigame_type", P.MC_CodeCracker))
+        kwargs = {k: obj[k] for k in ("duration_s", "num_types", "width", "height") if k in obj}
+        if minigames.get_active(session.avatar_oid) is not None:
+            await send_reject(session, serial, 0, "minigame already running")
+            return
+        # answer the question first; the info-screen message that start()
+        # emits is not in executeObjectActionMsg's allowedAnswers.
+        await send_ack(session, serial)
+        g = await minigames.start(send_packet, session, mg_type, **kwargs)
+        if g is None:
+            await _system_chat(session, "Could not start the minigame.")
+            return
+        session.extra["active_trigger"] = int(oid)
+        await _send_world_objects(session)
+        return
+    if kind == "container" and action == P.AC_OpenLootContainer:
+        await _open_loot_container(session, serial, oid, obj)
+        return
+    # signs / props: a plain click counts as "use" for objectives
+    await send_ack(session, serial)
+    await _fire_objective_event(session, "use", oid)
+
+
+async def _open_loot_container(session: Session, serial: int, oid: int, obj: dict) -> None:
+    """Container flow (client ``LootContainerLogic``): the client shows a
+    progress dialog on click; after ``open_time`` we ack, send
+    ``openLootContainerMsg(numSlots)`` (creates BI_LootBag, fades the dialog)
+    and place one item per slot.  The window shows once every slot is filled."""
+    if db.has_looted(session.avatar_oid, oid):
+        await send_reject(session, serial, 0, "already emptied")
+        return
+    if session.extra.get("loot"):
+        await send_reject(session, serial, 0, "another container is open")
+        return
+    items = list(obj.get("loot", []))
+    if not items:
+        await send_reject(session, serial, 0, "empty")
+        return
+    session.extra["loot"] = {"oid": int(oid), "slots": {}, "pending": True}
+
+    async def _deliver() -> None:
+        # don't block this connection's dispatcher while the client's
+        # progress bar runs
+        await asyncio.sleep(float(obj.get("open_time", 2.5)))
+        if session.avatar_oid is None or session.extra.get("loot", {}).get("oid") != int(oid):
+            return
+        session.extra["loot"] = {"oid": int(oid), "slots": {i: it for i, it in enumerate(items)}}
+        await send_ack(session, serial)
+        await send_packet(session, P.openLootContainerMsg, Byte(len(items)))
+        for i, it in enumerate(items):
+            await send_packet(session, P.placeValuableItemMsg, Serial(0), BagID(P.BI_LootBag), SlotID(i), *_valuable_fields(it))
+
+    asyncio.create_task(_deliver())
+
+
+async def _finish_loot(session: Session) -> None:
+    loot = session.extra.pop("loot", None)
+    if not loot or loot.get("pending"):
+        return
+    if not loot["slots"]:
+        db.mark_looted(session.avatar_oid, loot["oid"])
+        await _fire_objective_event(session, "loot", loot["oid"])
+        await _send_world_objects(session)
+
+
+async def _on_minigame_finished(_send_packet, session: Session, game, result: int) -> None:
+    oid = session.extra.pop("active_trigger", None)
+    if oid is None:
+        return
+    if result == P.GR_Victory:
+        session.extra.setdefault("solved_triggers", set()).add(int(oid))
+        await _fire_objective_event(session, "solve", int(oid))
+    await _send_world_objects(session)
 
 
 # ---------------------------------------------------------------------------
@@ -1216,15 +1397,33 @@ async def _on_move_item(session: Session, reader: ByteBufferReader, serial: int)
 
 @game(P.takeLootMsg)
 async def _on_take_loot(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    SlotID.fromDatagram(reader)
-    # No active loot container yet — close any open window cleanly.
-    await send_packet(session, P.abortLootMsg)
-    await _system_chat(session, "There's no loot here yet.")
+    slot = int(SlotID.fromDatagram(reader))
+    loot = session.extra.get("loot")
+    if not loot or loot.get("pending") or slot not in loot["slots"] or session.avatar_oid is None:
+        await send_reject(session, serial, 0, "nothing there")
+        return
+    free_slot = db.first_empty_slot(session.avatar_oid, bag_id=P.BI_MainBag)
+    if free_slot is None:
+        await send_reject(session, serial, 0, "bag full")
+        await _system_chat(session, "Your bag is full.")
+        return
+    it = loot["slots"].pop(slot)
+    db.add_item(session.avatar_oid, bag_id=P.BI_MainBag, slot_id=free_slot,
+                item_type=int(it.get("item_type", P.IT_VALUABLE)), stable_id=int(it.get("stable_id", 0)),
+                icon_id=int(it.get("icon_id", 0)), rarity=int(it.get("rarity", 3)),
+                price=int(it.get("price", 0)), is_new=True)
+    # the answer itself places the item; the client removes the loot slot
+    # (ItemFactory.handleTakeLootAnswers) and re-dispatches the placement.
+    await send_packet(session, P.placeValuableItemMsg, Serial(serial), BagID(P.BI_MainBag), SlotID(free_slot),
+                      *_valuable_fields(it))
+    if not loot["slots"]:
+        await _finish_loot(session)
 
 
 @game(P.closeLootWindowMsg)
 async def _on_close_loot(session: Session, reader: ByteBufferReader, serial: int) -> None:
     await send_packet(session, P.abortLootMsg)
+    await _finish_loot(session)
 
 
 @game(P.buyItemMsg)
@@ -1353,10 +1552,14 @@ async def _on_quest_accepted(session: Session, reader: ByteBufferReader, serial:
         await send_reject(session, serial, 0, "unknown quest"); return
     db.accept_quest(session.avatar_oid, qid)
     await send_ack(session, serial)
-    # Auto-advance straight to ReadyForCompletion (no in-world objectives).
-    desc = quests.build_description(qid, P.QS_ReadyForCompletion)
+    # Objective-less quests advance straight to ReadyForCompletion; quests
+    # with objectives start InProgress and are driven by _fire_objective_event.
+    desc = _quest_desc(session.avatar_oid, qid)
     await send_packet(session, P.questLogMsg, [desc])
     await _refresh_npc_categories(session)
+    await _send_world_objects(session)
+    # a step may already be satisfied (e.g. accepted inside the target sector)
+    await _fire_objective_event(session, "enter_sector", session.sector_id)
 
 
 @game(P.cancelQuestMsg)
@@ -1377,6 +1580,8 @@ async def _on_quest_complete(session: Session, reader: ByteBufferReader, serial:
     qd = quests.get(qid)
     if session.avatar_oid is None or qd is None:
         await send_reject(session, serial, 0, "unknown quest"); return
+    if _quest_state_map(session.avatar_oid).get(qid) != P.QS_ReadyForCompletion:
+        await send_reject(session, serial, 0, "quest objectives not finished"); return
 
     # Cash reward.
     cash_delta = quests.cash_reward(qid)
@@ -1417,7 +1622,7 @@ async def _on_quest_complete(session: Session, reader: ByteBufferReader, serial:
     nxt = quests.next_quest(qid)
     if nxt is not None and quests.get(nxt) is not None:
         db.accept_quest(session.avatar_oid, nxt)
-        ndesc = quests.build_description(nxt, P.QS_ReadyForCompletion)
+        ndesc = _quest_desc(session.avatar_oid, nxt)
         if ndesc is not None:
             await send_packet(session, P.questLogMsg, [ndesc])
     await _refresh_npc_categories(session)
@@ -1771,6 +1976,8 @@ async def start() -> asyncio.base_events.Server:
     world_npcs.load_portals()
     world_npcs.load_scene_metadata()
     quests.load_quests()
+    objectives.load_world_objects()
+    minigames.on_finished = _on_minigame_finished
     srv = await asyncio.start_server(
         _handle_client,
         config.GAME_HOST,

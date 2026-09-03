@@ -13,11 +13,12 @@
       "title_stable_id": 0,
       "gender": "M",
       "quest_ids": [
-        2006600
+        2006600,
+        2040004
       ],
       "x": 0.0,
-      "y": 8.0,
-      "h": 315.0,
+      "y": 21.5,
+      "h": 180.0,
       "appearance": {
         "body_type": 0,
         "face": 956,
@@ -36,9 +37,9 @@
       "title_stable_id": 7,
       "gender": "M",
       "quest_ids": [],
-      "x": 8.0,
-      "y": -4.0,
-      "h": 300.4,
+      "x": 21.0,
+      "y": 17.7,
+      "h": 180.0,
       "appearance": {
         "body_type": 0,
         "face": 1025,
@@ -66,9 +67,49 @@
       "reward_items": [],
       "choice_rewards": [],
       "reputation_rewards": []
+    },
+    {
+      "quest_id": 2040004,
+      "stable_id": 40102,
+      "title": "House Edge",
+      "description": "Crack the progressive slot machine, then square up with the bartender.",
+      "faction": "lawford",
+      "cash_reward": 250,
+      "skill_required": 1,
+      "objectives": [
+        {
+          "flag": 40013,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "solve",
+              "object": 70040021
+            },
+            {
+              "type": "talk",
+              "npc": 60006601
+            }
+          ]
+        }
+      ],
+      "reward_items": [
+        {
+          "stable_id": 6018,
+          "price": 25,
+          "rarity": 2,
+          "icon_id": 101658,
+          "item_type": 5
+        }
+      ],
+      "choice_rewards": [],
+      "reputation_rewards": []
     }
   ],
   "inbound_portals": [
     1229650
-  ]
+  ],
+  "interior": {
+    "built_by": "tools/expansion/interior_builder.py",
+    "plan": "data/expansion/interiors/target_casino1_lg.json"
+  }
 }

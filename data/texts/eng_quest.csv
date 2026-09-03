@@ -5366,3 +5366,15 @@ Let me take yer 3 coins an' reward you with 1 piece of a Pirate Suit! There be 5
 
 Ye also receive some Pirate Reputation - yer currency for dealing with our Pirate Vendors. Shake yer pegleg back here to me another day if ye be wishin' to earn a new piece of the suit..."
 ;54436.title;"Pieces-Of-Eight"
+;40100.title;Table For Two
+;40100.description;Danny Boy here. Half of Lawford's golden couple, in case the shades didn't give it away. Listen, hotshot - my usual booth at the Just Desert Diner needs holding for tonight and the Sisters over there don't take calls. Trot across the lot, tell Sister Diolaim it's for me, and I'll see you're looked after.
+;40100.objective;Enter the Just Desert Diner in Palmview and speak with Sister Diolaim at the counter.
+;40100.completion;Booth's held? Beautiful. You got the makings, kid. Keep your eyes open around here - the Cúram have been sniffing about my hound Zippy, and I don't like it one bit.
+;40101.title;Lost Luggage
+;40101.description;Somebody cleaned out two cars in the Coconuts lot last night and left the briefcases lying in the bays. Lawford doesn't leave loose ends, hotshot. Pick them up before the Stimato do - and yeah, you can keep whatever's rattling around inside.
+;40101.objective;Open both abandoned briefcases in the Palmview casino parking lot and take what is inside.
+;40101.completion;Both of them? Clean work. Fake chips, huh - somebody was planning a long night at Coconuts. Here's your cut.
+;40102.title;House Edge
+;40102.description;Tiny Tim, pit boss, at your service. See that progressive at the end of the west bank? It's been eating Chrissy's regulars alive all week and I want to know why. Crack its code panel, and when you've got the readout, go tell the lady behind the bar what you found. She pours for the house - she'll know what it means.
+;40102.objective;Crack the progressive slot machine in the west slot bank, then speak with Chrissy's Henchwoman at the bar.
+;40102.completion;Rigged from the inside, huh? Somebody on my floor is skimming. You did good, kid - here's a stack of the house chips they were feeding it. Don't spend them all in one machine.

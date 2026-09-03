@@ -1,0 +1,166 @@
+{
+  "scene": "hub_lawford_palmview",
+  "sector_id": 100400,
+  "tiles": [
+    {
+      "src": "cc_scene_lawford2:7ffd8001",
+      "cx": 1,
+      "cy": 1,
+      "target_code": "80018001",
+      "rot": 180,
+      "layers": [
+        "collision_7ffd8001",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Plant",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7ffd8002",
+      "cx": 1,
+      "cy": 0,
+      "target_code": "80018000",
+      "rot": 180,
+      "layers": [
+        "collision_7ffd8002",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Plant",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7ffd8003",
+      "cx": 1,
+      "cy": -1,
+      "target_code": "80017fff",
+      "rot": 180,
+      "layers": [
+        "collision_7ffd8003",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7ffe8001",
+      "cx": 0,
+      "cy": 1,
+      "target_code": "80008001",
+      "rot": 180,
+      "layers": [
+        "collision_7ffe8001",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Plant",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7ffe8002",
+      "cx": 0,
+      "cy": 0,
+      "target_code": "80008000",
+      "rot": 180,
+      "layers": [
+        "collision_7ffe8002",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Plant",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7ffe8003",
+      "cx": 0,
+      "cy": -1,
+      "target_code": "80007fff",
+      "rot": 180,
+      "layers": [
+        "collision_7ffe8003",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7fff8001",
+      "cx": -1,
+      "cy": 1,
+      "target_code": "7fff8001",
+      "rot": 180,
+      "layers": [
+        "collision_7fff8001",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7fff8002",
+      "cx": -1,
+      "cy": 0,
+      "target_code": "7fff8000",
+      "rot": 180,
+      "layers": [
+        "collision_7fff8002",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Shadow"
+      ]
+    },
+    {
+      "src": "cc_scene_lawford2:7fff8003",
+      "cx": -1,
+      "cy": -1,
+      "target_code": "7fff7fff",
+      "rot": 180,
+      "layers": [
+        "collision_7fff8003",
+        "static_NoBlend",
+        "static_Alpha",
+        "static_Mask",
+        "static_Shadow"
+      ]
+    }
+  ],
+  "textures": [
+    "curb_01",
+    "floor_carpetred01",
+    "floor_grass02",
+    "floor_sand01",
+    "floor_sidewalk03",
+    "floor_soil_02",
+    "gutter01",
+    "lightband_1_bright",
+    "lightband_2_bright",
+    "palmbark01",
+    "panel_shop01",
+    "sidewalk_01",
+    "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "textures_cc_scene_lawford2_palette_4amlc_1",
+    "wall02_bleached",
+    "wall03_bleached",
+    "wall04_bleached",
+    "wall08_bleached",
+    "wall_casino_tower02",
+    "wall_casino_tower07_bright",
+    "wall_concrete05",
+    "wall_lightpanel05",
+    "wall_panel_blue02",
+    "window_04_bright"
+  ],
+  "texture_overrides": {
+    "wall02": "wall02_bleached",
+    "wall03": "wall03_bleached",
+    "wall04": "wall04_bleached",
+    "wall08": "wall08_bleached"
+  }
+}

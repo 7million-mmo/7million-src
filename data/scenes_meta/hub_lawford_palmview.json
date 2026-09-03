@@ -1,0 +1,183 @@
+{
+  "_comment": "Server roster for the district (loaded by server/world_npcs.load_scene_metadata). Names are canonical eng_name.csv rows that the quest text places in Palmview; quest stable_ids 29220/33122 are canonical Palmview quest texts (their flag 34505 and description rows already exist in eng_flag/eng_quest), 40100 is new. Arc: motel (Victoria) -> 2040001 -> Tyler Urban -> 2040002 (Danny Boy) -> diner -> 2040000 Trainspotting (Sister Diolaim CM) -> hack two Palmview cameras.",
+  "faction": "lawford",
+  "npcs": [
+    {
+      "oid": 60040000,
+      "name": "Daniel 'Danny Boy' Gardner",
+      "stable_id": 7302,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2040002
+      ],
+      "x": 0.0,
+      "y": 40.0,
+      "h": 180.0,
+      "_where": "plaza between the two pools"
+    },
+    {
+      "oid": 60040001,
+      "name": "Tyler Urban",
+      "stable_id": 7379,
+      "role": "quest_giver",
+      "title_stable_id": 0,
+      "gender": "M",
+      "quest_ids": [
+        2040001,
+        2040003
+      ],
+      "x": -8.0,
+      "y": -10.0,
+      "h": 0.0,
+      "_where": "casino parking lot, by the gate"
+    },
+    {
+      "oid": 60040002,
+      "name": "Fredo 'Lounger' DiNero",
+      "stable_id": 29199,
+      "role": "vendor",
+      "title_stable_id": 7,
+      "gender": "M",
+      "quest_ids": [],
+      "x": 20.0,
+      "y": -10.0,
+      "h": 0.0,
+      "_where": "leaning on the diner planters"
+    }
+  ],
+  "quests": [
+    {
+      "quest_id": 2040001,
+      "stable_id": 33122,
+      "title": "Go To The Tournament - Lawford Challenger!",
+      "description": "When you find yourself in Palmview, go speak with Tyler Urban.",
+      "faction": "lawford",
+      "cash_reward": 100,
+      "skill_required": 1,
+      "next_quest_id": 2040002,
+      "objectives": [
+        {
+          "flag": 40010,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "enter_sector",
+              "sector": 100400
+            },
+            {
+              "type": "talk",
+              "npc": 60040001
+            }
+          ]
+        }
+      ],
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2040002,
+      "stable_id": 40100,
+      "title": "Table For Two",
+      "description": "Reserve Danny Boy's booth at the Just Desert Diner.",
+      "faction": "lawford",
+      "cash_reward": 150,
+      "skill_required": 1,
+      "next_quest_id": 2040000,
+      "objectives": [
+        {
+          "flag": 40011,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "enter_sector",
+              "sector": 100051
+            },
+            {
+              "type": "talk",
+              "npc": 60005100
+            }
+          ]
+        }
+      ],
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2040000,
+      "stable_id": 29220,
+      "title": "Trainspotting",
+      "description": "Download video footage from the surveillance cameras installed on lampposts in Palmview.",
+      "faction": "lawford",
+      "cash_reward": 200,
+      "skill_required": 1,
+      "objectives": [
+        {
+          "flag": 34505,
+          "steps": [
+            {
+              "type": "solve",
+              "object": 70040001
+            },
+            {
+              "type": "solve",
+              "object": 70040002
+            }
+          ]
+        }
+      ],
+      "reward_items": [
+        {
+          "stable_id": 60103,
+          "price": 40,
+          "rarity": 3,
+          "icon_id": 2,
+          "item_type": 5
+        }
+      ],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    },
+    {
+      "quest_id": 2040003,
+      "stable_id": 40101,
+      "title": "Lost Luggage",
+      "description": "Empty the two abandoned briefcases in the Palmview casino lot.",
+      "faction": "lawford",
+      "cash_reward": 180,
+      "skill_required": 1,
+      "objectives": [
+        {
+          "flag": 40012,
+          "steps": [
+            {
+              "type": "loot",
+              "object": 70040011
+            },
+            {
+              "type": "loot",
+              "object": 70040012
+            }
+          ]
+        }
+      ],
+      "reward_items": [],
+      "choice_rewards": [],
+      "reputation_rewards": []
+    }
+  ],
+  "sector_id": 100400,
+  "scene_name": "hub_lawford_palmview",
+  "category": "hub",
+  "display_name": "Palmview",
+  "inbound_portals": [
+    90100401
+  ],
+  "district": {
+    "built_by": "tools/expansion/world_expander.py",
+    "plan": "data/expansion/districts/hub_lawford_palmview.json"
+  }
+}

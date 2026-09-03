@@ -1103,6 +1103,16 @@ async def finish(send_packet: SendPacket, session, result: int) -> None:
     )
     logging.info("[mg] finish oid=%d type=%d result=%d score=%d elapsed=%ds",
                  g.avatar_oid, g.game_type, result, g.score, elapsed)
+    if on_finished is not None:
+        try:
+            await on_finished(send_packet, session, g, int(result))
+        except Exception:
+            logging.exception("[mg] on_finished hook failed")
+
+
+# Optional ``async (send_packet, session, game, result)`` hook installed by the
+# game server to tie minigame results to world objects / quest objectives.
+on_finished = None
 
 
 async def abort(send_packet: SendPacket, session) -> None:

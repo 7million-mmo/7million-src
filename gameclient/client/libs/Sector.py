@@ -151,8 +151,14 @@ class Sector:
                         entity.setObjectID(dictMapping[entity.getObjectID()])
                     manipulators.updateBuilding(entity)
                     manipulators.animateEntity(entity)
-                    if isinstance(entity, LightSet) and entity.getName() == 'CHARACTERS_LIGHTSET':
-                        self.lightSet = self.lightSet or entity
+                # Py3 port: the decompiler nested this under the getObjectID
+                # branch (LightSets have no object id, GameObjects are not
+                # LightSets) so the character light set was never activated
+                # and every GameObject logged a bogus warning.  Mirrors
+                # BgViewerScreen.setBgScene.
+                if isinstance(entity, LightSet) and entity.getName() == 'CHARACTERS_LIGHTSET':
+                    if self.lightSet is None:
+                        self.lightSet = entity
                         self.lightSet.activate(self.__getCharacterNode())
                     else:
                         logging.warning('Sector.enter: second character light set found?!')
@@ -184,7 +190,9 @@ class Sector:
     def __cacheObjects(self):
         self.__allObjectsWithID = {}
         if self.world:
-            self.__allObjectsWithID = dict([obj for obj in self.world.getAllEntities() if hasattr(obj, 'getObjectID')])
+            # Py3 port: decompiler dropped the (key, value) pairing.
+            self.__allObjectsWithID = dict([(obj.getObjectID(), obj) for obj in self.world.getAllEntities()
+                                            if hasattr(obj, 'getObjectID') and obj.getObjectID() is not None])
         return
 
     def getObject(self, objectID):

@@ -164,6 +164,13 @@ CREATE TABLE IF NOT EXISTS achievements (
     PRIMARY KEY (avatar_oid, achievement_id)
 );
 
+CREATE TABLE IF NOT EXISTS looted (
+    avatar_oid      INTEGER NOT NULL,
+    object_oid      INTEGER NOT NULL,
+    looted_at       INTEGER NOT NULL,
+    PRIMARY KEY (avatar_oid, object_oid)
+);
+
 CREATE TABLE IF NOT EXISTS lease_tokens (
     token           TEXT PRIMARY KEY,
     username        TEXT NOT NULL,
@@ -604,6 +611,32 @@ def quests_of(avatar_oid: int) -> List[sqlite3.Row]:
         "SELECT quest_id, state, progress_json FROM quests WHERE avatar_oid=?",
         (avatar_oid,),
     ).fetchall())
+
+
+def set_quest_progress(avatar_oid: int, quest_id: int, progress_json: str) -> None:
+    conn().execute(
+        "UPDATE quests SET progress_json=? WHERE avatar_oid=? AND quest_id=?",
+        (progress_json, avatar_oid, quest_id),
+    )
+
+
+def has_looted(avatar_oid: int, object_oid: int) -> bool:
+    row = conn().execute(
+        "SELECT 1 FROM looted WHERE avatar_oid=? AND object_oid=?", (avatar_oid, object_oid)
+    ).fetchone()
+    return row is not None
+
+
+def mark_looted(avatar_oid: int, object_oid: int) -> None:
+    conn().execute(
+        "INSERT OR IGNORE INTO looted(avatar_oid, object_oid, looted_at) VALUES (?, ?, ?)",
+        (avatar_oid, object_oid, int(time.time())),
+    )
+
+
+def looted_set(avatar_oid: int) -> set:
+    return {int(r["object_oid"]) for r in conn().execute(
+        "SELECT object_oid FROM looted WHERE avatar_oid=?", (avatar_oid,)).fetchall()}
 
 
 def update_achievement(avatar_oid: int, achievement_id: int,

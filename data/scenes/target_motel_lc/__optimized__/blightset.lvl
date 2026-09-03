@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+LightSet <env> 'LIGHTSET' '' None '' 0.000000 0.000000 0.000000 0.000000 {'ambientColor': Vec(0.12, 0.1025, 0.085, 1), 'directionalColor1': Vec(0.8, 0.72, 0.56, 1), 'directionalHpr1': Vec(0.3, -0.6, 0.1), 'directionalColor2': Vec(0.42, 0.42, 0.6, 1), 'directionalHpr2': Vec(-0.3, 0.2, -0.3), 'directionalColor3': Vec(0.55, 0.47, 0.4, 1), 'directionalHpr3': Vec(0.0, -0.2, 0.2)}
+LightSet <env> 'CHARACTERS_LIGHTSET' '' None '' 0.000000 0.000000 0.000000 0.000000 {'ambientColor': Vec(0.2, 0.16, 0.12, 1), 'directionalColor1': Vec(0.78, 0.68, 0.56, 1), 'directionalHpr1': Vec(-0.3, -0.6, -0.1), 'directionalColor2': Vec(0.45, 0.42, 0.55, 1), 'directionalHpr2': Vec(0.1, 0.0, -0.3), 'directionalColor3': Vec(0.55, 0.47, 0.4, 1), 'directionalHpr3': Vec(-0.3, 0.0, -0.1)}

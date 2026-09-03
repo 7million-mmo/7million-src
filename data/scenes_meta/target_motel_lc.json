@@ -13,11 +13,12 @@
       "title_stable_id": 0,
       "gender": "M",
       "quest_ids": [
-        2008000
+        2008000,
+        2040001
       ],
-      "x": 0.0,
-      "y": 8.0,
-      "h": 241.5,
+      "x": 4.0,
+      "y": 12.3,
+      "h": 180.0,
       "appearance": {
         "body_type": 0,
         "face": 1054,
@@ -36,9 +37,9 @@
       "title_stable_id": 7,
       "gender": "M",
       "quest_ids": [],
-      "x": 8.0,
-      "y": -4.0,
-      "h": 183.4,
+      "x": -7.5,
+      "y": 8.0,
+      "h": 270.0,
       "appearance": {
         "body_type": 0,
         "face": 1025,
@@ -70,5 +71,9 @@
   ],
   "inbound_portals": [
     822828
-  ]
+  ],
+  "interior": {
+    "built_by": "tools/expansion/interior_builder.py",
+    "plan": "data/expansion/interiors/target_motel_lc.json"
+  }
 }

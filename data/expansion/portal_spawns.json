@@ -1,0 +1,102 @@
+{
+  "1040981": {
+    "dest_sector": 100174,
+    "pos": [
+      0.0,
+      2.5,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_palmview door -> target_cheaphotel_lg"
+  },
+  "1229650": {
+    "dest_sector": 100066,
+    "pos": [
+      0.0,
+      3.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "cc_scene_lawford2 door -> target_casino1_lg"
+  },
+  "775783": {
+    "dest_sector": 100051,
+    "pos": [
+      0.0,
+      2.5,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_palmview door -> target_diner_lc"
+  },
+  "822828": {
+    "dest_sector": 100080,
+    "pos": [
+      0.0,
+      2.5,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "cc_scene_lawford2 door -> target_motel_lc"
+  },
+  "90100051": {
+    "dest_sector": 100400,
+    "pos": [
+      13.0,
+      -18.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "target_diner_lc:exit_palmview -> hub_lawford_palmview"
+  },
+  "90100066": {
+    "dest_sector": 100124,
+    "pos": [
+      -5.0,
+      27.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "target_casino1_lg:exit_lawford -> cc_scene_lawford2"
+  },
+  "90100080": {
+    "dest_sector": 100124,
+    "pos": [
+      -131.0,
+      38.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "target_motel_lc:exit_lawford -> cc_scene_lawford2"
+  },
+  "90100174": {
+    "dest_sector": 100400,
+    "pos": [
+      -35.0,
+      -18.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "target_cheaphotel_lg:exit_palmview -> hub_lawford_palmview"
+  },
+  "90100400": {
+    "dest_sector": 100124,
+    "pos": [
+      -131.0,
+      42.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_palmview:gate_to_lawford"
+  },
+  "90100401": {
+    "dest_sector": 100400,
+    "pos": [
+      -11.0,
+      -23.5,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "-> hub_lawford_palmview"
+  }
+}

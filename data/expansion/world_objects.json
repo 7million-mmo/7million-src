@@ -1,0 +1,90 @@
+{
+  "70040001": {
+    "sector_id": 100400,
+    "kind": "minigame",
+    "name": "cam_post_1",
+    "minigame_type": 2,
+    "text_id": 40003,
+    "pos": [
+      -24.2,
+      -2.5,
+      0.0
+    ]
+  },
+  "70040002": {
+    "sector_id": 100400,
+    "kind": "minigame",
+    "name": "cam_post_2",
+    "minigame_type": 2,
+    "text_id": 40003,
+    "pos": [
+      -34.0,
+      30.0,
+      0.0
+    ]
+  },
+  "70040011": {
+    "sector_id": 100400,
+    "kind": "container",
+    "name": "briefcase_1",
+    "text_id": 40004,
+    "open_time": 2.5,
+    "loot": [
+      {
+        "stable_id": 33774,
+        "price": 60,
+        "rarity": 3,
+        "icon_id": 101646,
+        "item_type": 5,
+        "quest_relevant": true
+      }
+    ],
+    "pos": [
+      -16.0,
+      -6.0,
+      0.0
+    ]
+  },
+  "70040012": {
+    "sector_id": 100400,
+    "kind": "container",
+    "name": "briefcase_2",
+    "text_id": 40004,
+    "open_time": 2.5,
+    "loot": [
+      {
+        "stable_id": 33774,
+        "price": 60,
+        "rarity": 3,
+        "icon_id": 101646,
+        "item_type": 5,
+        "quest_relevant": true
+      },
+      {
+        "stable_id": 6018,
+        "price": 25,
+        "rarity": 2,
+        "icon_id": 101658,
+        "item_type": 5
+      }
+    ],
+    "pos": [
+      -3.0,
+      -19.0,
+      0.0
+    ]
+  },
+  "70040021": {
+    "sector_id": 100066,
+    "kind": "minigame",
+    "name": "slot_jackpot",
+    "minigame_type": 1,
+    "text_id": 40005,
+    "duration_s": 120,
+    "pos": [
+      -9.0,
+      13.0,
+      0.0
+    ]
+  }
+}

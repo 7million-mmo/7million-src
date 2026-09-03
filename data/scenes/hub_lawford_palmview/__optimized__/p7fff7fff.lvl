@@ -1,0 +1,15 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'gate_to_lawford' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini' -11.000000 -27.500000 0.000000 180.000000 {'objectID': 90100400, 'textId': 40001, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'gate_sign' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/sign_neon_4x1.ini' -11.000000 -27.600000 6.000000 180.000000 {}
+MiniGameTrigger <wos> 'cam_post_1' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini' -24.200000 -2.500000 0.000000 180.000000 {'objectID': 70040001, 'textId': 40003, 'miniGameType': 2, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'briefcase_1' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/briefcase.ini' -16.000000 -6.000000 0.000000 20.000000 {'objectID': 70040011, 'textId': 40004, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'briefcase_2' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/briefcase.ini' -3.000000 -19.000000 0.000000 290.000000 {'objectID': 70040012, 'textId': 40004, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}
+Portal <wos> 'door_target_cheaphotel_lg' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_2p4x5.ini' -35.000000 -21.550000 0.000000 180.000000 {'objectID': 1040981, 'textId': 11064, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'frame_target_cheaphotel_lg' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/doorframe_2p4x5.ini' -35.000000 -21.550000 0.000000 180.000000 {}
+Entity <env> 'sign_target_cheaphotel_lg' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/sign_neon_4x1.ini' -35.000000 -21.650000 5.600000 180.000000 {}
+Entity <env> 'dress_target_cheaphotel_lg_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -39.500000 -20.600000 0.000000 0.000000 {}
+Entity <env> 'dress_target_cheaphotel_lg_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -30.500000 -20.600000 0.000000 0.000000 {}
+Entity <env> 'dress_target_cheaphotel_lg_2' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/bench_3x1.ini' -43.000000 -20.900000 0.000000 180.000000 {}

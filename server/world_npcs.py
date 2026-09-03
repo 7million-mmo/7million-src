@@ -291,33 +291,73 @@ def is_npc_oid(oid: int) -> bool:
 
 PORTAL_TO_SECTOR: Dict[int, int] = {}
 
+# portal_oid -> {"dest_sector", "pos": [x, y, z], "h"} from
+# data/expansion/portal_spawns.json (written by tools/expansion/*).  Portals
+# without an entry spawn the player at the destination sector origin.
+PORTAL_SPAWNS: Dict[int, dict] = {}
+
 KNOWN_SECTORS = {_SECTOR_CURAM, _SECTOR_LAWFORD, _SECTOR_STIMATO}
 
 
 def load_portals() -> None:
-    import os, logging
+    import os, logging, json
+    from configparser import RawConfigParser
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    path = os.path.join(here, "data", "config", "portalToSector.inc")
-    if not os.path.exists(path):
-        logging.warning("[npcs] no portal config at %s — portals disabled", path)
-        return
-    try:
-        from proto.framework._pyconfigshim import loadPy2ConfigPickle
-        with open(path, "rb") as fh:
-            cp = loadPy2ConfigPickle(fh.read())
-    except Exception:
-        logging.warning("[npcs] failed to decode portal config", exc_info=True)
-        return
+    ini_path = os.path.join(here, "data", "config", "portalToSector.ini")
+    inc_path = os.path.join(here, "data", "config", "portalToSector.inc")
     count = 0
-    for section in cp.sections():
-        for k, v in cp.items(section):
-            try:
-                PORTAL_TO_SECTOR[int(k)] = int(v)
-                count += 1
-            except (ValueError, TypeError):
-                continue
+    # The client prefers the text .ini over the pickled .inc, so mirror that
+    # precedence: the .ini (materialised by tools/expansion) is a superset.
+    if os.path.exists(ini_path):
+        cp = RawConfigParser()
+        cp.optionxform = str
+        cp.read(ini_path, encoding="latin-1")
+        for section in cp.sections():
+            for k, v in cp.items(section):
+                try:
+                    PORTAL_TO_SECTOR[int(k)] = int(v)
+                    count += 1
+                except (ValueError, TypeError):
+                    continue
+    elif os.path.exists(inc_path):
+        try:
+            from proto.framework._pyconfigshim import loadPy2ConfigPickle
+            with open(inc_path, "rb") as fh:
+                cp = loadPy2ConfigPickle(fh.read())
+        except Exception:
+            logging.warning("[npcs] failed to decode portal config", exc_info=True)
+            return
+        for section in cp.sections():
+            for k, v in cp.items(section):
+                try:
+                    PORTAL_TO_SECTOR[int(k)] = int(v)
+                    count += 1
+                except (ValueError, TypeError):
+                    continue
+    else:
+        logging.warning("[npcs] no portal config at %s — portals disabled", inc_path)
+        return
     logging.info("[npcs] loaded %d portal mappings", count)
+    spawn_path = os.path.join(here, "data", "expansion", "portal_spawns.json")
+    if os.path.exists(spawn_path):
+        try:
+            with open(spawn_path, "r", encoding="utf-8") as fh:
+                raw = json.load(fh)
+            for k, v in raw.items():
+                PORTAL_SPAWNS[int(k)] = v
+            logging.info("[npcs] loaded %d portal spawn points", len(PORTAL_SPAWNS))
+        except (OSError, ValueError):
+            logging.exception("[npcs] failed to load %s", spawn_path)
 
 
 def portal_destination(portal_oid: int) -> int | None:
     return PORTAL_TO_SECTOR.get(int(portal_oid))
+
+
+def portal_spawn(portal_oid: int) -> tuple[tuple[float, float, float], float] | None:
+    """Spawn position/heading in the destination sector, if authored."""
+    rec = PORTAL_SPAWNS.get(int(portal_oid))
+    if not rec:
+        return None
+    pos = rec.get("pos") or [0.0, 0.0, 0.0]
+    return (float(pos[0]), float(pos[1]), float(pos[2]) if len(pos) > 2 else 0.0), float(rec.get("h", 0.0))

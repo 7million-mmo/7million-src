@@ -1,10 +1,9 @@
 """Quest data + wire-format helpers for the dev game server.
 
-The on-disk file ``data/quests.json`` defines the master data. We keep it
-intentionally light: 5 sample quests with cash + valuable-item rewards.
-For now there are no in-world objective triggers, so accepting a quest
-immediately advances it to ``QS_ReadyForCompletion`` — the player can
-turn it in at any NPC and collect the reward.
+The on-disk file ``data/quests.json`` defines the master data, merged with the
+per-sector ``data/scenes_meta/*.json`` quests.  Quests may carry
+``objectives`` (see ``server/objectives.py``); quests without objectives keep
+the legacy behaviour of becoming ``QS_ReadyForCompletion`` on accept.
 """
 
 from __future__ import annotations
@@ -134,14 +133,19 @@ def _item_choice(item: Dict[str, Any]) -> Dict[Any, list]:
     return {_Byte(item_type): common}
 
 
-def build_description(quest_id: int, state: int) -> tuple | None:
-    """Build the 15-element ``questDescription`` tuple for a quest at ``state``."""
+def build_description(quest_id: int, state: int, objective_flags: list | None = None) -> tuple | None:
+    """Build the 15-element ``questDescription`` tuple for a quest at ``state``.
+
+    ``objective_flags`` is ``[(StableID, ProgressInt)]`` from
+    ``server.objectives.wire_flags`` (per-avatar progress); omitted for the
+    legacy objective-less quests.
+    """
     qd = _QUEST_DEFS.get(int(quest_id))
     if qd is None:
         return None
     quest_items: List[dict] = []
     objective_items: List[tuple] = []
-    objective_flags: List[tuple] = []
+    objective_flags = list(objective_flags or [])
     reward_items = [_item_choice(it) for it in qd.get("reward_items", [])]
     choice_rewards = [_item_choice(it) for it in qd.get("choice_rewards", [])]
     rep_rewards = [

@@ -1,0 +1,111 @@
+{
+  "_comment": "District plan for tools/expansion/world_expander.py. 'Palmview' is the Lawford suburb named throughout canonical quest text (eng_quest.csv: Danny Boy, Tyler Urban, Fredo 'Lounger' DiNero live there; surveillance cameras on its lampposts; a park divides it from Hare Green). Geometry = the densest 3x3 block of cc_scene_lawford2 (source cells x -3..-1, y 1..3) rotated 180 degrees as a block (target cell = (-sx-2, 2-sy), each tile rot 180 about its own centre) so streets stay continuous but the district reads differently. Palette = 'sun-bleached' derived plaster tiles (texture_variants.py) swapped in for the four tiled plaster walls; palette atlases untouched. Sector id 100400 = first free id above the canonical range (max 100347).",
+  "sector_id": 100400,
+  "scene_name": "hub_lawford_palmview",
+  "display_name": "Palmview",
+  "skybox": "data/models/world/outdoor/skyboxes/skybox02.ini",
+  "skip_layers": [],
+  "texture_overrides": {
+    "wall02": "wall02_bleached",
+    "wall03": "wall03_bleached",
+    "wall04": "wall04_bleached",
+    "wall08": "wall08_bleached"
+  },
+  "tiles": [
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffd8001", "cx":  1, "cy":  1, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffd8002", "cx":  1, "cy":  0, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffd8003", "cx":  1, "cy": -1, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffe8001", "cx":  0, "cy":  1, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffe8002", "cx":  0, "cy":  0, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7ffe8003", "cx":  0, "cy": -1, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7fff8001", "cx": -1, "cy":  1, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7fff8002", "cx": -1, "cy":  0, "rot": 180},
+    {"source_sector": "cc_scene_lawford2", "source_code": "7fff8003", "cx": -1, "cy": -1, "rot": 180}
+  ],
+  "portals": [
+    {"name": "gate_to_lawford", "oid": 90100400, "text_id": 40001, "dest_sector_id": 100124,
+     "model_cfg": "data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini",
+     "x": -11.0, "y": -27.5, "z": 0.0, "h": 180.0,
+     "spawn": {"pos": [-131.0, 42.0, 0.0], "h": 270.0},
+     "_facade": "north face (normal +Y) of the box at x -17..-5, y=-27.7, 8 high, facing the casino parking lot (from collision data of the built district)"}
+  ],
+  "inbound_links": [
+    {"oid": 90100401, "spawn": {"pos": [-11.0, -23.5, 0.0], "h": 0.0},
+     "sidecar": {"sector": "cc_scene_lawford2", "name": "door_palmview", "text_id": 40002,
+                 "model_cfg": "data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini",
+                 "x": -134.75, "y": 42.0, "z": 0.0, "h": 90.0},
+     "_why": "double door on the Lawford plaster box, 4 units north of the Cashville Motel door"}
+  ],
+  "dressing": [
+    {"name": "gate_sign", "model_cfg": "data/models/world/indoor/kit_lawford_motel/sign_neon_4x1.ini", "x": -11.0, "y": -27.6, "z": 6.0, "h": 180.0},
+    {"name": "cam_post_3", "model_cfg": "data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini", "x": 38.0, "y": 30.0, "z": 0.0, "h": 270.0}
+  ],
+  "objects": [
+    {"name": "cam_post_1", "oid": 70040001, "kind": "minigame", "minigame": "securityhacker", "text_id": 40003, "kit": "kit_lawford_diner", "piece": "lamppost_camera_6",
+     "x": -24.2, "y": -2.5, "z": 0.0, "h": 180.0, "_why": "at the end of a parking bay divider (top-down render-verified); quest 29220 'Trainspotting' bit 0: 'Download Video Footage from the first Camera.' — hacking the camera = SecurityHacker minigame"},
+    {"name": "cam_post_2", "oid": 70040002, "kind": "minigame", "minigame": "securityhacker", "text_id": 40003, "kit": "kit_lawford_diner", "piece": "lamppost_camera_6",
+     "x": -34.0, "y": 30.0, "z": 0.0, "h": 90.0, "_why": "bit 1: 'Download Video Footage from the second Camera.' — full post on the sidewalk corner by the crosswalk (render-verified)"},
+    {"name": "briefcase_1", "oid": 70040011, "kind": "container", "text_id": 40004, "kit": "kit_lawford_diner", "piece": "briefcase",
+     "x": -16.0, "y": -6.0, "z": 0.0, "h": 20.0, "open_time": 2.5,
+     "loot": [{"stable_id": 33774, "price": 60, "rarity": 3, "icon_id": 101646, "item_type": 5, "quest_relevant": true}],
+     "_why": "quest 2040003 'Lost Luggage' bit 0; canonical item 33774 'Briefcase' (Stimato contest text 33115: 'locked cars ... contain briefcases')"},
+    {"name": "briefcase_2", "oid": 70040012, "kind": "container", "text_id": 40004, "kit": "kit_lawford_diner", "piece": "briefcase",
+     "x": -3.0, "y": -19.0, "z": 0.0, "h": 290.0, "open_time": 2.5,
+     "loot": [{"stable_id": 33774, "price": 60, "rarity": 3, "icon_id": 101646, "item_type": 5, "quest_relevant": true},
+              {"stable_id": 6018, "price": 25, "rarity": 2, "icon_id": 101658, "item_type": 5}],
+     "_why": "bit 1; second briefcase also holds canonical 6018 'Fake Casino Chips'"}
+  ],
+  "texts": [
+    {"topic": "gameobjectName", "id": 40001, "key": "hub_lawford_palmview", "eng": "Lawford (Palmview Gate)", "ger": "Lawford (Palmview-Tor)"},
+    {"topic": "gameobjectName", "id": 40002, "key": "hub_lawford_palmview", "eng": "Palmview", "ger": "Palmview"},
+    {"topic": "gameobjectName", "id": 40003, "key": "hub_lawford_palmview", "eng": "Surveillance Camera", "ger": "Überwachungskamera"},
+    {"topic": "gameobjectName", "id": 40004, "key": "hub_lawford_palmview", "eng": "Abandoned Briefcase", "ger": "Zurückgelassener Aktenkoffer"},
+    {"topic": "quest", "id": "", "key": "40101.title", "eng": "Lost Luggage", "ger": "Verlorenes Gepäck"},
+    {"topic": "quest", "id": "", "key": "40101.description", "eng": "Somebody cleaned out two cars in the Coconuts lot last night and left the briefcases lying in the bays. Lawford doesn't leave loose ends, hotshot. Pick them up before the Stimato do - and yeah, you can keep whatever's rattling around inside.", "ger": "Jemand hat letzte Nacht zwei Wagen auf dem Coconuts-Parkplatz ausgeräumt und die Aktenkoffer in den Buchten liegen lassen. Lawford hinterlässt keine losen Enden, Hotshot. Sammle sie ein, bevor die Stimato es tun - und ja, was drin klappert, darfst du behalten."},
+    {"topic": "quest", "id": "", "key": "40101.objective", "eng": "Open both abandoned briefcases in the Palmview casino parking lot and take what is inside.", "ger": "Öffne beide zurückgelassenen Aktenkoffer auf dem Casino-Parkplatz von Palmview und nimm den Inhalt mit."},
+    {"topic": "quest", "id": "", "key": "40101.completion", "eng": "Both of them? Clean work. Fake chips, huh - somebody was planning a long night at Coconuts. Here's your cut.", "ger": "Beide? Saubere Arbeit. Falsche Chips, was - da hatte jemand eine lange Nacht im Coconuts geplant. Hier ist dein Anteil."},
+    {"topic": "flag", "id": "", "key": "40101.40012", "eng": "Empty the abandoned briefcases.", "ger": "Leere die zurückgelassenen Aktenkoffer."},
+    {"topic": "flag", "id": "", "key": "40101.40012.0", "eng": "Empty the briefcase by the gate.", "ger": "Leere den Aktenkoffer am Tor."},
+    {"topic": "flag", "id": "", "key": "40101.40012.1", "eng": "Empty the briefcase by the diner.", "ger": "Leere den Aktenkoffer beim Diner."},
+    {"topic": "quest", "id": "", "key": "40100.title", "eng": "Table For Two", "ger": "Ein Tisch für zwei"},
+    {"topic": "quest", "id": "", "key": "40100.description", "eng": "Danny Boy here. Half of Lawford's golden couple, in case the shades didn't give it away. Listen, hotshot - my usual booth at the Just Desert Diner needs holding for tonight and the Sisters over there don't take calls. Trot across the lot, tell Sister Diolaim it's for me, and I'll see you're looked after.", "ger": "Danny Boy hier. Die eine Hälfte von Lawfords Traumpaar, falls die Sonnenbrille es nicht verrät. Hör zu, Hotshot - meine Stammnische im Just Desert Diner muss für heute Abend reserviert werden, und die Schwestern dort nehmen keine Anrufe an. Lauf rüber, sag Schwester Diolaim, es ist für mich, und ich sorge dafür, dass du gut wegkommst."},
+    {"topic": "quest", "id": "", "key": "40100.objective", "eng": "Enter the Just Desert Diner in Palmview and speak with Sister Diolaim at the counter.", "ger": "Betritt das Just Desert Diner in Palmview und sprich mit Schwester Diolaim am Tresen."},
+    {"topic": "quest", "id": "", "key": "40100.completion", "eng": "Booth's held? Beautiful. You got the makings, kid. Keep your eyes open around here - the Cúram have been sniffing about my hound Zippy, and I don't like it one bit.", "ger": "Die Nische ist reserviert? Wunderbar. Du hast das Zeug dazu, Kleiner. Halt hier die Augen offen - die Cúram schnüffeln um meinen Hund Zippy herum, und das gefällt mir gar nicht."},
+    {"topic": "flag", "id": "", "key": "33122.40010", "eng": "Find Tyler Urban in Palmview.", "ger": "Finde Tyler Urban in Palmview."},
+    {"topic": "flag", "id": "", "key": "33122.40010.0", "eng": "Travel to Palmview.", "ger": "Reise nach Palmview."},
+    {"topic": "flag", "id": "", "key": "33122.40010.1", "eng": "Speak with Tyler Urban.", "ger": "Sprich mit Tyler Urban."},
+    {"topic": "flag", "id": "", "key": "40100.40011", "eng": "Reserve Danny Boy's booth.", "ger": "Reserviere Danny Boys Nische."},
+    {"topic": "flag", "id": "", "key": "40100.40011.0", "eng": "Enter the Just Desert Diner.", "ger": "Betritt das Just Desert Diner."},
+    {"topic": "flag", "id": "", "key": "40100.40011.1", "eng": "Speak with Sister Diolaim at the counter.", "ger": "Sprich mit Schwester Diolaim am Tresen."}
+  ],
+  "scene_meta": {
+    "_comment": "Server roster for the district (loaded by server/world_npcs.load_scene_metadata). Names are canonical eng_name.csv rows that the quest text places in Palmview; quest stable_ids 29220/33122 are canonical Palmview quest texts (their flag 34505 and description rows already exist in eng_flag/eng_quest), 40100 is new. Arc: motel (Victoria) -> 2040001 -> Tyler Urban -> 2040002 (Danny Boy) -> diner -> 2040000 Trainspotting (Sister Diolaim CM) -> hack two Palmview cameras.",
+    "faction": "lawford",
+    "npcs": [
+      {"oid": 60040000, "name": "Daniel 'Danny Boy' Gardner", "stable_id": 7302, "role": "quest_giver", "title_stable_id": 0, "gender": "M",
+       "quest_ids": [2040002], "x": 0.0, "y": 40.0, "h": 180.0, "_where": "plaza between the two pools"},
+      {"oid": 60040001, "name": "Tyler Urban", "stable_id": 7379, "role": "quest_giver", "title_stable_id": 0, "gender": "M",
+       "quest_ids": [2040001, 2040003], "x": -8.0, "y": -10.0, "h": 0.0, "_where": "casino parking lot, by the gate"},
+      {"oid": 60040002, "name": "Fredo 'Lounger' DiNero", "stable_id": 29199, "role": "vendor", "title_stable_id": 7, "gender": "M",
+       "quest_ids": [], "x": 20.0, "y": -10.0, "h": 0.0, "_where": "leaning on the diner planters"}
+    ],
+    "quests": [
+      {"quest_id": 2040001, "stable_id": 33122, "title": "Go To The Tournament - Lawford Challenger!", "description": "When you find yourself in Palmview, go speak with Tyler Urban.",
+       "faction": "lawford", "cash_reward": 100, "skill_required": 1, "next_quest_id": 2040002,
+       "objectives": [{"flag": 40010, "ordered": true, "steps": [{"type": "enter_sector", "sector": 100400}, {"type": "talk", "npc": 60040001}]}],
+       "reward_items": [], "choice_rewards": [], "reputation_rewards": []},
+      {"quest_id": 2040002, "stable_id": 40100, "title": "Table For Two", "description": "Reserve Danny Boy's booth at the Just Desert Diner.",
+       "faction": "lawford", "cash_reward": 150, "skill_required": 1, "next_quest_id": 2040000,
+       "objectives": [{"flag": 40011, "ordered": true, "steps": [{"type": "enter_sector", "sector": 100051}, {"type": "talk", "npc": 60005100}]}],
+       "reward_items": [], "choice_rewards": [], "reputation_rewards": []},
+      {"quest_id": 2040000, "stable_id": 29220, "title": "Trainspotting", "description": "Download video footage from the surveillance cameras installed on lampposts in Palmview.",
+       "faction": "lawford", "cash_reward": 200, "skill_required": 1,
+       "objectives": [{"flag": 34505, "steps": [{"type": "solve", "object": 70040001}, {"type": "solve", "object": 70040002}]}],
+       "reward_items": [{"stable_id": 60103, "price": 40, "rarity": 3, "icon_id": 2, "item_type": 5}], "choice_rewards": [], "reputation_rewards": []},
+      {"quest_id": 2040003, "stable_id": 40101, "title": "Lost Luggage", "description": "Empty the two abandoned briefcases in the Palmview casino lot.",
+       "faction": "lawford", "cash_reward": 180, "skill_required": 1,
+       "objectives": [{"flag": 40012, "steps": [{"type": "loot", "object": 70040011}, {"type": "loot", "object": 70040012}]}],
+       "reward_items": [], "choice_rewards": [], "reputation_rewards": []}
+    ]
+  }
+}

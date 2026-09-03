@@ -13,9 +13,9 @@
       "title_stable_id": 7,
       "gender": "M",
       "quest_ids": [],
-      "x": 0.0,
-      "y": 8.0,
-      "h": 57.8,
+      "x": -4.0,
+      "y": 10.6,
+      "h": 180.0,
       "appearance": {
         "body_type": 0,
         "face": 994,
@@ -34,11 +34,12 @@
       "title_stable_id": 0,
       "gender": "M",
       "quest_ids": [
-        2005101
+        2005101,
+        2040000
       ],
-      "x": 8.0,
-      "y": -4.0,
-      "h": 153.8,
+      "x": 7.5,
+      "y": 6.6,
+      "h": 180.0,
       "appearance": {
         "body_type": 0,
         "face": 1035,
@@ -70,5 +71,9 @@
   ],
   "inbound_portals": [
     775783
-  ]
+  ],
+  "interior": {
+    "built_by": "tools/expansion/interior_builder.py",
+    "plan": "data/expansion/interiors/target_diner_lc.json"
+  }
 }

@@ -1,0 +1,194 @@
+{
+  "cornice_chrome01": {
+    "source": "cornice_grey01",
+    "recipe": {
+      "sat": 0.2,
+      "val": 1.25
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/cornice_chrome01.txo"
+  },
+  "floor_carpetblue01": {
+    "source": "floor_carpetred01",
+    "recipe": {
+      "hue": 215,
+      "sat": 0.9,
+      "val": 0.95
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/floor_carpetblue01.txo"
+  },
+  "floor_carpetgreen01": {
+    "source": "floor_carpetred01",
+    "recipe": {
+      "hue": 130,
+      "sat": 0.7,
+      "val": 0.9
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/floor_carpetgreen01.txo"
+  },
+  "floor_checker01": {
+    "source": "wall_stone14_01",
+    "recipe": {
+      "checker": 0.35
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/floor_checker01.txo"
+  },
+  "floor_concrete01_worn": {
+    "source": "floor_concrete01",
+    "recipe": {
+      "wear": 0.4,
+      "wear_src": "floor_soil_02"
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/floor_concrete01_worn.txo"
+  },
+  "lightsnake_01_1_pink_bright": {
+    "source": "lightsnake_01_1_bright",
+    "recipe": {
+      "hue": 130
+    },
+    "size": [
+      32,
+      16
+    ],
+    "file": "data/textures/world/derived/lightsnake_01_1_pink_bright.txo"
+  },
+  "lightsnake_01_1_red_bright": {
+    "source": "lightsnake_01_1_bright",
+    "recipe": {
+      "hue": 180
+    },
+    "size": [
+      32,
+      16
+    ],
+    "file": "data/textures/world/derived/lightsnake_01_1_red_bright.txo"
+  },
+  "panel_shop01_worn": {
+    "source": "panel_shop01",
+    "recipe": {
+      "wear": 0.35,
+      "wear_src": "wall_concrete05"
+    },
+    "size": [
+      64,
+      32
+    ],
+    "file": "data/textures/world/derived/panel_shop01_worn.txo"
+  },
+  "wall02_bleached": {
+    "source": "wall02",
+    "recipe": {
+      "sat": 0.75,
+      "val": 1.12
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/wall02_bleached.txo"
+  },
+  "wall03_bleached": {
+    "source": "wall03",
+    "recipe": {
+      "sat": 0.75,
+      "val": 1.12
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/wall03_bleached.txo"
+  },
+  "wall04_bleached": {
+    "source": "wall04",
+    "recipe": {
+      "sat": 0.75,
+      "val": 1.12
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/wall04_bleached.txo"
+  },
+  "wall08_bleached": {
+    "source": "wall08",
+    "recipe": {
+      "sat": 0.8,
+      "val": 1.08
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/wall08_bleached.txo"
+  },
+  "wall_old_white01_worn": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "wear": 0.3,
+      "wear_src": "wall_concrete05"
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/wall_old_white01_worn.txo"
+  },
+  "wall_panel_cream02": {
+    "source": "wall_panel_blue02",
+    "recipe": {
+      "sat": 0.15,
+      "val": 1.9
+    },
+    "size": [
+      128,
+      64
+    ],
+    "file": "data/textures/world/derived/wall_panel_cream02.txo"
+  },
+  "wall_panel_red02": {
+    "source": "wall_panel_blue02",
+    "recipe": {
+      "hue": 150,
+      "sat": 1.1,
+      "val": 1.1
+    },
+    "size": [
+      128,
+      64
+    ],
+    "file": "data/textures/world/derived/wall_panel_red02.txo"
+  },
+  "window_04_cool_bright": {
+    "source": "window_04_bright",
+    "recipe": {
+      "hue": 170,
+      "sat": 0.6
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/window_04_cool_bright.txo"
+  }
+}

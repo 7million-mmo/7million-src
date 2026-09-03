@@ -1,0 +1,10 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_motel_lc' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_2p4x5.ini' -134.750000 38.000000 0.000000 90.000000 {'objectID': 822828, 'textId': 11010, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'frame_target_motel_lc' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/doorframe_2p4x5.ini' -134.750000 38.000000 0.000000 90.000000 {}
+Entity <env> 'sign_target_motel_lc' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/sign_neon_4x1.ini' -134.850000 38.000000 6.000000 90.000000 {}
+Entity <env> 'dress_target_motel_lc_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -133.600000 31.000000 0.000000 0.000000 {}
+Entity <env> 'dress_target_motel_lc_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -133.600000 45.000000 0.000000 0.000000 {}
+Portal <wos> 'door_palmview' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini' -134.750000 42.000000 0.000000 90.000000 {'objectID': 90100401, 'textId': 40002, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'cam_post_2' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini' -34.000000 30.000000 0.000000 90.000000 {'objectID': 70040002, 'textId': 40003, 'miniGameType': 2, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}

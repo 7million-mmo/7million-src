@@ -227,3 +227,5 @@ modelcache/
 
 # gameserver
 *.db
+*.db-shm
+*.db-wal

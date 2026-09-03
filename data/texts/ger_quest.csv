@@ -5364,3 +5364,15 @@ Gibbse mir 3 von deine Talers und ich geb dir ein Sück vonne Piratenausrüstung
 
 Du kriegs auch 'n büschn Piraten-Ruf - damit kannse dir was kaufn bei die Piraten-Hökers. Schwing dein Holzbein widder mol hierher, wennde dir 'n neues Stügg vonne Ausrüstung verdien'n wills..."
 ;54436.title;"Schatzsuche"
+;40100.title;Ein Tisch für zwei
+;40100.description;Danny Boy hier. Die eine Hälfte von Lawfords Traumpaar, falls die Sonnenbrille es nicht verrät. Hör zu, Hotshot - meine Stammnische im Just Desert Diner muss für heute Abend reserviert werden, und die Schwestern dort nehmen keine Anrufe an. Lauf rüber, sag Schwester Diolaim, es ist für mich, und ich sorge dafür, dass du gut wegkommst.
+;40100.objective;Betritt das Just Desert Diner in Palmview und sprich mit Schwester Diolaim am Tresen.
+;40100.completion;Die Nische ist reserviert? Wunderbar. Du hast das Zeug dazu, Kleiner. Halt hier die Augen offen - die Cúram schnüffeln um meinen Hund Zippy herum, und das gefällt mir gar nicht.
+;40101.title;Verlorenes Gepäck
+;40101.description;Jemand hat letzte Nacht zwei Wagen auf dem Coconuts-Parkplatz ausgeräumt und die Aktenkoffer in den Buchten liegen lassen. Lawford hinterlässt keine losen Enden, Hotshot. Sammle sie ein, bevor die Stimato es tun - und ja, was drin klappert, darfst du behalten.
+;40101.objective;Öffne beide zurückgelassenen Aktenkoffer auf dem Casino-Parkplatz von Palmview und nimm den Inhalt mit.
+;40101.completion;Beide? Saubere Arbeit. Falsche Chips, was - da hatte jemand eine lange Nacht im Coconuts geplant. Hier ist dein Anteil.
+;40102.title;Der Hausvorteil
+;40102.description;Tiny Tim, Pit Boss, zu Ihren Diensten. Siehst du den Jackpot-Automaten am Ende der Westreihe? Der frisst seit einer Woche Chrissys Stammgäste bei lebendigem Leib, und ich will wissen, warum. Knack sein Code-Panel, und wenn du die Anzeige hast, sag der Dame hinter der Bar, was du gefunden hast. Sie schenkt fürs Haus aus - sie weiß, was es bedeutet.
+;40102.objective;Knacke den Jackpot-Spielautomaten in der Westreihe und sprich dann mit Chrissys Handlangerin an der Bar.
+;40102.completion;Von innen manipuliert, was? Jemand auf meiner Etage zweigt ab. Gut gemacht, Kleiner - hier ist ein Stapel der Hauschips, mit denen sie ihn gefüttert haben. Verspiel sie nicht alle an einem Automaten.

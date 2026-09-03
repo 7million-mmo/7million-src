@@ -1,0 +1,576 @@
+{
+  "_comment": "Floorplan for 'Moviewalk Hotel' (canonical stub sector target_cheaphotel_lg / 100174; door names 11064/11065 and inbound portal 1040981 are canonical). Data-only roll-out of kit_lawford_motel with a cooler palette (blue plaster, blue carpet, bleached corridor). Door on the north face of the beige box west of the Palmview casino lot (facade x -47..-23, y=-21.8, 7 high; render-verified).",
+  "sector_id": 100174,
+  "scene_name": "target_cheaphotel_lg",
+  "display_name": "Moviewalk Hotel",
+  "kit": "kit_lawford_motel",
+  "wall_thickness": 0.4,
+  "outer": {
+    "sector_id": 100400,
+    "scene_name": "hub_lawford_palmview",
+    "door": {
+      "x": -35.0,
+      "y": -21.55,
+      "z": 0.0,
+      "h": 180.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    },
+    "sign": {
+      "x": -35.0,
+      "y": -21.65,
+      "z": 5.6,
+      "h": 180.0,
+      "piece": "sign_neon_4x1"
+    },
+    "dressing": [
+      {
+        "piece": "planter_2x2",
+        "x": -39.5,
+        "y": -20.6,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "planter_2x2",
+        "x": -30.5,
+        "y": -20.6,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "bench_3x1",
+        "x": -43.0,
+        "y": -20.9,
+        "z": 0.0,
+        "h": 180.0
+      }
+    ],
+    "exit_spawn": {
+      "pos": [
+        -35.0,
+        -18.0,
+        0.0
+      ],
+      "h": 0.0
+    }
+  },
+  "entry_spawn": {
+    "pos": [
+      0.0,
+      2.5,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 1040981,
+    "exit": 90100174
+  },
+  "text_ids": {
+    "enter": 11064,
+    "exit": 11065
+  },
+  "lighting": {
+    "ambient": [
+      0.22,
+      0.21,
+      0.24
+    ],
+    "lamp_color": [
+      0.95,
+      0.92,
+      0.85
+    ],
+    "auto_room_light": true,
+    "extra": [
+      {
+        "pos": [
+          0.0,
+          6.0,
+          6.5
+        ],
+        "color": [
+          1.0,
+          0.9,
+          0.75
+        ],
+        "intensity": 0.6,
+        "radius": 12
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "lobby",
+      "x0": -8.0,
+      "y0": 0.0,
+      "x1": 8.0,
+      "y1": 12.0,
+      "height": 6.5,
+      "wall": "wall_blue",
+      "skirting": "wall_trim",
+      "cornice": "cornice_chrome",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_light",
+      "light_intensity": 0.85
+    },
+    {
+      "id": "corridor",
+      "x0": -2.0,
+      "y0": 12.4,
+      "x1": 2.0,
+      "y1": 44.0,
+      "height": 6.0,
+      "wall": "wall_bleached",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_light",
+      "light_intensity": 0.6
+    },
+    {
+      "id": "room_1",
+      "x0": 2.4,
+      "y0": 14.0,
+      "x1": 11.4,
+      "y1": 23.0,
+      "height": 6.0,
+      "wall": "wall_peach",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    },
+    {
+      "id": "room_2",
+      "x0": 2.4,
+      "y0": 25.0,
+      "x1": 11.4,
+      "y1": 34.0,
+      "height": 6.0,
+      "wall": "wall_plaster_b",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    },
+    {
+      "id": "room_3",
+      "x0": -11.4,
+      "y0": 14.0,
+      "x1": -2.4,
+      "y1": 23.0,
+      "height": 6.0,
+      "wall": "wall_blue",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    },
+    {
+      "id": "room_4",
+      "x0": -11.4,
+      "y0": 25.0,
+      "x1": -2.4,
+      "y1": 34.0,
+      "height": 6.0,
+      "wall": "wall_plaster_c",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    },
+    {
+      "id": "suite",
+      "x0": -8.0,
+      "y0": 44.4,
+      "x1": 8.0,
+      "y1": 56.0,
+      "height": 6.5,
+      "wall": "wall_cream",
+      "skirting": "vinyl_red",
+      "cornice": "cornice_chrome",
+      "floor": "floor_carpet",
+      "ceiling": "wall_light",
+      "light_intensity": 0.8
+    }
+  ],
+  "openings": [
+    {
+      "rooms": [
+        "lobby",
+        "corridor"
+      ],
+      "at": 0.0,
+      "width": 3.2,
+      "height": 5.5,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "corridor",
+        "room_1"
+      ],
+      "at": 18.5,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "corridor",
+        "room_2"
+      ],
+      "at": 29.5,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "corridor",
+        "room_3"
+      ],
+      "at": 18.5,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "corridor",
+        "room_4"
+      ],
+      "at": 29.5,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "corridor",
+        "suite"
+      ],
+      "at": 0.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    }
+  ],
+  "portals": [
+    {
+      "name": "exit_palmview",
+      "room": "lobby",
+      "side": "S",
+      "at": 0.0,
+      "width": 2.4,
+      "height": 5.0,
+      "piece": "door_leaf_2p4x5",
+      "oid_key": "exit",
+      "text_key": "exit",
+      "dest_sector_id": 100400
+    }
+  ],
+  "props": [
+    {
+      "piece": "counter_4x1p2",
+      "x": 4.0,
+      "y": 9.0,
+      "h": 0
+    },
+    {
+      "piece": "bench_3x1",
+      "x": -6.0,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": -7.0,
+      "y": 1.0,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": 7.0,
+      "y": 1.0,
+      "h": 0
+    },
+    {
+      "piece": "vending_machine_2x1p2x5",
+      "x": -6.8,
+      "y": 6.0,
+      "h": 90
+    },
+    {
+      "piece": "lamp_floor",
+      "x": 7.3,
+      "y": 11.3,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -3.0,
+      "y": 6.0,
+      "z": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 3.0,
+      "y": 6.0,
+      "z": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 0.0,
+      "y": 18.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 0.0,
+      "y": 28.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 0.0,
+      "y": 40.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": 9.2,
+      "y": 18.5,
+      "h": 270
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": 10.9,
+      "y": 21.0,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": 4.5,
+      "y": 22.5,
+      "h": 0
+    },
+    {
+      "piece": "luggage_rack_1x2",
+      "x": 4.0,
+      "y": 15.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 6.9,
+      "y": 18.5,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": 9.2,
+      "y": 29.5,
+      "h": 270
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": 10.9,
+      "y": 32.0,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": 4.5,
+      "y": 33.5,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": 4.5,
+      "y": 27.0,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 4.5,
+      "y": 25.5,
+      "h": 180
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 6.9,
+      "y": 29.5,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": -9.2,
+      "y": 18.5,
+      "h": 90
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": -10.9,
+      "y": 21.0,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": -4.5,
+      "y": 22.5,
+      "h": 0
+    },
+    {
+      "piece": "luggage_rack_1x2",
+      "x": -4.0,
+      "y": 15.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -6.9,
+      "y": 18.5,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": -9.2,
+      "y": 29.5,
+      "h": 90
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": -10.9,
+      "y": 32.0,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": -4.5,
+      "y": 33.5,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": -4.5,
+      "y": 27.0,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": -4.5,
+      "y": 25.5,
+      "h": 180
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -6.9,
+      "y": 29.5,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": -5.0,
+      "y": 52.4,
+      "h": 90
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": 5.0,
+      "y": 52.4,
+      "h": 270
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": 0.0,
+      "y": 55.8,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": -7.0,
+      "y": 45.4,
+      "h": 90
+    },
+    {
+      "piece": "table_2x2",
+      "x": 4.0,
+      "y": 46.9,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 2.5,
+      "y": 46.9,
+      "h": 90
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 5.5,
+      "y": 46.9,
+      "h": 270
+    },
+    {
+      "piece": "lamp_floor",
+      "x": 7.3,
+      "y": 55.7,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": -7.0,
+      "y": 55.4,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -4.0,
+      "y": 50.4,
+      "z": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 4.0,
+      "y": 50.4,
+      "z": 6.5,
+      "h": 0
+    }
+  ],
+  "npcs": [
+    {
+      "oid": 60017401,
+      "name": "Trainer LF",
+      "role": "quest_giver",
+      "x": 4.0,
+      "y": 10.8,
+      "h": 180.0,
+      "_where": "behind reception"
+    },
+    {
+      "oid": 60017400,
+      "name": "Trainer LE",
+      "role": "vendor",
+      "x": -4.0,
+      "y": 8.0,
+      "h": 90.0,
+      "_where": "lobby, by the vending machine"
+    }
+  ]
+}

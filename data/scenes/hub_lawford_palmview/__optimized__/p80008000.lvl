@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'cam_post_3' '' StaticModel 'data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini' 38.000000 30.000000 0.000000 270.000000 {}

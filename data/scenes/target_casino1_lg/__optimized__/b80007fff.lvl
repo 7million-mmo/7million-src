@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80007fff' '' StaticModel 'data/scenes/target_casino1_lg/__optimized__/collision_80007fff.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/target_casino1_lg/__optimized__/static_80007fff_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'exit_lawford' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_casino/door_leaf_double_4x5.ini' 0.000000 -0.200000 0.000000 180.000000 {'objectID': 90100066, 'textId': 11079, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

@@ -1,0 +1,112 @@
+{
+  "scene": "target_casino1_lg",
+  "sector_id": 100066,
+  "chunks": [
+    "7fff7fff",
+    "7fff8000",
+    "80007fff",
+    "80008000"
+  ],
+  "tris": 4970,
+  "textures": [
+    "cornice_chrome01",
+    "cornice_vegas02",
+    "cornice_white02",
+    "floor_carpetblue01",
+    "floor_carpetgreen01",
+    "floor_carpetred01",
+    "floor_checker01",
+    "floor_concrete01_worn",
+    "floor_sidewalk03",
+    "grid_wood_white01_mask",
+    "lightsnake_01_1_bright",
+    "lightsnake_01_1_pink_bright",
+    "metal_black_02",
+    "panel_shop01",
+    "panel_shop01_worn",
+    "tropic_garden02",
+    "wall08",
+    "wall13",
+    "wall_brick10",
+    "wall_casino_tower02",
+    "wall_casino_tower07_bright",
+    "wall_concrete05",
+    "wall_lightpanel05",
+    "wall_old_white01_worn",
+    "wall_panel_blue02",
+    "wall_panel_cream02",
+    "wall_panel_red02",
+    "wall_wood_old",
+    "window_04_bright"
+  ],
+  "shards": {
+    "collision_7fff7fff": {
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 3
+    },
+    "static_7fff7fff_NoBlend": {
+      "geoms": 4,
+      "verts": 39,
+      "tris": 24,
+      "collision_solids": 0
+    },
+    "collision_7fff8000": {
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 152
+    },
+    "static_7fff8000_NoBlend": {
+      "geoms": 24,
+      "verts": 3766,
+      "tris": 2476,
+      "collision_solids": 0
+    },
+    "static_7fff8000_Mask": {
+      "geoms": 1,
+      "verts": 12,
+      "tris": 8,
+      "collision_solids": 0
+    },
+    "collision_80007fff": {
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 3
+    },
+    "static_80007fff_NoBlend": {
+      "geoms": 4,
+      "verts": 39,
+      "tris": 24,
+      "collision_solids": 0
+    },
+    "collision_80008000": {
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 148
+    },
+    "static_80008000_NoBlend": {
+      "geoms": 22,
+      "verts": 3879,
+      "tris": 2438,
+      "collision_solids": 0
+    }
+  },
+  "collision_polys": 306,
+  "lights": 11,
+  "portals": [
+    {
+      "oid": 90100066,
+      "dest": 100124,
+      "pos": [
+        0.0,
+        -0.2,
+        0.0
+      ],
+      "name": "exit_lawford"
+    }
+  ]
+}

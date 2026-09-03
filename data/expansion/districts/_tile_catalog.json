@@ -1,0 +1,543 @@
+{
+ "cc_scene_lawford2:7ffa7ffe": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffa7ffe",
+  "cx": -6,
+  "cy": -2,
+  "layers": [],
+  "bytes": 0,
+  "has_collision": false
+ },
+ "cc_scene_lawford2:7ffc8000": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffc8000",
+  "cx": -4,
+  "cy": 0,
+  "layers": [
+   "collision_7ffc8000",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend"
+  ],
+  "bytes": 15209,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffc8001": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffc8001",
+  "cx": -4,
+  "cy": 1,
+  "layers": [
+   "collision_7ffc8001",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 13406,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffc8004": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffc8004",
+  "cx": -4,
+  "cy": 4,
+  "layers": [
+   "collision_7ffc8004",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 6439,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd7fff": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd7fff",
+  "cx": -3,
+  "cy": -1,
+  "layers": [
+   "collision_7ffd7fff",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend"
+  ],
+  "bytes": 7384,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8000": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8000",
+  "cx": -3,
+  "cy": 0,
+  "layers": [
+   "collision_7ffd8000",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend"
+  ],
+  "bytes": 18750,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8001": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8001",
+  "cx": -3,
+  "cy": 1,
+  "layers": [
+   "collision_7ffd8001",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 74223,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8002": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8002",
+  "cx": -3,
+  "cy": 2,
+  "layers": [
+   "collision_7ffd8002",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 66237,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8003": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8003",
+  "cx": -3,
+  "cy": 3,
+  "layers": [
+   "collision_7ffd8003",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 57224,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8004": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8004",
+  "cx": -3,
+  "cy": 4,
+  "layers": [
+   "collision_7ffd8004",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 11643,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffd8005": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffd8005",
+  "cx": -3,
+  "cy": 5,
+  "layers": [
+   "collision_7ffd8005",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 6437,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe7fff": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe7fff",
+  "cx": -2,
+  "cy": -1,
+  "layers": [
+   "collision_7ffe7fff",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 17911,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe8000": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe8000",
+  "cx": -2,
+  "cy": 0,
+  "layers": [
+   "collision_7ffe8000",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 89479,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe8001": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe8001",
+  "cx": -2,
+  "cy": 1,
+  "layers": [
+   "collision_7ffe8001",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 94099,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe8002": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe8002",
+  "cx": -2,
+  "cy": 2,
+  "layers": [
+   "collision_7ffe8002",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 146989,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe8003": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe8003",
+  "cx": -2,
+  "cy": 3,
+  "layers": [
+   "collision_7ffe8003",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 120099,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7ffe8004": {
+  "sector": "cc_scene_lawford2",
+  "code": "7ffe8004",
+  "cx": -2,
+  "cy": 4,
+  "layers": [
+   "collision_7ffe8004",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 26163,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff7fff": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff7fff",
+  "cx": -1,
+  "cy": -1,
+  "layers": [
+   "collision_7fff7fff",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 25871,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff8000": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff8000",
+  "cx": -1,
+  "cy": 0,
+  "layers": [
+   "collision_7fff8000",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 147886,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff8001": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff8001",
+  "cx": -1,
+  "cy": 1,
+  "layers": [
+   "collision_7fff8001",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 68922,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff8002": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff8002",
+  "cx": -1,
+  "cy": 2,
+  "layers": [
+   "collision_7fff8002",
+   "static_Alpha",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 176497,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff8003": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff8003",
+  "cx": -1,
+  "cy": 3,
+  "layers": [
+   "collision_7fff8003",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 95716,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:7fff8005": {
+  "sector": "cc_scene_lawford2",
+  "code": "7fff8005",
+  "cx": -1,
+  "cy": 5,
+  "layers": [
+   "collision_7fff8005",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 6428,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:80007fff": {
+  "sector": "cc_scene_lawford2",
+  "code": "80007fff",
+  "cx": 0,
+  "cy": -1,
+  "layers": [
+   "collision_80007fff",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 13170,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:80008000": {
+  "sector": "cc_scene_lawford2",
+  "code": "80008000",
+  "cx": 0,
+  "cy": 0,
+  "layers": [
+   "collision_80008000",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 69500,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:80008001": {
+  "sector": "cc_scene_lawford2",
+  "code": "80008001",
+  "cx": 0,
+  "cy": 1,
+  "layers": [
+   "collision_80008001",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 119998,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:80008002": {
+  "sector": "cc_scene_lawford2",
+  "code": "80008002",
+  "cx": 0,
+  "cy": 2,
+  "layers": [
+   "collision_80008002",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Shadow"
+  ],
+  "bytes": 76171,
+  "has_collision": true
+ },
+ "cc_scene_lawford2:80008003": {
+  "sector": "cc_scene_lawford2",
+  "code": "80008003",
+  "cx": 0,
+  "cy": 3,
+  "layers": [
+   "collision_80008003",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend"
+  ],
+  "bytes": 9357,
+  "has_collision": true
+ },
+ "cc_scene_curam:7fff7fff": {
+  "sector": "cc_scene_curam",
+  "code": "7fff7fff",
+  "cx": -1,
+  "cy": -1,
+  "layers": [],
+  "bytes": 0,
+  "has_collision": false
+ },
+ "cc_scene_curam:7fff8000": {
+  "sector": "cc_scene_curam",
+  "code": "7fff8000",
+  "cx": -1,
+  "cy": 0,
+  "layers": [],
+  "bytes": 0,
+  "has_collision": false
+ },
+ "cc_scene_curam:80008000": {
+  "sector": "cc_scene_curam",
+  "code": "80008000",
+  "cx": 0,
+  "cy": 0,
+  "layers": [
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 198691,
+  "has_collision": false
+ },
+ "cc_scene_stimato:801a7ff6": {
+  "sector": "cc_scene_stimato",
+  "code": "801a7ff6",
+  "cx": 26,
+  "cy": -10,
+  "layers": [
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 1246,
+  "has_collision": false
+ },
+ "cc_scene_stimato:801a7ff7": {
+  "sector": "cc_scene_stimato",
+  "code": "801a7ff7",
+  "cx": 26,
+  "cy": -9,
+  "layers": [
+   "collision_801a7ff7",
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 4057,
+  "has_collision": true
+ },
+ "cc_scene_stimato:801b7ff6": {
+  "sector": "cc_scene_stimato",
+  "code": "801b7ff6",
+  "cx": 27,
+  "cy": -10,
+  "layers": [
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 1285,
+  "has_collision": false
+ },
+ "cc_scene_stimato:801b7ff7": {
+  "sector": "cc_scene_stimato",
+  "code": "801b7ff7",
+  "cx": 27,
+  "cy": -9,
+  "layers": [
+   "collision_801b7ff7",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 224691,
+  "has_collision": true
+ },
+ "cc_scene_stimato:801b7ff8": {
+  "sector": "cc_scene_stimato",
+  "code": "801b7ff8",
+  "cx": 27,
+  "cy": -8,
+  "layers": [
+   "collision_801b7ff8",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend"
+  ],
+  "bytes": 63233,
+  "has_collision": true
+ },
+ "cc_scene_stimato:801c7ff6": {
+  "sector": "cc_scene_stimato",
+  "code": "801c7ff6",
+  "cx": 28,
+  "cy": -10,
+  "layers": [
+   "static_Alpha",
+   "static_NoBlend"
+  ],
+  "bytes": 1235,
+  "has_collision": false
+ },
+ "cc_scene_stimato:801c7ff7": {
+  "sector": "cc_scene_stimato",
+  "code": "801c7ff7",
+  "cx": 28,
+  "cy": -9,
+  "layers": [
+   "collision_801c7ff7",
+   "fishtrawler02",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 81370,
+  "has_collision": true
+ },
+ "cc_scene_stimato:801c7ff8": {
+  "sector": "cc_scene_stimato",
+  "code": "801c7ff8",
+  "cx": 28,
+  "cy": -8,
+  "layers": [
+   "collision_801c7ff8",
+   "static_Alpha",
+   "static_Mask",
+   "static_NoBlend",
+   "static_Plant",
+   "static_Shadow"
+  ],
+  "bytes": 272174,
+  "has_collision": true
+ }
+}
