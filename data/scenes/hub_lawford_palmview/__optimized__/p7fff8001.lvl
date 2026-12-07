@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'st_palm_4' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/palm_tree_16.ini' -48.500000 95.000000 0.000000 60.000000 {}

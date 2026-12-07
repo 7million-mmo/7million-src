@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_vending_001' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_vending_machine_2x1p2x5.ini' 8.800000 13.400000 0.000000 0.000000 {'objectID': 70206001, 'textId': 42004, 'miniGameType': 1, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_wardrobe_002' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' 5.500000 25.500000 0.000000 0.000000 {'objectID': 70206002, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_luggage_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_luggage_rack_1x2.ini' 8.500000 17.200000 0.000000 0.000000 {'objectID': 70206003, 'textId': 1173, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_wardrobe_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' 5.500000 37.500000 0.000000 0.000000 {'objectID': 70206004, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_luggage_005' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_luggage_rack_1x2.ini' 8.500000 29.200000 0.000000 0.000000 {'objectID': 70206005, 'textId': 1173, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

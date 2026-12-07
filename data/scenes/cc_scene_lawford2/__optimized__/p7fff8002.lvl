@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_lot_pink_sedan' '' StaticModel 'data/models/world/outdoor/kit_canonical/car_sedan_pink.ini' -50.000000 236.200000 0.000000 90.000000 {}

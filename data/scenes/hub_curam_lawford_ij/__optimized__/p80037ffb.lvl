@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Sign <wos> 'wo_sign_065' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 319.000000 -365.000000 0.000000 120.000000 {'objectID': 70102065, 'textId': 1288}
+Advertisment <wos> 'wo_poster_075' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 249.000000 -387.000000 0.000000 271.090000 {'objectID': 70102075}

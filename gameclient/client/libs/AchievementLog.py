@@ -143,8 +143,9 @@ class AchievementLog(Service, Singleton):
             idx = list(self.__categoryNameToID.values()).index(categoryID)
             catName = list(self.__categoryNameToID.keys())[idx]
             achievementsForCategory = [ac for ac in self.achievements.values() if ac.isFullAchievement == True if ac.getCategory() == catName]
-            completed = [_[2] for (value, date, time, id) in sorted([_[3] for ac in achievementsForCategory if ac.isCompleted()], reverse=True)]
-            uncompleted = [_[4] for (order, id) in sorted([_[5] for ac in achievementsForCategory if not ac.isCompleted()])]
+            # Py3 port: the decompiler mangled these comprehensions (`_[n]`).
+            completed = [id for (value, date, time, id) in sorted([(ac.value, ac.fulfillmentDate.value, ac.fulfillmentTime.value, ac.stableID) for ac in achievementsForCategory if ac.isCompleted()], reverse=True)]
+            uncompleted = [id for (order, id) in sorted([(int(ac.displayOrder), ac.stableID) for ac in achievementsForCategory if not ac.isCompleted()])]
             return completed + uncompleted
         else:
             return []
@@ -174,10 +175,10 @@ class AchievementLog(Service, Singleton):
         return (achievementsCompleted, numAchievements)
 
     def getRecentAchievements(self, numRecentAchievments):
-        return [date for (date, time, stableID) in sorted([_[2] for ac in self.__getCompletedAchievements()], reverse=True)[:numRecentAchievments]]
+        return [stableID for (date, time, stableID) in sorted([(ac.fulfillmentDate.value, ac.fulfillmentTime.value, ac.stableID) for ac in self.__getCompletedAchievements()], reverse=True)[:numRecentAchievments]]
 
     def getAchievementTitles(self):
-        return sorted(list(set([ac for ac in self.__getCompletedAchievements()])))
+        return sorted(list(set([ac.getTitle() for ac in self.__getCompletedAchievements() if ac.hasTitle()])))
 
     def getAchievementIDByTitle(self, title):
         acID = None

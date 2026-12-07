@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cctv_016' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 1713.000000 -817.000000 0.000000 270.000000 {'objectID': 70104016, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Advertisment <wos> 'wo_poster_069' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 1703.000000 -805.000000 0.000000 180.910000 {'objectID': 70104069}

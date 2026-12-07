@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_dumpster_037' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' 1605.424000 46.576000 0.000000 45.000000 {'objectID': 70104037, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}
+Advertisment <wos> 'wo_poster_070' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 1653.000000 31.000000 0.000000 354.360000 {'objectID': 70104070}

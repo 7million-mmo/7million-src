@@ -1,0 +1,252 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_casino1_lg",
+ "sector_id": 100066,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60006600,
+   "name": "Tiziano 'Tiny Tim' Mazzanti",
+   "stable_id": 48703,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 0.0,
+   "y": 21.5,
+   "h": 0.0,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60006600,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 60006601,
+   "name": "Chrissy's Henchwoman",
+   "stable_id": 48937,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 20.74,
+   "y": 16.73,
+   "h": 303.5,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60006601,
+    "greet": [
+     "Take a look at my wares!",
+     "Best prices in town, friend!"
+    ]
+   }
+  },
+  {
+   "oid": 61160000,
+   "name": "Patron",
+   "stable_id": 53183,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 6.84,
+   "y": 12.31,
+   "h": 81.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 933,
+    "skin": 756,
+    "hair": 1423,
+    "beard": 0,
+    "shirt_id": 541,
+    "legs_id": 2121,
+    "shoes_id": 1096
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     6.84,
+     12.31
+    ],
+    "roam": 0.0,
+    "seed": 61160000
+   }
+  },
+  {
+   "oid": 61160001,
+   "name": "Casino Guest",
+   "stable_id": 5083,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 2.31,
+   "y": 8.37,
+   "h": 279.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 983,
+    "skin": 807,
+    "hair": 499,
+    "beard": 0,
+    "shirt_id": 1990,
+    "legs_id": 2165,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     2.31,
+     8.37
+    ],
+    "roam": 0.0,
+    "seed": 61160001,
+    "barks": [
+     "Who needs sleep on the Strip?",
+     "The slots at Coconuts are running hot, I swear.",
+     "One more hand, then I'm going home. Probably.",
+     "Feeling lucky tonight!"
+    ]
+   }
+  },
+  {
+   "oid": 61160002,
+   "name": "Patron",
+   "stable_id": 53191,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -22.38,
+   "y": 19.66,
+   "h": 38.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 890,
+    "skin": 752,
+    "hair": 1422,
+    "beard": 0,
+    "shirt_id": 2067,
+    "legs_id": 792,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -22.38,
+     19.66
+    ],
+    "roam": 0.0,
+    "seed": 61160002,
+    "barks": [
+     "Who needs sleep on the Strip?",
+     "Lost my shirt at the craps table. Again.",
+     "Paradise City, eh?",
+     "One more hand, then I'm going home. Probably."
+    ]
+   }
+  },
+  {
+   "oid": 61160003,
+   "name": "Patron",
+   "stable_id": 53181,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 4.6,
+   "y": 14.05,
+   "h": 195.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1060,
+    "skin": 809,
+    "hair": 1419,
+    "beard": 0,
+    "shirt_id": 2055,
+    "legs_id": 840,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     4.6,
+     14.05
+    ],
+    "roam": 0.0,
+    "seed": 61160003,
+    "barks": [
+     "Nice weather.",
+     "They say the house always wins. Not tonight!",
+     "One more hand, then I'm going home. Probably.",
+     "Who needs sleep on the Strip?"
+    ]
+   }
+  },
+  {
+   "oid": 61160004,
+   "name": "Patron",
+   "stable_id": 53191,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -12.55,
+   "y": 11.55,
+   "h": 108.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 881,
+    "skin": 753,
+    "hair": 515,
+    "beard": 0,
+    "shirt_id": 731,
+    "legs_id": 1651,
+    "shoes_id": 1343
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -12.55,
+     11.55
+    ],
+    "roam": 0.0,
+    "seed": 61160004
+   }
+  },
+  {
+   "oid": 61160005,
+   "name": "Patron",
+   "stable_id": 53185,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -0.66,
+   "y": 14.64,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1004,
+    "skin": 817,
+    "hair": 1419,
+    "beard": 483,
+    "shirt_id": 1273,
+    "legs_id": 2211,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -0.66,
+     14.64
+    ],
+    "roam": 0.0,
+    "seed": 61160005,
+    "barks": [
+     "This town eats money for breakfast.",
+     "One more hand, then I'm going home. Probably.",
+     "Who needs sleep on the Strip?",
+     "Nice weather."
+    ]
+   }
+  }
+ ]
+}

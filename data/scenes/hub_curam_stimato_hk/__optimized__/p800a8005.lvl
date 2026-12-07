@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_terminal_028' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/info_terminal.ini' 801.000000 443.000000 0.000000 3.790000 {'objectID': 70110028, 'textId': 31, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}

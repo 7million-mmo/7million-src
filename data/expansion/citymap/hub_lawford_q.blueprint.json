@@ -1,0 +1,1699 @@
+{
+ "schema": "7m.citymap.blueprint",
+ "version": 1,
+ "generated_by": "tools/expansion/citymap.py",
+ "hub": {
+  "key": "hubCasinoRoyale",
+  "scene": "hub_lawford_q",
+  "sector_id": 100093,
+  "hub_name_key": "hubNameCasinoRoyale",
+  "display_name": "Casino Royale",
+  "world_bounds": {
+   "left": -1360.0,
+   "top": -980.0,
+   "right": -15.6,
+   "bottom": -1926.3
+  },
+  "image_size": [
+   994,
+   700
+  ],
+  "units_per_px": [
+   1.352515,
+   1.351857
+  ],
+  "explored_png": "data/textures/gui/CityMap/hub_lawford_q_Explored.png",
+  "unknown_png": "data/textures/gui/CityMap/hub_lawford_q_Unknown.png",
+  "explored_layout": "data/config/dialogs/hubs/hub_lawford_qExplored_Layout.ini",
+  "overview_click_rects_px": [
+   [
+    192,
+    471,
+    138,
+    165
+   ]
+  ]
+ },
+ "pixel_convention": {
+  "origin": "top-left corner of the 994x700 hub image; +x right, +y down; pixel i spans [i,i+1)",
+  "px_to_world": "x = left + px*units_per_px[0]; y = top - py*units_per_px[1]",
+  "door_icon": "layout pos Vec(px,0,py) is the CENTRE of a 10x10 px icon in the same space",
+  "world": "Z-up, x east, y north, 1 unit ~ 0.45 m, chunks 80x80 (sm_common.encode_coords)",
+  "polygons": "world coords, counter-clockwise (y up), not closed (first != last)",
+  "heading": "Panda3D H in degrees: 0 faces +Y (north), 90 faces -X (west); facing = (-sin H, cos H)"
+ },
+ "classes": {
+  "png": "hub_lawford_q.classes.png",
+  "palette": [
+   {
+    "id": 0,
+    "name": "outside",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "desc": "not owned by this hub (neighbour / off-map)"
+   },
+   {
+    "id": 1,
+    "name": "void",
+    "rgb": [
+     40,
+     0,
+     40
+    ],
+    "desc": "owned but black fog: beyond the world edge, no geometry"
+   },
+   {
+    "id": 2,
+    "name": "road",
+    "rgb": [
+     90,
+     90,
+     96
+    ],
+    "desc": "asphalt carriageway (markings folded in)"
+   },
+   {
+    "id": 3,
+    "name": "sidewalk",
+    "rgb": [
+     190,
+     186,
+     170
+    ],
+    "desc": "paved pedestrian strip / kerb next to roads"
+   },
+   {
+    "id": 4,
+    "name": "plaza",
+    "rgb": [
+     226,
+     196,
+     140
+    ],
+    "desc": "larger paved pedestrian area, courtyard, tiled square"
+   },
+   {
+    "id": 5,
+    "name": "parking",
+    "rgb": [
+     130,
+     130,
+     160
+    ],
+    "desc": "parking lot / paved yard (grey, striped)"
+   },
+   {
+    "id": 6,
+    "name": "building",
+    "rgb": [
+     200,
+     40,
+     40
+    ],
+    "desc": "roof = building footprint (see buildings[] for roof colour)"
+   },
+   {
+    "id": 7,
+    "name": "grass",
+    "rgb": [
+     90,
+     200,
+     60
+    ],
+    "desc": "lawn / park grass"
+   },
+   {
+    "id": 8,
+    "name": "trees",
+    "rgb": [
+     20,
+     110,
+     30
+    ],
+    "desc": "dense vegetation, tree canopy, hedges, jungle"
+   },
+   {
+    "id": 9,
+    "name": "sand",
+    "rgb": [
+     230,
+     170,
+     90
+    ],
+    "desc": "desert sand / dirt"
+   },
+   {
+    "id": 10,
+    "name": "rock",
+    "rgb": [
+     140,
+     80,
+     50
+    ],
+    "desc": "rock, cliff, rough desert scrub"
+   },
+   {
+    "id": 11,
+    "name": "water",
+    "rgb": [
+     20,
+     50,
+     160
+    ],
+    "desc": "deep water (river, sea, canal)"
+   },
+   {
+    "id": 12,
+    "name": "shallow_water",
+    "rgb": [
+     60,
+     170,
+     200
+    ],
+    "desc": "shallow / coastal water"
+   },
+   {
+    "id": 13,
+    "name": "beach",
+    "rgb": [
+     250,
+     230,
+     160
+    ],
+    "desc": "beach sand next to water"
+   },
+   {
+    "id": 14,
+    "name": "pool",
+    "rgb": [
+     0,
+     230,
+     255
+    ],
+    "desc": "swimming pool / fountain basin"
+   },
+   {
+    "id": 15,
+    "name": "sports",
+    "rgb": [
+     240,
+     120,
+     200
+    ],
+    "desc": "sports field / track / court"
+   },
+   {
+    "id": 16,
+    "name": "bridge",
+    "rgb": [
+     255,
+     255,
+     0
+    ],
+    "desc": "bridge / pier / boardwalk over water"
+   },
+   {
+    "id": 17,
+    "name": "unknown",
+    "rgb": [
+     255,
+     0,
+     255
+    ],
+    "desc": "unclassified"
+   },
+   {
+    "id": 18,
+    "name": "rail",
+    "rgb": [
+     255,
+     90,
+     0
+    ],
+    "desc": "elevated rail / viaduct (long straight dark strip)"
+   }
+  ],
+  "pixel_counts": {
+   "outside": 345989,
+   "void": 44916,
+   "road": 16598,
+   "sidewalk": 1198,
+   "plaza": 8416,
+   "parking": 958,
+   "building": 24517,
+   "grass": 119089,
+   "trees": 126740,
+   "sand": 0,
+   "rock": 1994,
+   "water": 4886,
+   "shallow_water": 0,
+   "beach": 0,
+   "pool": 0,
+   "sports": 0,
+   "bridge": 0,
+   "unknown": 0,
+   "rail": 499
+  },
+  "area_world": {
+   "void": 82124.7,
+   "road": 30347.9,
+   "sidewalk": 2190.4,
+   "plaza": 15387.9,
+   "parking": 1751.6,
+   "building": 44827.1,
+   "grass": 217743.2,
+   "trees": 231732.3,
+   "sand": 0.0,
+   "rock": 3645.8,
+   "water": 8933.6,
+   "shallow_water": 0.0,
+   "beach": 0.0,
+   "pool": 0.0,
+   "sports": 0.0,
+   "bridge": 0.0,
+   "unknown": 0.0,
+   "rail": 912.4
+  }
+ },
+ "ownership": {
+  "owned_px": 349840,
+  "geometry_px": 304924,
+  "owned_area": 639650.0,
+  "bbox_px": [
+   176,
+   17,
+   835,
+   641
+  ],
+  "bbox_world": [
+   -1121.96,
+   -1846.54,
+   -230.65,
+   -1002.98
+  ],
+  "chunks": [
+   {
+    "cx": -12,
+    "cy": -23,
+    "code": "7ff47fe9",
+    "fraction": 0.168
+   },
+   {
+    "cx": -11,
+    "cy": -23,
+    "code": "7ff57fe9",
+    "fraction": 0.427
+   },
+   {
+    "cx": -10,
+    "cy": -23,
+    "code": "7ff67fe9",
+    "fraction": 0.41
+   },
+   {
+    "cx": -9,
+    "cy": -23,
+    "code": "7ff77fe9",
+    "fraction": 0.233
+   },
+   {
+    "cx": -8,
+    "cy": -23,
+    "code": "7ff87fe9",
+    "fraction": 0.001
+   },
+   {
+    "cx": -4,
+    "cy": -23,
+    "code": "7ffc7fe9",
+    "fraction": 0.207
+   },
+   {
+    "cx": -3,
+    "cy": -23,
+    "code": "7ffd7fe9",
+    "fraction": 0.065
+   },
+   {
+    "cx": -13,
+    "cy": -22,
+    "code": "7ff37fea",
+    "fraction": 0.587
+   },
+   {
+    "cx": -12,
+    "cy": -22,
+    "code": "7ff47fea",
+    "fraction": 0.993
+   },
+   {
+    "cx": -11,
+    "cy": -22,
+    "code": "7ff57fea",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -22,
+    "code": "7ff67fea",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -22,
+    "code": "7ff77fea",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -22,
+    "code": "7ff87fea",
+    "fraction": 0.766
+   },
+   {
+    "cx": -7,
+    "cy": -22,
+    "code": "7ff97fea",
+    "fraction": 0.488
+   },
+   {
+    "cx": -6,
+    "cy": -22,
+    "code": "7ffa7fea",
+    "fraction": 0.482
+   },
+   {
+    "cx": -5,
+    "cy": -22,
+    "code": "7ffb7fea",
+    "fraction": 0.767
+   },
+   {
+    "cx": -4,
+    "cy": -22,
+    "code": "7ffc7fea",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -22,
+    "code": "7ffd7fea",
+    "fraction": 0.112
+   },
+   {
+    "cx": -13,
+    "cy": -21,
+    "code": "7ff37feb",
+    "fraction": 0.859
+   },
+   {
+    "cx": -12,
+    "cy": -21,
+    "code": "7ff47feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -11,
+    "cy": -21,
+    "code": "7ff57feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -21,
+    "code": "7ff67feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -21,
+    "code": "7ff77feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -21,
+    "code": "7ff87feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -21,
+    "code": "7ff97feb",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -21,
+    "code": "7ffa7feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -21,
+    "code": "7ffb7feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -21,
+    "code": "7ffc7feb",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -21,
+    "code": "7ffd7feb",
+    "fraction": 0.117
+   },
+   {
+    "cx": -13,
+    "cy": -20,
+    "code": "7ff37fec",
+    "fraction": 0.812
+   },
+   {
+    "cx": -12,
+    "cy": -20,
+    "code": "7ff47fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -11,
+    "cy": -20,
+    "code": "7ff57fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -10,
+    "cy": -20,
+    "code": "7ff67fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -9,
+    "cy": -20,
+    "code": "7ff77fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -8,
+    "cy": -20,
+    "code": "7ff87fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -7,
+    "cy": -20,
+    "code": "7ff97fec",
+    "fraction": 1.028
+   },
+   {
+    "cx": -6,
+    "cy": -20,
+    "code": "7ffa7fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -5,
+    "cy": -20,
+    "code": "7ffb7fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -4,
+    "cy": -20,
+    "code": "7ffc7fec",
+    "fraction": 1.011
+   },
+   {
+    "cx": -3,
+    "cy": -20,
+    "code": "7ffd7fec",
+    "fraction": 0.113
+   },
+   {
+    "cx": -14,
+    "cy": -19,
+    "code": "7ff27fed",
+    "fraction": 0.006
+   },
+   {
+    "cx": -13,
+    "cy": -19,
+    "code": "7ff37fed",
+    "fraction": 0.923
+   },
+   {
+    "cx": -12,
+    "cy": -19,
+    "code": "7ff47fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -11,
+    "cy": -19,
+    "code": "7ff57fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -19,
+    "code": "7ff67fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -19,
+    "code": "7ff77fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -19,
+    "code": "7ff87fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -19,
+    "code": "7ff97fed",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -19,
+    "code": "7ffa7fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -19,
+    "code": "7ffb7fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -19,
+    "code": "7ffc7fed",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -19,
+    "code": "7ffd7fed",
+    "fraction": 0.111
+   },
+   {
+    "cx": -14,
+    "cy": -18,
+    "code": "7ff27fee",
+    "fraction": 0.233
+   },
+   {
+    "cx": -13,
+    "cy": -18,
+    "code": "7ff37fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -12,
+    "cy": -18,
+    "code": "7ff47fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -11,
+    "cy": -18,
+    "code": "7ff57fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -18,
+    "code": "7ff67fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -18,
+    "code": "7ff77fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -18,
+    "code": "7ff87fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -18,
+    "code": "7ff97fee",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -18,
+    "code": "7ffa7fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -18,
+    "code": "7ffb7fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -18,
+    "code": "7ffc7fee",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -18,
+    "code": "7ffd7fee",
+    "fraction": 0.101
+   },
+   {
+    "cx": -14,
+    "cy": -17,
+    "code": "7ff27fef",
+    "fraction": 0.432
+   },
+   {
+    "cx": -13,
+    "cy": -17,
+    "code": "7ff37fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -12,
+    "cy": -17,
+    "code": "7ff47fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -11,
+    "cy": -17,
+    "code": "7ff57fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -17,
+    "code": "7ff67fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -17,
+    "code": "7ff77fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -17,
+    "code": "7ff87fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -17,
+    "code": "7ff97fef",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -17,
+    "code": "7ffa7fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -17,
+    "code": "7ffb7fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -17,
+    "code": "7ffc7fef",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -17,
+    "code": "7ffd7fef",
+    "fraction": 0.11
+   },
+   {
+    "cx": -14,
+    "cy": -16,
+    "code": "7ff27ff0",
+    "fraction": 0.311
+   },
+   {
+    "cx": -13,
+    "cy": -16,
+    "code": "7ff37ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -12,
+    "cy": -16,
+    "code": "7ff47ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -11,
+    "cy": -16,
+    "code": "7ff57ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -10,
+    "cy": -16,
+    "code": "7ff67ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -9,
+    "cy": -16,
+    "code": "7ff77ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -16,
+    "code": "7ff87ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -16,
+    "code": "7ff97ff0",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -16,
+    "code": "7ffa7ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -16,
+    "code": "7ffb7ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -16,
+    "code": "7ffc7ff0",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -16,
+    "code": "7ffd7ff0",
+    "fraction": 0.107
+   },
+   {
+    "cx": -14,
+    "cy": -15,
+    "code": "7ff27ff1",
+    "fraction": 0.029
+   },
+   {
+    "cx": -13,
+    "cy": -15,
+    "code": "7ff37ff1",
+    "fraction": 0.639
+   },
+   {
+    "cx": -12,
+    "cy": -15,
+    "code": "7ff47ff1",
+    "fraction": 0.885
+   },
+   {
+    "cx": -11,
+    "cy": -15,
+    "code": "7ff57ff1",
+    "fraction": 0.953
+   },
+   {
+    "cx": -10,
+    "cy": -15,
+    "code": "7ff67ff1",
+    "fraction": 0.936
+   },
+   {
+    "cx": -9,
+    "cy": -15,
+    "code": "7ff77ff1",
+    "fraction": 0.994
+   },
+   {
+    "cx": -8,
+    "cy": -15,
+    "code": "7ff87ff1",
+    "fraction": 0.994
+   },
+   {
+    "cx": -7,
+    "cy": -15,
+    "code": "7ff97ff1",
+    "fraction": 1.011
+   },
+   {
+    "cx": -6,
+    "cy": -15,
+    "code": "7ffa7ff1",
+    "fraction": 0.994
+   },
+   {
+    "cx": -5,
+    "cy": -15,
+    "code": "7ffb7ff1",
+    "fraction": 0.994
+   },
+   {
+    "cx": -4,
+    "cy": -15,
+    "code": "7ffc7ff1",
+    "fraction": 0.994
+   },
+   {
+    "cx": -3,
+    "cy": -15,
+    "code": "7ffd7ff1",
+    "fraction": 0.103
+   },
+   {
+    "cx": -10,
+    "cy": -14,
+    "code": "7ff67ff2",
+    "fraction": 0.001
+   },
+   {
+    "cx": -9,
+    "cy": -14,
+    "code": "7ff77ff2",
+    "fraction": 0.211
+   },
+   {
+    "cx": -8,
+    "cy": -14,
+    "code": "7ff87ff2",
+    "fraction": 0.874
+   },
+   {
+    "cx": -7,
+    "cy": -14,
+    "code": "7ff97ff2",
+    "fraction": 1.028
+   },
+   {
+    "cx": -6,
+    "cy": -14,
+    "code": "7ffa7ff2",
+    "fraction": 1.011
+   },
+   {
+    "cx": -5,
+    "cy": -14,
+    "code": "7ffb7ff2",
+    "fraction": 1.011
+   },
+   {
+    "cx": -4,
+    "cy": -14,
+    "code": "7ffc7ff2",
+    "fraction": 1.011
+   },
+   {
+    "cx": -3,
+    "cy": -14,
+    "code": "7ffd7ff2",
+    "fraction": 0.103
+   },
+   {
+    "cx": -8,
+    "cy": -13,
+    "code": "7ff87ff3",
+    "fraction": 0.09
+   },
+   {
+    "cx": -7,
+    "cy": -13,
+    "code": "7ff97ff3",
+    "fraction": 0.346
+   },
+   {
+    "cx": -6,
+    "cy": -13,
+    "code": "7ffa7ff3",
+    "fraction": 0.338
+   },
+   {
+    "cx": -5,
+    "cy": -13,
+    "code": "7ffb7ff3",
+    "fraction": 0.337
+   },
+   {
+    "cx": -4,
+    "cy": -13,
+    "code": "7ffc7ff3",
+    "fraction": 0.336
+   },
+   {
+    "cx": -3,
+    "cy": -13,
+    "code": "7ffd7ff3",
+    "fraction": 0.028
+   }
+  ]
+ },
+ "buildings": {
+  "file": "hub_lawford_q.buildings.json",
+  "count": 49,
+  "by_roof_class": {
+   "dark_grey": 35,
+   "grey": 10,
+   "brown": 2,
+   "blue": 1,
+   "terracotta": 1
+  },
+  "total_footprint": 44827.2
+ },
+ "roads": {
+  "nodes": [
+   {
+    "id": 0,
+    "x": -739.66,
+    "y": -1286.72,
+    "px": [
+     458.7,
+     226.9
+    ],
+    "degree": 3
+   },
+   {
+    "id": 1,
+    "x": -775.04,
+    "y": -1325.4,
+    "px": [
+     432.5,
+     255.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 2,
+    "x": -706.4,
+    "y": -1360.55,
+    "px": [
+     483.2,
+     281.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 3,
+    "x": -729.05,
+    "y": -1453.83,
+    "px": [
+     466.5,
+     350.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 4,
+    "x": -708.76,
+    "y": -1455.18,
+    "px": [
+     481.5,
+     351.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 5,
+    "x": -627.95,
+    "y": -1472.75,
+    "px": [
+     541.2,
+     364.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 6,
+    "x": -239.44,
+    "y": -1510.6,
+    "px": [
+     828.5,
+     392.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 7,
+    "x": -627.95,
+    "y": -1545.75,
+    "px": [
+     541.2,
+     418.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 8,
+    "x": -461.25,
+    "y": -1587.66,
+    "px": [
+     664.5,
+     449.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 9,
+    "x": -432.85,
+    "y": -1587.66,
+    "px": [
+     685.5,
+     449.5
+    ],
+    "degree": 1
+   }
+  ],
+  "edges": [
+   {
+    "id": 0,
+    "a": 0,
+    "b": 2,
+    "length": 106.61,
+    "width_median": 32.45,
+    "width_min": 21.63,
+    "width_max": 40.57,
+    "bridge": false,
+    "parking_fraction": 0.39,
+    "points": [
+     [
+      -735.81,
+      -1288.9,
+      32.45
+     ],
+     [
+      -700.65,
+      -1288.9,
+      35.16
+     ],
+     [
+      -700.65,
+      -1326.75,
+      35.57
+     ],
+     [
+      -706.06,
+      -1338.92,
+      22.3
+     ],
+     [
+      -706.06,
+      -1359.2,
+      24.93
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "a": 0,
+    "b": 1,
+    "length": 59.84,
+    "width_median": 27.18,
+    "width_min": 27.04,
+    "width_max": 32.56,
+    "bridge": false,
+    "parking_fraction": 0.5,
+    "points": [
+     [
+      -746.63,
+      -1288.9,
+      27.18
+     ],
+     [
+      -764.22,
+      -1288.9,
+      32.45
+     ],
+     [
+      -775.04,
+      -1291.6,
+      27.18
+     ],
+     [
+      -775.04,
+      -1322.7,
+      30.83
+     ]
+    ]
+   },
+   {
+    "id": 2,
+    "a": 0,
+    "b": 1,
+    "length": 60.43,
+    "width_median": 13.52,
+    "width_min": 2.7,
+    "width_max": 29.25,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -745.28,
+      -1291.6,
+      26.63
+     ],
+     [
+      -745.28,
+      -1305.12,
+      10.82
+     ],
+     [
+      -742.58,
+      -1311.88,
+      2.7
+     ],
+     [
+      -745.28,
+      -1321.34,
+      8.11
+     ],
+     [
+      -750.69,
+      -1325.4,
+      13.52
+     ],
+     [
+      -773.68,
+      -1326.75,
+      29.25
+     ]
+    ]
+   },
+   {
+    "id": 3,
+    "a": 1,
+    "b": 2,
+    "length": 100.71,
+    "width_median": 24.93,
+    "width_min": 18.93,
+    "width_max": 36.28,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -775.04,
+      -1328.1,
+      30.24
+     ],
+     [
+      -773.68,
+      -1361.9,
+      30.24
+     ],
+     [
+      -758.81,
+      -1357.84,
+      18.93
+     ],
+     [
+      -707.41,
+      -1360.55,
+      28.23
+     ]
+    ]
+   },
+   {
+    "id": 4,
+    "a": 2,
+    "b": 5,
+    "length": 182.51,
+    "width_median": 16.45,
+    "width_min": 13.52,
+    "width_max": 26.63,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -706.06,
+      -1361.9,
+      26.63
+     ],
+     [
+      -703.35,
+      -1365.96,
+      19.69
+     ],
+     [
+      -641.14,
+      -1365.96,
+      18.93
+     ],
+     [
+      -630.32,
+      -1368.66,
+      17.1
+     ],
+     [
+      -627.61,
+      -1371.36,
+      15.77
+     ],
+     [
+      -624.91,
+      -1386.23,
+      18.93
+     ],
+     [
+      -624.91,
+      -1448.42,
+      18.93
+     ],
+     [
+      -627.61,
+      -1471.4,
+      23.26
+     ]
+    ]
+   },
+   {
+    "id": 5,
+    "a": 6,
+    "b": 7,
+    "length": 818.54,
+    "width_median": 16.45,
+    "width_min": 13.52,
+    "width_max": 23.11,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -239.44,
+      -1510.6,
+      16.23
+     ],
+     [
+      -255.67,
+      -1510.6,
+      16.23
+     ],
+     [
+      -261.08,
+      -1507.9,
+      16.23
+     ],
+     [
+      -271.9,
+      -1507.9,
+      16.23
+     ],
+     [
+      -280.02,
+      -1510.6,
+      16.23
+     ],
+     [
+      -305.71,
+      -1507.9,
+      16.23
+     ],
+     [
+      -405.8,
+      -1510.6,
+      16.23
+     ],
+     [
+      -431.5,
+      -1509.25,
+      18.14
+     ],
+     [
+      -440.97,
+      -1505.2,
+      19.12
+     ],
+     [
+      -446.38,
+      -1490.33,
+      16.23
+     ],
+     [
+      -445.02,
+      -1384.88,
+      18.93
+     ],
+     [
+      -447.73,
+      -1374.07,
+      16.45
+     ],
+     [
+      -451.79,
+      -1368.66,
+      16.23
+     ],
+     [
+      -463.96,
+      -1364.6,
+      16.23
+     ],
+     [
+      -499.12,
+      -1364.6,
+      16.23
+     ],
+     [
+      -515.35,
+      -1372.71,
+      15.77
+     ],
+     [
+      -518.06,
+      -1384.88,
+      16.23
+     ],
+     [
+      -516.71,
+      -1582.25,
+      17.1
+     ],
+     [
+      -520.76,
+      -1611.99,
+      17.1
+     ],
+     [
+      -531.58,
+      -1617.4,
+      18.93
+     ],
+     [
+      -610.03,
+      -1617.4,
+      18.93
+     ],
+     [
+      -614.09,
+      -1614.7,
+      17.1
+     ],
+     [
+      -619.5,
+      -1614.7,
+      16.45
+     ],
+     [
+      -624.91,
+      -1602.53,
+      18.14
+     ],
+     [
+      -624.91,
+      -1574.14,
+      18.93
+     ],
+     [
+      -627.61,
+      -1547.1,
+      23.11
+     ]
+    ]
+   },
+   {
+    "id": 6,
+    "a": 3,
+    "b": 4,
+    "length": 20.33,
+    "width_median": 8.11,
+    "width_min": 8.11,
+    "width_max": 8.11,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -729.05,
+      -1453.83,
+      8.11
+     ],
+     [
+      -708.76,
+      -1455.18,
+      8.11
+     ]
+    ]
+   },
+   {
+    "id": 7,
+    "a": 5,
+    "b": 7,
+    "length": 123.16,
+    "width_median": 18.14,
+    "width_min": 10.82,
+    "width_max": 26.63,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -628.97,
+      -1472.75,
+      24.93
+     ],
+     [
+      -654.66,
+      -1475.46,
+      17.32
+     ],
+     [
+      -660.07,
+      -1482.21,
+      18.14
+     ],
+     [
+      -662.78,
+      -1506.55,
+      18.93
+     ],
+     [
+      -658.72,
+      -1514.66,
+      13.52
+     ],
+     [
+      -658.72,
+      -1530.88,
+      13.52
+     ],
+     [
+      -654.66,
+      -1543.05,
+      19.12
+     ],
+     [
+      -645.2,
+      -1545.75,
+      18.93
+     ],
+     [
+      -628.97,
+      -1545.75,
+      26.63
+     ]
+    ]
+   },
+   {
+    "id": 8,
+    "a": 5,
+    "b": 7,
+    "length": 70.51,
+    "width_median": 18.14,
+    "width_min": 16.23,
+    "width_max": 24.34,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -627.61,
+      -1474.1,
+      24.34
+     ],
+     [
+      -624.91,
+      -1502.49,
+      18.93
+     ],
+     [
+      -627.61,
+      -1544.4,
+      24.34
+     ]
+    ]
+   },
+   {
+    "id": 9,
+    "a": 8,
+    "b": 9,
+    "length": 28.4,
+    "width_median": 14.41,
+    "width_min": 8.11,
+    "width_max": 24.19,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -461.25,
+      -1587.66,
+      8.11
+     ],
+     [
+      -432.85,
+      -1587.66,
+      8.11
+     ]
+    ]
+   }
+  ],
+  "total_length": 1571.1,
+  "note": "centrelines of the road raster (classes 'road' + 'parking' + road bridges; parking_fraction>0.5 means the edge crosses a square/lot); points are [x, y, width] in world units; sidewalks are class 'sidewalk' in the raster"
+ },
+ "doors": [
+  {
+   "id": 0,
+   "text_id": 20123,
+   "name": "Casino Royale",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    417.0,
+    368.0
+   ],
+   "icon_world": [
+    -796.0,
+    -1477.48
+   ],
+   "pixel_class": "grass",
+   "inside_owned_area": true,
+   "building_id": 23,
+   "building_distance_px": 4.0,
+   "door_world": [
+    -790.59,
+    -1476.13
+   ],
+   "door_px": [
+    421.0,
+    367.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.1961,
+    0.9806
+   ],
+   "heading_deg": 348.7,
+   "facade_edge_index": 0,
+   "facade_length": 6.89,
+   "faces_pavement": true,
+   "snap_distance_px": 4.12,
+   "target": {
+    "text_key": "",
+    "scene": "target_casinoroyale",
+    "sector_id": 100089,
+    "resolution": "fuzzy",
+    "candidates": [
+     "target_casinoroyale",
+     "target_casinoroyale_core",
+     "target_casinoroyale_wing01",
+     "target_casinoroyale_wing02"
+    ],
+    "portal_oids": [],
+    "target_inbound_portals": [],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 1,
+   "text_id": 20110,
+   "name": "Chrissy's Headquarters",
+   "leave_text_id": 20111,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    700.0,
+    449.0
+   ],
+   "icon_world": [
+    -413.24,
+    -1586.98
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 36,
+   "building_distance_px": 6.32,
+   "door_world": [
+    -420.0,
+    -1585.63
+   ],
+   "door_px": [
+    695.0,
+    448.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    0.9487,
+    0.3162
+   ],
+   "heading_deg": 288.4,
+   "facade_edge_index": 11,
+   "facade_length": 4.28,
+   "faces_pavement": true,
+   "snap_distance_px": 5.1,
+   "target": {
+    "text_key": "HQ_lawford",
+    "scene": "HQ_lawford",
+    "sector_id": 100316,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2707494
+    ],
+    "target_inbound_portals": [
+     2707494
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  }
+ ],
+ "stats": {
+  "building_count": 49,
+  "door_count": 2,
+  "doors_with_building": 2,
+  "doors_resolved": 2,
+  "road_nodes": 10,
+  "road_edges": 10,
+  "chunk_count": 114
+ }
+}

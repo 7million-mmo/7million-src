@@ -1,0 +1,247 @@
+{
+ "_comment": "Lawford storyline quest NPCs (generated; positions validated against the citymap class raster / interior rooms).",
+ "sector_id": 100274,
+ "npcs": [
+  {
+   "oid": 62200064,
+   "name": "Jolina 'Angel' Gardner",
+   "stable_id": 7330,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120065,
+    2120066,
+    2120068
+   ],
+   "x": 893.1,
+   "y": -1781.2,
+   "h": 309.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 943,
+    "skin": 751,
+    "hair": 505,
+    "shirt_id": 2493,
+    "legs_id": 2447,
+    "shoes_id": 2465
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200065,
+   "name": "Jonny Phoenix",
+   "stable_id": 30459,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120066,
+    2120067
+   ],
+   "x": 733.3,
+   "y": -1402.7,
+   "h": 77.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 974,
+    "skin": 816,
+    "hair": 1567,
+    "shirt_id": 2475,
+    "legs_id": 2367,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200066,
+   "name": "Dream Triplet Anna",
+   "stable_id": 30460,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1170.7,
+   "y": -1407.3,
+   "h": 44.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 857,
+    "skin": 752,
+    "hair": 1478,
+    "shirt_id": 2493,
+    "legs_id": 2490,
+    "shoes_id": 2484
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200067,
+   "name": "Dream Triplet Bianca",
+   "stable_id": 30503,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1347.5,
+   "y": -1362.6,
+   "h": 25.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 917,
+    "skin": 751,
+    "hair": 1499,
+    "shirt_id": 2446,
+    "legs_id": 2490,
+    "shoes_id": 2484
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200068,
+   "name": "Hunter 'Jess' Thomson",
+   "stable_id": 33134,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120070,
+    2120071
+   ],
+   "x": 1154.7,
+   "y": -1407.3,
+   "h": 315.1,
+   "appearance": {
+    "body_type": 3,
+    "face": 928,
+    "skin": 757,
+    "hair": 1482,
+    "shirt_id": 2382,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200069,
+   "name": "Guy Foley",
+   "stable_id": 33133,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120072
+   ],
+   "x": 730.9,
+   "y": -1411.7,
+   "h": 31.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 2457,
+    "skin": 816,
+    "hair": 1565,
+    "shirt_id": 2488,
+    "legs_id": 2476,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200070,
+   "name": "Arnold Reagan Jr",
+   "stable_id": 33126,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120073,
+    2120075
+   ],
+   "x": 736.8,
+   "y": -1408.2,
+   "h": 59.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1011,
+    "skin": 811,
+    "hair": 1577,
+    "shirt_id": 2475,
+    "legs_id": 2496,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200071,
+   "name": "Wayne 'Fanboy' Beavis",
+   "stable_id": 7383,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120074
+   ],
+   "x": 877.9,
+   "y": -1164.1,
+   "h": 159.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 816,
+    "hair": 1140,
+    "shirt_id": 2475,
+    "legs_id": 2468,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200072,
+   "name": "Elsie Boerwinkle",
+   "stable_id": 30541,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120076
+   ],
+   "x": 1462.8,
+   "y": -1088.4,
+   "h": 312.3,
+   "appearance": {
+    "body_type": 3,
+    "face": 869,
+    "skin": 754,
+    "hair": 1479,
+    "shirt_id": 2382,
+    "legs_id": 2368,
+    "shoes_id": 2465
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200073,
+   "name": "Jack 'Showtime' Palooka",
+   "stable_id": 30322,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120077
+   ],
+   "x": 753.4,
+   "y": -1749.1,
+   "h": 336.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1057,
+    "skin": 815,
+    "hair": 1314,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  }
+ ]
+}

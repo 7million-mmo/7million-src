@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_transformer_012' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/transformer_box.ini' -832.711000 -1608.592000 0.000000 144.740000 {'objectID': 70108012, 'textId': 1255, 'miniGameType': 5, 'skillLevel': 3, 'requiredSkillLevel': 3, 'itemsAllowed': True}
+Container <wos> 'wo_barrels_021' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' -831.000000 -1651.000000 0.000000 101.700000 {'objectID': 70108021, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

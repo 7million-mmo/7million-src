@@ -32,3 +32,16 @@ CLUSTER_LANG = os.environ.get("SVR_CLUSTER_LANG", "en")
 # on macOS/Linux dev loops.
 SERVER_REUSE_ADDRESS = os.environ.get("SVR_REUSE_ADDRESS", "1") not in ("0", "false", "False")
 SERVER_REUSE_PORT = os.environ.get("SVR_REUSE_PORT", "0") in ("1", "true", "True")
+
+# --- Start-location override (testing the map-conformant hubs) --------------
+# Defaults are unchanged (faction start sectors in server/world.py).  Set
+#   SVR_START_SECTOR=100131                 new avatars start in that sector
+#   SVR_START_POS="150,-1437,0"             optional; default = the hub spawn
+#                                           from data/expansion/hub_spawns.json
+#   SVR_START_H=90                          optional heading
+#   SVR_FORCE_START=1                       also move EXISTING avatars there
+#                                           on every login
+START_SECTOR = int(os.environ.get("SVR_START_SECTOR", "0") or 0)
+START_POS = os.environ.get("SVR_START_POS", "").strip()
+START_HEADING = os.environ.get("SVR_START_H", "").strip()
+FORCE_START = os.environ.get("SVR_FORCE_START", "0") in ("1", "true", "True")

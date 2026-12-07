@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_barrels_055' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 140.822000 -1095.144000 0.000000 128.970000 {'objectID': 70101055, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

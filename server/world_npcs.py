@@ -101,6 +101,14 @@ class NpcDef:
     pos_y: float = 5.0
     pos_z: float = 0.0
     heading: float = 180.0
+    # NPC life (server/npc_life.py): "M"/"F" and the behaviour record from
+    # data/expansion/npcs/<scene>.json (empty = no simulated behaviour).
+    gender: str = "M"
+    behavior: Dict = field(default_factory=dict)
+
+    @property
+    def is_ambient(self) -> bool:
+        return self.role == "ambient"
 
 
 def _npc(oid, sector, name, stable_id, *, role="quest_giver",
@@ -270,10 +278,165 @@ def load_scene_metadata() -> int:
             added += 1
     logging.info("[npcs] loaded %d generated NPCs across %d scene metas",
                  added, len(glob.glob(os.path.join(meta_dir, "*.json"))) - 1)
+    added += load_expansion_npcs()
+    return added
+
+
+# ---------------------------------------------------------------------------
+# NPC population (data/expansion/npcs/*.json, tools/npc_population.py)
+#
+#   {"sector_id": N, "npcs": [{oid, name, stable_id, role, gender, quest_ids,
+#                              x, y, h, appearance{...}, behavior{...}}]}
+#
+# * every *.json in the folder is loaded (``*.paths.json`` walk graphs are
+#   not NPC files); ``quests_*.json`` (quest agent) are applied last;
+# * a record whose oid is already known (scenes_meta canonical NPC) only
+#   contributes its placement (x/y/h + behavior, from the population files)
+#   and the union of its quest_ids — so a hub/interior rebuild that rewrites
+#   scenes_meta does not move the NPC back, and quest files can hand quests
+#   to an existing NPC;
+# * an ``ambient`` NPC that receives quest_ids becomes a ``quest_giver``.
+# ---------------------------------------------------------------------------
+
+NPC_DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "expansion", "npcs")
+SECTORS_WITH_LIFE: set = set()
+SCENE_OF_SECTOR: Dict[int, str] = {}      # sector -> scene of its population file
+_CLOTHING_IDS: Dict[int, str] | None = None
+_APPEARANCE_KEYS = {"body_type": None, "face": "face", "skin": "skin", "hair": "hair", "beard": "beard",
+                    "sideburns": "sideburns", "head_id": "head", "shirt_id": "body", "pullover_id": "pullover",
+                    "jacket_id": "jacket", "hands_id": "hands", "legs_id": "legs", "socks_id": "socks",
+                    "shoes_id": "shoes", "acc1_id": "acc1", "acc2_id": "acc2"}
+
+
+def _clothing_slots() -> Dict[int, str]:
+    """{clothing id: slot} from data/config/clothes.ini (cheap regex parse)."""
+    global _CLOTHING_IDS
+    if _CLOTHING_IDS is None:
+        import re
+        out: Dict[int, str] = {}
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "config", "clothes.ini")
+        cur = None
+        try:
+            with open(path, "r", encoding="latin-1") as fh:
+                for line in fh:
+                    m = re.match(r"^\s*Clothing\s+\S+:\s*(\d+)", line)
+                    if m:
+                        cur = int(m.group(1))
+                        continue
+                    m = re.match(r"^\s+Slot:\s*(\S+)", line)
+                    if m and cur is not None and cur not in out:
+                        out[cur] = m.group(1)
+        except OSError:
+            pass
+        _CLOTHING_IDS = out
+    return _CLOTHING_IDS
+
+
+def _apply_appearance(look: dict, ap: dict, oid: int) -> dict:
+    """Overlay ``ap`` on ``look``; ids not registered for their slot in
+    clothes.ini are dropped (the client's dressSet would reject them)."""
+    import logging
+    slots = _clothing_slots()
+    for k, slot in _APPEARANCE_KEYS.items():
+        if k not in ap:
+            continue
+        v = int(ap[k])
+        if slot is not None and v and slots and slots.get(v) != slot:
+            logging.warning("[npcs] oid=%d: %s=%d is not a '%s' clothing id - keeping default", oid, k, v, slot)
+            continue
+        look[k] = v
+    return look
+
+
+def _behavior(b) -> dict:
+    """Behaviour record: a dict, or a bare type string (``"idle"``)."""
+    if isinstance(b, dict):
+        return dict(b)
+    if isinstance(b, str) and b:
+        return {"type": "stationary" if b in ("idle", "stationary", "stand") else b}
+    return {}
+
+
+def load_expansion_npcs(npc_dir: str | None = None) -> int:
+    import logging, glob, json
+    npc_dir = npc_dir or NPC_DATA_DIR
+    if not os.path.isdir(npc_dir):
+        return 0
+    files = [p for p in sorted(glob.glob(os.path.join(npc_dir, "*.json"))) if not p.endswith(".paths.json")]
+    files.sort(key=lambda p: os.path.basename(p).startswith("quests_"))
+    added = placed = merged = 0
+    for path in files:
+        is_quest_file = os.path.basename(path).startswith("quests_")
+        try:
+            with open(path, "r", encoding="utf-8") as fh:
+                rec = json.load(fh)
+            sector_id = int(rec["sector_id"])
+        except (OSError, ValueError, KeyError, TypeError):
+            logging.exception("[npcs] failed to load %s", path)
+            continue
+        for n in rec.get("npcs", []):
+            try:
+                oid = int(n["oid"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            qids = [int(q) for q in n.get("quest_ids", []) or []]
+            cur = _BY_OID.get(oid)
+            if cur is not None:
+                for q in qids:
+                    if q not in cur.quest_ids:
+                        cur.quest_ids.append(q)
+                        merged += 1
+                if cur.role == "ambient" and cur.quest_ids:
+                    cur.role = "quest_giver"
+                if not is_quest_file and cur.sector_id == sector_id and "x" in n and "y" in n:
+                    cur.pos_x, cur.pos_y = float(n["x"]), float(n["y"])
+                    cur.heading = float(n.get("h", cur.heading))
+                    if n.get("behavior"):
+                        cur.behavior = _behavior(n["behavior"])
+                    placed += 1
+                continue
+            gender = "F" if str(n.get("gender", "M")).upper().startswith("F") else "M"
+            look = dict(_look_for(gender, oid))
+            look = _apply_appearance(look, n.get("appearance") or {}, oid)
+            role = str(n.get("role", "ambient"))
+            if role == "ambient" and qids:
+                role = "quest_giver"
+            npc = NpcDef(
+                oid=oid, sector_id=sector_id,
+                name=str(n.get("name", "Stranger")),
+                stable_id=int(n.get("stable_id", 0) or 0),
+                role=role,
+                title_stable_id=int(n.get("title_stable_id", 0) or 0),
+                quest_ids=qids,
+                pos_x=float(n.get("x", 0.0)), pos_y=float(n.get("y", 0.0)),
+                pos_z=float(n.get("z", 0.0)), heading=float(n.get("h", 180.0)),
+                gender=gender, behavior=_behavior(n.get("behavior")),
+                **look,
+            )
+            NPCS.append(npc)
+            _BY_OID[oid] = npc
+            added += 1
+        if not is_quest_file:
+            SECTORS_WITH_LIFE.add(sector_id)
+            SCENE_OF_SECTOR[sector_id] = str(rec.get("scene") or os.path.basename(path)[:-5])
+    logging.info("[npcs] population: %d new NPCs, %d canonical placements, %d quest ids merged (%d files)",
+                 added, placed, merged, len(files))
     return added
 
 
 def npcs_in_sector(sector_id: int) -> List[NpcDef]:
+    """Interactive NPCs of a sector (spawned for everyone on sector enter).
+    Ambient townsfolk are streamed by server/npc_life.py by distance."""
+    return [n for n in NPCS if n.sector_id == int(sector_id) and n.role != "ambient"]
+
+
+def ambient_in_sector(sector_id: int) -> List[NpcDef]:
+    return [n for n in NPCS if n.sector_id == int(sector_id) and n.role == "ambient"]
+
+
+def all_in_sector(sector_id: int) -> List[NpcDef]:
     return [n for n in NPCS if n.sector_id == int(sector_id)]
 
 

@@ -1,0 +1,628 @@
+{
+ "scene": "hub_curam_lawford_stimato_lmn",
+ "sector_id": 100287,
+ "style": "green",
+ "chunks": 217,
+ "tris_total": 900139,
+ "tris_per_chunk_avg": 4148,
+ "tris_per_chunk_max": 10936,
+ "max_chunk": "800f7ff9",
+ "collision_polys": 9881,
+ "buildings": 100,
+ "building_fails": 0,
+ "doors": 15,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 9.56,
+ "props_baked": 2019,
+ "lights": 370,
+ "gates": [
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_1",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92287011,
+   "x": 888.0,
+   "y": -1075.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_2",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92287012,
+   "x": 498.0,
+   "y": -1073.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_3",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92287013,
+   "x": 580.0,
+   "y": -1073.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_4",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92287014,
+   "x": 719.0,
+   "y": -1073.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Lawford_5",
+   "to_scene": "Lawford",
+   "oid": 92287015,
+   "x": 475.0,
+   "y": -1071.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Lawford_6",
+   "to_scene": "Lawford",
+   "oid": 92287016,
+   "x": 389.0,
+   "y": -1017.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_stimato_hk_7",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92287017,
+   "x": 1159.0,
+   "y": -73.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_stimato_hk_8",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92287018,
+   "x": 902.0,
+   "y": -23.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_stimato_hk_9",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92287019,
+   "x": 933.0,
+   "y": -23.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_stimato_hk_10",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92287020,
+   "x": 1033.0,
+   "y": -23.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_stimato_hk_11",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92287021,
+   "x": 1127.0,
+   "y": -23.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_12",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92287022,
+   "x": 329.0,
+   "y": -705.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_13",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92287023,
+   "x": 329.0,
+   "y": -669.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_14",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92287024,
+   "x": 329.0,
+   "y": -501.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_15",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92287025,
+   "x": 329.0,
+   "y": -354.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_16",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92287026,
+   "x": 329.0,
+   "y": -273.0,
+   "h": 90.0
+  }
+ ],
+ "barriers": 215,
+ "spawn": {
+  "pos": [
+   1081.0,
+   -577.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 52,
+ "stalls": 1077,
+ "build_seconds": 38.5,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Snake Pit",
+   "text_id": 20061,
+   "kind": "portal",
+   "x": 481.3,
+   "y": -897.23,
+   "heading": 270.1155316871161,
+   "facing": [
+    0.999997967049411,
+    0.0020164069641399568
+   ],
+   "building_id": 80,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_nightclub1_ln",
+   "target_sector": 100292,
+   "inbound": 2643760,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    481.3,
+    -897.23
+   ],
+   "style": "strip_entertainment",
+   "door_pos": [
+    481.55,
+    -897.229,
+    90.12
+   ]
+  },
+  {
+   "id": 1,
+   "name": "City Hall",
+   "text_id": 20052,
+   "kind": "portal",
+   "x": 1081.0,
+   "y": -573.22,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 51,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_cityhall_sn",
+   "target_sector": 100286,
+   "inbound": 2643755,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1081.0,
+    -573.22
+   ],
+   "style": "civic",
+   "door_pos": [
+    1081.25,
+    -573.22,
+    90.0
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Art Museum",
+   "text_id": 20056,
+   "kind": "portal",
+   "x": 1272.91,
+   "y": -354.23,
+   "heading": 179.74329279535527,
+   "facing": [
+    -0.0044803709448844094,
+    -0.9999899630877284
+   ],
+   "building_id": 37,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_artmuseum_sl",
+   "target_sector": 100288,
+   "inbound": 2643756,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1272.91,
+    -354.23
+   ],
+   "style": "civic",
+   "door_pos": [
+    1272.909,
+    -354.48,
+    359.74
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Crane & Gable Offices",
+   "text_id": 20057,
+   "kind": "portal",
+   "x": 678.46,
+   "y": -933.41,
+   "heading": 0.1331784271655465,
+   "facing": [
+    -0.0023243999536028638,
+    0.9999972985787791
+   ],
+   "building_id": 89,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_office01_lm",
+   "target_sector": 100293,
+   "inbound": 2643759,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    678.46,
+    -933.41
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    678.459,
+    -933.16,
+    180.13
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Science & Technology Museum",
+   "text_id": 20060,
+   "kind": "portal",
+   "x": 554.99,
+   "y": -664.51,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 58,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_sciencemuseum_ll",
+   "target_sector": 100289,
+   "inbound": 2643761,
+   "plan": null,
+   "shift": 1.5,
+   "blueprint_xy": [
+    556.49,
+    -664.51
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    554.99,
+    -664.26,
+    180.0
+   ]
+  },
+  {
+   "id": 5,
+   "name": "City Bank",
+   "text_id": 20054,
+   "kind": "portal",
+   "x": 1084.06,
+   "y": -80.93,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 20,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_mainbank_sm",
+   "target_sector": 100069,
+   "inbound": 2643767,
+   "plan": null,
+   "shift": 9.56,
+   "blueprint_xy": [
+    1084.06,
+    -90.49
+   ],
+   "style": "civic",
+   "door_pos": [
+    1084.06,
+    -80.68,
+    180.0
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Dice Enterprises Offices",
+   "text_id": 20062,
+   "kind": "portal",
+   "x": 762.32,
+   "y": -931.57,
+   "heading": 0.04149165242745312,
+   "facing": [
+    -0.0007241658836580829,
+    0.9999997377918521
+   ],
+   "building_id": 90,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_office02_lm",
+   "target_sector": 100295,
+   "inbound": 2643758,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    762.32,
+    -931.57
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    762.32,
+    -931.32,
+    180.04
+   ]
+  },
+  {
+   "id": 7,
+   "name": "City Mausoleum",
+   "text_id": 20053,
+   "kind": "portal",
+   "x": 556.49,
+   "y": 35.43,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 9,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_mausoleum_cn",
+   "target_sector": 100060,
+   "inbound": 2643766,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    556.49,
+    35.43
+   ],
+   "style": "civic",
+   "door_pos": [
+    556.49,
+    35.68,
+    180.0
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Royal Hotel",
+   "text_id": 20058,
+   "kind": "portal",
+   "x": 666.97,
+   "y": -179.39,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 26,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_grandhotel_cl",
+   "target_sector": 100294,
+   "inbound": 2643763,
+   "plan": null,
+   "shift": 2.3,
+   "blueprint_xy": [
+    669.27,
+    -179.39
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    666.97,
+    -179.14,
+    180.0
+   ]
+  },
+  {
+   "id": 9,
+   "name": "City Library",
+   "text_id": 20055,
+   "kind": "portal",
+   "x": 538.3966554029986,
+   "y": -129.14341893960176,
+   "heading": 182.99404882730514,
+   "facing": [
+    0.05223223074981589,
+    -0.9986349653756862
+   ],
+   "building_id": 14,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_citylibrary01_cl",
+   "target_sector": 100070,
+   "inbound": 2643764,
+   "plan": null,
+   "shift": 3.7,
+   "blueprint_xy": [
+    538.59,
+    -132.84
+   ],
+   "style": "civic",
+   "door_pos": [
+    538.41,
+    -129.393,
+    2.99
+   ]
+  },
+  {
+   "id": 10,
+   "name": "City Library Archive Department",
+   "text_id": 20093,
+   "kind": "portal",
+   "x": 549.33,
+   "y": -63.03,
+   "heading": 2.994048827305164,
+   "facing": [
+    -0.052232230749816436,
+    0.9986349653756862
+   ],
+   "building_id": 14,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_citylibrary02_cl",
+   "target_sector": 100291,
+   "inbound": 2643765,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    549.33,
+    -63.03
+   ],
+   "style": "civic",
+   "door_pos": [
+    549.317,
+    -62.78,
+    182.99
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Seal Of The Rose Labyrinth",
+   "text_id": 20059,
+   "kind": "portal",
+   "x": 810.2302182013202,
+   "y": -306.54472669271917,
+   "heading": 6.787839747316127,
+   "facing": [
+    -0.11819322216972991,
+    0.9929906153801943
+   ],
+   "building_id": 38,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_labyrinth_cm",
+   "target_sector": 100285,
+   "inbound": 2643762,
+   "plan": null,
+   "shift": 0.46,
+   "blueprint_xy": [
+    810.69,
+    -306.49
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    810.201,
+    -306.296,
+    186.79
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Linkin's Rest",
+   "text_id": 20068,
+   "kind": "pub",
+   "x": 1093.53,
+   "y": -438.96,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 44,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sn",
+   "target_sector": 100307,
+   "inbound": 2644403,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1093.53,
+    -438.96
+   ],
+   "style": "office_tower",
+   "door_pos": [
+    1093.78,
+    -438.96,
+    90.0
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Erudite's Cafe",
+   "text_id": 20070,
+   "kind": "pub",
+   "x": 577.97,
+   "y": -487.29,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 45,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_ll",
+   "target_sector": 100311,
+   "inbound": 2644433,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    577.97,
+    -487.29
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    577.72,
+    -487.29,
+    270.0
+   ]
+  },
+  {
+   "id": 14,
+   "name": "The Scholar",
+   "text_id": 20066,
+   "kind": "pub",
+   "x": 411.07,
+   "y": -197.56,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 27,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cl",
+   "target_sector": 100308,
+   "inbound": 2644432,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    411.07,
+    -197.56
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    411.32,
+    -197.56,
+    90.0
+   ]
+  }
+ ]
+}

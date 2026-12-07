@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80097fe8' '' StaticModel 'data/scenes/Lawford/__optimized__/collision_80097fe8.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80097fe8_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80097fe8_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80097fe8_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80097fe8_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}

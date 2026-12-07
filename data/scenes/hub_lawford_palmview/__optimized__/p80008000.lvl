@@ -3,3 +3,14 @@ Layer <env_t> False
 Layer <collision> False
 Layer <wos> False
 Entity <env> 'cam_post_3' '' StaticModel 'data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini' 38.000000 30.000000 0.000000 270.000000 {}
+Entity <env> 'st_car_5' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/car_suv_black.ini' 2.800000 5.500000 0.000000 0.000000 {}
+Entity <env> 'st_car_6' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/pickup_truck_red.ini' 18.800000 5.500000 0.000000 180.000000 {}
+Entity <env> 'st_car_7' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/pickup_truck_blue.ini' 40.300000 5.500000 0.000000 0.000000 {}
+Entity <env> 'st_bench_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/park_bench.ini' 29.000000 23.000000 0.000000 180.000000 {}
+Entity <env> 'st_bin_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/trash_can.ini' 23.000000 23.500000 0.000000 0.000000 {}
+Entity <env> 'st_mailbox' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/mailbox_blue.ini' 10.000000 23.800000 0.000000 180.000000 {}
+Entity <env> 'st_hydrant_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/fire_hydrant.ini' 46.000000 25.800000 0.000000 0.000000 {}
+Entity <env> 'st_bench_3' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/park_bench.ini' 7.500000 79.000000 0.000000 270.000000 {}
+Entity <env> 'st_bin_4' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/trash_can.ini' 7.500000 72.500000 0.000000 0.000000 {}
+Entity <env> 'st_palm_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/palm_tree_24.ini' 22.500000 70.000000 0.000000 0.000000 {}
+Entity <env> 'st_signal_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/traffic_light_mast.ini' 21.500000 54.000000 0.000000 0.000000 {}

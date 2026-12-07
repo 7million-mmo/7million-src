@@ -1,0 +1,1097 @@
+{
+ "_comment": "Lawford storyline (lawford_strip), chapter 3-5. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "Lawford",
+ "quests": [
+  {
+   "quest_id": 2120026,
+   "stable_id": 8297,
+   "_title": "Frank 'Craps' Castle",
+   "chain": "lawford_main",
+   "giver": 62200011,
+   "turn_in": 62200013,
+   "skill_required": 3,
+   "next_quest_id": 2120027,
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120027,
+   "stable_id": 8300,
+   "_title": "Two Shady Bowlers",
+   "chain": "lawford_main",
+   "giver": 62200013,
+   "skill_required": 3,
+   "next_quest_id": 2120028,
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 1776,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100051
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 11297,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100051,
+       "x": 10.6,
+       "y": 5.5,
+       "radius": 4
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120028,
+   "stable_id": 13607,
+   "_title": "Babysitting 'Junior'",
+   "chain": "lawford_main",
+   "giver": 62200013,
+   "turn_in": 62200015,
+   "skill_required": 3,
+   "next_quest_id": 2120029,
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120029,
+   "stable_id": 8302,
+   "_title": "Where Is Hooker Harris?",
+   "chain": "lawford_main",
+   "giver": 62200015,
+   "skill_required": 3,
+   "next_quest_id": 2120030,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100221
+      },
+      {
+       "type": "visit",
+       "sector": 100221,
+       "x": 34.2,
+       "y": 12.0,
+       "radius": 4
+      },
+      {
+       "type": "visit",
+       "sector": 100221,
+       "x": 45.4,
+       "y": 12.0,
+       "radius": 4
+      },
+      {
+       "type": "visit",
+       "sector": 100221,
+       "x": 44.4,
+       "y": 24.0,
+       "radius": 4
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120030,
+   "stable_id": 13609,
+   "_title": "Finding Hooker Harris",
+   "chain": "lawford_main",
+   "giver": 62200015,
+   "turn_in": 62200014,
+   "skill_required": 3,
+   "next_quest_id": 2120031,
+   "accept_items": [
+    {
+     "stable_id": 15353,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 15353,
+       "npc": 62200014
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120031,
+   "stable_id": 8303,
+   "_title": "The Gadget",
+   "chain": "lawford_main",
+   "giver": 62200014,
+   "skill_required": 3,
+   "next_quest_id": 2120032,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 191.9,
+       "y": -2019.1,
+       "radius": 12.0,
+       "hint": "Stakeout Trailer"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reward_items": [
+    {
+     "stable_id": 1760,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120032,
+   "stable_id": 8309,
+   "_title": "The Contraption",
+   "chain": "lawford_main",
+   "giver": 62200014,
+   "skill_required": 3,
+   "next_quest_id": 2120033,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 260.2,
+       "y": -1926.8,
+       "radius": 12.0,
+       "hint": "Staroil Gas Station"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120033,
+   "stable_id": 13610,
+   "_title": "Getting The Hook",
+   "chain": "lawford_main",
+   "giver": 62200014,
+   "turn_in": 62200013,
+   "skill_required": 3,
+   "next_quest_id": 2120034,
+   "accept_items": [
+    {
+     "stable_id": 15463,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 15463,
+       "npc": 62200013
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120034,
+   "stable_id": 8306,
+   "_title": "Rescue Hooker Harris",
+   "chain": "lawford_main",
+   "giver": 62200013,
+   "skill_required": 4,
+   "next_quest_id": 2120036,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100161
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    },
+    {
+     "flag": 21874,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200016
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 9965,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 4,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120035,
+   "stable_id": 14779,
+   "_title": "Tenpin Machine",
+   "chain": "lawford_dechapelle",
+   "giver": 62200017,
+   "skill_required": 3,
+   "prerequisites": [
+    2120032
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 50.0,
+       "y": -1100.1,
+       "radius": 12.0,
+       "hint": "'Big Strike' Bowling Alley"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120036,
+   "stable_id": 8310,
+   "_title": "The Strip",
+   "chain": "lawford_main",
+   "giver": 62200013,
+   "turn_in": 62200018,
+   "skill_required": 4,
+   "next_quest_id": 2120037,
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120037,
+   "stable_id": 14773,
+   "_title": "Helping Eddie",
+   "chain": "lawford_main",
+   "giver": 62200018,
+   "turn_in": 62200019,
+   "skill_required": 4,
+   "next_quest_id": 2120038,
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120038,
+   "stable_id": 14774,
+   "_title": "Lucky Underpants",
+   "chain": "lawford_main",
+   "giver": 62200019,
+   "skill_required": 4,
+   "next_quest_id": 2120039,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 205.8,
+       "y": -1783.7,
+       "radius": 10,
+       "hint": "Desert Drive 241"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -51.5,
+       "y": -1033.1,
+       "radius": 10,
+       "hint": "Strip Hotel"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 232.4,
+       "y": -2081.7,
+       "radius": 10,
+       "hint": "Hopper's"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "choice_rewards": [
+    {
+     "stable_id": 15332,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 8867,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120039,
+   "stable_id": 8330,
+   "_title": "Lucky Suit",
+   "chain": "lawford_main",
+   "giver": 62200019,
+   "skill_required": 4,
+   "next_quest_id": 2120040,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100207
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 41301,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100207,
+       "x": 19.0,
+       "y": 32.0,
+       "radius": 6
+      },
+      {
+       "type": "visit",
+       "sector": 100207,
+       "x": 40.0,
+       "y": 43.0,
+       "radius": 6
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120040,
+   "stable_id": 14777,
+   "_title": "Eightball",
+   "chain": "lawford_main",
+   "giver": 62200019,
+   "turn_in": 62200020,
+   "skill_required": 4,
+   "next_quest_id": 2120041,
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120041,
+   "stable_id": 14776,
+   "_title": "Eightball's Pinkies",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "skill_required": 4,
+   "next_quest_id": 2120042,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 102.1,
+       "y": -1504.9,
+       "radius": 10,
+       "hint": "Zeus Casino"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 103.5,
+       "y": -1330.5,
+       "radius": 10,
+       "hint": "Coconuts Casino"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -47.0,
+       "y": -1230.6,
+       "radius": 10,
+       "hint": "Ingot's Casino Penthouse"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -122.0,
+       "y": -1542.2,
+       "radius": 10,
+       "hint": "Music Palace"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 290.4,
+       "y": -1494.3,
+       "radius": 10,
+       "hint": "'Empire Of The Sun' Tanning Salon"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 15335,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 4,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120042,
+   "stable_id": 15031,
+   "_title": "Moving Up The Strip",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "turn_in": 62200022,
+   "skill_required": 4,
+   "next_quest_id": 2120043,
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120043,
+   "stable_id": 8326,
+   "_title": "The Autograph",
+   "chain": "lawford_main",
+   "giver": 62200023,
+   "turn_in": 62200024,
+   "skill_required": 4,
+   "next_quest_id": 2120044,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -132.1,
+       "y": -1541.5,
+       "radius": 10,
+       "hint": "Music Palace"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120044,
+   "stable_id": 9997,
+   "_title": "Mick Haggard's Shirt",
+   "chain": "lawford_main",
+   "giver": 62200024,
+   "turn_in": 62200023,
+   "skill_required": 4,
+   "next_quest_id": 2120045,
+   "accept_items": [
+    {
+     "stable_id": 8858,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 8858,
+       "npc": 62200023
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120045,
+   "stable_id": 8327,
+   "_title": "Song In Progress",
+   "chain": "lawford_main",
+   "giver": 62200023,
+   "skill_required": 4,
+   "next_quest_id": 2120046,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -121.7,
+       "y": -1540.0,
+       "radius": 10,
+       "hint": "Music Palace"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 8860,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120046,
+   "stable_id": 14775,
+   "_title": "Saul Barnum",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "turn_in": 62200022,
+   "skill_required": 5,
+   "next_quest_id": 2120047,
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 190
+  },
+  {
+   "quest_id": 2120047,
+   "stable_id": 8311,
+   "_title": "Greenback's Croupiers",
+   "chain": "lawford_main",
+   "giver": 62200022,
+   "skill_required": 5,
+   "next_quest_id": 2120048,
+   "accept_items": [
+    {
+     "stable_id": 8631,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 171.9,
+       "y": -1693.5,
+       "radius": 12.0,
+       "hint": "Desert Gardens Apartment No. 4"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 15289,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 190
+  },
+  {
+   "quest_id": 2120048,
+   "stable_id": 8325,
+   "_title": "Greenback's Rolling Bones",
+   "chain": "lawford_main",
+   "giver": 62200022,
+   "skill_required": 5,
+   "next_quest_id": 2120049,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 10191,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -129.3,
+       "y": -1540.1,
+       "radius": 8,
+       "hint": "Music Palace"
+      }
+     ]
+    },
+    {
+     "flag": 10192,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -123.3,
+       "y": -1539.3,
+       "radius": 8,
+       "hint": "Music Palace"
+      }
+     ]
+    },
+    {
+     "flag": 10193,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 190
+  },
+  {
+   "quest_id": 2120049,
+   "stable_id": 8313,
+   "_title": "Greenback's Casino",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "skill_required": 5,
+   "next_quest_id": 2120050,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 94.9,
+       "y": -1507.3,
+       "radius": 12.0,
+       "hint": "Zeus Casino"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reward_items": [
+    {
+     "stable_id": 12078,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 190
+  },
+  {
+   "quest_id": 2120050,
+   "stable_id": 13613,
+   "_title": "Greenback's Ruin",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "skill_required": 5,
+   "next_quest_id": 2120051,
+   "accept_items": [
+    {
+     "stable_id": 12084,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 12085,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -46.4,
+       "y": -1230.1,
+       "radius": 12.0,
+       "hint": "Ingot's Casino Penthouse"
+      }
+     ]
+    },
+    {
+     "flag": 15298,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    },
+    {
+     "flag": 15299,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 190
+  },
+  {
+   "quest_id": 2120051,
+   "stable_id": 33113,
+   "_title": "A Duel With Eightball",
+   "chain": "lawford_main",
+   "giver": 62200020,
+   "skill_required": 5,
+   "next_quest_id": 2040001,
+   "objectives": [
+    {
+     "flag": 34919,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200021
+      },
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reward_items": [
+    {
+     "stable_id": 11306,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 5,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 190
+  }
+ ]
+}

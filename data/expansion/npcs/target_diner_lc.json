@@ -1,0 +1,150 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_diner_lc",
+ "sector_id": 100051,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60005100,
+   "name": "Sister Diolaim CL",
+   "stable_id": 50796,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -4.0,
+   "y": 10.6,
+   "h": 26.3,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60005100,
+    "greet": [
+     "Take a look at my wares!",
+     "Best prices in town, friend!"
+    ]
+   }
+  },
+  {
+   "oid": 60005101,
+   "name": "Sister Diolaim CM",
+   "stable_id": 50797,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 7.5,
+   "y": 6.6,
+   "h": 298.7,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60005101,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 61120000,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -6.22,
+   "y": 18.03,
+   "h": 230.4,
+   "appearance": {
+    "body_type": 5,
+    "face": 897,
+    "skin": 751,
+    "hair": 466,
+    "beard": 0,
+    "shirt_id": 568,
+    "legs_id": 1835,
+    "shoes_id": 1910
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -6.22,
+     18.03
+    ],
+    "roam": 0.0,
+    "seed": 61120000
+   }
+  },
+  {
+   "oid": 61120001,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 5.15,
+   "y": 10.2,
+   "h": 233.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 999,
+    "skin": 813,
+    "hair": 1138,
+    "beard": 0,
+    "shirt_id": 544,
+    "legs_id": 2193,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     5.15,
+     10.2
+    ],
+    "roam": 0.0,
+    "seed": 61120001,
+    "barks": [
+     "Sand in my shoes, sand in my soup...",
+     "Hot enough for you?",
+     "Heard the diner does a mean milkshake.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61120002,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1.46,
+   "y": 8.2,
+   "h": 277.7,
+   "appearance": {
+    "body_type": 2,
+    "face": 1064,
+    "skin": 812,
+    "hair": 1315,
+    "beard": 0,
+    "shirt_id": 2013,
+    "legs_id": 2197,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     1.46,
+     8.2
+    ],
+    "roam": 0.0,
+    "seed": 61120002,
+    "barks": [
+     "Hot enough for you?",
+     "Sand in my shoes, sand in my soup...",
+     "Watch your wallet round these parts.",
+     "Nothing out here but trailers and dust."
+    ]
+   }
+  }
+ ]
+}

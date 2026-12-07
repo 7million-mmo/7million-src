@@ -1,0 +1,49 @@
+{
+ "sector_id": 100304,
+ "npcs": [
+  {
+   "oid": 62100451,
+   "name": "McKenzie's Sacked Locksmith",
+   "stable_id": 48697,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110206
+   ],
+   "x": 879.96,
+   "y": 1271.88,
+   "h": 187.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1053,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100452,
+   "name": "Accountant",
+   "stable_id": 52927,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 866.44,
+   "y": 1266.47,
+   "h": 187.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 959,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "scene": "Lawford",
+ "sector_id": 100131,
+ "style": "desert",
+ "chunks": 198,
+ "tris_total": 783596,
+ "tris_per_chunk_avg": 3958,
+ "tris_per_chunk_max": 11231,
+ "max_chunk": "80037ff1",
+ "collision_polys": 10457,
+ "buildings": 54,
+ "building_fails": 0,
+ "doors": 29,
+ "doors_wired": [
+  "Just Desert Diner",
+  "Desert Gardens Apartment No. 2",
+  "The Junk Shop",
+  "Cashville Motel",
+  "Coconuts Casino",
+  "Club 7 Penthouse",
+  "Moviewalk Hotel"
+ ],
+ "door_notes": [],
+ "door_shift_max": 2.36,
+ "props_baked": 1796,
+ "lights": 319,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_1",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92131011,
+   "x": 386.0,
+   "y": -1017.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_cc_scene_lawford2_2",
+   "to_scene": "cc_scene_lawford2",
+   "oid": 92131001,
+   "x": 422.0,
+   "y": -1017.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_3",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92131013,
+   "x": -32.0,
+   "y": -939.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_4",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92131014,
+   "x": 72.0,
+   "y": -937.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_lawford_q_5",
+   "to_scene": "hub_lawford_q",
+   "oid": 92131015,
+   "x": -235.0,
+   "y": -1510.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_6",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92131016,
+   "x": 465.0,
+   "y": -1071.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 18,
+ "spawn": {
+  "pos": [
+   150.0,
+   -1437.0,
+   0.0
+  ],
+  "h": 90.0
+ },
+ "crossings": 57,
+ "stalls": 27,
+ "build_seconds": 40.9
+}

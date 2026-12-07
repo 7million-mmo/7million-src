@@ -1,0 +1,614 @@
+{
+ "sector_id": 100322,
+ "npcs": [
+  {
+   "oid": 62100501,
+   "name": "Quartermaster Hornswoggle",
+   "stable_id": 54431,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110303,
+    2110304,
+    2110305,
+    2110306,
+    2110315
+   ],
+   "x": 209.07,
+   "y": 819.41,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 972,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100502,
+   "name": "Powder Monkey",
+   "stable_id": 54430,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110307,
+    2110308
+   ],
+   "x": 268.58,
+   "y": 814.01,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 991,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100503,
+   "name": "Bilgepants Bob",
+   "stable_id": 54402,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110309,
+    2110310
+   ],
+   "x": 287.52,
+   "y": 769.4,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1004,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100504,
+   "name": "Harry Hogshead",
+   "stable_id": 54426,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110311
+   ],
+   "x": 251.0,
+   "y": 777.51,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100505,
+   "name": "Dizzie Cutlass",
+   "stable_id": 54422,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110312,
+    2110313
+   ],
+   "x": 199.6,
+   "y": 709.92,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 914,
+    "skin": 754,
+    "hair": 1150,
+    "shirt_id": 2493,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100506,
+   "name": "Master Gibbet",
+   "stable_id": 54427,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110314
+   ],
+   "x": 98.16,
+   "y": 718.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1042,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100507,
+   "name": "Pirate 'Puzzle'",
+   "stable_id": 54429,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110321,
+    2110322,
+    2110323
+   ],
+   "x": 26.48,
+   "y": 777.51,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1055,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100508,
+   "name": "Pirate Pier Lookout",
+   "stable_id": 54428,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110315,
+    2110316
+   ],
+   "x": 206.37,
+   "y": 903.22,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 967,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100509,
+   "name": "Captain Booty",
+   "stable_id": 54420,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110316,
+    2110319,
+    2110320
+   ],
+   "x": 206.37,
+   "y": 918.09,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 868,
+    "skin": 752,
+    "hair": 466,
+    "shirt_id": 2493,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100510,
+   "name": "Bos'n Chock",
+   "stable_id": 54419,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110317
+   ],
+   "x": 210.42,
+   "y": 830.23,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 993,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100511,
+   "name": "Gunner Scuttle",
+   "stable_id": 54425,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110318
+   ],
+   "x": 225.3,
+   "y": 827.52,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1006,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100512,
+   "name": "Gateway Lookout",
+   "stable_id": 54424,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110305
+   ],
+   "x": 80.58,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1019,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100513,
+   "name": "Booty's Outskirts Greeter",
+   "stable_id": 54411,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110301,
+    2110304
+   ],
+   "x": 108.98,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1031,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100514,
+   "name": "Booty's Market Greeter",
+   "stable_id": 54409,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110302,
+    2110303
+   ],
+   "x": 140.09,
+   "y": 593.68,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 933,
+    "skin": 751,
+    "hair": 508,
+    "shirt_id": 2493,
+    "legs_id": 2490,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100515,
+   "name": "Booty's Boardwalk Greeter",
+   "stable_id": 54405,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 175.26,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 956,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100516,
+   "name": "Booty's All Saints Greeter",
+   "stable_id": 54403,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": 199.6,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 857,
+    "skin": 753,
+    "hair": 504,
+    "shirt_id": 2493,
+    "legs_id": 2490,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100517,
+   "name": "Booty's Hare Green Greeter",
+   "stable_id": 54407,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 229.36,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 982,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100518,
+   "name": "Booty's Sprawl Greeter",
+   "stable_id": 54413,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": 259.11,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 882,
+    "skin": 755,
+    "hair": 463,
+    "shirt_id": 2493,
+    "legs_id": 2490,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100519,
+   "name": "Booty's Strip Greeter",
+   "stable_id": 54415,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 290.22,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1008,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100520,
+   "name": "Booty's Westside Greeter",
+   "stable_id": 54417,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": 319.98,
+   "y": 593.68,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 911,
+    "skin": 751,
+    "hair": 500,
+    "shirt_id": 2493,
+    "legs_id": 2490,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100521,
+   "name": "Moby Pick",
+   "stable_id": 54796,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -95.25,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1039,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100522,
+   "name": "Code Buccaneer",
+   "stable_id": 54801,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -149.35,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1052,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100523,
+   "name": "Lazaretto 'Hax'",
+   "stable_id": 54806,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -199.39,
+   "y": 595.03,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 958,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100524,
+   "name": "Lock Bust-aaar!",
+   "stable_id": 54826,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -229.14,
+   "y": 682.89,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 971,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100525,
+   "name": "Jack 'Hacker' Tar",
+   "stable_id": 54827,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -249.43,
+   "y": 700.46,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 984,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100526,
+   "name": "Long Code Silver",
+   "stable_id": 54825,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -7.33,
+   "y": 665.32,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1003,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100527,
+   "name": "RAM Pirate",
+   "stable_id": 54828,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 42.71,
+   "y": 730.2,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1016,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  }
+ ]
+}

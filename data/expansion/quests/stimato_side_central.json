@@ -1,0 +1,504 @@
+{
+ "_comment": "Stimato side quests and dailies in Central (and Foxy in Deco Heights). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "hub_curam_lawford_stimato_lmn",
+ "quests": [
+  {
+   "quest_id": 2131039,
+   "stable_id": 48750,
+   "_title": "Berlusconti's Tip-Off",
+   "chain": "stimato_jazz",
+   "chain_step": 3,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300067,
+   "skill_required": 10,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1307.5,
+       "y": -586.6,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50536,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 50536,
+       "npc": 62300067
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131049,
+   "stable_id": 48740,
+   "_title": "Foxy Hunting",
+   "hub": "Stimato",
+   "giver": 60013300,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300049
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)",
+       "give": {
+        "stable_id": 50515,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 50515,
+       "npc": 60013300
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131051,
+   "stable_id": 48730,
+   "_title": "Heat",
+   "chain": "stimato_dante",
+   "chain_step": 1,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300065,
+   "prerequisites": [
+    2130049
+   ],
+   "skill_required": 12,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1085.5,
+       "y": -85.4,
+       "radius": 8.0,
+       "hint": "outside the door of City Bank"
+      }
+     ]
+    },
+    {
+     "flag": 41801,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300066
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2700,
+   "skill_points_reward": 360,
+   "reputation_rewards": [
+    [
+     979,
+     41
+    ]
+   ],
+   "next_quest_id": 2131052
+  },
+  {
+   "quest_id": 2131052,
+   "stable_id": 48731,
+   "_title": "DiNero's Redemption",
+   "chain": "stimato_dante",
+   "chain_step": 2,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300065,
+   "skill_required": 12,
+   "objectives": [
+    {
+     "flag": 52984,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1712.7,
+       "y": -376.7,
+       "radius": 8.0,
+       "hint": "outside the door of All Slots"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker",
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300006
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2700,
+   "skill_points_reward": 360,
+   "reputation_rewards": [
+    [
+     979,
+     41
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131053,
+   "stable_id": 48753,
+   "_title": "Vinnie's Relish",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300068,
+   "prerequisites": [
+    2131025
+   ],
+   "skill_required": 10,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1252.0,
+       "y": -590.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50510,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1250.2,
+       "y": -790.7,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50510,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1275.2,
+       "y": -294.9,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50510,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 861.7,
+       "y": -894.5,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50510,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 573.5,
+       "y": -914.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50509,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 50509,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131055,
+   "stable_id": 48758,
+   "_title": "Fresh Scandals",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300069,
+   "prerequisites": [
+    2130048
+   ],
+   "skill_required": 10,
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1060.4,
+       "y": -599.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50793,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1110.5,
+       "y": -540.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50793,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1049.7,
+       "y": -529.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 50793,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 50793,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 1000,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131057,
+   "stable_id": 48770,
+   "_title": "The Poster Campaign",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300063,
+   "prerequisites": [
+    2130053
+   ],
+   "skill_required": 11,
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 50592,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 972.7,
+       "y": -160.6,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 944.1,
+       "y": -85.4,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1019.2,
+       "y": -228.6,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1168,
+   "skill_points_reward": 165,
+   "reputation_rewards": [
+    [
+     979,
+     19
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131058,
+   "stable_id": 48760,
+   "_title": "Stiletto Challenges All Warriors",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300070,
+   "prerequisites": [
+    2130048
+   ],
+   "skill_required": 11,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2337,
+   "skill_points_reward": 330,
+   "reputation_rewards": [
+    [
+     979,
+     38
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131059,
+   "stable_id": 48761,
+   "_title": "Stiletto Challenges All Associates",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300070,
+   "prerequisites": [
+    2131058
+   ],
+   "skill_required": 11,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2337,
+   "skill_points_reward": 330,
+   "reputation_rewards": [
+    [
+     979,
+     38
+    ]
+   ]
+  }
+ ]
+}

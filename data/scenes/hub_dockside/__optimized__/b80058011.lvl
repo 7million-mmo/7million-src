@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80058011' '' StaticModel 'data/scenes/hub_dockside/__optimized__/collision_80058011.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_dockside/__optimized__/static_80058011_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}

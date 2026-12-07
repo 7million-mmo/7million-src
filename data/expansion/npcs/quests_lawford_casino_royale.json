@@ -1,0 +1,200 @@
+{
+ "_comment": "Lawford storyline quest NPCs (generated; positions validated against the citymap class raster / interior rooms).",
+ "sector_id": 100093,
+ "npcs": [
+  {
+   "oid": 62200074,
+   "name": "Gentleman' George Martin",
+   "stable_id": 7322,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120078,
+    2120079,
+    2120080,
+    2120090
+   ],
+   "x": -408.8,
+   "y": -1586.4,
+   "h": 86.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 960,
+    "skin": 808,
+    "hair": 1405,
+    "shirt_id": 2498,
+    "legs_id": 2476,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200075,
+   "name": "Tamara Crown",
+   "stable_id": 48702,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120086,
+    2120087,
+    2120088,
+    2120089
+   ],
+   "x": -414.7,
+   "y": -1587.3,
+   "h": 72.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 877,
+    "skin": 755,
+    "hair": 1324,
+    "shirt_id": 2382,
+    "legs_id": 2490,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200076,
+   "name": "David Stone",
+   "stable_id": 7305,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120091,
+    2120092
+   ],
+   "x": -799.2,
+   "y": -1468.8,
+   "h": 229.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1004,
+    "skin": 814,
+    "hair": 1540,
+    "shirt_id": 2498,
+    "legs_id": 2496,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200077,
+   "name": "Ex-Casino Royale Croupier",
+   "stable_id": 48690,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [],
+   "x": -793.3,
+   "y": -1470.0,
+   "h": 203.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 967,
+    "skin": 808,
+    "hair": 524,
+    "shirt_id": 2498,
+    "legs_id": 2468,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200078,
+   "name": "Bud 'Confidential' Ellroy",
+   "stable_id": 33127,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120068,
+    2120069,
+    2120078,
+    2120083
+   ],
+   "x": -795.9,
+   "y": -1474.8,
+   "h": 255.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 958,
+    "skin": 817,
+    "hair": 453,
+    "shirt_id": 2475,
+    "legs_id": 2367,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200079,
+   "name": "Frankie Sylvester",
+   "stable_id": 48947,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [],
+   "x": -803.2,
+   "y": -1455.0,
+   "h": 210.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "skin": 812,
+    "hair": 491,
+    "shirt_id": 2467,
+    "legs_id": 2468,
+    "shoes_id": 2469
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200080,
+   "name": "Dean Barton",
+   "stable_id": 48949,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [],
+   "x": -804.9,
+   "y": -1460.7,
+   "h": 222.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 963,
+    "skin": 813,
+    "hair": 521,
+    "shirt_id": 2498,
+    "legs_id": 2387,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200081,
+   "name": "Sonny Prince Jr.",
+   "stable_id": 48961,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [],
+   "x": -804.0,
+   "y": -1467.1,
+   "h": 236.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1029,
+    "skin": 815,
+    "hair": 482,
+    "shirt_id": 2475,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  }
+ ]
+}

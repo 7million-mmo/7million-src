@@ -1,0 +1,1957 @@
+{
+ "_comment": "Lawford storyline (lawford_side), chapter side. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "Lawford",
+ "quests": [
+  {
+   "quest_id": 2120095,
+   "stable_id": 2990,
+   "_title": "Sugarbabe",
+   "chain": "lawford_sugar",
+   "giver": 62200041,
+   "skill_required": 2,
+   "prerequisites": [
+    2120017
+   ],
+   "next_quest_id": 2120096,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120096,
+   "stable_id": 8289,
+   "_title": "Hipsters",
+   "chain": "lawford_sugar",
+   "giver": 62200041,
+   "turn_in": 62200042,
+   "skill_required": 2,
+   "next_quest_id": 2120097,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120097,
+   "stable_id": 8290,
+   "_title": "Hipsters Return",
+   "chain": "lawford_sugar",
+   "giver": 62200042,
+   "turn_in": 62200041,
+   "skill_required": 2,
+   "next_quest_id": 2120098,
+   "accept_items": [
+    {
+     "stable_id": 5284,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 5284,
+       "npc": 62200041
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120098,
+   "stable_id": 10480,
+   "_title": "Cherry Pie",
+   "chain": "lawford_sugar",
+   "giver": 62200041,
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100051
+      },
+      {
+       "type": "visit",
+       "sector": 100051,
+       "x": -5.0,
+       "y": 15.5,
+       "radius": 4
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reward_items": [
+    {
+     "stable_id": 17842,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120099,
+   "stable_id": 8298,
+   "_title": "A Lover's Scorn",
+   "chain": "lawford_lopez",
+   "giver": 62200035,
+   "skill_required": 2,
+   "prerequisites": [
+    2120008
+   ],
+   "next_quest_id": 2120100,
+   "objectives": [
+    {
+     "flag": 24017,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200034
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120100,
+   "stable_id": 8301,
+   "_title": "The Earring",
+   "chain": "lawford_lopez",
+   "giver": 62200035,
+   "skill_required": 2,
+   "next_quest_id": 2120101,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 199.8,
+       "y": -1782.7,
+       "radius": 12.0,
+       "hint": "Desert Drive 241"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reward_items": [
+    {
+     "stable_id": 1777,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120101,
+   "stable_id": 9995,
+   "_title": "A Lover's Heart",
+   "chain": "lawford_lopez",
+   "giver": 62200035,
+   "turn_in": 62200036,
+   "skill_required": 3,
+   "next_quest_id": 2120102,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120102,
+   "stable_id": 8307,
+   "_title": "The Speaking Clock",
+   "chain": "lawford_lopez",
+   "giver": 62200036,
+   "skill_required": 3,
+   "accept_items": [
+    {
+     "stable_id": 17352,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 17353,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 17354,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 21401,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 103.7,
+       "y": -1696.8,
+       "radius": 10,
+       "hint": "Desert Gardens Apartment No. 7"
+      }
+     ]
+    },
+    {
+     "flag": 21402,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    },
+    {
+     "flag": 21403,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "lockcracker"
+      }
+     ]
+    },
+    {
+     "flag": 11295,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120103,
+   "stable_id": 8312,
+   "_title": "Bowling Takings",
+   "chain": "lawford_reds",
+   "giver": 62200026,
+   "skill_required": 3,
+   "prerequisites": [
+    2120023
+   ],
+   "next_quest_id": 2120104,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 59.7,
+       "y": -1089.8,
+       "radius": 12.0,
+       "hint": "'Big Strike' Bowling Alley"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reward_items": [
+    {
+     "stable_id": 8552,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120104,
+   "stable_id": 8315,
+   "_title": "Casino Takings",
+   "chain": "lawford_reds",
+   "giver": 62200027,
+   "skill_required": 4,
+   "next_quest_id": 2120105,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100066
+      },
+      {
+       "type": "visit",
+       "sector": 100066,
+       "x": -21.0,
+       "y": 8.0,
+       "radius": 4
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "codecracker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 8844,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120105,
+   "stable_id": 8324,
+   "_title": "Blockbuster Takings",
+   "chain": "lawford_reds",
+   "giver": 62200028,
+   "skill_required": 4,
+   "next_quest_id": 2120106,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 393.7,
+       "y": -1401.7,
+       "radius": 12.0,
+       "hint": "'Stars' Movie Multiplex"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 8866,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120106,
+   "stable_id": 8317,
+   "_title": "Deliver Us From Bandidos",
+   "chain": "lawford_reds",
+   "giver": 62200029,
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100174
+      },
+      {
+       "type": "talk",
+       "npc": 60017401
+      },
+      {
+       "type": "visit",
+       "sector": 100174,
+       "x": 6.9,
+       "y": 18.5,
+       "radius": 5
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 6019,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120107,
+   "stable_id": 8314,
+   "_title": "Rigged Dice",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200030,
+   "skill_required": 5,
+   "prerequisites": [
+    2120049
+   ],
+   "accept_items": [
+    {
+     "stable_id": 8846,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 17796,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100066
+      }
+     ]
+    },
+    {
+     "flag": 17797,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100066,
+       "x": -21.0,
+       "y": 18.0,
+       "radius": 4
+      }
+     ]
+    },
+    {
+     "flag": 17798,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100066,
+       "x": -21.0,
+       "y": 23.0,
+       "radius": 4
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120108,
+   "stable_id": 8316,
+   "_title": "Fake Chips",
+   "chain": "lawford_lex",
+   "giver": 62200031,
+   "skill_required": 3,
+   "prerequisites": [
+    2120026
+   ],
+   "next_quest_id": 2120109,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -53.6,
+       "y": -1027.6,
+       "radius": 12.0,
+       "hint": "Strip Hotel"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reward_items": [
+    {
+     "stable_id": 6018,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120109,
+   "stable_id": 14778,
+   "_title": "Full Deck",
+   "chain": "lawford_lex",
+   "giver": 62200031,
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -53.3,
+       "y": -1021.7,
+       "radius": 10,
+       "hint": "Strip Hotel"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 55.8,
+       "y": -1236.1,
+       "radius": 10,
+       "hint": "Paradise Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -42.4,
+       "y": -1097.9,
+       "radius": 10,
+       "hint": "Guitar Rockstar Music Store"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 59.7,
+       "y": -1109.3,
+       "radius": 10,
+       "hint": "'Big Strike' Bowling Alley"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -47.0,
+       "y": -1231.6,
+       "radius": 10,
+       "hint": "Ingot's Casino Penthouse"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 341.4,
+       "y": -1354.0,
+       "radius": 10,
+       "hint": "Moviewalk Hotel"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 378.6,
+       "y": -1504.9,
+       "radius": 10,
+       "hint": "Moviewalk Bar"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120110,
+   "stable_id": 8291,
+   "_title": "Easy Money",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200032,
+   "skill_required": 2,
+   "prerequisites": [
+    2120017
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 260.2,
+       "y": -1926.8,
+       "radius": 12.0,
+       "hint": "Staroil Gas Station"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reward_items": [
+    {
+     "stable_id": 1769,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120111,
+   "stable_id": 8292,
+   "_title": "The Stick-Up Crew",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200033,
+   "skill_required": 3,
+   "prerequisites": [
+    2120017
+   ],
+   "accept_items": [
+    {
+     "stable_id": 1770,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100080
+      },
+      {
+       "type": "talk",
+       "npc": 60008000
+      }
+     ]
+    },
+    {
+     "flag": 11298,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100080,
+       "x": 7.9,
+       "y": 33.0,
+       "radius": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120112,
+   "stable_id": 8328,
+   "_title": "Red In The Face",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200037,
+   "skill_required": 4,
+   "prerequisites": [
+    2120040
+   ],
+   "objectives": [
+    {
+     "flag": 21887,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 290.3,
+       "y": -1496.3,
+       "radius": 12.0,
+       "hint": "'Empire Of The Sun' Tanning Salon"
+      }
+     ]
+    },
+    {
+     "flag": 21888,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 21889,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 21890,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 21891,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 4,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 21892,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5,
+       "minigame": "electricity"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120113,
+   "stable_id": 14781,
+   "_title": "Dusty's Demo",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200038,
+   "skill_required": 4,
+   "prerequisites": [
+    2120040
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -46.3,
+       "y": -1228.8,
+       "radius": 12.0,
+       "hint": "Ingot's Casino Penthouse"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 12083,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120114,
+   "stable_id": 14782,
+   "_title": "Open Season",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200039,
+   "skill_required": 5,
+   "prerequisites": [
+    2120049
+   ],
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 8845,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 15293,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 94.9,
+       "y": -1507.3,
+       "radius": 12.0,
+       "hint": "Zeus Casino"
+      }
+     ]
+    },
+    {
+     "flag": 15294,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 15297,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 15296,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "electricity"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120115,
+   "stable_id": 14783,
+   "_title": "Golden Oldies",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200040,
+   "skill_required": 4,
+   "prerequisites": [
+    2120045
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -47.8,
+       "y": -1092.8,
+       "radius": 12.0,
+       "hint": "Guitar Rockstar Music Store"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 14710,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120116,
+   "stable_id": 8283,
+   "_title": "Britney's Heartache",
+   "chain": "lawford_hearts",
+   "giver": 62200043,
+   "skill_required": 2,
+   "prerequisites": [
+    2120008
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120117,
+   "stable_id": 30324,
+   "_title": "Defending The Turf",
+   "chain": "lawford_hearts",
+   "giver": 62200022,
+   "skill_required": 5,
+   "prerequisites": [
+    2120046
+   ],
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120118,
+   "stable_id": 30547,
+   "_title": "A Lover Of Science",
+   "chain": "lawford_hearts",
+   "hub": "hub_curam_lawford_ij",
+   "giver": 62200062,
+   "skill_required": 7,
+   "prerequisites": [
+    2120057
+   ],
+   "is_repeatable": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 12
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120119,
+   "stable_id": 30326,
+   "_title": "Heart Of Gold",
+   "chain": "lawford_hearts",
+   "hub": "hub_curam_lawford_ij",
+   "giver": 62200063,
+   "skill_required": 6,
+   "prerequisites": [
+    2040000
+   ],
+   "is_repeatable": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 10
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120120,
+   "stable_id": 21349,
+   "_title": "Comb The Desert",
+   "chain": "lawford_sprawl_jobs",
+   "giver": 62200044,
+   "skill_required": 1,
+   "prerequisites": [
+    2120003
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 494.1,
+       "y": -2106.6,
+       "radius": 8
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 520.4,
+       "y": -2131.6,
+       "radius": 8
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 546.0,
+       "y": -2114.3,
+       "radius": 8
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reward_items": [
+    {
+     "stable_id": 21414,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2120121,
+   "stable_id": 21352,
+   "_title": "Repair The Bike",
+   "chain": "lawford_sprawl_jobs",
+   "giver": 62200049,
+   "skill_required": 1,
+   "prerequisites": [
+    2120003
+   ],
+   "objectives": [
+    {
+     "flag": 21853,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2120122,
+   "stable_id": 22781,
+   "_title": "The Ol'Labouski",
+   "chain": "lawford_sprawl_jobs",
+   "giver": 62200050,
+   "skill_required": 2,
+   "prerequisites": [
+    2120008
+   ],
+   "objectives": [
+    {
+     "flag": 26363,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200051
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120123,
+   "stable_id": 55010,
+   "_title": "Poke a Toy!",
+   "chain": "lawford_sprawl_jobs",
+   "giver": 62200058,
+   "skill_required": 5,
+   "prerequisites": [
+    2120034
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100080
+      },
+      {
+       "type": "enter_interior",
+       "sector": 100051
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 260.2,
+       "y": -1926.8,
+       "radius": 10,
+       "hint": "Staroil Gas Station"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reward_items": [
+    {
+     "stable_id": 55013,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120124,
+   "stable_id": 21350,
+   "_title": "Belle's Angels",
+   "chain": "lawford_strip_jobs",
+   "giver": 60013100,
+   "skill_required": 4,
+   "prerequisites": [
+    2120036
+   ],
+   "objectives": [
+    {
+     "flag": 21854,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200045
+      },
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "flag": 21855,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200046
+      },
+      {
+       "type": "win_minigame",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "flag": 21856,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200047
+      },
+      {
+       "type": "win_minigame",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120125,
+   "stable_id": 21351,
+   "_title": "All Your City Are Belong To Us",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200048,
+   "skill_required": 4,
+   "prerequisites": [
+    2120036
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 58.0,
+       "y": -1222.0,
+       "radius": 10,
+       "hint": "Paradise Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -82.0,
+       "y": -1630.4,
+       "radius": 10,
+       "hint": "Club 7 Penthouse"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -40.7,
+       "y": -1745.0,
+       "radius": 10,
+       "hint": "'The Strip' Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 134.9,
+       "y": -1337.7,
+       "radius": 10,
+       "hint": "Coconuts Casino"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reward_items": [
+    {
+     "stable_id": 21563,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120126,
+   "stable_id": 22780,
+   "_title": "The Martini Run",
+   "chain": "lawford_strip_jobs",
+   "giver": 62200053,
+   "skill_required": 4,
+   "prerequisites": [
+    2120036
+   ],
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -44.2,
+       "y": -1757.0,
+       "radius": 12.0,
+       "hint": "'The Strip' Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 59.3,
+       "y": -1232.7,
+       "radius": 12.0,
+       "hint": "Paradise Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 371.5,
+       "y": -1498.5,
+       "radius": 12.0,
+       "hint": "Moviewalk Bar"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 420,
+   "reputation_rewards": [
+    [
+     978,
+     30
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2120127,
+   "stable_id": 21353,
+   "_title": "Have You Learned Your Lessons?",
+   "chain": "lawford_wave",
+   "giver": 62200052,
+   "skill_required": 5,
+   "prerequisites": [
+    2120040
+   ],
+   "next_quest_id": 2120128,
+   "objectives": [
+    {
+     "flag": 21867,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -54.8,
+       "y": -1031.6,
+       "radius": 8,
+       "hint": "Strip Hotel"
+      }
+     ]
+    },
+    {
+     "flag": 21869,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 59.9,
+       "y": -1232.1,
+       "radius": 8,
+       "hint": "Paradise Bar"
+      }
+     ]
+    },
+    {
+     "flag": 21870,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -126.3,
+       "y": -1539.7,
+       "radius": 8,
+       "hint": "Music Palace"
+      }
+     ]
+    },
+    {
+     "flag": 21871,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 321.1,
+       "y": -1362.8,
+       "radius": 8,
+       "hint": "Moviewalk Hotel"
+      }
+     ]
+    },
+    {
+     "flag": 21872,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 392.7,
+       "y": -1401.4,
+       "radius": 8,
+       "hint": "'Stars' Movie Multiplex"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120128,
+   "stable_id": 22784,
+   "_title": "Wave's 13 - Part I",
+   "chain": "lawford_wave",
+   "giver": 62200054,
+   "skill_required": 5,
+   "next_quest_id": 2120129,
+   "accept_items": [
+    {
+     "stable_id": 26993,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200056
+      }
+     ]
+    },
+    {
+     "flag": 26998,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26993,
+       "npc": 62200056
+      }
+     ]
+    },
+    {
+     "flag": 41301,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reward_items": [
+    {
+     "stable_id": 26356,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120129,
+   "stable_id": 22783,
+   "_title": "Wave's 13 - Part II",
+   "chain": "lawford_wave",
+   "giver": 62200054,
+   "skill_required": 5,
+   "next_quest_id": 2120130,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 421.9,
+       "y": -1351.5,
+       "radius": 10,
+       "hint": "'Stars' Movie Multiplex"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reward_items": [
+    {
+     "stable_id": 26352,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120130,
+   "stable_id": 22782,
+   "_title": "Wave's 13 - Part III",
+   "chain": "lawford_wave",
+   "giver": 62200054,
+   "skill_required": 5,
+   "next_quest_id": 2120131,
+   "accept_items": [
+    {
+     "stable_id": 26396,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 26364,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 100.9,
+       "y": -1506.8,
+       "radius": 8,
+       "hint": "Zeus Casino"
+      }
+     ]
+    },
+    {
+     "flag": 26365,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 103.1,
+       "y": -1330.1,
+       "radius": 8,
+       "hint": "Coconuts Casino"
+      }
+     ]
+    },
+    {
+     "flag": 26366,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -51.6,
+       "y": -1209.0,
+       "radius": 8,
+       "hint": "Ingot's Casino Penthouse"
+      }
+     ]
+    },
+    {
+     "flag": 26367,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -85.2,
+       "y": -1620.8,
+       "radius": 8,
+       "hint": "Club 7 Penthouse"
+      }
+     ]
+    },
+    {
+     "flag": 26368,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 323.2,
+       "y": -1362.4,
+       "radius": 8,
+       "hint": "Moviewalk Hotel"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120131,
+   "stable_id": 22785,
+   "_title": "Wave's 13 - Part IV",
+   "chain": "lawford_wave",
+   "giver": 62200054,
+   "skill_required": 5,
+   "next_quest_id": 2120132,
+   "objectives": [
+    {
+     "flag": 27015,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200055
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120132,
+   "stable_id": 22786,
+   "_title": "Wave's 13 - Part V",
+   "chain": "lawford_wave",
+   "giver": 62200054,
+   "turn_in": 62200057,
+   "skill_required": 5,
+   "accept_items": [
+    {
+     "stable_id": 26357,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26357,
+       "npc": 62200057
+      }
+     ]
+    }
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  }
+ ]
+}

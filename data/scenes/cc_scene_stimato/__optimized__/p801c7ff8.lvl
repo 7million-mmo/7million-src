@@ -1,0 +1,11 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_quay_crates_mixed' '' StaticModel 'data/models/world/outdoor/kit_canonical/crate_stack_mixed.ini' 2291.000000 -599.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_quay_crate_wood' '' StaticModel 'data/models/world/outdoor/kit_canonical/crate_wood.ini' 2305.000000 -598.000000 0.000000 12.000000 {}
+Entity <env> 'dress_canon_quay_crates_red' '' StaticModel 'data/models/world/outdoor/kit_canonical/crate_pair_red.ini' 2302.000000 -597.500000 0.000000 80.000000 {}
+Entity <env> 'dress_canon_pier_lamp_n' '' StaticModel 'data/models/world/outdoor/kit_canonical/lamppost_lantern.ini' 2270.000000 -640.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_plaza_cypress' '' StaticModel 'data/models/world/outdoor/kit_canonical/cypress.ini' 2283.000000 -578.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_plaza_shrub_pot' '' StaticModel 'data/models/world/outdoor/kit_canonical/potted_shrub_flowers.ini' 2277.000000 -575.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_lane_scooter' '' StaticModel 'data/models/world/outdoor/kit_canonical/scooter_red.ini' 2258.000000 -612.000000 0.000000 75.000000 {}

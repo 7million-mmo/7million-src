@@ -1,0 +1,121 @@
+{
+ "_comment": "Stimato main story, chapter 3 'The Grand Tournament' - Haven (canonical 33120/33121/33115). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "hub_stimato_p",
+ "quests": [
+  {
+   "quest_id": 2130039,
+   "stable_id": 33120,
+   "_title": "Go To The Tournament - Stimato Challenger!",
+   "chain": "stimato_main",
+   "chain_step": 39,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300032,
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300031
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2130040
+  },
+  {
+   "quest_id": 2130040,
+   "stable_id": 33121,
+   "_title": "Enter The Tournament - Stimato Challenger!",
+   "chain": "stimato_main",
+   "chain_step": 40,
+   "hub": "hub_stimato_p",
+   "giver": 62300032,
+   "turn_in": 60025901,
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100259
+      },
+      {
+       "type": "talk",
+       "npc": 60025901
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2130041
+  },
+  {
+   "quest_id": 2130041,
+   "stable_id": 33115,
+   "_title": "The Stimato Contest",
+   "chain": "stimato_main",
+   "chain_step": 41,
+   "hub": "hub_stimato_p",
+   "giver": 60025902,
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 1707.0,
+       "y": -1395.9,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 33774,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 33774,
+       "npc": 60025902
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  }
+ ]
+}

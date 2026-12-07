@@ -1,0 +1,720 @@
+{
+ "_comment": "Lawford storyline (lawford_hare_green), chapter 6-7. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "hub_curam_lawford_ij",
+ "quests": [
+  {
+   "quest_id": 2120052,
+   "stable_id": 41330,
+   "_title": "Tyler's Ticket",
+   "chain": "lawford_tournament",
+   "giver": 60040001,
+   "turn_in": 60031600,
+   "skill_required": 5,
+   "prerequisites": [
+    2040000
+   ],
+   "cash_reward": 510,
+   "reputation_rewards": [
+    [
+     978,
+     35
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120053,
+   "stable_id": 29210,
+   "_title": "The 'Good' Doctor",
+   "chain": "lawford_main",
+   "giver": 60040000,
+   "turn_in": 62200060,
+   "skill_required": 6,
+   "prerequisites": [
+    2040000
+   ],
+   "next_quest_id": 2120054,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100208
+      },
+      {
+       "type": "talk",
+       "npc": 62200060
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 220
+  },
+  {
+   "quest_id": 2120054,
+   "stable_id": 29218,
+   "_title": "The 'Good' Doctor's Kitbag",
+   "chain": "lawford_main",
+   "giver": 62200060,
+   "skill_required": 6,
+   "next_quest_id": 2120055,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": -75.1,
+       "y": -51.2,
+       "radius": 10,
+       "hint": "'The March Hares' Club"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reward_items": [
+    {
+     "stable_id": 15822,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 220
+  },
+  {
+   "quest_id": 2120055,
+   "stable_id": 15820,
+   "_title": "Masking Agent",
+   "chain": "lawford_main",
+   "giver": 62200060,
+   "turn_in": 60040000,
+   "skill_required": 6,
+   "next_quest_id": 2120056,
+   "accept_items": [
+    {
+     "stable_id": 15827,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 15827,
+       "npc": 60040000
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 220
+  },
+  {
+   "quest_id": 2120056,
+   "stable_id": 29222,
+   "_title": "The Steroids Guy",
+   "chain": "lawford_main",
+   "giver": 60040000,
+   "turn_in": 62200061,
+   "skill_required": 7,
+   "next_quest_id": 2120057,
+   "accept_items": [
+    {
+     "stable_id": 15829,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 15829,
+       "npc": 62200061
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 250
+  },
+  {
+   "quest_id": 2120057,
+   "stable_id": 16267,
+   "_title": "Dope & Glory",
+   "chain": "lawford_main",
+   "giver": 62200061,
+   "turn_in": 60040000,
+   "skill_required": 7,
+   "next_quest_id": 2120058,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": -41.2,
+       "y": -823.5,
+       "radius": 10,
+       "hint": "Cool Chemicals"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      },
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": -60.2,
+       "y": -831.5,
+       "radius": 8,
+       "hint": "Cool Chemicals"
+      }
+     ]
+    },
+    {
+     "flag": 41301,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reward_items": [
+    {
+     "stable_id": 16207,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 4,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 250
+  },
+  {
+   "quest_id": 2120058,
+   "stable_id": 8340,
+   "_title": "Project HEROD",
+   "chain": "lawford_main",
+   "giver": 62200061,
+   "skill_required": 7,
+   "next_quest_id": 2120059,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": -59.9,
+       "y": -835.6,
+       "radius": 10,
+       "hint": "Cool Chemicals"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    },
+    {
+     "flag": 31483,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 31484,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 31485,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 31486,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 4,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 31487,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 31488,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 6,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reward_items": [
+    {
+     "stable_id": 31489,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 4,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 250
+  },
+  {
+   "quest_id": 2120059,
+   "stable_id": 30556,
+   "_title": "Testing The Dogmeat",
+   "chain": "lawford_main",
+   "giver": 60040000,
+   "skill_required": 7,
+   "next_quest_id": 2120065,
+   "objectives": [
+    {
+     "flag": 33944,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": 99.1,
+       "y": -167.3,
+       "radius": 10,
+       "hint": "The Dogs' Stadium"
+      },
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": 113.6,
+       "y": -167.3,
+       "radius": 10,
+       "hint": "The Dogs' Stadium"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 250
+  },
+  {
+   "quest_id": 2120060,
+   "stable_id": 41310,
+   "_title": "Sweet Connections",
+   "chain": "lawford_sugar",
+   "giver": 62200041,
+   "turn_in": 62200059,
+   "skill_required": 6,
+   "prerequisites": [
+    2120098,
+    2040000
+   ],
+   "next_quest_id": 2120061,
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 140
+  },
+  {
+   "quest_id": 2120061,
+   "stable_id": 15774,
+   "_title": "GPS Transmitter",
+   "chain": "lawford_sugar",
+   "giver": 62200059,
+   "skill_required": 6,
+   "next_quest_id": 2120062,
+   "accept_items": [
+    {
+     "stable_id": 15768,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 15770,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": 107.1,
+       "y": -165.3,
+       "radius": 10,
+       "hint": "The Dogs' Stadium"
+      }
+     ]
+    },
+    {
+     "flag": 15776,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    },
+    {
+     "flag": 15775,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reward_items": [
+    {
+     "stable_id": 15777,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 140
+  },
+  {
+   "quest_id": 2120062,
+   "stable_id": 8363,
+   "_title": "The Gardner's Lovenest",
+   "chain": "lawford_sugar",
+   "giver": 62200059,
+   "skill_required": 7,
+   "next_quest_id": 2120063,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": 252.5,
+       "y": -613.7,
+       "radius": 12.0,
+       "hint": "Gardners' Residence"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    },
+    {
+     "flag": 16630,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 690,
+   "reward_items": [
+    {
+     "stable_id": 16596,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 16595,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     45
+    ]
+   ],
+   "skill_points_reward": 160
+  },
+  {
+   "quest_id": 2120063,
+   "stable_id": 33266,
+   "_title": "Framing The Gardners",
+   "chain": "lawford_sugar",
+   "giver": 62200059,
+   "skill_required": 8,
+   "next_quest_id": 2120064,
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 16595,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 16596,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 33715,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1432.7,
+       "y": -29.4,
+       "radius": 10,
+       "hint": "Saint Peter's Chapel"
+      }
+     ]
+    },
+    {
+     "flag": 33716,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    },
+    {
+     "flag": 33753,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 698.4,
+       "y": 242.2,
+       "radius": 10,
+       "hint": "Smokey's Whiskey Distillery"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 180
+  },
+  {
+   "quest_id": 2120064,
+   "stable_id": 48762,
+   "_title": "Nightclub Alibi",
+   "chain": "lawford_sugar",
+   "giver": 62200059,
+   "skill_required": 9,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 485.3,
+       "y": -897.2,
+       "radius": 10,
+       "hint": "Snake Pit"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    },
+    {
+     "flag": 50439,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    },
+    {
+     "flag": 50441,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reward_items": [
+    {
+     "stable_id": 23119,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 200
+  }
+ ]
+}

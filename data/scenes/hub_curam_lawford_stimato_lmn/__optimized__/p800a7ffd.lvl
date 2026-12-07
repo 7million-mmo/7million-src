@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_trash_010' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 847.349000 -180.714000 0.000000 271.120000 {'objectID': 70112010, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_terminal_044' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/info_terminal.ini' 865.000000 -183.000000 0.000000 5.120000 {'objectID': 70112044, 'textId': 31, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}

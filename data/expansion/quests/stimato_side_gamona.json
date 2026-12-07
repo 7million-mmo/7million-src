@@ -1,0 +1,311 @@
+{
+ "_comment": "Gamona Quest I-VII, Stimato set (28044-28050): Gamona Man on the Boardwalk, Gamona Lady in Central. Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2131060,
+   "stable_id": 28044,
+   "_title": "Gamona Quest I",
+   "chain": "stimato_gamona",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300028,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2302.3,
+       "y": -573.8,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28064,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28064,
+       "npc": 62300028
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ],
+   "next_quest_id": 2131061
+  },
+  {
+   "quest_id": 2131061,
+   "stable_id": 28045,
+   "_title": "Gamona Quest II",
+   "chain": "stimato_gamona",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300028,
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1528.4,
+       "y": -701.6,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28065,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28065,
+       "npc": 62300028
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2131062
+  },
+  {
+   "quest_id": 2131062,
+   "stable_id": 28046,
+   "_title": "Gamona Quest III",
+   "chain": "stimato_gamona",
+   "chain_step": 3,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300028,
+   "turn_in": 62300072,
+   "skill_required": 5,
+   "cash_reward": 229,
+   "skill_points_reward": 50,
+   "reputation_rewards": [
+    [
+     979,
+     10
+    ]
+   ],
+   "next_quest_id": 2131063
+  },
+  {
+   "quest_id": 2131063,
+   "stable_id": 28047,
+   "_title": "Gamona Quest IV",
+   "chain": "stimato_gamona",
+   "chain_step": 4,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300072,
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 512.6,
+       "y": -642.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28066,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28066,
+       "npc": 62300072
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2131064
+  },
+  {
+   "quest_id": 2131064,
+   "stable_id": 28048,
+   "_title": "Gamona Quest V",
+   "chain": "stimato_gamona",
+   "chain_step": 5,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300072,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1148.3,
+       "y": 413.6,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28067,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28067,
+       "npc": 62300072
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2131065
+  },
+  {
+   "quest_id": 2131065,
+   "stable_id": 28049,
+   "_title": "Gamona Quest VI",
+   "chain": "stimato_gamona",
+   "chain_step": 6,
+   "hub": "hub_stimato_p",
+   "giver": 62300072,
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2153.4,
+       "y": -945.0,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28068,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28068,
+       "npc": 62300072
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2131066
+  },
+  {
+   "quest_id": 2131066,
+   "stable_id": 28050,
+   "_title": "Gamona Quest VII",
+   "chain": "stimato_gamona",
+   "chain_step": 7,
+   "hub": "Stimato",
+   "giver": 62300072,
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1584.9,
+       "y": 218.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 28069,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 28069,
+       "npc": 62300072
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  }
+ ]
+}

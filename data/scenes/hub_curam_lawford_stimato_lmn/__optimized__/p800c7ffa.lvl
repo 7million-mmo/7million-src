@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Advertisment <wos> 'wo_poster_081' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 1019.000000 -431.000000 0.000000 4.780000 {'objectID': 70112081}

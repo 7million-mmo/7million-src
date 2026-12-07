@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_square_lamp_w' '' StaticModel 'data/models/world/outdoor/kit_canonical/lamppost_lantern.ini' -9.000000 -3.000000 -0.002000 30.000000 {}
+Entity <env> 'dress_canon_square_bench' '' StaticModel 'data/models/world/indoor/kit_lawford_casino/bench_3x1.ini' -2.000000 -5.000000 -0.002000 30.000000 {}

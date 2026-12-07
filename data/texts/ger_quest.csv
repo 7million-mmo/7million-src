@@ -5376,3 +5376,27 @@ Du kriegs auch 'n büschn Piraten-Ruf - damit kannse dir was kaufn bei die Pirat
 ;40102.description;Tiny Tim, Pit Boss, zu Ihren Diensten. Siehst du den Jackpot-Automaten am Ende der Westreihe? Der frisst seit einer Woche Chrissys Stammgäste bei lebendigem Leib, und ich will wissen, warum. Knack sein Code-Panel, und wenn du die Anzeige hast, sag der Dame hinter der Bar, was du gefunden hast. Sie schenkt fürs Haus aus - sie weiß, was es bedeutet.
 ;40102.objective;Knacke den Jackpot-Spielautomaten in der Westreihe und sprich dann mit Chrissys Handlangerin an der Bar.
 ;40102.completion;Von innen manipuliert, was? Jemand auf meiner Etage zweigt ab. Gut gemacht, Kleiner - hier ist ein Stapel der Hauschips, mit denen sie ihn gefüttert haben. Verspiel sie nicht alle an einem Automaten.
+;41900.title;Ein Paket für Tyler
+;41900.description;Danny Boy braucht jemanden, der ein Paket Briefe zu Tyler Urban bringt - diskret. Prüf unterwegs die Kameramasten und halt die Augen offen.
+;41900.objective;Bring Danny Boys Paket zu Tyler Urban in Palmview.
+;41900.completion;Tyler wiegt das Paket in der Hand und grinst. "Danny hält Wort. Ich auch."
+;41903.title;Palmview-Hektik
+;41903.description;Palmview schläft nie, und seine Sicherheitssysteme auch nicht. Zeig Tyler, dass du die Systeme rund um die Plaza schlagen kannst.
+;41903.objective;Gewinne drei Minispiele in Palmview.
+;41903.completion;"Morgen, gleiche Zeit?" Tyler steckt dir einen Umschlag zu.
+;41600.title;"Nachricht von Sal"
+;41600.description;"Das Turnier hat den anderen Famiglias gezeigt, dass die Stimato zurück sind, und Sal Pacini will den Schwung nutzen. 'Geh nach Osten, in die Stitch Streets. Umberto Piro - sie nennen ihn Stitch - schneidert die Anzüge für die Hälfte der Capos in Brazza und hört jedes Wort, das in seiner Anprobe fällt. Sag ihm, Sal Pacini lässt grüßen. Er wird wissen, was mit dir anzufangen ist.'"
+;41600.objective;"Reise nach Eastside und sprich mit Umberto 'Stitch' Piro in den Stitch Streets."
+;41600.completion;"Grüße von Sal Pacini, was? Dann hast du Freunde an hohen Stellen, Kleiner - und in den Stitch Streets misst man Freunde wie einen guten Anzug: sorgfältig und zweimal. Mal sehen, aus welchem Stoff du bist."
+;41310.title;Süße Verbindungen
+;41310.description;Schätzchen, ein Diner-Koch, der Damiano-Colliers als Kirschkuchen zum Mitnehmen hinausschmuggelt? Genau die Sorte Dreck, die ich sammle. Und jetzt hast du dem ganzen Turnier gezeigt, was ein Lawford draufhat... Zeit, dass ich dich auf etwas Süßeres ansetze. Ich habe ein kleines Plätzchen drüben in Palm View, von wo aus ich ein gewisses Traumpaar im Auge behalte. Triff mich dort - bei der Silver Palms' Bar. Und lass eine Dame nicht warten.
+;41310.objective;Triff Natalie 'Sugar' Coleman bei der Silver Palms' Bar in Hare Green & Palm View.
+;41310.completion;Da bist du ja, Zuckerstück. Willkommen in Palm View: Palmen, Poolpartys und Danny Boy und Angel Gardner, die hier herumstolzieren, als gehöre ihnen der Laden. Die beiden Überläufer stehen mir im Weg - und dagegen werde ich etwas unternehmen.
+;41320.title;Angels Tipp
+;41320.description;Jonny ist glücklich, Danny ist glücklich, und ich bin die Gastgeberin schlechthin. Du hast dir einen Insidertipp verdient, Liebling. Ein Privatdetektiv namens Bud 'Confidential' Ellroy sucht in ganz Movieville nach jemandem mit flinken Fingern und verschlossenem Mund. Er arbeitet für eine sehr wichtige Dame - die Sorte, die Schecks mit vielen Nullen unterschreibt. Du findest ihn vor dem Casino Royale.
+;41320.objective;Finde Bud 'Confidential' Ellroy vor dem Casino Royale.
+;41320.completion;Angel schickt dich? Dann bist du empfohlen - und in meinem Geschäft ist das mehr wert als eine Lizenz. Sprich leiser. Der Name meiner Klientin beginnt mit einem C und endet mit einem Coup, und mehr erfährst du vorerst nicht.
+;41330.title;Tylers Eintrittskarte
+;41330.description;Du hast Danny Boy einen Gefallen getan und Schwester Diolaims Kamera-Job ohne mit der Wimper zu zucken erledigt - Eightball weiß wirklich, wen er aussucht. Hör zu: Lawford-Herausforderer spazieren nicht einfach ins Große Turnier, sie werden angemeldet. Chrissys Leute erledigen den Papierkram. Geh zu Benedetta 'Black Betty' D'Alimonte in Chrissys Hauptquartier im Casino Royale und sag ihr, dass Tyler dich schickt. Sie trägt dich ein.
+;41330.objective;Sprich mit Benedetta 'Black Betty' D'Alimonte in Chrissys Hauptquartier im Casino Royale.
+;41330.completion;Tylers Herausforderer, was? Du hast den Strip im Lebenslauf und Palmview-Staub an den Schuhen. Na gut - du stehst auf der Liste. Sorg dafür, dass ich dich nicht wieder streichen muss.

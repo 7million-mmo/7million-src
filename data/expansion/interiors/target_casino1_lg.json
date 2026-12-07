@@ -6,48 +6,49 @@
   "kit": "kit_lawford_casino",
   "wall_thickness": 0.4,
   "outer": {
-    "sector_id": 100124,
-    "scene_name": "cc_scene_lawford2",
-    "_facade": "casino frontage east of spawn: two 12-unit collision segments at x=-1 (normal -X), y 15..27 and 27..39, 7.5 high; door on the pilaster line y=27",
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 19 'Coconuts Casino', building 12), placed by tools/expansion/hub_builder.py",
     "door": {
-      "x": -0.75,
-      "y": 27.0,
+      "x": 112.892,
+      "y": -1331.957,
       "z": 0.0,
-      "h": 270.0,
+      "h": 0.42,
       "piece": "door_leaf_double_4x5",
       "frame": false
     },
     "sign": {
-      "x": -0.9,
-      "y": 27.0,
+      "x": 112.893,
+      "y": -1332.057,
       "z": 5.6,
-      "h": 270.0,
+      "h": 0.42,
       "piece": "sign_neon_4x1"
     },
     "dressing": [
       {
-        "piece": "rope_barrier_4",
-        "x": -3.5,
-        "y": 21.5,
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 109.101,
+        "y": -1333.185,
         "z": 0.0,
-        "h": 0.0,
-        "_why": "flanking queue rail, parallel to the facade, clear of the door"
+        "h": 0.0
       },
       {
-        "piece": "rope_barrier_4",
-        "x": -3.5,
-        "y": 32.5,
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 116.701,
+        "y": -1333.129,
         "z": 0.0,
         "h": 0.0
       }
     ],
     "exit_spawn": {
       "pos": [
-        -5.0,
-        27.0,
+        112.92,
+        -1336.21,
         0.0
       ],
-      "h": 90.0
+      "h": 180.4
     }
   },
   "entry_spawn": {
@@ -152,7 +153,14 @@
       "cornice": "cornice_chrome",
       "floor": "floor_checker",
       "ceiling": "wall_light",
-      "light_intensity": 0.7
+      "light_intensity": 0.7,
+      "shell": {
+        "wainscot": "wood",
+        "floor_border": "wall_brick_dark",
+        "floor_border_inset": 0.5,
+        "ceiling_style": "beams",
+        "ceiling_trim": "wall_cream"
+      }
     },
     {
       "id": "cashier",
@@ -166,7 +174,12 @@
       "cornice": "cornice_white",
       "floor": "floor_tile",
       "ceiling": "wall_light",
-      "light_intensity": 0.8
+      "light_intensity": 0.8,
+      "shell": {
+        "wainscot": "wall_concrete",
+        "floor_border": null,
+        "ceiling_style": "none"
+      }
     },
     {
       "id": "vip",
@@ -250,7 +263,7 @@
       "piece": "door_leaf_double_4x5",
       "oid_key": "exit",
       "text_key": "exit",
-      "dest_sector_id": 100124
+      "dest_sector_id": 100131
     }
   ],
   "objects": [
@@ -266,7 +279,7 @@
       "z": 0.0,
       "h": 90.0,
       "duration_s": 120,
-      "_why": "quest 2040004 'House Edge' bit 0 — the progressive machine at the end of the west slot bank"
+      "_why": "quest 2040004 'House Edge' bit 0 \u2014 the progressive machine at the end of the west slot bank"
     }
   ],
   "props": [
@@ -778,7 +791,7 @@
       "id": "",
       "key": "40102.description",
       "eng": "Tiny Tim, pit boss, at your service. See that progressive at the end of the west bank? It's been eating Chrissy's regulars alive all week and I want to know why. Crack its code panel, and when you've got the readout, go tell the lady behind the bar what you found. She pours for the house - she'll know what it means.",
-      "ger": "Tiny Tim, Pit Boss, zu Ihren Diensten. Siehst du den Jackpot-Automaten am Ende der Westreihe? Der frisst seit einer Woche Chrissys Stammgäste bei lebendigem Leib, und ich will wissen, warum. Knack sein Code-Panel, und wenn du die Anzeige hast, sag der Dame hinter der Bar, was du gefunden hast. Sie schenkt fürs Haus aus - sie weiß, was es bedeutet."
+      "ger": "Tiny Tim, Pit Boss, zu Ihren Diensten. Siehst du den Jackpot-Automaten am Ende der Westreihe? Der frisst seit einer Woche Chrissys Stammg\u00e4ste bei lebendigem Leib, und ich will wissen, warum. Knack sein Code-Panel, und wenn du die Anzeige hast, sag der Dame hinter der Bar, was du gefunden hast. Sie schenkt f\u00fcrs Haus aus - sie wei\u00df, was es bedeutet."
     },
     {
       "topic": "quest",
@@ -792,7 +805,7 @@
       "id": "",
       "key": "40102.completion",
       "eng": "Rigged from the inside, huh? Somebody on my floor is skimming. You did good, kid - here's a stack of the house chips they were feeding it. Don't spend them all in one machine.",
-      "ger": "Von innen manipuliert, was? Jemand auf meiner Etage zweigt ab. Gut gemacht, Kleiner - hier ist ein Stapel der Hauschips, mit denen sie ihn gefüttert haben. Verspiel sie nicht alle an einem Automaten."
+      "ger": "Von innen manipuliert, was? Jemand auf meiner Etage zweigt ab. Gut gemacht, Kleiner - hier ist ein Stapel der Hauschips, mit denen sie ihn gef\u00fcttert haben. Verspiel sie nicht alle an einem Automaten."
     },
     {
       "topic": "flag",
@@ -815,5 +828,17 @@
       "eng": "Report to Chrissy's Henchwoman at the bar.",
       "ger": "Melde dich bei Chrissys Handlangerin an der Bar."
     }
-  ]
+  ],
+  "_previous_outer": {
+    "sector_id": 100124,
+    "scene_name": "cc_scene_lawford2",
+    "door": {
+      "x": -0.75,
+      "y": 27.0,
+      "z": 0.0,
+      "h": 270.0,
+      "piece": "door_leaf_double_4x5",
+      "frame": false
+    }
+  }
 }

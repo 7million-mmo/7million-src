@@ -1,0 +1,1711 @@
+{
+  "kit": "kit_lawford_lounge",
+  "description": "Lawford lounge/apartment/shop kit: upholstered seating, bar back with lathed bottles, pool table, upright piano, bookcase, office set, CRT TV, shop vitrine and register, plants, lamps, rug, ceiling fan, framed art and ceiling fixtures. Smooth-shaded geom primitives over canonical/derived Lawford textures (no new textures).",
+  "default_room_style": {
+    "wall": "wall_cream",
+    "skirting": "wall_trim",
+    "cornice": "cornice_white",
+    "floor": "floor_carpet_blue",
+    "ceiling": "wall_light"
+  },
+  "materials": {
+    "wall_plaster": {
+      "texture": "wall02",
+      "tile": 1.0,
+      "source": "lawford2/curam",
+      "note": "tan/orange plaster, 64x64, 64 texel/unit"
+    },
+    "wall_plaster_b": {
+      "texture": "wall03",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "salmon plaster"
+    },
+    "wall_plaster_c": {
+      "texture": "wall04",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pink plaster"
+    },
+    "wall_light": {
+      "texture": "wall08",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "light grey-beige plaster (ceilings, corridors)"
+    },
+    "wall_blue": {
+      "texture": "wall13",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "light blue plaster"
+    },
+    "wall_peach": {
+      "texture": "wall14",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pale peach plaster 32x32"
+    },
+    "wall_trim": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark wood used as skirting board"
+    },
+    "wall_brick": {
+      "texture": "wall_brick03",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "grey tile"
+    },
+    "wall_brick_dark": {
+      "texture": "wall_brick10",
+      "tile": 1.0,
+      "source": "curam",
+      "note": "dark brick"
+    },
+    "wall_concrete": {
+      "texture": "wall_concrete05",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "beige concrete panels"
+    },
+    "wall_panel": {
+      "texture": "wall_casino_tower02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "grey vertical panelling"
+    },
+    "wall_blue_panel": {
+      "texture": "wall_panel_blue02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "dark blue metal panel"
+    },
+    "wall_lightpanel": {
+      "texture": "wall_lightpanel05",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "cream light panel"
+    },
+    "wall_stone": {
+      "texture": "wall_stone14_01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "white stone"
+    },
+    "wall_old_white": {
+      "texture": "wall_old_white01",
+      "tile": 2.0,
+      "source": "stimato",
+      "note": "pale lilac-white plaster"
+    },
+    "panel_shop": {
+      "texture": "panel_shop01",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "red-brown shop fascia 64x32"
+    },
+    "panel_window": {
+      "texture": "panel_window01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "white gradient panel"
+    },
+    "cornice_white": {
+      "texture": "cornice_white02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "grey dentil cornice"
+    },
+    "cornice_vegas": {
+      "texture": "cornice_vegas02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "pale blue cornice"
+    },
+    "floor_carpet": {
+      "texture": "floor_carpetred01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "red carpet 64x64, 64 texel/unit"
+    },
+    "floor_concrete": {
+      "texture": "floor_concrete01",
+      "tile": 1.0,
+      "source": "lawford2/stimato",
+      "note": ""
+    },
+    "floor_tile": {
+      "texture": "floor_sidewalk03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "beige tile slabs"
+    },
+    "floor_stone": {
+      "texture": "stone_path01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "floor_sand": {
+      "texture": "floor_sand01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "wood": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark aged wood"
+    },
+    "metal_black": {
+      "texture": "metal_black_02",
+      "tile": 40.0,
+      "source": "curam",
+      "note": "4x4 flat black metal (huge tile = flat colour)"
+    },
+    "garden": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "tropical leaves"
+    },
+    "roof": {
+      "texture": "roof03",
+      "tile": 8.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "stairs": {
+      "texture": "stairs01",
+      "tile": 1.0,
+      "source": "curam",
+      "note": ""
+    },
+    "light_band": {
+      "texture": "lightband_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "green LED strip"
+    },
+    "light_band_b": {
+      "texture": "lightband_2_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "green LED strip"
+    },
+    "neon_tube": {
+      "texture": "lightsnake_01_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "cyan neon tube"
+    },
+    "window_bright": {
+      "texture": "window_04_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm gold backlit window 64x128"
+    },
+    "neon_panel": {
+      "texture": "wall_casino_tower07_bright",
+      "tile": 6.0,
+      "source": "lawford2",
+      "note": "gold casino neon fascia"
+    },
+    "lattice_mask": {
+      "texture": "grid_wood_white01_mask",
+      "tile": 1.0,
+      "source": "stimato",
+      "note": "white wooden lattice"
+    },
+    "floor_checker": {
+      "texture": "floor_checker01",
+      "tile": 2.0,
+      "source": "derived<wall_stone14_01",
+      "note": "2x2 light/dark stone checker, 128px = 64 texel/unit"
+    },
+    "floor_carpet_blue": {
+      "texture": "floor_carpetblue01",
+      "tile": 1.0,
+      "source": "derived<floor_carpetred01",
+      "note": "hue-shifted carpet"
+    },
+    "floor_carpet_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 1.0,
+      "source": "derived<floor_carpetred01",
+      "note": ""
+    },
+    "floor_concrete_worn": {
+      "texture": "floor_concrete01_worn",
+      "tile": 1.0,
+      "source": "derived<floor_concrete01",
+      "note": "grime from floor_soil_02"
+    },
+    "vinyl_red": {
+      "texture": "wall_panel_red02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": "diner booth vinyl"
+    },
+    "wall_cream": {
+      "texture": "wall_panel_cream02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": "cream panelling"
+    },
+    "cornice_chrome": {
+      "texture": "cornice_chrome01",
+      "tile": 2.0,
+      "source": "derived<cornice_grey01",
+      "note": "chrome trim"
+    },
+    "panel_shop_worn": {
+      "texture": "panel_shop01_worn",
+      "tile": 4.0,
+      "source": "derived<panel_shop01",
+      "note": "worn shop fascia"
+    },
+    "wall_old_white_worn": {
+      "texture": "wall_old_white01_worn",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": "kitchen wall"
+    },
+    "wall_bleached": {
+      "texture": "wall02_bleached",
+      "tile": 1.0,
+      "source": "derived<wall02",
+      "note": "sun-bleached plaster (Palmview)"
+    },
+    "neon_pink": {
+      "texture": "lightsnake_01_1_pink_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": "emissive"
+    },
+    "neon_red": {
+      "texture": "lightsnake_01_1_red_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": "emissive"
+    },
+    "window_cool_bright": {
+      "texture": "window_04_cool_bright",
+      "tile": 2.0,
+      "source": "derived<window_04_bright",
+      "note": "cool backlit pane"
+    },
+    "terracotta": {
+      "texture": "wall_stimato17",
+      "tile": 2.0,
+      "source": "stimato",
+      "note": "orange mottled plaster = terracotta pot"
+    },
+    "soil": {
+      "texture": "floor_soil_02",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "potting soil"
+    },
+    "glass_tint": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "smoked glass (oven window, lens, jars)"
+    },
+    "paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "cream enamel (fridge, camera)"
+    },
+    "paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "red enamel (chips, pockets, books)"
+    },
+    "paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "lens_bright": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "round lit lens, map once"
+    },
+    "lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "red lit button"
+    },
+    "lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "green lit button"
+    },
+    "frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "palm frond, dual alpha"
+    },
+    "st_bark": {
+      "texture": "palmbark01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "canonical palm trunk bark (shards' palms)"
+    },
+    "st_concrete": {
+      "texture": "floor_concrete01",
+      "tile": 2.0,
+      "source": "lawford2/stimato",
+      "note": ""
+    },
+    "st_stone": {
+      "texture": "wall_stone14_01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "white stone"
+    },
+    "st_sandstone": {
+      "texture": "floor_sidewalk03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "beige slabs"
+    },
+    "st_metal": {
+      "texture": "metal_black_02",
+      "tile": 40.0,
+      "source": "curam",
+      "note": "flat black metal"
+    },
+    "st_steel": {
+      "texture": "ship_metal_hull01",
+      "tile": 4.0,
+      "source": "stimato",
+      "note": "grey painted metal"
+    },
+    "st_chrome": {
+      "texture": "cornice_chrome01",
+      "tile": 2.0,
+      "source": "derived<cornice_grey01",
+      "note": "chrome"
+    },
+    "st_wood": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark aged wood"
+    },
+    "st_window": {
+      "texture": "panel_window01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "white gradient panel"
+    },
+    "st_glow": {
+      "texture": "window_04_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm backlit pane"
+    },
+    "st_screen": {
+      "texture": "window_04_cool_bright",
+      "tile": 2.0,
+      "source": "derived<window_04_bright",
+      "note": "cool lit screen"
+    },
+    "st_neon_cyan": {
+      "texture": "lightsnake_01_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "cyan neon"
+    },
+    "st_neon_red": {
+      "texture": "lightsnake_01_1_red_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_pink": {
+      "texture": "lightsnake_01_1_pink_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_gold": {
+      "texture": "wall_casino_tower07_bright",
+      "tile": 6.0,
+      "source": "lawford2",
+      "note": "gold casino neon"
+    },
+    "st_garden": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "tropical leaves"
+    },
+    "st_soil": {
+      "texture": "floor_soil_02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "st_terracotta": {
+      "texture": "wall04",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pink plaster (planter pots)"
+    },
+    "st_vinyl_red": {
+      "texture": "wall_panel_red02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": ""
+    },
+    "st_frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 frond tile",
+      "note": "dual alpha frond"
+    },
+    "st_bark_smooth": {
+      "texture": "palm_bark02",
+      "tile": 2.0,
+      "source": "derived<lawford2 palette 3cmlc_1 trunk tile",
+      "note": ""
+    },
+    "st_lens": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette traffic lamp",
+      "note": "unlit"
+    },
+    "st_lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_sign_p": {
+      "texture": "sign_parking01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 'P' sign",
+      "note": ""
+    },
+    "st_sign_poker": {
+      "texture": "sign_poker01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette POKER sign",
+      "note": ""
+    },
+    "st_sign_nevada": {
+      "texture": "sign_nevada01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette Nevada Hotel sign",
+      "note": ""
+    },
+    "st_billboard": {
+      "texture": "billboard_palmview01",
+      "tile": 1.0,
+      "source": "derived<lawford2 alpha palette 'Palmview Pictures'",
+      "note": ""
+    },
+    "st_paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_awning_red": {
+      "texture": "awning_stripe_red01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": "striped fabric"
+    },
+    "st_awning_green": {
+      "texture": "awning_stripe_green01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_awning_blue": {
+      "texture": "awning_stripe_blue01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_glass": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "dark tinted glass"
+    },
+    "st_water": {
+      "texture": "water_pool01",
+      "tile": 4.0,
+      "source": "derived<lawford2 palette 3cmlc_2 pool water",
+      "note": ""
+    },
+    "car_wagon_tan": {
+      "texture": "car_wagon_tan01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 wagon sheet",
+      "note": ""
+    },
+    "car_wagon_teal": {
+      "texture": "car_wagon_teal01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_wagon_red": {
+      "texture": "car_wagon_red01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_suv_silver": {
+      "texture": "car_suv_silver01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 SUV sheet",
+      "note": ""
+    },
+    "car_suv_black": {
+      "texture": "car_suv_black01",
+      "tile": 1.0,
+      "source": "derived<car_suv_silver01",
+      "note": ""
+    },
+    "car_truck_red": {
+      "texture": "car_truck_red01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_2 truck sheet",
+      "note": ""
+    },
+    "car_truck_blue": {
+      "texture": "car_truck_blue01",
+      "tile": 1.0,
+      "source": "derived<car_truck_red01",
+      "note": ""
+    },
+    "fabric_blue": {
+      "texture": "floor_carpetblue01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "blue velvet upholstery"
+    },
+    "fabric_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "green upholstery"
+    },
+    "fabric_red": {
+      "texture": "floor_carpetred01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "red velvet upholstery / rug field"
+    },
+    "felt_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 2.0,
+      "source": "derived<floor_carpetred01",
+      "note": "pool-table cloth"
+    },
+    "paper_white": {
+      "texture": "wall_old_white01",
+      "tile": 1.0,
+      "source": "stimato",
+      "note": "paper, lamp shades, piano keys"
+    },
+    "brass": {
+      "texture": "cornice_brown03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm brown metal trim"
+    },
+    "art_city": {
+      "texture": "textures_cc_scene_lawford2_palette_4amlc_1",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "sector palette atlas used whole as an abstract city collage"
+    },
+    "art_palms": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "foliage texture used as a jungle painting"
+    },
+    "art_old": {
+      "texture": "window_old02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "old window texture used as a print"
+    },
+    "wood_light": {
+      "texture": "wall_warehouse03",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "pale planked wood"
+    }
+  },
+  "pieces": [
+    {
+      "name": "armchair",
+      "model": "data/models/world/indoor/kit_lawford_lounge/armchair",
+      "size": [
+        2.3,
+        2.0,
+        2.6
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "seat"
+      ],
+      "materials": [
+        "floor_carpetgreen01",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "floor_carpetgreen01.txo (derived<floor_carpetred01)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 340,
+      "tris": 178,
+      "collision_solids": 4
+    },
+    {
+      "name": "bar_back_shelf",
+      "model": "data/models/world/indoor/kit_lawford_lounge/bar_back_shelf",
+      "size": [
+        6.2,
+        0.9,
+        5.9
+      ],
+      "tags": [
+        "furniture",
+        "bar",
+        "lounge",
+        "light"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "floor_carpetgreen01",
+        "lightsnake_01_1_red_bright",
+        "wall_brick10",
+        "wall_wood_old",
+        "window_04_bright",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "floor_carpetgreen01.txo (derived<floor_carpetred01)",
+        "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
+        "wall_brick10.txo (curam)",
+        "wall_wood_old.txo (curam)",
+        "window_04_bright.txo (lawford2)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 7,
+      "verts": 849,
+      "tris": 759,
+      "collision_solids": 4
+    },
+    {
+      "name": "bar_counter_8x1p2",
+      "model": "data/models/world/indoor/kit_lawford_lounge/bar_counter_8x1p2",
+      "size": [
+        8.2,
+        1.4,
+        2.4
+      ],
+      "tags": [
+        "furniture",
+        "diner",
+        "counter"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "panel_shop01_worn",
+        "wall_brick10",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "panel_shop01_worn.txo (derived<panel_shop01)",
+        "wall_brick10.txo (curam)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 382,
+      "tris": 198,
+      "collision_solids": 4
+    },
+    {
+      "name": "bar_stool_round",
+      "model": "data/models/world/indoor/kit_lawford_lounge/bar_stool_round",
+      "size": [
+        0.9,
+        0.9,
+        1.97
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "seat"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "wall_panel_red02"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "wall_panel_red02.txo (derived<wall_panel_blue02)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 143,
+      "tris": 124,
+      "collision_solids": 4
+    },
+    {
+      "name": "bookshelf_books",
+      "model": "data/models/world/indoor/kit_lawford_lounge/bookshelf_books",
+      "size": [
+        3.1,
+        1.0,
+        6.2
+      ],
+      "tags": [
+        "furniture",
+        "storage",
+        "apartment"
+      ],
+      "materials": [
+        "floor_carpetblue01",
+        "floor_carpetgreen01",
+        "panel_shop01",
+        "wall_brick10",
+        "wall_old_white01",
+        "wall_panel_blue02",
+        "wall_panel_cream02",
+        "wall_panel_red02",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "floor_carpetblue01.txo (derived<floor_carpetred01)",
+        "floor_carpetgreen01.txo (derived<floor_carpetred01)",
+        "panel_shop01.txo (lawford2)",
+        "wall_brick10.txo (curam)",
+        "wall_old_white01.txo (stimato)",
+        "wall_panel_blue02.txo (lawford2)",
+        "wall_panel_cream02.txo (derived<wall_panel_blue02)",
+        "wall_panel_red02.txo (derived<wall_panel_blue02)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 9,
+      "verts": 546,
+      "tris": 274,
+      "collision_solids": 4
+    },
+    {
+      "name": "cash_register",
+      "model": "data/models/world/indoor/kit_lawford_lounge/cash_register",
+      "size": [
+        1.2,
+        1.0,
+        1.3
+      ],
+      "tags": [
+        "prop",
+        "shop"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "metal_black_02",
+        "wall_old_white01",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "metal_black_02.txo (curam)",
+        "wall_old_white01.txo (stimato)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 280,
+      "tris": 136,
+      "collision_solids": 0
+    },
+    {
+      "name": "ceiling_fan",
+      "model": "data/models/world/indoor/kit_lawford_lounge/ceiling_fan",
+      "size": [
+        4.8,
+        4.8,
+        1.55
+      ],
+      "tags": [
+        "light",
+        "ceiling",
+        "lounge"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "wall_wood_old",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "wall_wood_old.txo (curam)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 338,
+      "tris": 224,
+      "collision_solids": 0
+    },
+    {
+      "name": "ceiling_light_2x2",
+      "model": "data/models/world/indoor/kit_lawford_lounge/ceiling_light_2x2",
+      "size": [
+        2,
+        2,
+        0.15
+      ],
+      "tags": [
+        "light",
+        "ceiling"
+      ],
+      "materials": [
+        "lamp_lens01_bright",
+        "metal_black_02"
+      ],
+      "derived_from": [
+        "lamp_lens01_bright.txo (derived<lawford2 palette)",
+        "metal_black_02.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 182,
+      "tris": 176,
+      "collision_solids": 0
+    },
+    {
+      "name": "coffee_table",
+      "model": "data/models/world/indoor/kit_lawford_lounge/coffee_table",
+      "size": [
+        2.8,
+        1.5,
+        1.16
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "table"
+      ],
+      "materials": [
+        "wall_wood_old",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "wall_wood_old.txo (curam)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 288,
+      "tris": 208,
+      "collision_solids": 4
+    },
+    {
+      "name": "cue_rack",
+      "model": "data/models/world/indoor/kit_lawford_lounge/cue_rack",
+      "size": [
+        1.6,
+        0.2,
+        4.6
+      ],
+      "tags": [
+        "furniture",
+        "bar",
+        "wall"
+      ],
+      "materials": [
+        "wall_warehouse03",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "wall_warehouse03.txo (lawford2)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 132,
+      "tris": 66,
+      "collision_solids": 0
+    },
+    {
+      "name": "display_case_glass",
+      "model": "data/models/world/indoor/kit_lawford_lounge/display_case_glass",
+      "size": [
+        4.1,
+        1.3,
+        2.5
+      ],
+      "tags": [
+        "furniture",
+        "shop",
+        "counter",
+        "light"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "cornice_chrome01",
+        "wall_brick10",
+        "wall_panel_blue02",
+        "wall_panel_red02",
+        "wall_wood_old",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "wall_brick10.txo (curam)",
+        "wall_panel_blue02.txo (lawford2)",
+        "wall_panel_red02.txo (derived<wall_panel_blue02)",
+        "wall_wood_old.txo (curam)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 7,
+      "verts": 236,
+      "tris": 122,
+      "collision_solids": 4
+    },
+    {
+      "name": "dome_light",
+      "model": "data/models/world/indoor/kit_lawford_lounge/dome_light",
+      "size": [
+        1.6,
+        1.6,
+        0.45
+      ],
+      "tags": [
+        "light",
+        "ceiling"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 83,
+      "tris": 90,
+      "collision_solids": 0
+    },
+    {
+      "name": "door_leaf_2p4x5",
+      "model": "data/models/world/indoor/kit_lawford_lounge/door_leaf_2p4x5",
+      "size": [
+        2.4,
+        0.1,
+        5.0
+      ],
+      "tags": [
+        "door",
+        "portal"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": true,
+      "geoms": 2,
+      "verts": 636,
+      "tris": 386,
+      "collision_solids": 1
+    },
+    {
+      "name": "door_leaf_double_4x5",
+      "model": "data/models/world/indoor/kit_lawford_lounge/door_leaf_double_4x5",
+      "size": [
+        4.0,
+        0.12,
+        5.0
+      ],
+      "tags": [
+        "door",
+        "portal"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": true,
+      "geoms": 3,
+      "verts": 496,
+      "tris": 276,
+      "collision_solids": 1
+    },
+    {
+      "name": "doorframe_2p4x5",
+      "model": "data/models/world/indoor/kit_lawford_lounge/doorframe_2p4x5",
+      "size": [
+        2.7,
+        0.4,
+        5.15
+      ],
+      "tags": [
+        "door"
+      ],
+      "materials": [
+        "metal_black_02"
+      ],
+      "derived_from": [
+        "metal_black_02.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 1,
+      "verts": 360,
+      "tris": 176,
+      "collision_solids": 0
+    },
+    {
+      "name": "filing_cabinet",
+      "model": "data/models/world/indoor/kit_lawford_lounge/filing_cabinet",
+      "size": [
+        1.1,
+        1.5,
+        4.2
+      ],
+      "tags": [
+        "furniture",
+        "office",
+        "storage"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "wall_concrete05",
+        "wall_old_white01"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "wall_concrete05.txo (lawford2)",
+        "wall_old_white01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 224,
+      "tris": 110,
+      "collision_solids": 4
+    },
+    {
+      "name": "floor_lamp_shade",
+      "model": "data/models/world/indoor/kit_lawford_lounge/floor_lamp_shade",
+      "size": [
+        1.3,
+        1.3,
+        5.0
+      ],
+      "tags": [
+        "furniture",
+        "light"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 94,
+      "tris": 86,
+      "collision_solids": 4
+    },
+    {
+      "name": "office_chair",
+      "model": "data/models/world/indoor/kit_lawford_lounge/office_chair",
+      "size": [
+        1.5,
+        1.5,
+        3.0
+      ],
+      "tags": [
+        "furniture",
+        "office",
+        "seat"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "wall_panel_blue02"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "wall_panel_blue02.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 377,
+      "tris": 213,
+      "collision_solids": 4
+    },
+    {
+      "name": "office_desk",
+      "model": "data/models/world/indoor/kit_lawford_lounge/office_desk",
+      "size": [
+        4.0,
+        2.0,
+        2.85
+      ],
+      "tags": [
+        "furniture",
+        "office",
+        "light"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "cornice_chrome01",
+        "floor_carpetgreen01",
+        "wall_old_white01",
+        "wall_wood_old",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "floor_carpetgreen01.txo (derived<floor_carpetred01)",
+        "wall_old_white01.txo (stimato)",
+        "wall_wood_old.txo (curam)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 6,
+      "verts": 274,
+      "tris": 148,
+      "collision_solids": 4
+    },
+    {
+      "name": "pendant_lamp",
+      "model": "data/models/world/indoor/kit_lawford_lounge/pendant_lamp",
+      "size": [
+        1.7,
+        1.7,
+        1.6
+      ],
+      "tags": [
+        "light",
+        "ceiling"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "metal_black_02",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "metal_black_02.txo (curam)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 113,
+      "tris": 100,
+      "collision_solids": 0
+    },
+    {
+      "name": "planter_2x2",
+      "model": "data/models/world/indoor/kit_lawford_lounge/planter_2x2",
+      "size": [
+        2,
+        2,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "plant"
+      ],
+      "materials": [
+        "floor_soil_02",
+        "palm_frond01_plant",
+        "tropic_garden02",
+        "wall_stimato17"
+      ],
+      "derived_from": [
+        "floor_soil_02.txo (lawford2)",
+        "palm_frond01_plant.txo (derived<lawford2 palette)",
+        "tropic_garden02.txo (lawford2)",
+        "wall_stimato17.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 320,
+      "tris": 234,
+      "collision_solids": 4
+    },
+    {
+      "name": "pool_table",
+      "model": "data/models/world/indoor/kit_lawford_lounge/pool_table",
+      "size": [
+        6.0,
+        3.4,
+        2.0
+      ],
+      "tags": [
+        "furniture",
+        "bar",
+        "lounge",
+        "game"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "floor_carpetblue01",
+        "floor_carpetgreen01",
+        "lightsnake_01_1_red_bright",
+        "metal_black_02",
+        "wall_old_white01",
+        "wall_warehouse03",
+        "wall_wood_old",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "floor_carpetblue01.txo (derived<floor_carpetred01)",
+        "floor_carpetgreen01.txo (derived<floor_carpetred01)",
+        "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
+        "metal_black_02.txo (curam)",
+        "wall_old_white01.txo (stimato)",
+        "wall_warehouse03.txo (lawford2)",
+        "wall_wood_old.txo (curam)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 9,
+      "verts": 708,
+      "tris": 524,
+      "collision_solids": 4
+    },
+    {
+      "name": "potted_plant",
+      "model": "data/models/world/indoor/kit_lawford_lounge/potted_plant",
+      "size": [
+        2.6,
+        2.6,
+        3.4
+      ],
+      "tags": [
+        "prop",
+        "plant"
+      ],
+      "materials": [
+        "floor_soil_02",
+        "panel_shop01",
+        "tropic_garden02",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "floor_soil_02.txo (lawford2)",
+        "panel_shop01.txo (lawford2)",
+        "tropic_garden02.txo (lawford2)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 145,
+      "tris": 108,
+      "collision_solids": 4
+    },
+    {
+      "name": "rug_4x6",
+      "model": "data/models/world/indoor/kit_lawford_lounge/rug_4x6",
+      "size": [
+        6.4,
+        4.0,
+        0.04
+      ],
+      "tags": [
+        "prop",
+        "floor",
+        "lounge"
+      ],
+      "materials": [
+        "floor_carpetblue01",
+        "floor_carpetred01",
+        "wall_old_white01"
+      ],
+      "derived_from": [
+        "floor_carpetblue01.txo (derived<floor_carpetred01)",
+        "floor_carpetred01.txo (lawford2)",
+        "wall_old_white01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 36,
+      "tris": 20,
+      "collision_solids": 0
+    },
+    {
+      "name": "sign_neon_4x1",
+      "model": "data/models/world/indoor/kit_lawford_lounge/sign_neon_4x1",
+      "size": [
+        4,
+        0.22,
+        1
+      ],
+      "tags": [
+        "sign",
+        "bright"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "wall_casino_tower07_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "wall_casino_tower07_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 132,
+      "tris": 70,
+      "collision_solids": 0
+    },
+    {
+      "name": "sofa_3seat",
+      "model": "data/models/world/indoor/kit_lawford_lounge/sofa_3seat",
+      "size": [
+        5.2,
+        2.0,
+        2.6
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "seat"
+      ],
+      "materials": [
+        "floor_carpetblue01",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "floor_carpetblue01.txo (derived<floor_carpetred01)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 500,
+      "tris": 254,
+      "collision_solids": 4
+    },
+    {
+      "name": "sofa_red_3seat",
+      "model": "data/models/world/indoor/kit_lawford_lounge/sofa_red_3seat",
+      "size": [
+        5.2,
+        2.0,
+        2.6
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "seat"
+      ],
+      "materials": [
+        "wall_panel_red02",
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "wall_panel_red02.txo (derived<wall_panel_blue02)",
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 500,
+      "tris": 254,
+      "collision_solids": 4
+    },
+    {
+      "name": "table_lamp",
+      "model": "data/models/world/indoor/kit_lawford_lounge/table_lamp",
+      "size": [
+        0.84,
+        0.84,
+        1.55
+      ],
+      "tags": [
+        "prop",
+        "light"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "wall_panel_blue02",
+        "window_04_bright"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "wall_panel_blue02.txo (lawford2)",
+        "window_04_bright.txo (lawford2)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 103,
+      "tris": 94,
+      "collision_solids": 0
+    },
+    {
+      "name": "troffer_2x4",
+      "model": "data/models/world/indoor/kit_lawford_lounge/troffer_2x4",
+      "size": [
+        4,
+        2,
+        0.14
+      ],
+      "tags": [
+        "light",
+        "ceiling",
+        "utility"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 2,
+      "verts": 84,
+      "tris": 48,
+      "collision_solids": 0
+    },
+    {
+      "name": "tv_on_stand",
+      "model": "data/models/world/indoor/kit_lawford_lounge/tv_on_stand",
+      "size": [
+        3.2,
+        1.4,
+        3.4
+      ],
+      "tags": [
+        "furniture",
+        "apartment",
+        "light"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "wall_wood_old",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "wall_wood_old.txo (curam)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 216,
+      "tris": 106,
+      "collision_solids": 4
+    },
+    {
+      "name": "upright_piano",
+      "model": "data/models/world/indoor/kit_lawford_lounge/upright_piano",
+      "size": [
+        4.8,
+        3.2,
+        4.6
+      ],
+      "tags": [
+        "furniture",
+        "lounge",
+        "music"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "metal_black_02",
+        "wall_old_white01"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "metal_black_02.txo (curam)",
+        "wall_old_white01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 750,
+      "tris": 374,
+      "collision_solids": 8
+    },
+    {
+      "name": "wall_art_city",
+      "model": "data/models/world/indoor/kit_lawford_lounge/wall_art_city",
+      "size": [
+        3.36,
+        0.12,
+        4.78
+      ],
+      "tags": [
+        "decor",
+        "wall",
+        "art"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "textures_cc_scene_lawford2_palette_4amlc_1",
+        "wall_old_white01"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "textures_cc_scene_lawford2_palette_4amlc_1.txo (lawford2)",
+        "wall_old_white01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 76,
+      "tris": 44,
+      "collision_solids": 0
+    },
+    {
+      "name": "wall_art_palms",
+      "model": "data/models/world/indoor/kit_lawford_lounge/wall_art_palms",
+      "size": [
+        2.36,
+        0.12,
+        5.08
+      ],
+      "tags": [
+        "decor",
+        "wall",
+        "art"
+      ],
+      "materials": [
+        "cornice_brown03",
+        "tropic_garden02",
+        "wall_old_white01"
+      ],
+      "derived_from": [
+        "cornice_brown03.txo (lawford2)",
+        "tropic_garden02.txo (lawford2)",
+        "wall_old_white01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 76,
+      "tris": 44,
+      "collision_solids": 0
+    }
+  ],
+  "textures_copied": [
+    "cornice_brown03",
+    "cornice_chrome01",
+    "floor_carpetblue01",
+    "floor_carpetgreen01",
+    "floor_carpetred01",
+    "floor_soil_02",
+    "lamp_lens01_bright",
+    "lightsnake_01_1_red_bright",
+    "metal_black_02",
+    "palm_frond01_plant",
+    "panel_shop01",
+    "panel_shop01_worn",
+    "textures_cc_scene_lawford2_palette_4amlc_1",
+    "tropic_garden02",
+    "wall_brick10",
+    "wall_casino_tower07_bright",
+    "wall_concrete05",
+    "wall_old_white01",
+    "wall_panel_blue02",
+    "wall_panel_cream02",
+    "wall_panel_red02",
+    "wall_stimato17",
+    "wall_warehouse03",
+    "wall_wood_old",
+    "window_04_bright",
+    "window_04_cool_bright"
+  ]
+}

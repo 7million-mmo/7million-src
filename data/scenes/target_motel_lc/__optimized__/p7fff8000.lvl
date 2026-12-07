@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_wardrobe_006' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' -5.500000 25.500000 0.000000 0.000000 {'objectID': 70206006, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_ice_007' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_ice_machine_2x1x4.ini' -4.500000 47.400000 0.000000 0.000000 {'objectID': 70206007, 'textId': 1142, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

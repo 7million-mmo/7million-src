@@ -1,0 +1,862 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_lawford_q",
+ "sector_id": 100093,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60009300,
+   "name": "Bilgepants Bob",
+   "stable_id": 54402,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -732.5,
+   "y": -1569.5,
+   "h": 30.6,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60009300,
+    "greet": [
+     "Best prices in town, friend!",
+     "Take a look at my wares!"
+    ]
+   }
+  },
+  {
+   "oid": 60009301,
+   "name": "Booty's All Saints Greeter",
+   "stable_id": 54403,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -729.58,
+   "y": -1568.83,
+   "h": 283.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60009301,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 60009302,
+   "name": "Booty's All Saints Recruiter",
+   "stable_id": 54404,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -731.28,
+   "y": -1566.76,
+   "h": 336.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60009302,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 61070000,
+   "name": "Patron",
+   "stable_id": 53184,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -683.56,
+   "y": -1538.35,
+   "h": 2.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 865,
+    "skin": 754,
+    "hair": 1409,
+    "beard": 0,
+    "shirt_id": 2051,
+    "legs_id": 1834,
+    "shoes_id": 2039
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -683.5,
+     -1539.5
+    ],
+    "poi": 47,
+    "seed": 61070000
+   }
+  },
+  {
+   "oid": 61070001,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -684.36,
+   "y": -1540.26,
+   "h": 131.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1050,
+    "skin": 817,
+    "hair": 1442,
+    "beard": 529,
+    "shirt_id": 1647,
+    "legs_id": 1284,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -683.5,
+     -1539.5
+    ],
+    "poi": 47,
+    "seed": 61070001,
+    "barks": [
+     "The croupiers here are ruthless.",
+     "I put it all on red!",
+     "Pirates on the dance floor again...",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61070002,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -682.35,
+   "y": -1539.52,
+   "h": 268.9,
+   "appearance": {
+    "body_type": 5,
+    "face": 880,
+    "skin": 757,
+    "hair": 504,
+    "beard": 0,
+    "shirt_id": 1272,
+    "legs_id": 2124,
+    "shoes_id": 1096
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -683.5,
+     -1539.5
+    ],
+    "poi": 47,
+    "seed": 61070002
+   }
+  },
+  {
+   "oid": 61070003,
+   "name": "Casino Guest",
+   "stable_id": 5080,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -812.6,
+   "y": -1451.16,
+   "h": 72.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 947,
+    "skin": 757,
+    "hair": 1445,
+    "beard": 0,
+    "shirt_id": 1828,
+    "legs_id": 2129,
+    "shoes_id": 2045
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -811.5,
+     -1451.5
+    ],
+    "poi": 16,
+    "seed": 61070003
+   }
+  },
+  {
+   "oid": 61070004,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -811.23,
+   "y": -1452.62,
+   "h": 193.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 852,
+    "skin": 753,
+    "hair": 463,
+    "beard": 0,
+    "shirt_id": 1109,
+    "legs_id": 603,
+    "shoes_id": 2037
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -811.5,
+     -1451.5
+    ],
+    "poi": 16,
+    "seed": 61070004
+   }
+  },
+  {
+   "oid": 61070005,
+   "name": "Patron",
+   "stable_id": 53185,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -810.56,
+   "y": -1450.84,
+   "h": 304.8,
+   "appearance": {
+    "body_type": 1,
+    "face": 1058,
+    "skin": 807,
+    "hair": 518,
+    "beard": 0,
+    "shirt_id": 1074,
+    "legs_id": 1632,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -811.5,
+     -1451.5
+    ],
+    "poi": 16,
+    "seed": 61070005,
+    "barks": [
+     "Paradise City, eh?",
+     "The croupiers here are ruthless.",
+     "Black tie only at the Royale, darling.",
+     "I put it all on red!"
+    ]
+   }
+  },
+  {
+   "oid": 61070006,
+   "name": "Casino Guest",
+   "stable_id": 5081,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -686.2,
+   "y": -1460.96,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 983,
+    "skin": 811,
+    "hair": 1404,
+    "beard": 523,
+    "shirt_id": 2012,
+    "legs_id": 589,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 9,
+    "home": [
+     -686.2,
+     -1460.96
+    ],
+    "roam": 0.45,
+    "seed": 61070006
+   }
+  },
+  {
+   "oid": 61070007,
+   "name": "Patron",
+   "stable_id": 53184,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -733.72,
+   "y": -1566.09,
+   "h": 243.5,
+   "appearance": {
+    "body_type": 5,
+    "face": 942,
+    "skin": 760,
+    "hair": 470,
+    "beard": 0,
+    "shirt_id": 579,
+    "legs_id": 1749,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 5,
+    "home": [
+     -733.72,
+     -1566.09
+    ],
+    "roam": 0.56,
+    "seed": 61070007
+   }
+  },
+  {
+   "oid": 61070008,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -820.1,
+   "y": -1309.21,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1064,
+    "skin": 811,
+    "hair": 1135,
+    "beard": 0,
+    "shirt_id": 1822,
+    "legs_id": 841,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 2,
+    "home": [
+     -820.1,
+     -1309.21
+    ],
+    "roam": 0.43,
+    "seed": 61070008
+   }
+  },
+  {
+   "oid": 61070009,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -686.91,
+   "y": -1554.64,
+   "h": 273.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1034,
+    "skin": 817,
+    "hair": 1429,
+    "beard": 483,
+    "shirt_id": 1647,
+    "legs_id": 2153,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 7,
+    "home": [
+     -686.91,
+     -1554.64
+    ],
+    "roam": 0.39,
+    "seed": 61070009,
+    "barks": [
+     "The croupiers here are ruthless.",
+     "I put it all on red!",
+     "Pirates on the dance floor again...",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61070010,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -826.86,
+   "y": -1397.43,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1019,
+    "skin": 813,
+    "hair": 486,
+    "beard": 536,
+    "shirt_id": 1819,
+    "legs_id": 1933,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 4,
+    "home": [
+     -826.86,
+     -1397.43
+    ],
+    "roam": 0.2,
+    "seed": 61070010
+   }
+  },
+  {
+   "oid": 61070011,
+   "name": "Casino Guest",
+   "stable_id": 5081,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -833.62,
+   "y": -1578.58,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1043,
+    "skin": 809,
+    "hair": 1137,
+    "beard": 523,
+    "shirt_id": 1379,
+    "legs_id": 2175,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 12,
+    "home": [
+     -833.62,
+     -1578.58
+    ],
+    "roam": 0.34,
+    "seed": 61070011
+   }
+  },
+  {
+   "oid": 61070012,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -686.38,
+   "y": -1563.62,
+   "h": 273.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1068,
+    "skin": 807,
+    "hair": 475,
+    "beard": 0,
+    "shirt_id": 1822,
+    "legs_id": 2184,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 6,
+    "home": [
+     -686.38,
+     -1563.62
+    ],
+    "roam": 0.26,
+    "seed": 61070012
+   }
+  },
+  {
+   "oid": 61070013,
+   "name": "Casino Guest",
+   "stable_id": 5079,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -684.5,
+   "y": -1455.5,
+   "h": 26.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 892,
+    "skin": 753,
+    "hair": 1410,
+    "beard": 0,
+    "shirt_id": 788,
+    "legs_id": 2186,
+    "shoes_id": 1095
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -684.5,
+     -1455.5
+    ],
+    "leash": 62.1,
+    "speed": 3.97,
+    "node": 417,
+    "seed": 61070013
+   }
+  },
+  {
+   "oid": 61070014,
+   "name": "Casino Guest",
+   "stable_id": 5080,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -680.5,
+   "y": -1485.5,
+   "h": 126.6,
+   "appearance": {
+    "body_type": 5,
+    "face": 930,
+    "skin": 756,
+    "hair": 1150,
+    "beard": 0,
+    "shirt_id": 1109,
+    "legs_id": 1357,
+    "shoes_id": 2036
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -680.5,
+     -1485.5
+    ],
+    "leash": 93.1,
+    "speed": 3.42,
+    "node": 367,
+    "seed": 61070014
+   }
+  },
+  {
+   "oid": 61070015,
+   "name": "Casino Guest",
+   "stable_id": 5080,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -832.5,
+   "y": -1410.5,
+   "h": 43.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 952,
+    "skin": 751,
+    "hair": 510,
+    "beard": 0,
+    "shirt_id": 2222,
+    "legs_id": 2165,
+    "shoes_id": 1771
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -832.5,
+     -1410.5
+    ],
+    "leash": 107.8,
+    "speed": 3.44,
+    "node": 490,
+    "seed": 61070015
+   }
+  },
+  {
+   "oid": 61070016,
+   "name": "Casino Guest",
+   "stable_id": 5078,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -805.5,
+   "y": -1419.5,
+   "h": 16.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 765,
+    "skin": 754,
+    "hair": 1319,
+    "beard": 0,
+    "shirt_id": 2031,
+    "legs_id": 1743,
+    "shoes_id": 799
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -805.5,
+     -1419.5
+    ],
+    "leash": 94.6,
+    "speed": 4.0,
+    "node": 475,
+    "seed": 61070016
+   }
+  },
+  {
+   "oid": 61070017,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -826.5,
+   "y": -1565.5,
+   "h": 192.9,
+   "appearance": {
+    "body_type": 2,
+    "face": 997,
+    "skin": 809,
+    "hair": 1327,
+    "beard": 0,
+    "shirt_id": 565,
+    "legs_id": 1623,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -826.5,
+     -1565.5
+    ],
+    "leash": 69.1,
+    "speed": 3.54,
+    "node": 121,
+    "seed": 61070017
+   }
+  },
+  {
+   "oid": 61070018,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -801.5,
+   "y": -1510.5,
+   "h": 199.9,
+   "appearance": {
+    "body_type": 4,
+    "face": 907,
+    "skin": 758,
+    "hair": 1145,
+    "beard": 0,
+    "shirt_id": 1271,
+    "legs_id": 1634,
+    "shoes_id": 2042
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -801.5,
+     -1510.5
+    ],
+    "leash": 97.4,
+    "speed": 3.4,
+    "node": 280,
+    "seed": 61070018,
+    "barks": [
+     "Pirates on the dance floor again...",
+     "Nice weather.",
+     "The croupiers here are ruthless.",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61070019,
+   "name": "Casino Guest",
+   "stable_id": 5079,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -829.5,
+   "y": -1443.5,
+   "h": 77.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 867,
+    "skin": 755,
+    "hair": 1410,
+    "beard": 0,
+    "shirt_id": 1738,
+    "legs_id": 1301,
+    "shoes_id": 2036
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -829.5,
+     -1443.5
+    ],
+    "leash": 86.5,
+    "speed": 4.15,
+    "node": 434,
+    "seed": 61070019
+   }
+  },
+  {
+   "oid": 61070020,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -685.5,
+   "y": -1497.5,
+   "h": 219.2,
+   "appearance": {
+    "body_type": 4,
+    "face": 893,
+    "skin": 760,
+    "hair": 473,
+    "beard": 0,
+    "shirt_id": 2015,
+    "legs_id": 608,
+    "shoes_id": 784
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -685.5,
+     -1497.5
+    ],
+    "leash": 103.6,
+    "speed": 4.26,
+    "node": 306,
+    "seed": 61070020,
+    "barks": [
+     "The croupiers here are ruthless.",
+     "Black tie only at the Royale, darling.",
+     "Nice weather.",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61070021,
+   "name": "Casino Guest",
+   "stable_id": 5078,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -817.5,
+   "y": -1426.5,
+   "h": 237.5,
+   "appearance": {
+    "body_type": 5,
+    "face": 921,
+    "skin": 756,
+    "hair": 505,
+    "beard": 0,
+    "shirt_id": 566,
+    "legs_id": 608,
+    "shoes_id": 2037
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -817.5,
+     -1426.5
+    ],
+    "leash": 86.0,
+    "speed": 3.75,
+    "node": 463,
+    "seed": 61070021
+   }
+  },
+  {
+   "oid": 61070022,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -685.5,
+   "y": -1449.5,
+   "h": 0.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 969,
+    "skin": 817,
+    "hair": 1312,
+    "beard": 0,
+    "shirt_id": 1646,
+    "legs_id": 1629,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -685.5,
+     -1449.5
+    ],
+    "leash": 80.7,
+    "speed": 3.24,
+    "node": 430,
+    "seed": 61070022
+   }
+  },
+  {
+   "oid": 61070023,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -829.5,
+   "y": -1449.5,
+   "h": 296.0,
+   "appearance": {
+    "body_type": 4,
+    "face": 953,
+    "skin": 754,
+    "hair": 1389,
+    "beard": 0,
+    "shirt_id": 568,
+    "legs_id": 2188,
+    "shoes_id": 1345
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -829.5,
+     -1449.5
+    ],
+    "leash": 83.7,
+    "speed": 3.93,
+    "node": 422,
+    "seed": 61070023,
+    "barks": [
+     "The croupiers here are ruthless.",
+     "Nice weather.",
+     "Black tie only at the Royale, darling.",
+     "Pirates on the dance floor again..."
+    ]
+   }
+  }
+ ]
+}

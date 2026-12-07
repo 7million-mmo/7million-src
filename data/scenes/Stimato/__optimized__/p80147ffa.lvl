@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_fusebox_026' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' 1637.586000 -440.414000 0.000000 315.000000 {'objectID': 70104026, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_transformer_033' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/transformer_box.ini' 1654.672000 -403.000000 0.000000 90.000000 {'objectID': 70104033, 'textId': 1255, 'miniGameType': 5, 'skillLevel': 3, 'requiredSkillLevel': 3, 'itemsAllowed': True}

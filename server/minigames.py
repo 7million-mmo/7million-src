@@ -178,6 +178,11 @@ class ActiveGame:
     el_end_idx:       int = 0
     el_flow_pulse:    int = 0                                # bumps each new flow walk
 
+    # --- match context (server/agreements.py duels) ---
+    match_type:       int = 0                                # P.MT_Normal / P.MT_Duel (info screen)
+    duel:             Optional[object] = None                # agreements.Agreement when duelling
+    delta_skill:      int = 0                                # skill points granted by finish()
+
     # Backwards-compatible properties for code that reads the legacy flags.
     @property
     def info_acked(self) -> bool: return self.state.value >= GameState.INITIALIZING
@@ -793,7 +798,7 @@ async def _send_time_left(send_packet: SendPacket, session, g: ActiveGame) -> No
 def _common_info_screen_fields(g: ActiveGame) -> tuple:
     """``infoscreenCommon = [Boolean, Short, Byte, Byte, Int]``."""
     return (_B(False), _Short(g.duration_s), _Byte(g.tuning.skill),
-            _Byte(P.MT_Normal), _Int(0))
+            _Byte(int(g.match_type or P.MT_Normal)), _Int(0))
 
 
 # --- per-game starters -----------------------------------------------------
@@ -917,6 +922,8 @@ async def _start_generic(send_packet: SendPacket, session, game_type: int,
         g.el_cells = cells
         g.el_start_idx = sidx
         g.el_end_idx = eidx
+    # duels (server/agreements.py) set this around the start() call
+    g.match_type = int(getattr(session, "extra", {}).get("mg_match_type", P.MT_Normal))
     ACTIVE_GAMES[g.avatar_oid] = g
     await _send_info_screen(send_packet, session, g)
     if not _transition(g, GameState.INFO_SCREEN):
@@ -1087,7 +1094,17 @@ async def finish(send_packet: SendPacket, session, result: int) -> None:
     new_state = GameState.ABORTED if result == P.GR_Cancel else GameState.FINISHED
     _transition(g, new_state)
     elapsed = int(time.time() - g.started_at)
+    # result hooks (duels, personal bests) may change the result and fill
+    # the ELO / best / duel fields of the result message.
+    fields = {"elo": g.score, "delta_elo": 0, "best_time": 0, "best_level": 0,
+              "duel_rank": 0, "new_rank": False, "opponent_time": 0}
+    for hook in list(result_hooks):
+        try:
+            result = int(hook(g, int(result), fields))
+        except Exception:
+            logging.exception("[mg] result hook failed")
     delta_skill = max(0, g.score // 100) if result == P.GR_Victory else 0
+    g.delta_skill = delta_skill
     time_bonus = max(0, g.time_left_s) if result == P.GR_Victory else 0
     # miniGameResultMsg = [SignedByte result, Short deltaSkillPoints,
     #                      Short timeBonus, Int ELOPoints, Short deltaELO,
@@ -1096,10 +1113,10 @@ async def finish(send_packet: SendPacket, session, result: int) -> None:
     await send_packet(
         session, P.miniGameResultMsg,
         _SByte(int(result)),
-        _Short(delta_skill), _Short(time_bonus), _Int(g.score),
-        _Short(0), _Int(elapsed),
-        _Byte(g.tuning.skill), _Int(0), _Byte(0),
-        _Byte(0), _B(False), _Int(0),
+        _Short(delta_skill), _Short(time_bonus), _Int(int(fields["elo"])),
+        _Short(int(fields["delta_elo"])), _Int(elapsed),
+        _Byte(g.tuning.skill), _Int(int(fields["best_time"])), _Byte(int(fields["best_level"])),
+        _Byte(int(fields["duel_rank"])), _B(bool(fields["new_rank"])), _Int(int(fields["opponent_time"])),
     )
     logging.info("[mg] finish oid=%d type=%d result=%d score=%d elapsed=%ds",
                  g.avatar_oid, g.game_type, result, g.score, elapsed)
@@ -1108,11 +1125,23 @@ async def finish(send_packet: SendPacket, session, result: int) -> None:
             await on_finished(send_packet, session, g, int(result))
         except Exception:
             logging.exception("[mg] on_finished hook failed")
+    for hook in list(finished_hooks):
+        try:
+            await hook(send_packet, session, g, int(result))
+        except Exception:
+            logging.exception("[mg] finished hook failed")
 
 
 # Optional ``async (send_packet, session, game, result)`` hook installed by the
 # game server to tie minigame results to world objects / quest objectives.
 on_finished = None
+# Extra hooks (server/social_hooks.py installs progression + duel handling):
+#   result_hooks:   sync  (game, result, fields: dict) -> result   (before the result msg)
+#   finished_hooks: async (send_packet, session, game, result)     (after on_finished)
+#   stage_hooks:    async (send_packet, session, game)             (after a stage completes)
+result_hooks: list = []
+finished_hooks: list = []
+stage_hooks: list = []
 
 
 async def abort(send_packet: SendPacket, session) -> None:
@@ -1187,6 +1216,11 @@ async def _maybe_advance_stage(send_packet: SendPacket, session, g: ActiveGame) 
         g.stage += 1
         g.pending_stage_ack = True
         await send_packet(session, P.miniGameStageCompleteMsg, _Byte(g.stage))
+        for hook in list(stage_hooks):
+            try:
+                await hook(send_packet, session, g)
+            except Exception:
+                logging.exception("[mg] stage hook failed")
         # Reward time on stage clear.
         g.time_left_s = min(g.time_left_s + 10, g.duration_s + 30)
         await _send_time_left(send_packet, session, g)

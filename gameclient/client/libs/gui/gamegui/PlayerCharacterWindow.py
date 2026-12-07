@@ -256,7 +256,8 @@ class PlayerCharacterWindow(NonPlayerCharacterWindow, Service, CreateScrollableL
         if self.character is not None:
             reputationList = self.character.getFactionReputationList()
             if reputationList:
-                reputationList.sort(self.__factionCmp)
+                import functools
+                reputationList.sort(key=functools.cmp_to_key(self.__factionCmp))
                 for (faction, rank, progress) in reputationList:
                     displayFaction = True
                     if faction == FT_PIRATES:

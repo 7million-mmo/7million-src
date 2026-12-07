@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cctv_026' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 803.000000 -57.000000 0.000000 300.000000 {'objectID': 70112026, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_crates_063' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 853.200000 -73.000000 0.000000 90.000000 {'objectID': 70112063, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

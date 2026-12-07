@@ -1,0 +1,11 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_junkshop_ld' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_lounge/door_leaf_2p4x5.ini' 78.500000 -1905.170000 0.000000 180.000000 {'objectID': 1632924, 'textId': 11100, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'frame_target_junkshop_ld' '' StaticModel 'data/models/world/indoor/kit_lawford_lounge/doorframe_2p4x5.ini' 78.500000 -1905.170000 0.000000 180.000000 {}
+Entity <env> 'sign_target_junkshop_ld' '' StaticModel 'data/models/world/indoor/kit_lawford_lounge/sign_neon_4x1.ini' 78.500000 -1905.070000 5.600000 180.000000 {}
+Entity <env> 'dress_target_junkshop_ld_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 75.500000 -1903.970000 0.000000 0.000000 {}
+Entity <env> 'dress_target_junkshop_ld_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 75.500000 -1906.870000 0.000000 0.000000 {}
+Container <wos> 'wo_trash_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 57.429000 -1895.050000 0.000000 87.710000 {'objectID': 70101004, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_065' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 11.000000 -1867.000000 0.000000 90.000000 {'objectID': 70101065, 'textId': 1263}

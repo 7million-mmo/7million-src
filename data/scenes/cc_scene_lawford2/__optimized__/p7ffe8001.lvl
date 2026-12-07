@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_motel_lamp_n' '' StaticModel 'data/models/world/outdoor/kit_canonical/lamppost_globe.ini' -129.500000 93.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_motel_n_bench' '' StaticModel 'data/models/world/indoor/kit_lawford_casino/bench_3x1.ini' -159.000000 95.500000 0.000000 180.000000 {}
+Entity <env> 'dress_canon_motel_n_planter_e' '' StaticModel 'data/models/world/outdoor/kit_canonical/planter_round_flowers.ini' -151.000000 95.500000 0.000000 0.000000 {}
+Portal <wos> 'door_Lawford' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini' -134.750000 86.000000 0.000000 90.000000 {'objectID': 92124001, 'textId': 40301, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

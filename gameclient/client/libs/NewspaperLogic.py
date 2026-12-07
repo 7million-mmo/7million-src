@@ -138,6 +138,9 @@ class NewspaperLogic(Service, Configurable, Singleton):
         return self.isNewspaperAvailable() and lastDownloadedNewspaper == lastReadNewspaper
 
     def newspaperPublishedHandler(self, newsPaperID, url, md5, size=None):
+        # Py3 port: protocol String/Int objects -> plain values for HTTPClient/settings
+        url = getattr(url, 'value', url)
+        newsPaperID = int(newsPaperID)
         lastDownloadedNewspaper = self.localSettings.get('LastNewspaperDownloaded', None)
         if lastDownloadedNewspaper is None or newsPaperID > lastDownloadedNewspaper or not os.path.exists(self.__getNewspaperFileName(newsPaperID)):
             self.__downloadNewspaper(newsPaperID, url, md5, size)

@@ -1,0 +1,1364 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_curam_stimato_hk",
+ "sector_id": 100273,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60027300,
+   "name": "Gamona Lady C",
+   "stable_id": 27931,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 860.64,
+   "y": 615.05,
+   "h": 290.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027300,
+    "greet": [
+     "Best prices in town, friend!",
+     "Take a look at my wares!"
+    ]
+   }
+  },
+  {
+   "oid": 60027301,
+   "name": "Benedetta 'Black Betty' D'Alimonte",
+   "stable_id": 27950,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 858.61,
+   "y": 617.79,
+   "h": 323.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027301,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 60027302,
+   "name": "Speakeasy' Mancini",
+   "stable_id": 27951,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 863.09,
+   "y": 616.95,
+   "h": 296.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027302,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 61090000,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 708.92,
+   "y": 483.49,
+   "h": 30.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 816,
+    "hair": 1429,
+    "beard": 0,
+    "shirt_id": 1295,
+    "legs_id": 2163,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     709.5,
+     482.5
+    ],
+    "poi": 190,
+    "seed": 61090000
+   }
+  },
+  {
+   "oid": 61090001,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 709.85,
+   "y": 481.41,
+   "h": 198.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 968,
+    "skin": 817,
+    "hair": 1417,
+    "beard": 1402,
+    "shirt_id": 1979,
+    "legs_id": 1301,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     709.5,
+     482.5
+    ],
+    "poi": 190,
+    "seed": 61090001
+   }
+  },
+  {
+   "oid": 61090002,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 394.34,
+   "y": 323.72,
+   "h": 227.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1013,
+    "skin": 811,
+    "hair": 1246,
+    "beard": 0,
+    "shirt_id": 1884,
+    "legs_id": 2212,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     393.5,
+     324.5
+    ],
+    "poi": 282,
+    "seed": 61090002
+   }
+  },
+  {
+   "oid": 61090003,
+   "name": "Worker",
+   "stable_id": 44713,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 393.67,
+   "y": 325.64,
+   "h": 351.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1053,
+    "skin": 811,
+    "hair": 1331,
+    "beard": 535,
+    "shirt_id": 1761,
+    "legs_id": 590,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     393.5,
+     324.5
+    ],
+    "poi": 282,
+    "seed": 61090003
+   }
+  },
+  {
+   "oid": 61090004,
+   "name": "Worker",
+   "stable_id": 44713,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 392.44,
+   "y": 324.05,
+   "h": 112.8,
+   "appearance": {
+    "body_type": 1,
+    "face": 1035,
+    "skin": 812,
+    "hair": 456,
+    "beard": 2417,
+    "shirt_id": 1276,
+    "legs_id": 776,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     393.5,
+     324.5
+    ],
+    "poi": 282,
+    "seed": 61090004
+   }
+  },
+  {
+   "oid": 61090005,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 660.92,
+   "y": 477.79,
+   "h": 87.8,
+   "appearance": {
+    "body_type": 5,
+    "face": 862,
+    "skin": 752,
+    "hair": 1447,
+    "beard": 0,
+    "shirt_id": 2077,
+    "legs_id": 2185,
+    "shoes_id": 2042
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     92,
+     171,
+     196
+    ],
+    "home": [
+     660.92,
+     477.79
+    ],
+    "seed": 61090005
+   }
+  },
+  {
+   "oid": 61090006,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 463.5,
+   "y": 251.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 975,
+    "skin": 817,
+    "hair": 1430,
+    "beard": 481,
+    "shirt_id": 2221,
+    "legs_id": 2255,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     289,
+     284,
+     348
+    ],
+    "home": [
+     463.5,
+     251.5
+    ],
+    "seed": 61090006
+   }
+  },
+  {
+   "oid": 61090007,
+   "name": "Resident",
+   "stable_id": 8607,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 586.5,
+   "y": 360.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 5,
+    "face": 952,
+    "skin": 751,
+    "hair": 500,
+    "beard": 0,
+    "shirt_id": 572,
+    "legs_id": 780,
+    "shoes_id": 1772
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     149,
+     193,
+     250
+    ],
+    "home": [
+     586.5,
+     360.5
+    ],
+    "seed": 61090007
+   }
+  },
+  {
+   "oid": 61090008,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1172.5,
+   "y": 2.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1032,
+    "skin": 812,
+    "hair": 489,
+    "beard": 485,
+    "shirt_id": 1869,
+    "legs_id": 2191,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     102,
+     236,
+     100
+    ],
+    "home": [
+     1172.5,
+     2.5
+    ],
+    "seed": 61090008
+   }
+  },
+  {
+   "oid": 61090009,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 761.5,
+   "y": 245.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1027,
+    "skin": 808,
+    "hair": 1442,
+    "beard": 530,
+    "shirt_id": 2079,
+    "legs_id": 2259,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     310,
+     156,
+     116
+    ],
+    "home": [
+     761.5,
+     245.5
+    ],
+    "seed": 61090009
+   }
+  },
+  {
+   "oid": 61090010,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 888.5,
+   "y": 22.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1063,
+    "skin": 816,
+    "hair": 1397,
+    "beard": 0,
+    "shirt_id": 2251,
+    "legs_id": 2258,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     219,
+     230,
+     114
+    ],
+    "home": [
+     888.5,
+     22.5
+    ],
+    "seed": 61090010
+   }
+  },
+  {
+   "oid": 61090011,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 782.5,
+   "y": 298.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "skin": 811,
+    "hair": 480,
+    "beard": 531,
+    "shirt_id": 425,
+    "legs_id": 841,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     133,
+     156,
+     300
+    ],
+    "home": [
+     782.5,
+     298.5
+    ],
+    "seed": 61090011
+   }
+  },
+  {
+   "oid": 61090012,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 633.5,
+   "y": 474.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 963,
+    "skin": 807,
+    "hair": 1245,
+    "beard": 483,
+    "shirt_id": 2537,
+    "legs_id": 2138,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "worker",
+    "spots": [
+     158,
+     92,
+     171
+    ],
+    "home": [
+     633.5,
+     474.5
+    ],
+    "seed": 61090012,
+    "barks": [
+     "Paradise City, eh?",
+     "Fish market's got cod on the cheap today.",
+     "Careful, the pier's slippery.",
+     "Mind the crates!"
+    ]
+   }
+  },
+  {
+   "oid": 61090013,
+   "name": "Resident",
+   "stable_id": 8607,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1376.64,
+   "y": 138.35,
+   "h": 184.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1051,
+    "skin": 809,
+    "hair": 1138,
+    "beard": 485,
+    "shirt_id": 1074,
+    "legs_id": 2257,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 71,
+    "home": [
+     1376.64,
+     138.35
+    ],
+    "roam": 0.59,
+    "seed": 61090013
+   }
+  },
+  {
+   "oid": 61090014,
+   "name": "Worker",
+   "stable_id": 44713,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 695.42,
+   "y": 240.75,
+   "h": 179.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 1060,
+    "skin": 815,
+    "hair": 1427,
+    "beard": 0,
+    "shirt_id": 1822,
+    "legs_id": 1253,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 90,
+    "home": [
+     695.42,
+     240.75
+    ],
+    "roam": 0.4,
+    "seed": 61090014
+   }
+  },
+  {
+   "oid": 61090015,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 761.74,
+   "y": 264.67,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1037,
+    "skin": 814,
+    "hair": 499,
+    "beard": 0,
+    "shirt_id": 560,
+    "legs_id": 1433,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 27,
+    "home": [
+     761.74,
+     264.67
+    ],
+    "roam": 0.22,
+    "seed": 61090015
+   }
+  },
+  {
+   "oid": 61090016,
+   "name": "Worker",
+   "stable_id": 44713,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 987.66,
+   "y": 147.97,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 985,
+    "skin": 817,
+    "hair": 1420,
+    "beard": 487,
+    "shirt_id": 553,
+    "legs_id": 1666,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 79,
+    "home": [
+     987.66,
+     147.97
+    ],
+    "roam": 0.24,
+    "seed": 61090016
+   }
+  },
+  {
+   "oid": 61090017,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 589.6,
+   "y": 242.45,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 995,
+    "skin": 811,
+    "hair": 1446,
+    "beard": 0,
+    "shirt_id": 1821,
+    "legs_id": 2137,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 50,
+    "home": [
+     589.6,
+     242.45
+    ],
+    "roam": 0.39,
+    "seed": 61090017,
+    "barks": [
+     "Ship's late again.",
+     "Shift change in ten.",
+     "Nice weather.",
+     "Smells like fish and diesel. Lovely."
+    ]
+   }
+  },
+  {
+   "oid": 61090018,
+   "name": "Pub Guest",
+   "stable_id": 18663,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 636.23,
+   "y": 431.48,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 857,
+    "skin": 755,
+    "hair": 1320,
+    "beard": 0,
+    "shirt_id": 557,
+    "legs_id": 1349,
+    "shoes_id": 1847
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 4,
+    "home": [
+     636.23,
+     431.48
+    ],
+    "roam": 0.46,
+    "seed": 61090018
+   }
+  },
+  {
+   "oid": 61090019,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 637.77,
+   "y": 426.52,
+   "h": 197.2,
+   "appearance": {
+    "body_type": 2,
+    "face": 1057,
+    "skin": 811,
+    "hair": 496,
+    "beard": 2418,
+    "shirt_id": 1737,
+    "legs_id": 2214,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 6,
+    "home": [
+     637.77,
+     426.52
+    ],
+    "roam": 0.46,
+    "seed": 61090019
+   }
+  },
+  {
+   "oid": 61090020,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 701.42,
+   "y": 240.71,
+   "h": 179.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 962,
+    "skin": 816,
+    "hair": 524,
+    "beard": 1184,
+    "shirt_id": 1822,
+    "legs_id": 584,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 91,
+    "home": [
+     701.42,
+     240.71
+    ],
+    "roam": 0.38,
+    "seed": 61090020
+   }
+  },
+  {
+   "oid": 61090021,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1090.5,
+   "y": 199.5,
+   "h": 238.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 993,
+    "skin": 815,
+    "hair": 1245,
+    "beard": 0,
+    "shirt_id": 1803,
+    "legs_id": 1432,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1090.5,
+     199.5
+    ],
+    "leash": 90.1,
+    "speed": 3.98,
+    "node": 803,
+    "seed": 61090021,
+    "barks": [
+     "My back's killing me.",
+     "Shift change in ten.",
+     "Smells like fish and diesel. Lovely.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61090022,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 796.5,
+   "y": 530.5,
+   "h": 78.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 974,
+    "skin": 807,
+    "hair": 499,
+    "beard": 0,
+    "shirt_id": 1764,
+    "legs_id": 2115,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     796.5,
+     530.5
+    ],
+    "leash": 93.4,
+    "speed": 3.53,
+    "node": 3036,
+    "seed": 61090022
+   }
+  },
+  {
+   "oid": 61090023,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 538.5,
+   "y": 385.5,
+   "h": 211.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 1041,
+    "skin": 815,
+    "hair": 493,
+    "beard": 534,
+    "shirt_id": 1875,
+    "legs_id": 1661,
+    "shoes_id": 1917
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     538.5,
+     385.5
+    ],
+    "leash": 80.8,
+    "speed": 4.11,
+    "node": 2291,
+    "seed": 61090023,
+    "barks": [
+     "Fish market's got cod on the cheap today.",
+     "Shift change in ten.",
+     "Paradise City, eh?",
+     "The tinning plant's hiring, I hear."
+    ]
+   }
+  },
+  {
+   "oid": 61090024,
+   "name": "Pub Guest",
+   "stable_id": 18659,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 430.5,
+   "y": 399.5,
+   "h": 112.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1028,
+    "skin": 808,
+    "hair": 1406,
+    "beard": 0,
+    "shirt_id": 556,
+    "legs_id": 2166,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     430.5,
+     399.5
+    ],
+    "leash": 67.8,
+    "speed": 3.31,
+    "node": 2359,
+    "seed": 61090024
+   }
+  },
+  {
+   "oid": 61090025,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 887.5,
+   "y": 378.5,
+   "h": 81.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1072,
+    "skin": 815,
+    "hair": 455,
+    "beard": 0,
+    "shirt_id": 2083,
+    "legs_id": 2211,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     887.5,
+     378.5
+    ],
+    "leash": 71.9,
+    "speed": 3.95,
+    "node": 2272,
+    "seed": 61090025,
+    "barks": [
+     "Mind the crates!",
+     "Back to work, the foreman's watching.",
+     "Smells like fish and diesel. Lovely.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61090026,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 712.5,
+   "y": 594.5,
+   "h": 34.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 975,
+    "skin": 817,
+    "hair": 519,
+    "beard": 0,
+    "shirt_id": 554,
+    "legs_id": 2185,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     712.5,
+     594.5
+    ],
+    "leash": 84.2,
+    "speed": 3.5,
+    "node": 3395,
+    "seed": 61090026
+   }
+  },
+  {
+   "oid": 61090027,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1014.5,
+   "y": 200.5,
+   "h": 279.3,
+   "appearance": {
+    "body_type": 2,
+    "face": 1032,
+    "skin": 817,
+    "hair": 1313,
+    "beard": 1185,
+    "shirt_id": 786,
+    "legs_id": 2189,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1014.5,
+     200.5
+    ],
+    "leash": 99.9,
+    "speed": 4.0,
+    "node": 790,
+    "seed": 61090027
+   }
+  },
+  {
+   "oid": 61090028,
+   "name": "Pub Guest",
+   "stable_id": 18658,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1081.5,
+   "y": 248.5,
+   "h": 193.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1024,
+    "skin": 812,
+    "hair": 1330,
+    "beard": 0,
+    "shirt_id": 1819,
+    "legs_id": 1660,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1081.5,
+     248.5
+    ],
+    "leash": 105.7,
+    "speed": 4.3,
+    "node": 1274,
+    "seed": 61090028
+   }
+  },
+  {
+   "oid": 61090029,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 532.5,
+   "y": 590.5,
+   "h": 4.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 900,
+    "skin": 753,
+    "hair": 1423,
+    "beard": 0,
+    "shirt_id": 581,
+    "legs_id": 2163,
+    "shoes_id": 2037
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     532.5,
+     590.5
+    ],
+    "leash": 103.9,
+    "speed": 4.28,
+    "node": 3312,
+    "seed": 61090029
+   }
+  },
+  {
+   "oid": 61090030,
+   "name": "Worker",
+   "stable_id": 44714,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1054.5,
+   "y": 233.5,
+   "h": 206.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 971,
+    "skin": 817,
+    "hair": 1406,
+    "beard": 522,
+    "shirt_id": 1821,
+    "legs_id": 2144,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1054.5,
+     233.5
+    ],
+    "leash": 77.0,
+    "speed": 4.34,
+    "node": 1024,
+    "seed": 61090030,
+    "barks": [
+     "Fish market's got cod on the cheap today.",
+     "Shift change in ten.",
+     "Smells like fish and diesel. Lovely.",
+     "My back's killing me."
+    ]
+   }
+  },
+  {
+   "oid": 61090031,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 559.5,
+   "y": 188.5,
+   "h": 245.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 995,
+    "skin": 814,
+    "hair": 457,
+    "beard": 0,
+    "shirt_id": 1286,
+    "legs_id": 2143,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     559.5,
+     188.5
+    ],
+    "leash": 107.9,
+    "speed": 4.35,
+    "node": 621,
+    "seed": 61090031
+   }
+  },
+  {
+   "oid": 61090032,
+   "name": "Worker",
+   "stable_id": 44713,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 730.5,
+   "y": 178.5,
+   "h": 60.1,
+   "appearance": {
+    "body_type": 3,
+    "face": 925,
+    "skin": 757,
+    "hair": 1416,
+    "beard": 0,
+    "shirt_id": 1435,
+    "legs_id": 1949,
+    "shoes_id": 799
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     730.5,
+     178.5
+    ],
+    "leash": 57.8,
+    "speed": 4.13,
+    "node": 508,
+    "seed": 61090032
+   }
+  },
+  {
+   "oid": 61090033,
+   "name": "Worker",
+   "stable_id": 44714,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 568.5,
+   "y": 218.5,
+   "h": 133.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1000,
+    "skin": 811,
+    "hair": 1428,
+    "beard": 0,
+    "shirt_id": 2216,
+    "legs_id": 1908,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     568.5,
+     218.5
+    ],
+    "leash": 64.6,
+    "speed": 3.31,
+    "node": 911,
+    "seed": 61090033
+   }
+  },
+  {
+   "oid": 61090034,
+   "name": "Worker",
+   "stable_id": 44707,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1041.5,
+   "y": 258.5,
+   "h": 144.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1073,
+    "skin": 815,
+    "hair": 1245,
+    "beard": 2415,
+    "shirt_id": 1074,
+    "legs_id": 1153,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1041.5,
+     258.5
+    ],
+    "leash": 83.6,
+    "speed": 3.77,
+    "node": 1405,
+    "seed": 61090034
+   }
+  },
+  {
+   "oid": 61090035,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1162.5,
+   "y": 195.5,
+   "h": 176.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "skin": 816,
+    "hair": 499,
+    "beard": 0,
+    "shirt_id": 1640,
+    "legs_id": 2260,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1162.5,
+     195.5
+    ],
+    "leash": 74.7,
+    "speed": 4.35,
+    "node": 737,
+    "seed": 61090035
+   }
+  },
+  {
+   "oid": 61090036,
+   "name": "Pub Guest",
+   "stable_id": 18664,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 670.5,
+   "y": 242.5,
+   "h": 40.3,
+   "appearance": {
+    "body_type": 3,
+    "face": 903,
+    "skin": 756,
+    "hair": 1127,
+    "beard": 0,
+    "shirt_id": 1272,
+    "legs_id": 2170,
+    "shoes_id": 2034
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     670.5,
+     242.5
+    ],
+    "leash": 84.2,
+    "speed": 3.43,
+    "node": 1125,
+    "seed": 61090036,
+    "barks": [
+     "Careful, the pier's slippery.",
+     "Paradise City, eh?",
+     "Mind the crates!",
+     "Shift change in ten."
+    ]
+   }
+  },
+  {
+   "oid": 61090037,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 616.5,
+   "y": 326.5,
+   "h": 167.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 985,
+    "skin": 808,
+    "hair": 434,
+    "beard": 2416,
+    "shirt_id": 2078,
+    "legs_id": 2160,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     616.5,
+     326.5
+    ],
+    "leash": 64.0,
+    "speed": 3.86,
+    "node": 1891,
+    "seed": 61090037
+   }
+  },
+  {
+   "oid": 61090038,
+   "name": "Resident",
+   "stable_id": 23482,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 703.5,
+   "y": 570.5,
+   "h": 321.3,
+   "appearance": {
+    "body_type": 2,
+    "face": 1059,
+    "skin": 811,
+    "hair": 488,
+    "beard": 0,
+    "shirt_id": 1804,
+    "legs_id": 2159,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     703.5,
+     570.5
+    ],
+    "leash": 71.2,
+    "speed": 3.57,
+    "node": 3282,
+    "seed": 61090038
+   }
+  }
+ ]
+}

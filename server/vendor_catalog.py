@@ -1,23 +1,41 @@
-"""Per-vendor inventories.
+"""Shops and the item economy.
 
-Each vendor NPC has a ``title_stable_id`` (eng_npcTitle.csv id) describing
-its trade — Bag Vendor, Clothing Vendor, Tool Vendor, Barkeeper, etc. We
-key the inventory by that title id so every Bag Vendor in every sector
-sells the same starter wares.
+Every sellable item is a real client item from ``data/expansion/item_catalog.json``
+(built by ``tools/expansion/build_item_catalog.py``): an ``eng_item.csv`` stable
+id (canonical name) + an icon resource id whose texture depicts it, plus the
+``clothes.ini`` resource id / body slot for clothing.  Prices are in **cents**
+(the client's ``Money.dollarCentRelation`` is 100).
 
-An "item" entry is a dict consumed by ``server.quests._item_choice`` —
-the same helper that builds quest reward descriptors. Each item must
-specify at minimum ``stable_id`` (for the in-game label), ``price`` and
-``item_type`` (one of the Protocol ``IT_*`` constants). Optional fields
-fall back to sane defaults inside ``_item_choice``.
+A vendor NPC's stock is chosen from its *shop type*:
+
+* explicit ``"shop": "<type>"`` on the NPC record in ``data/scenes_meta`` wins;
+* else the NPC title (``eng_npcTitle.csv``: Bag / Clothing / Tool Vendor,
+  Barkeeper, Specials) picks it;
+* else (title 7 "General", the bulk of the generated vendors) the scene the
+  vendor stands in does: bars/pubs/clubs -> bar, casinos/betting/arcades ->
+  casino cashier, junk/auction/pipe/antiques -> pawn, garment/tanning/
+  theatre -> clothing, everything else -> general store.
+
+Stock is deterministic per NPC (seeded by its oid) so a shop shows the same
+rack every visit, and clothing racks prefer the faction of the vendor's city.
+The client renders sell prices from ``vendorDiscountMsg(buy%, sell%)``; the
+server pays exactly ``price * sell% // 100`` so the tooltip never lies.
 """
 
 from __future__ import annotations
 
-from typing import Dict, List
+import glob
+import json
+import logging
+import os
+import random
+from typing import Dict, List, Optional, Tuple
 
 from client.libs.network import Protocol as P
 
+_HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CATALOG_PATH = os.path.join(_HERE, "data", "expansion", "item_catalog.json")
+META_DIR = os.path.join(_HERE, "data", "scenes_meta")
 
 # Title ids — see data/texts/eng_npcTitle.csv
 T_BAG_VENDOR    = 1
@@ -30,124 +48,243 @@ T_GENERAL       = 7
 T_GEN_TOOL      = 8
 T_SPECIALS      = 9
 
+# Vendor bag display label (shown above the wares grid in VendorDialog).
+# 51868 is the EasyBuyVendor stable id used by the client.
+VENDOR_BAG_LABEL_STABLE_ID = 51868
+EASY_BUY = "easybuy"
 
-# Item factory shorthands ---------------------------------------------------
+# shop type -> (buy %, sell %) for vendorDiscountMsg
+RATES: Dict[str, Tuple[int, int]] = {
+    "general": (100, 40), "bar": (100, 30), "casino": (100, 50), "pawn": (110, 60), "clothing": (100, 40),
+    "bags": (100, 40), "hardware": (100, 40), "specials": (120, 55), EASY_BUY: (115, 35),
+}
 
-# Real icon-resource IDs from data/config/iconResourceManager_mapping.inc.
-# The client's IconResourceManager.getIcon(resourceID) only returns a real
-# icon node when the ID is registered there; sending icon_id=0 produces the
-# "Icon Resource ID unknown: 0" warning and a red ? placeholder. Each
-# inventory entry below is paired with a known-good resource ID.
+_CATALOG: Dict[int, dict] = {}
+_NPC_META: Dict[int, dict] = {}        # npc oid -> {"scene", "shop", "name", "faction"}
+_SECTOR_SCENE: Dict[int, str] = {}
 
-# Picked from the mapping keys — a small varied sampler.
-_GENERIC_ICONS = [
-    101593, 101594, 101597, 101598, 101607, 101615, 101646, 101652,
-    101658, 101659, 101660, 101661, 101662, 101663, 101672, 101673,
-    101674, 101678, 101683, 101748, 101822, 102312, 102313, 102314,
-    102315, 102316, 102317, 102318, 102319, 102321, 102322, 102323,
+
+# ---------------------------------------------------------------------------
+# catalog
+# ---------------------------------------------------------------------------
+
+def load_catalog(path: str = CATALOG_PATH) -> int:
+    _CATALOG.clear()
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            raw = json.load(fh)["items"]
+    except (OSError, ValueError, KeyError):
+        logging.exception("[econ] cannot read %s — shops and loot will be empty", path)
+        return 0
+    for sid, it in raw.items():
+        rec = dict(it)
+        rec["stable_id"] = int(sid)
+        _CATALOG[int(sid)] = rec
+    logging.info("[econ] item catalog: %d items", len(_CATALOG))
+    return len(_CATALOG)
+
+
+def catalog() -> Dict[int, dict]:
+    if not _CATALOG:
+        load_catalog()
+    return _CATALOG
+
+
+def item(stable_id: int) -> Optional[dict]:
+    """Full catalog record (copy) or None."""
+    it = catalog().get(int(stable_id))
+    return dict(it) if it else None
+
+
+def by_category(cat: str, faction: Optional[str] = None) -> List[dict]:
+    out = [dict(v) for v in catalog().values() if v.get("category") == cat]
+    if faction and cat == "cloth":
+        pref = [v for v in out if v.get("faction") in (faction, "any")]
+        out = pref or out
+    return sorted(out, key=lambda v: v["stable_id"])
+
+
+# ---------------------------------------------------------------------------
+# NPC -> shop type
+# ---------------------------------------------------------------------------
+
+_SCENE_SHOPS = [
+    ("casino", ("casino", "betting", "pennyarcade", "arena", "grandstand", "vipclub", "pub_vip")),
+    ("bar", ("pub_", "nightclub", "musicpalace", "penthouse", "restaurant", "diner", "pizzashack", "distillery",
+             "offlicense", "icecream", "cruiseship", "sailingdeck", "pirateship", "gunnerdeck")),
+    ("pawn", ("junkshop", "auctioneers", "pipeshop", "locksmith", "artmuseum", "coveredmarket", "hauntedhouse",
+              "mausoleum", "monastery", "cathedral", "chapel", "recordstore")),
+    ("clothing", ("garmentfactory", "tanningsalon", "theatre", "operahouse", "filmstudio", "flowershop")),
+    ("hardware", ("machinefactory", "tinningplant", "printworks", "freightbarge", "fishingtrawler", "gasstation",
+                  "rnd", "cityprison", "trailer")),
 ]
 
 
-def _val(stable_id: int, price: int, *, rarity: int = 3,
-         icon_id: int | None = None) -> dict:
-    """Generic IT_VALUABLE item (no slot, no body-type restriction)."""
-    if icon_id is None:
-        # Cycle through the generic icon pool by stable_id so each item
-        # gets a stable, distinct picture.
-        icon_id = _GENERIC_ICONS[stable_id % len(_GENERIC_ICONS)]
-    return {
-        "stable_id": stable_id,
-        "price": price,
-        "item_type": P.IT_VALUABLE,
-        "rarity": rarity,
-        "icon_id": icon_id,
-    }
+def _faction_of_scene(scene: str) -> str:
+    s = scene.lower()
+    for key, fac in (("curam", "curam"), ("stimato", "stimato"), ("lawford", "lawford")):
+        if key in s:
+            return fac
+    # target_<name>_<district code>: c* = Curam, l* = Lawford, s* = Stimato
+    tail = s.rsplit("_", 1)[-1] if "_" in s else ""
+    return {"c": "curam", "l": "lawford", "s": "stimato"}.get(tail[:1], "lawford")
 
 
-# Vendor bag display label (shown above the wares grid in VendorDialog).
-# 51868 is the EasyBuyVendor stable id used by the client; reuse it as a
-# safe fallback name.
-VENDOR_BAG_LABEL_STABLE_ID = 51868
+def _load_npc_meta() -> None:
+    if _NPC_META:
+        return
+    for path in sorted(glob.glob(os.path.join(META_DIR, "*.json"))):
+        if path.endswith("_index.json"):
+            continue
+        try:
+            with open(path, "r", encoding="utf-8") as fh:
+                rec = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        if not isinstance(rec, dict):
+            continue
+        scene = str(rec.get("scene_name") or os.path.basename(path)[:-5])
+        try:
+            _SECTOR_SCENE.setdefault(int(rec.get("sector_id", 0)), scene)
+        except (TypeError, ValueError):
+            pass
+        for n in rec.get("npcs", []) or []:
+            try:
+                _NPC_META[int(n["oid"])] = {"scene": scene, "shop": n.get("shop"), "name": n.get("name", ""),
+                                            "faction": _faction_of_scene(scene)}
+            except (KeyError, TypeError, ValueError):
+                continue
 
 
-# Per-title inventories. Stable ids are pulled from data/texts/eng_item.csv
-# so the client can render real names; if the id is unknown the client
-# falls back to the numeric id which is good enough for now.
-INVENTORIES: Dict[int, List[dict]] = {
-    T_BAG_VENDOR: [
-        # Real bag stable ids from data/texts/eng_item.csv.
-        _val(101,   75),   # Tiny Bag
-        _val(102,  120),   # Medium Bag
-        _val(103,  240, rarity=4),   # Very Large Bag
-        _val(104,  500, rarity=5),   # King-Size Bag
-        _val( 29,   45),   # Main Bag
-        _val(168,  180),   # Tool Bag
-    ],
-    T_CLOTH_VENDOR: [
-        _val(1035,  60),   # Redwhite Plaid Short Shirt
-        _val(1038,  60),   # White Top
-        _val(1041, 150),   # Black Dress Top
-        _val(1042, 150),   # Black Dress Skirt
-        _val(1044, 220),   # Black Suit Jacket
-        _val(1212,  90),   # Blue Woolen Top
-        _val(1216,  55),   # Red T-Shirt Labeled
-        _val(1219, 110),   # Black Strapless Top
-    ],
-    T_PLAN_VENDOR: [
-        _val(  61, 300),   # Plan: The Covered Market
-        _val(  85, 450),   # Plan: Minimarket
-        _val( 116, 600),   # Plan: Warehouse
-        _val(1982, 900, rarity=4),   # Plan: Pavillion
-        _val(1983, 750),   # Plan: Green Man Florists
-    ],
-    T_TOOL_VENDOR: [
-        _val( 168, 180),   # Tool Bag
-        _val(1034,  45),   # Brown Cowboy Hat (placeholder accessory)
-        _val(1040,  85),   # Black Pumps
-        _val(1045, 110),   # Black Leather Shoes
-    ],
-    T_BARKEEPER: [
-        # Heart consumables make a good "barkeeper" stand-in until real
-        # drink items are wired up.
-        _val(2149,  12),   # Heart (any)
-        _val(2204,  25),   # Male Heart
-        _val(2205,  25),   # Female Heart
-        _val(2200,  60),   # Lawford Heart
-        _val(2203,  60),   # Stimato Heart
-    ],
-    T_GENERAL: [
-        _val(1036,  20),   # Low Bluedark Jeans
-        _val(1039,  55),   # Black Sport's Trousers Bootcut
-        _val(1043, 110),   # Black Suit Trousers
-        _val(1050, 240, rarity=4),   # White Dicky Shirt
-        _val(1058, 475, rarity=5),   # Black Sport's Trousers
-    ],
-    T_GEN_TOOL: [
-        _val( 168,  30),   # Tool Bag
-        _val(1208,  70),   # Brown Leather Shoes
-        _val(1214, 155),   # Brown Pumps
-        _val(1215, 300, rarity=4),   # Silver Heeled Peeptoes
-    ],
-    T_SPECIALS: [
-        _val(2873, 900, rarity=5),   # Plan: Elysium Fields Retirement Home
-        _val(2885, 1800, rarity=5),  # Plan: Cam's Cornershop
-        _val(2889, 3500, rarity=6),  # Plan: 'Fine Tuned' Music Workshop
-    ],
-}
+def shop_type(npc) -> str:
+    """Shop type for a vendor ``NpcDef`` (or any object with oid/title/sector)."""
+    _load_npc_meta()
+    meta = _NPC_META.get(int(getattr(npc, "oid", 0)), {})
+    if meta.get("shop") in RATES:
+        return str(meta["shop"])
+    title = int(getattr(npc, "title_stable_id", 0) or 0)
+    by_title = {T_BAG_VENDOR: "bags", T_CLOTH_VENDOR: "clothing", T_TOOL_VENDOR: "hardware",
+                T_GEN_TOOL: "hardware", T_BARKEEPER: "bar", T_SPECIALS: "specials", T_PLAN_VENDOR: "specials"}
+    if title in by_title:
+        return by_title[title]
+    scene = meta.get("scene") or _SECTOR_SCENE.get(int(getattr(npc, "sector_id", 0) or 0), "")
+    s = scene.lower()
+    for shop, keys in _SCENE_SHOPS:
+        if any(k in s for k in keys):
+            return shop
+    return "general"
 
 
-# Default fallback for vendors with an unknown title.
-_DEFAULT_INVENTORY: List[dict] = INVENTORIES[T_GENERAL]
+def _faction_for(npc) -> str:
+    _load_npc_meta()
+    meta = _NPC_META.get(int(getattr(npc, "oid", 0)), {})
+    if meta.get("faction"):
+        return meta["faction"]
+    return _faction_of_scene(_SECTOR_SCENE.get(int(getattr(npc, "sector_id", 0) or 0), ""))
 
+
+# ---------------------------------------------------------------------------
+# stock
+# ---------------------------------------------------------------------------
+
+def _pick(rng: random.Random, pool: List[dict], n: int) -> List[dict]:
+    pool = list(pool)
+    rng.shuffle(pool)
+    return pool[:max(0, min(n, len(pool)))]
+
+
+def build_stock(shop: str, seed: int = 0, faction: str = "lawford") -> List[dict]:
+    """Deterministic rack for ``shop`` (max 24 items = two vendor columns)."""
+    rng = random.Random(f"{shop}:{seed}")
+    junk, drinks = by_category("junk"), by_category("drink")
+    coll, bags = by_category("collectible"), by_category("bag")
+    cloth = by_category("cloth", faction)
+    if shop == "bar":
+        stock = drinks + _pick(rng, [j for j in junk if j["stable_id"] in (1827, 54693, 1826)], 2)
+    elif shop == "casino":
+        stock = ([i for i in drinks if i["stable_id"] in (22656, 22658, 22659, 22660, 22654)]
+                 + [i for i in junk if i["stable_id"] in (1827, 1828)] + _pick(rng, coll, 1))
+    elif shop == "pawn":
+        stock = coll + _pick(rng, [j for j in junk if j["price"] >= 40], 7) + _pick(rng, cloth, 4) + _pick(rng, bags, 2)
+    elif shop == "clothing":
+        by_slot: Dict[str, List[dict]] = {}
+        for c in cloth:
+            by_slot.setdefault(c["slot"], []).append(c)
+        stock = []
+        for slot in ("body", "legs", "jacket", "pullover", "head", "hands", "socks", "acc1", "acc2", "shoes"):
+            stock += _pick(rng, by_slot.get(slot, []), 4 if slot in ("body", "legs", "jacket") else 2)
+        stock = stock[:22]
+    elif shop == "bags":
+        small = sorted(bags, key=lambda b: (b.get("slots", 0), b["stable_id"]))
+        seen, stock = set(), []
+        for b in small:
+            if b.get("slots") not in seen:
+                seen.add(b.get("slots"))
+                stock.append(b)
+    elif shop == "hardware":
+        stock = [j for j in junk if j["stable_id"] in (1824, 1825, 1826, 54693)] + _pick(rng, bags, 3) + \
+                _pick(rng, drinks, 2)
+    elif shop == "specials":
+        stock = coll + [i for i in drinks if i["stable_id"] in (22656, 54694)] + _pick(rng, cloth, 6) + \
+                [b for b in bags if b.get("slots", 0) >= 18][:2]
+    elif shop == EASY_BUY:
+        stock = drinks + [j for j in junk if j["stable_id"] in (1824, 1825, 1826, 1827, 1828)] + \
+                sorted(bags, key=lambda b: b.get("slots", 0))[:3]
+    else:   # general store
+        stock = _pick(rng, drinks, 5) + _pick(rng, [j for j in junk if j["price"] >= 15], 5) + _pick(rng, cloth, 4) + \
+                _pick(rng, bags, 2)
+    out, seen_ids = [], set()
+    for it in stock:
+        if it["stable_id"] in seen_ids:
+            continue
+        seen_ids.add(it["stable_id"])
+        out.append(it)
+    return out[:24]
+
+
+_STOCK_CACHE: Dict[Tuple[str, int, str], List[dict]] = {}
+
+
+def stock_for(shop: str, seed: int = 0, faction: str = "lawford") -> List[dict]:
+    key = (shop, int(seed), faction)
+    if key not in _STOCK_CACHE:
+        _STOCK_CACHE[key] = build_stock(shop, seed, faction)
+    return _STOCK_CACHE[key]
+
+
+def stock_for_npc(npc) -> Tuple[str, List[dict]]:
+    shop = shop_type(npc)
+    return shop, stock_for(shop, int(getattr(npc, "oid", 0)), _faction_for(npc))
+
+
+def rates(shop: str) -> Tuple[int, int]:
+    return RATES.get(shop, RATES["general"])
+
+
+def buy_price(it: dict, shop: str) -> int:
+    """What the player pays (cents)."""
+    return max(1, int(it.get("price", 0)) * rates(shop)[0] // 100)
+
+
+def sell_price(price: int, shop: str) -> int:
+    """What a vendor of type ``shop`` pays for an item worth ``price``."""
+    return max(1, int(price) * rates(shop)[1] // 100)
+
+
+# ---------------------------------------------------------------------------
+# legacy API (title-keyed) — kept for callers that only know a title id
+# ---------------------------------------------------------------------------
 
 def get_inventory(title_stable_id: int) -> List[dict]:
-    """Return the (read-only) wares list for the given vendor title."""
-    return INVENTORIES.get(int(title_stable_id), _DEFAULT_INVENTORY)
+    """Stock of a generic vendor with this title (no scene context)."""
+    from types import SimpleNamespace
+    npc = SimpleNamespace(oid=int(title_stable_id), title_stable_id=int(title_stable_id), sector_id=0)
+    return stock_for_npc(npc)[1]
 
 
-def item_at_slot(title_stable_id: int, slot: int) -> dict | None:
-    """Return the inventory entry shown at the given vendor-bag slot."""
+def item_at_slot(title_stable_id: int, slot: int) -> Optional[dict]:
     inv = get_inventory(title_stable_id)
     if 0 <= slot < len(inv):
         return inv[slot]
     return None
+

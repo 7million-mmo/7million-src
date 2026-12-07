@@ -1,4 +1,175 @@
 {
+  "awning_stripe_blue01": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "stripes": {
+        "period": 8,
+        "tint": [
+          0.15,
+          0.35,
+          0.7
+        ]
+      }
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/awning_stripe_blue01.txo"
+  },
+  "awning_stripe_green01": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "stripes": {
+        "period": 8,
+        "tint": [
+          0.1,
+          0.45,
+          0.3
+        ]
+      }
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/awning_stripe_green01.txo"
+  },
+  "awning_stripe_red01": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "stripes": {
+        "period": 8,
+        "tint": [
+          0.78,
+          0.1,
+          0.12
+        ]
+      }
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/awning_stripe_red01.txo"
+  },
+  "billboard_palmview01": {
+    "source": "textures_cc_scene_lawford2_palette_4amlc_1",
+    "recipe": {
+      "crop": [
+        224,
+        0,
+        256,
+        64
+      ],
+      "flatten": [
+        0.96,
+        0.93,
+        0.84
+      ]
+    },
+    "size": [
+      256,
+      64
+    ],
+    "file": "data/textures/world/derived/billboard_palmview01.txo"
+  },
+  "car_suv_black01": {
+    "source": "car_suv_silver01",
+    "recipe": {
+      "val": 0.42
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_suv_black01.txo"
+  },
+  "car_suv_silver01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        598,
+        852,
+        256,
+        128
+      ]
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_suv_silver01.txo"
+  },
+  "car_truck_blue01": {
+    "source": "car_truck_red01",
+    "recipe": {
+      "hue": 220,
+      "sat": 0.8
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_truck_blue01.txo"
+  },
+  "car_truck_red01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        0,
+        0,
+        256,
+        128
+      ]
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_truck_red01.txo"
+  },
+  "car_wagon_red01": {
+    "source": "car_wagon_tan01",
+    "recipe": {
+      "hue": -35,
+      "sat": 1.5,
+      "val": 0.95
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_wagon_red01.txo"
+  },
+  "car_wagon_tan01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        338,
+        852,
+        256,
+        128
+      ]
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_wagon_tan01.txo"
+  },
+  "car_wagon_teal01": {
+    "source": "car_wagon_tan01",
+    "recipe": {
+      "hue": 150,
+      "sat": 0.9
+    },
+    "size": [
+      256,
+      128
+    ],
+    "file": "data/textures/world/derived/car_wagon_teal01.txo"
+  },
   "cornice_chrome01": {
     "source": "cornice_grey01",
     "recipe": {
@@ -10,6 +181,1122 @@
       32
     ],
     "file": "data/textures/world/derived/cornice_chrome01.txo"
+  },
+  "fac_ac_grille": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        534,
+        562,
+        48,
+        30
+      ]
+    },
+    "size": [
+      48,
+      30
+    ],
+    "file": "data/textures/world/derived/fac_ac_grille.txo"
+  },
+  "fac_arcade_classic": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        534,
+        623,
+        230,
+        80
+      ]
+    },
+    "size": [
+      230,
+      80
+    ],
+    "file": "data/textures/world/derived/fac_arcade_classic.txo"
+  },
+  "fac_arch_orange": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        210,
+        2,
+        64,
+        128
+      ]
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_arch_orange.txo"
+  },
+  "fac_brick_grey": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        0,
+        908,
+        256,
+        96
+      ]
+    },
+    "size": [
+      256,
+      96
+    ],
+    "file": "data/textures/world/derived/fac_brick_grey.txo"
+  },
+  "fac_brick_red": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        802,
+        2,
+        128,
+        128
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_brick_red.txo"
+  },
+  "fac_bulbs_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        646,
+        344,
+        256,
+        16
+      ]
+    },
+    "size": [
+      256,
+      16
+    ],
+    "file": "data/textures/world/derived/fac_bulbs_bright.txo"
+  },
+  "fac_casino_panels": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        300,
+        722,
+        256,
+        124
+      ]
+    },
+    "size": [
+      256,
+      124
+    ],
+    "file": "data/textures/world/derived/fac_casino_panels.txo"
+  },
+  "fac_corr_blue": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        666,
+        2,
+        64,
+        248
+      ]
+    },
+    "size": [
+      64,
+      248
+    ],
+    "file": "data/textures/world/derived/fac_corr_blue.txo"
+  },
+  "fac_corr_teal": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        934,
+        2,
+        60,
+        146
+      ]
+    },
+    "size": [
+      60,
+      146
+    ],
+    "file": "data/textures/world/derived/fac_corr_teal.txo"
+  },
+  "fac_corr_white": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        736,
+        2,
+        62,
+        248
+      ]
+    },
+    "size": [
+      62,
+      248
+    ],
+    "file": "data/textures/world/derived/fac_corr_white.txo"
+  },
+  "fac_door_arch_wood": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        662,
+        266,
+        62,
+        128
+      ]
+    },
+    "size": [
+      62,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_door_arch_wood.txo"
+  },
+  "fac_door_barn": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        522,
+        790,
+        128,
+        126
+      ]
+    },
+    "size": [
+      128,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_barn.txo"
+  },
+  "fac_door_green_arch": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        147,
+        135,
+        126,
+        126
+      ]
+    },
+    "size": [
+      126,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_green_arch.txo"
+  },
+  "fac_door_green_panel": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        280,
+        135,
+        126,
+        126
+      ]
+    },
+    "size": [
+      126,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_green_panel.txo"
+  },
+  "fac_door_maroon": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        518,
+        692,
+        128,
+        126
+      ]
+    },
+    "size": [
+      128,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_maroon.txo"
+  },
+  "fac_door_red": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        914,
+        692,
+        64,
+        126
+      ]
+    },
+    "size": [
+      64,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_red.txo"
+  },
+  "fac_door_shop": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        782,
+        692,
+        128,
+        126
+      ]
+    },
+    "size": [
+      128,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_shop.txo"
+  },
+  "fac_door_stained": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        852,
+        824,
+        64,
+        126
+      ]
+    },
+    "size": [
+      64,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_stained.txo"
+  },
+  "fac_door_wood": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        650,
+        824,
+        64,
+        126
+      ]
+    },
+    "size": [
+      64,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_door_wood.txo"
+  },
+  "fac_glass_blue": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        300,
+        568,
+        224,
+        128
+      ]
+    },
+    "size": [
+      224,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_glass_blue.txo"
+  },
+  "fac_glass_dark": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        678,
+        278,
+        100,
+        62
+      ]
+    },
+    "size": [
+      100,
+      62
+    ],
+    "file": "data/textures/world/derived/fac_glass_dark.txo"
+  },
+  "fac_glass_green_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        4,
+        854,
+        64,
+        122
+      ]
+    },
+    "size": [
+      64,
+      122
+    ],
+    "file": "data/textures/world/derived/fac_glass_green_bright.txo"
+  },
+  "fac_metal_rivet": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        832,
+        922,
+        140,
+        72
+      ]
+    },
+    "size": [
+      140,
+      72
+    ],
+    "file": "data/textures/world/derived/fac_metal_rivet.txo"
+  },
+  "fac_motel_doors": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        0,
+        277,
+        256,
+        50
+      ]
+    },
+    "size": [
+      256,
+      50
+    ],
+    "file": "data/textures/world/derived/fac_motel_doors.txo"
+  },
+  "fac_motel_window": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        70,
+        134,
+        62,
+        118
+      ]
+    },
+    "size": [
+      62,
+      118
+    ],
+    "file": "data/textures/world/derived/fac_motel_window.txo"
+  },
+  "fac_neon_blue_bright": {
+    "source": "lightband_2_bright",
+    "recipe": {
+      "hue": 100
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_neon_blue_bright.txo"
+  },
+  "fac_neon_gold_bright": {
+    "source": "lightband_2_bright",
+    "recipe": {
+      "hue": 230,
+      "sat": 0.9
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_neon_gold_bright.txo"
+  },
+  "fac_neon_pink_bright": {
+    "source": "lightband_2_bright",
+    "recipe": {
+      "hue": 200
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_neon_pink_bright.txo"
+  },
+  "fac_panel_blue": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        380,
+        134,
+        256,
+        48
+      ]
+    },
+    "size": [
+      256,
+      48
+    ],
+    "file": "data/textures/world/derived/fac_panel_blue.txo"
+  },
+  "fac_panel_teal": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        518,
+        954,
+        256,
+        56
+      ]
+    },
+    "size": [
+      256,
+      56
+    ],
+    "file": "data/textures/world/derived/fac_panel_teal.txo"
+  },
+  "fac_plaster_cream": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.92,
+        0.86,
+        0.7
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_cream.txo"
+  },
+  "fac_plaster_ochre": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.86,
+        0.66,
+        0.36
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_ochre.txo"
+  },
+  "fac_plaster_rose": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.88,
+        0.62,
+        0.58
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_rose.txo"
+  },
+  "fac_plaster_sage": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.62,
+        0.7,
+        0.52
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_sage.txo"
+  },
+  "fac_plaster_sky": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.62,
+        0.74,
+        0.82
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_sky.txo"
+  },
+  "fac_plaster_terra": {
+    "source": "wall_old_white01",
+    "recipe": {
+      "tint": [
+        0.8,
+        0.46,
+        0.3
+      ]
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_plaster_terra.txo"
+  },
+  "fac_roller_door": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        862,
+        732,
+        124,
+        124
+      ]
+    },
+    "size": [
+      124,
+      124
+    ],
+    "file": "data/textures/world/derived/fac_roller_door.txo"
+  },
+  "fac_roof_brown": {
+    "source": "roof06",
+    "recipe": {
+      "tint": [
+        0.46,
+        0.3,
+        0.2
+      ]
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_roof_brown.txo"
+  },
+  "fac_roof_flat": {
+    "source": "floor_concrete01",
+    "recipe": {
+      "val": 0.85,
+      "wear": 0.35,
+      "wear_src": "floor_soil_02"
+    },
+    "size": [
+      32,
+      32
+    ],
+    "file": "data/textures/world/derived/fac_roof_flat.txo"
+  },
+  "fac_roof_slate": {
+    "source": "roof06",
+    "recipe": {
+      "sat": 0.12,
+      "val": 0.62,
+      "tint": [
+        0.36,
+        0.38,
+        0.42
+      ]
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_roof_slate.txo"
+  },
+  "fac_shop_black": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        648,
+        528,
+        128,
+        124
+      ]
+    },
+    "size": [
+      128,
+      124
+    ],
+    "file": "data/textures/world/derived/fac_shop_black.txo"
+  },
+  "fac_shop_pub_bright": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        2,
+        778,
+        126,
+        124
+      ]
+    },
+    "size": [
+      126,
+      124
+    ],
+    "file": "data/textures/world/derived/fac_shop_pub_bright.txo"
+  },
+  "fac_shop_yellow_bright": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        2,
+        896,
+        128,
+        110
+      ]
+    },
+    "size": [
+      128,
+      110
+    ],
+    "file": "data/textures/world/derived/fac_shop_yellow_bright.txo"
+  },
+  "fac_shutter_blue": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        732,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_shutter_blue.txo"
+  },
+  "fac_shutter_brown": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        444,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_shutter_brown.txo"
+  },
+  "fac_shutter_green": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        238,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_shutter_green.txo"
+  },
+  "fac_shutter_red": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        696,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_shutter_red.txo"
+  },
+  "fac_shutter_teal": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        408,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_shutter_teal.txo"
+  },
+  "fac_siding_white": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        783,
+        278,
+        64,
+        62
+      ]
+    },
+    "size": [
+      64,
+      62
+    ],
+    "file": "data/textures/world/derived/fac_siding_white.txo"
+  },
+  "fac_stripes_red": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        264,
+        134,
+        112,
+        50
+      ]
+    },
+    "size": [
+      112,
+      50
+    ],
+    "file": "data/textures/world/derived/fac_stripes_red.txo"
+  },
+  "fac_win_amber_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        4,
+        136,
+        62,
+        120
+      ]
+    },
+    "size": [
+      62,
+      120
+    ],
+    "file": "data/textures/world/derived/fac_win_amber_bright.txo"
+  },
+  "fac_win_arch_dark": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        2,
+        266,
+        126,
+        128
+      ]
+    },
+    "size": [
+      126,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_arch_dark.txo"
+  },
+  "fac_win_arch_white": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        134,
+        266,
+        126,
+        128
+      ]
+    },
+    "size": [
+      126,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_arch_white.txo"
+  },
+  "fac_win_blind_bright": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        660,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_blind_bright.txo"
+  },
+  "fac_win_blue": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        588,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_blue.txo"
+  },
+  "fac_win_blue_frame": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        940,
+        134,
+        62,
+        126
+      ]
+    },
+    "size": [
+      62,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_win_blue_frame.txo"
+  },
+  "fac_win_curtain": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        516,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_curtain.txo"
+  },
+  "fac_win_curtain_bright": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        720,
+        824,
+        62,
+        126
+      ],
+      "val": 1.1
+    },
+    "size": [
+      62,
+      126
+    ],
+    "file": "data/textures/world/derived/fac_win_curtain_bright.txo"
+  },
+  "fac_win_dark_strip": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        406,
+        920,
+        136,
+        76
+      ]
+    },
+    "size": [
+      136,
+      76
+    ],
+    "file": "data/textures/world/derived/fac_win_dark_strip.txo"
+  },
+  "fac_win_green_frame": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        866,
+        266,
+        64,
+        128
+      ]
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_green_frame.txo"
+  },
+  "fac_win_grey": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        552,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_grey.txo"
+  },
+  "fac_win_grid": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        778,
+        954,
+        62,
+        64
+      ]
+    },
+    "size": [
+      62,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_grid.txo"
+  },
+  "fac_win_grid_lit_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        824,
+        600,
+        190,
+        122
+      ]
+    },
+    "size": [
+      190,
+      122
+    ],
+    "file": "data/textures/world/derived/fac_win_grid_lit_bright.txo"
+  },
+  "fac_win_lit_bright": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        372,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_lit_bright.txo"
+  },
+  "fac_win_louvre": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        730,
+        266,
+        64,
+        128
+      ]
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_louvre.txo"
+  },
+  "fac_win_orange_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        546,
+        278,
+        126,
+        62
+      ]
+    },
+    "size": [
+      126,
+      62
+    ],
+    "file": "data/textures/world/derived/fac_win_orange_bright.txo"
+  },
+  "fac_win_ornate": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        934,
+        266,
+        64,
+        128
+      ]
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_ornate.txo"
+  },
+  "fac_win_sash": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        586,
+        64,
+        76,
+        128
+      ],
+      "val": 0.45,
+      "sat": 0.6
+    },
+    "size": [
+      76,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_sash.txo"
+  },
+  "fac_win_sash_bright": {
+    "source": "textures_cc_scene_curam_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        586,
+        64,
+        76,
+        128
+      ]
+    },
+    "size": [
+      76,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_sash_bright.txo"
+  },
+  "fac_win_tall_bright": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        798,
+        266,
+        64,
+        128
+      ]
+    },
+    "size": [
+      64,
+      128
+    ],
+    "file": "data/textures/world/derived/fac_win_tall_bright.txo"
+  },
+  "fac_win_white": {
+    "source": "textures_cc_scene_stimato_palette_3cmlc_3",
+    "recipe": {
+      "crop": [
+        336,
+        602,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/fac_win_white.txo"
   },
   "floor_carpetblue01": {
     "source": "floor_carpetred01",
@@ -60,6 +1347,64 @@
     ],
     "file": "data/textures/world/derived/floor_concrete01_worn.txo"
   },
+  "glass_tint01": {
+    "source": "panel_window01",
+    "recipe": {
+      "hue": 200,
+      "sat": 0.4,
+      "val": 0.42,
+      "tint": [
+        0.3,
+        0.38,
+        0.44
+      ]
+    },
+    "size": [
+      16,
+      16
+    ],
+    "file": "data/textures/world/derived/glass_tint01.txo"
+  },
+  "lamp_lens01_bright": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        518,
+        460,
+        64,
+        64
+      ]
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/lamp_lens01_bright.txo"
+  },
+  "lamp_lens01_green_bright": {
+    "source": "lamp_lens01_bright",
+    "recipe": {
+      "hue": 75,
+      "sat": 2.5
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/lamp_lens01_green_bright.txo"
+  },
+  "lamp_lens01_red_bright": {
+    "source": "lamp_lens01_bright",
+    "recipe": {
+      "hue": -45,
+      "sat": 2.5
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/lamp_lens01_red_bright.txo"
+  },
   "lightsnake_01_1_pink_bright": {
     "source": "lightsnake_01_1_bright",
     "recipe": {
@@ -82,6 +1427,118 @@
     ],
     "file": "data/textures/world/derived/lightsnake_01_1_red_bright.txo"
   },
+  "paint_blue01": {
+    "source": "ship_metal_hull01",
+    "recipe": {
+      "tint": [
+        0.16,
+        0.3,
+        0.62
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/paint_blue01.txo"
+  },
+  "paint_cream01": {
+    "source": "ship_metal_hull01",
+    "recipe": {
+      "tint": [
+        0.9,
+        0.85,
+        0.72
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/paint_cream01.txo"
+  },
+  "paint_green01": {
+    "source": "ship_metal_hull01",
+    "recipe": {
+      "tint": [
+        0.13,
+        0.3,
+        0.2
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/paint_green01.txo"
+  },
+  "paint_red01": {
+    "source": "ship_metal_hull01",
+    "recipe": {
+      "tint": [
+        0.72,
+        0.12,
+        0.1
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/paint_red01.txo"
+  },
+  "paint_yellow01": {
+    "source": "ship_metal_hull01",
+    "recipe": {
+      "tint": [
+        0.9,
+        0.7,
+        0.16
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/paint_yellow01.txo"
+  },
+  "palm_bark02": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        814,
+        362,
+        32,
+        64
+      ]
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/palm_bark02.txo"
+  },
+  "palm_frond01_plant": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        750,
+        363,
+        32,
+        64
+      ],
+      "alpha_lum": [
+        0.04,
+        0.12
+      ],
+      "alpha_shape": "frond"
+    },
+    "size": [
+      32,
+      64
+    ],
+    "file": "data/textures/world/derived/palm_frond01_plant.txo"
+  },
   "panel_shop01_worn": {
     "source": "panel_shop01",
     "recipe": {
@@ -93,6 +1550,54 @@
       32
     ],
     "file": "data/textures/world/derived/panel_shop01_worn.txo"
+  },
+  "sign_nevada01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        848,
+        362,
+        128,
+        128
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/sign_nevada01.txo"
+  },
+  "sign_parking01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        936,
+        522,
+        64,
+        64
+      ]
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/sign_parking01.txo"
+  },
+  "sign_poker01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        196,
+        985,
+        128,
+        32
+      ]
+    },
+    "size": [
+      128,
+      32
+    ],
+    "file": "data/textures/world/derived/sign_poker01.txo"
   },
   "wall02_bleached": {
     "source": "wall02",
@@ -178,6 +1683,22 @@
       64
     ],
     "file": "data/textures/world/derived/wall_panel_red02.txo"
+  },
+  "water_pool01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_2",
+    "recipe": {
+      "crop": [
+        782,
+        2,
+        128,
+        128
+      ]
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/water_pool01.txo"
   },
   "window_04_cool_bright": {
     "source": "window_04_bright",

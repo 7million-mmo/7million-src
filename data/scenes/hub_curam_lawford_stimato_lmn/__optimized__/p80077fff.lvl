@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cctv_032' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 635.000000 -65.000000 0.000000 60.000000 {'objectID': 70112032, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}

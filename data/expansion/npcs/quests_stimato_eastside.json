@@ -1,0 +1,211 @@
+{
+ "sector_id": 100273,
+ "npcs": [
+  {
+   "oid": 62300054,
+   "name": "'Umberto 'Stitch' Piro",
+   "stable_id": 33237,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130042,
+    2130043
+   ],
+   "x": 918.4,
+   "y": 104.9,
+   "h": 290.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 983,
+    "hair": 480,
+    "legs_id": 2387,
+    "shirt_id": 2488,
+    "shoes_id": 2479,
+    "skin": 814
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300055,
+   "name": "Pasquale 'Junior' Verretti",
+   "stable_id": 33248,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130043,
+    2130047,
+    2130048
+   ],
+   "x": 1258.6,
+   "y": 80.0,
+   "h": 151.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1005,
+    "hair": 1573,
+    "legs_id": 2468,
+    "shirt_id": 2488,
+    "shoes_id": 2388,
+    "skin": 815
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300056,
+   "name": "Fiorella 'Fio' Franzetti",
+   "stable_id": 33243,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2130044,
+    2130045,
+    2130046
+   ],
+   "x": 1032.7,
+   "y": 91.8,
+   "h": 151.1,
+   "appearance": {
+    "body_type": 3,
+    "face": 773,
+    "hair": 1504,
+    "legs_id": 2383,
+    "shirt_id": 2369,
+    "shoes_id": 2484,
+    "skin": 760
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300057,
+   "name": "Widow 'Moe' Pavese",
+   "stable_id": 33250,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2130045,
+    2130046,
+    2131043
+   ],
+   "x": 1101.0,
+   "y": 231.0,
+   "h": 356.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 912,
+    "hair": 509,
+    "legs_id": 2383,
+    "shirt_id": 2446,
+    "shoes_id": 2484,
+    "skin": 753
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300058,
+   "name": "Bootleg' Lazlo",
+   "stable_id": 33239,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131044
+   ],
+   "x": 1112.8,
+   "y": 9.0,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "hair": 1568,
+    "legs_id": 2468,
+    "shirt_id": 2488,
+    "shoes_id": 2489,
+    "skin": 813
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300059,
+   "name": "Lizzie Creo",
+   "stable_id": 33245,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2131045
+   ],
+   "x": 1245.5,
+   "y": 81.3,
+   "h": 220.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 905,
+    "hair": 1479,
+    "legs_id": 2447,
+    "shirt_id": 2464,
+    "shoes_id": 2371,
+    "skin": 755
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300060,
+   "name": "Father Petrelli",
+   "stable_id": 33242,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131046
+   ],
+   "x": 1430.7,
+   "y": -27.7,
+   "h": 3.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 974,
+    "hair": 1312,
+    "legs_id": 2367,
+    "shirt_id": 2488,
+    "shoes_id": 2372,
+    "skin": 809
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300061,
+   "name": "Sacco Franzetti",
+   "stable_id": 34630,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131048
+   ],
+   "x": 1018.2,
+   "y": 93.1,
+   "h": 215.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "hair": 1537,
+    "legs_id": 2468,
+    "shirt_id": 2467,
+    "shoes_id": 2372,
+    "skin": 817
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 60027301,
+   "quest_ids": [
+    2131047
+   ],
+   "_name": "betty (canonical scenes_meta NPC)"
+  },
+  {
+   "oid": 60027302,
+   "quest_ids": [
+    2130014,
+    2130015
+   ],
+   "_name": "mancini (canonical scenes_meta NPC)"
+  }
+ ]
+}

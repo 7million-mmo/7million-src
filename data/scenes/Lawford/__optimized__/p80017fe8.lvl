@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_target_junkshop_ld_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 81.500000 -1903.970000 0.000000 0.000000 {}
+Entity <env> 'dress_target_junkshop_ld_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 81.500000 -1906.870000 0.000000 0.000000 {}

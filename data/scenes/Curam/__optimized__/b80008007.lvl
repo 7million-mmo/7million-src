@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80008007' '' StaticModel 'data/scenes/Curam/__optimized__/collision_80008007.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Curam/__optimized__/static_80008007_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'gate_hub_dockside_2' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/outdoor/hub_gates/gate_road_566.ini' 67.000000 579.000000 0.000000 0.000000 {'objectID': 92132012, 'textId': 40316, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

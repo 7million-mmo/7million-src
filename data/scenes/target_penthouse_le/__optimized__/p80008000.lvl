@@ -1,0 +1,11 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cash_001' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_cash_register.ini' 43.200000 36.000000 2.400000 180.000000 {'objectID': 70207001, 'textId': 1006, 'miniGameType': 1, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_office_002' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_office_desk.ini' 18.400000 32.000000 0.000000 270.000000 {'objectID': 70207002, 'textId': 1007, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_bookshelf_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_bookshelf_books.ini' 14.500000 28.000000 0.000000 90.000000 {'objectID': 70207003, 'textId': 1002, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_filing_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_filing_cabinet.ini' 16.000000 37.200000 0.000000 0.000000 {'objectID': 70207004, 'textId': 1011, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_filing_005' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_filing_cabinet.ini' 17.200000 37.200000 0.000000 0.000000 {'objectID': 70207005, 'textId': 1011, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_fridge_006' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_fridge_2x1x5.ini' 36.700000 42.000000 0.000000 90.000000 {'objectID': 70207006, 'textId': 1124, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_strongbox_007' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_strongbox_1x1.ini' 46.800000 45.200000 0.000000 0.000000 {'objectID': 70207007, 'textId': 1035, 'miniGameType': 3, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}

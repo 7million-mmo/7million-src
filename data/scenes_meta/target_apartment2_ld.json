@@ -15,9 +15,9 @@
       "quest_ids": [
         2016100
       ],
-      "x": 0.0,
-      "y": 8.0,
-      "h": 318.6,
+      "x": 36.4,
+      "y": 20.6,
+      "h": 343.3,
       "appearance": {
         "body_type": 0,
         "face": 998,
@@ -36,9 +36,9 @@
       "title_stable_id": 7,
       "gender": "M",
       "quest_ids": [],
-      "x": 8.0,
-      "y": -4.0,
-      "h": 229.3,
+      "x": 33.8,
+      "y": 28.0,
+      "h": 0.7,
       "appearance": {
         "body_type": 0,
         "face": 961,
@@ -70,5 +70,9 @@
   ],
   "inbound_portals": [
     1040977
-  ]
+  ],
+  "interior": {
+    "built_by": "tools/expansion/interior_builder.py",
+    "plan": "data/expansion/interiors/target_apartment2_ld.json"
+  }
 }

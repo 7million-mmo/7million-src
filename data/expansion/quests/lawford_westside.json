@@ -1,0 +1,715 @@
+{
+ "_comment": "Lawford storyline (lawford_westside), chapter 8. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "hub_lawford_hk_stimato_ij",
+ "quests": [
+  {
+   "quest_id": 2120065,
+   "stable_id": 29224,
+   "_title": "Costume Ball",
+   "chain": "lawford_main",
+   "giver": 60040000,
+   "turn_in": 62200064,
+   "skill_required": 8,
+   "next_quest_id": 2120066,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100208,
+       "x": 15.0,
+       "y": -675.7,
+       "radius": 10,
+       "hint": "Palmview Pictures"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    },
+    {
+     "flag": 41301,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100274
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 727.5,
+       "y": -1402.9,
+       "radius": 10,
+       "hint": "Studio A"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reward_items": [
+    {
+     "stable_id": 28873,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 280
+  },
+  {
+   "quest_id": 2120066,
+   "stable_id": 33148,
+   "_title": "Charming Jonny Phoenix",
+   "chain": "lawford_main",
+   "giver": 62200064,
+   "turn_in": 62200065,
+   "skill_required": 8,
+   "next_quest_id": 2120067,
+   "cash_reward": 780,
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 280
+  },
+  {
+   "quest_id": 2120067,
+   "stable_id": 33163,
+   "_title": "Jonny Phoenix's Wishes",
+   "chain": "lawford_main",
+   "giver": 62200065,
+   "skill_required": 9,
+   "next_quest_id": 2120068,
+   "accept_items": [
+    {
+     "stable_id": 30389,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 33273,
+     "steps": [
+      {
+       "type": "escort",
+       "npc": 62200066,
+       "sector": 100274,
+       "x": 733.3,
+       "y": -1402.7,
+       "radius": 10.0
+      }
+     ]
+    },
+    {
+     "flag": 33274,
+     "steps": [
+      {
+       "type": "escort",
+       "npc": 62200067,
+       "sector": 100274,
+       "x": 733.3,
+       "y": -1402.7,
+       "radius": 10.0
+      }
+     ]
+    },
+    {
+     "flag": 33275,
+     "steps": [
+      {
+       "type": "escort",
+       "npc": 60027402,
+       "sector": 100274,
+       "x": 733.3,
+       "y": -1402.7,
+       "radius": 10.0
+      }
+     ]
+    },
+    {
+     "flag": 33276,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 723.3,
+       "y": -1412.7,
+       "radius": 10,
+       "hint": "Studio A"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1174.7,
+       "y": -1405.3,
+       "radius": 10,
+       "hint": "Hotel Grande"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1489.7,
+       "y": -1079.0,
+       "radius": 10,
+       "hint": "Bel Canto Opera House"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 310
+  },
+  {
+   "quest_id": 2120068,
+   "stable_id": 41320,
+   "_title": "Angel's Tip-Off",
+   "chain": "lawford_main",
+   "giver": 62200064,
+   "turn_in": 62200078,
+   "skill_required": 9,
+   "next_quest_id": 2120069,
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 310
+  },
+  {
+   "quest_id": 2120069,
+   "stable_id": 33157,
+   "_title": "Casino Schedule",
+   "chain": "lawford_main",
+   "giver": 62200078,
+   "skill_required": 9,
+   "next_quest_id": 2120078,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 765.8,
+       "y": -1729.2,
+       "radius": 10,
+       "hint": "'Twin Palms' Residence"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reward_items": [
+    {
+     "stable_id": 31773,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 310
+  },
+  {
+   "quest_id": 2120070,
+   "stable_id": 33137,
+   "_title": "Playing Paparazzi",
+   "chain": "lawford_westside_daily",
+   "giver": 62200068,
+   "skill_required": 9,
+   "prerequisites": [
+    2120066
+   ],
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 34160,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1168.7,
+       "y": -1405.3,
+       "radius": 10,
+       "hint": "Hotel Grande"
+      }
+     ]
+    },
+    {
+     "flag": 34161,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 732.1,
+       "y": -1394.7,
+       "radius": 10,
+       "hint": "Studio A"
+      }
+     ]
+    },
+    {
+     "flag": 34162,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1464.9,
+       "y": -1087.3,
+       "radius": 10,
+       "hint": "Bel Canto Opera House"
+      }
+     ]
+    },
+    {
+     "flag": 34163,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 875.9,
+       "y": -1199.1,
+       "radius": 10,
+       "hint": "Cupola's Residence"
+      }
+     ]
+    },
+    {
+     "flag": 34164,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 765.9,
+       "y": -1730.7,
+       "radius": 10,
+       "hint": "'Twin Palms' Residence"
+      }
+     ]
+    },
+    {
+     "flag": 34165,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 895.8,
+       "y": -1767.9,
+       "radius": 10,
+       "hint": "Shakey's Bar"
+      }
+     ]
+    },
+    {
+     "flag": 34166,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1335.7,
+       "y": -1356.7,
+       "radius": 10,
+       "hint": "'Bel Canto' Wine Bar"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120071,
+   "stable_id": 33138,
+   "_title": "Trashy Credentials",
+   "chain": "lawford_westside",
+   "giver": 62200068,
+   "skill_required": 9,
+   "prerequisites": [
+    2120066
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1150.7,
+       "y": -1405.3,
+       "radius": 10,
+       "hint": "Hotel Grande"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 895.8,
+       "y": -1783.9,
+       "radius": 10,
+       "hint": "Shakey's Bar"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 200
+  },
+  {
+   "quest_id": 2120072,
+   "stable_id": 33141,
+   "_title": "The Bugman's Test",
+   "chain": "lawford_westside",
+   "giver": 62200069,
+   "skill_required": 9,
+   "prerequisites": [
+    2120066
+   ],
+   "objectives": [
+    {
+     "flag": 34173,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 200
+  },
+  {
+   "quest_id": 2120073,
+   "stable_id": 33142,
+   "_title": "The Studio Tour",
+   "chain": "lawford_westside",
+   "giver": 62200070,
+   "skill_required": 8,
+   "prerequisites": [
+    2120065
+   ],
+   "objectives": [
+    {
+     "flag": 34174,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 743.1,
+       "y": -1393.4,
+       "radius": 10,
+       "hint": "Studio A"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 732.5,
+       "y": -1413.4,
+       "radius": 10,
+       "hint": "Studio A"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 876.8,
+       "y": -1199.5,
+       "radius": 10,
+       "hint": "Cupola's Residence"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 744.0,
+       "y": -1719.3,
+       "radius": 10,
+       "hint": "'Twin Palms' Residence"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1162.7,
+       "y": -1409.3,
+       "radius": 10,
+       "hint": "Hotel Grande"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1473.1,
+       "y": -1087.3,
+       "radius": 10,
+       "hint": "Bel Canto Opera House"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 894.1,
+       "y": -1770.0,
+       "radius": 10,
+       "hint": "Shakey's Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1519.5,
+       "y": -1476.5,
+       "radius": 10,
+       "hint": "SS Barbarossa"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 180
+  },
+  {
+   "quest_id": 2120074,
+   "stable_id": 33144,
+   "_title": "The Lost Script",
+   "chain": "lawford_westside",
+   "giver": 62200071,
+   "skill_required": 8,
+   "prerequisites": [
+    2120065
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 733.8,
+       "y": -1401.0,
+       "radius": 10,
+       "hint": "Studio A"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 878.9,
+       "y": -1166.4,
+       "radius": 10,
+       "hint": "Cupola's Residence"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1156.7,
+       "y": -1405.3,
+       "radius": 10,
+       "hint": "Hotel Grande"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 898.1,
+       "y": -1770.0,
+       "radius": 10,
+       "hint": "Shakey's Bar"
+      },
+      {
+       "type": "visit",
+       "sector": 100274,
+       "x": 1340.2,
+       "y": -1356.7,
+       "radius": 10,
+       "hint": "'Bel Canto' Wine Bar"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reward_items": [
+    {
+     "stable_id": 30349,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 180
+  },
+  {
+   "quest_id": 2120075,
+   "stable_id": 33154,
+   "_title": "Vote Me!",
+   "chain": "lawford_westside_hearts",
+   "giver": 62200070,
+   "skill_required": 9,
+   "prerequisites": [
+    2120073
+   ],
+   "is_repeatable": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 12
+      }
+     ]
+    }
+   ],
+   "cash_reward": 870,
+   "reputation_rewards": [
+    [
+     978,
+     55
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120076,
+   "stable_id": 30548,
+   "_title": "Movie Star",
+   "chain": "lawford_westside_hearts",
+   "giver": 62200072,
+   "skill_required": 8,
+   "prerequisites": [
+    2120065
+   ],
+   "is_repeatable": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 10
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 90
+  },
+  {
+   "quest_id": 2120077,
+   "stable_id": 30325,
+   "_title": "Paradise City's Next Top Model",
+   "chain": "lawford_westside_hearts",
+   "giver": 62200073,
+   "skill_required": 8,
+   "prerequisites": [
+    2120065
+   ],
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 780,
+   "reputation_rewards": [
+    [
+     978,
+     50
+    ]
+   ],
+   "skill_points_reward": 90
+  }
+ ]
+}

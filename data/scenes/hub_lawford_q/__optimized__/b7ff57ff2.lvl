@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_7ff57ff2' '' StaticModel 'data/scenes/hub_lawford_q/__optimized__/collision_7ff57ff2.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_lawford_q/__optimized__/static_7ff57ff2_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/hub_lawford_q/__optimized__/static_7ff57ff2_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}

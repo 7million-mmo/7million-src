@@ -1,0 +1,1573 @@
+{
+ "sector_id": 100132,
+ "npcs": [
+  {
+   "oid": 62100001,
+   "name": "Seamus 'James' Joyce",
+   "stable_id": 1334,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110001,
+    2110004,
+    2110039
+   ],
+   "x": -959.14,
+   "y": 825.45,
+   "h": 193.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 955,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100002,
+   "name": "Sister Diolaim",
+   "stable_id": 11691,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -972.11,
+   "y": 825.45,
+   "h": 193.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 764,
+    "skin": 752,
+    "hair": 473,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100003,
+   "name": "Kim 'Pixie' Gallagher",
+   "stable_id": 1333,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110001,
+    2110002,
+    2110003,
+    2110006
+   ],
+   "x": -1017.5,
+   "y": 859.48,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 869,
+    "skin": 753,
+    "hair": 465,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100004,
+   "name": "Conor",
+   "stable_id": 55006,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110047
+   ],
+   "x": -996.42,
+   "y": 843.28,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 994,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100005,
+   "name": "Booty's Outskirts Recruiter",
+   "stable_id": 54412,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110301
+   ],
+   "x": -1035.33,
+   "y": 865.97,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1007,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100006,
+   "name": "Wheezer Quinn",
+   "stable_id": 1335,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110004,
+    2110005
+   ],
+   "x": -1098.55,
+   "y": 801.14,
+   "h": 161.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1020,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100007,
+   "name": "Rosie 'Tapster' O'Connell",
+   "stable_id": 1337,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110005
+   ],
+   "x": -1004.53,
+   "y": 781.7,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 922,
+    "skin": 751,
+    "hair": 461,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100008,
+   "name": "Declan 'Legs' Murphy",
+   "stable_id": 1339,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110038
+   ],
+   "x": -1004.53,
+   "y": 784.94,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1051,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100009,
+   "name": "Padraig 'Scotty' McDougal",
+   "stable_id": 1336,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110006,
+    2110007,
+    2110008
+   ],
+   "x": -923.48,
+   "y": 752.53,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 957,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100010,
+   "name": "'Boosh' Brannigan",
+   "stable_id": 9392,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110008,
+    2110009,
+    2110010,
+    2110011
+   ],
+   "x": -957.52,
+   "y": 752.53,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 970,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100011,
+   "name": "Boosh's Cousin",
+   "stable_id": 8629,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110040
+   ],
+   "x": -947.79,
+   "y": 752.53,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 983,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100012,
+   "name": "Young Brannigan",
+   "stable_id": 18578,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110040,
+    2110041
+   ],
+   "x": -910.51,
+   "y": 652.05,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 996,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100013,
+   "name": "Barry 'Bruiser' Collins",
+   "stable_id": 1340,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110011,
+    2110012,
+    2110013
+   ],
+   "x": -797.04,
+   "y": 643.95,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1015,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100014,
+   "name": "Juliet Coogan",
+   "stable_id": 1346,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110025,
+    2110026
+   ],
+   "x": -759.75,
+   "y": 676.36,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 912,
+    "skin": 752,
+    "hair": 513,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100015,
+   "name": "Romeo Maguire",
+   "stable_id": 1345,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110025,
+    2110027,
+    2110028
+   ],
+   "x": -754.89,
+   "y": 567.78,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1040,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100016,
+   "name": "Sergeant Walker",
+   "stable_id": 7373,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110045
+   ],
+   "x": -741.92,
+   "y": 566.16,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1053,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100017,
+   "name": "Moira 'Blackfingers' Quinn",
+   "stable_id": 1348,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110013,
+    2110014,
+    2110015
+   ],
+   "x": -743.54,
+   "y": 595.33,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 848,
+    "skin": 755,
+    "hair": 463,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100018,
+   "name": "Susie 'Vicious'",
+   "stable_id": 1343,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110020,
+    2110021,
+    2110022
+   ],
+   "x": -960.76,
+   "y": 695.81,
+   "h": 274.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 860,
+    "skin": 756,
+    "hair": 509,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100019,
+   "name": "Mary 'Money' McLaren",
+   "stable_id": 1342,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110020,
+    2110021
+   ],
+   "x": -699.78,
+   "y": 682.84,
+   "h": 172.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 878,
+    "skin": 751,
+    "hair": 500,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100020,
+   "name": "Maria",
+   "stable_id": 18620,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110042
+   ],
+   "x": -704.64,
+   "y": 684.46,
+   "h": 172.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 890,
+    "skin": 752,
+    "hair": 505,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100021,
+   "name": "Benjamin 'Cain' Grim",
+   "stable_id": 18575,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110043
+   ],
+   "x": -707.88,
+   "y": 681.22,
+   "h": 172.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100022,
+   "name": "Janie 'Rotten'",
+   "stable_id": 1948,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110023,
+    2110024
+   ],
+   "x": -707.88,
+   "y": 707.15,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 914,
+    "skin": 754,
+    "hair": 1148,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100023,
+   "name": "Reggie Gray",
+   "stable_id": 1344,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110034,
+    2110035
+   ],
+   "x": -651.15,
+   "y": 699.05,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1042,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100024,
+   "name": "Ike the Bike",
+   "stable_id": 18625,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110044
+   ],
+   "x": -801.9,
+   "y": 686.08,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1055,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100025,
+   "name": "North-Side Gang Member",
+   "stable_id": 8902,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -779.21,
+   "y": 760.63,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 967,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100026,
+   "name": "North-Side Gang Member",
+   "stable_id": 8903,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -793.8,
+   "y": 643.95,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 868,
+    "skin": 752,
+    "hair": 473,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100027,
+   "name": "South-Side Gang Member",
+   "stable_id": 8894,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -759.75,
+   "y": 595.33,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 993,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100028,
+   "name": "Consuela",
+   "stable_id": 18621,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -1100.17,
+   "y": 806.0,
+   "h": 161.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 891,
+    "skin": 754,
+    "hair": 1150,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100029,
+   "name": "Teresita",
+   "stable_id": 18623,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -942.93,
+   "y": 665.01,
+   "h": 274.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 903,
+    "skin": 755,
+    "hair": 502,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100030,
+   "name": "Rosalia",
+   "stable_id": 18622,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -707.88,
+   "y": 699.05,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 915,
+    "skin": 756,
+    "hair": 469,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100031,
+   "name": "Abel Grim",
+   "stable_id": 18576,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -440.41,
+   "y": 407.34,
+   "h": 185.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1050,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100032,
+   "name": "Shirley 'Reborn' McLane",
+   "stable_id": 1356,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110037
+   ],
+   "x": -419.34,
+   "y": 407.34,
+   "h": 185.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 845,
+    "skin": 752,
+    "hair": 466,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100033,
+   "name": "Lucky Eddie",
+   "stable_id": 1354,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110029
+   ],
+   "x": -506.87,
+   "y": 355.49,
+   "h": 90.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100034,
+   "name": "Red O'Dare",
+   "stable_id": 1352,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110031,
+    2110032,
+    2110033
+   ],
+   "x": -455.0,
+   "y": 559.68,
+   "h": 97.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 982,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100035,
+   "name": "Ronnie Gray",
+   "stable_id": 1349,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110035,
+    2110036
+   ],
+   "x": -430.69,
+   "y": 447.86,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 995,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100036,
+   "name": "Pearse 'Bigmouth' Finegan",
+   "stable_id": 7361,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110030,
+    2110138
+   ],
+   "x": -461.49,
+   "y": 609.92,
+   "h": 260.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1008,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100037,
+   "name": "Albert 'Bumblebore'",
+   "stable_id": 1350,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110108
+   ],
+   "x": -534.43,
+   "y": 384.66,
+   "h": 274.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1027,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100038,
+   "name": "Shane 'No-Tooth' McGowan",
+   "stable_id": 1357,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110015,
+    2110016
+   ],
+   "x": -335.05,
+   "y": 447.86,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1039,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100039,
+   "name": "Fran 'Frankie' Skinner",
+   "stable_id": 7321,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110016,
+    2110101,
+    2110143
+   ],
+   "x": -109.72,
+   "y": 488.37,
+   "h": 213.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 935,
+    "skin": 753,
+    "hair": 504,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100040,
+   "name": "Fiona 'Moonshine' McCarthy",
+   "stable_id": 7320,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110120,
+    2110121,
+    2110122,
+    2110123
+   ],
+   "x": -114.59,
+   "y": 491.61,
+   "h": 213.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 847,
+    "skin": 754,
+    "hair": 1145,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100041,
+   "name": "Moonshine's Duellist",
+   "stable_id": 34604,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -129.18,
+   "y": 462.44,
+   "h": 213.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 971,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100042,
+   "name": "Robert 'Wheeler' Harris",
+   "stable_id": 7368,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110101,
+    2110102,
+    2110103,
+    2110105,
+    2110106,
+    2110107,
+    2110157
+   ],
+   "x": -169.7,
+   "y": 374.93,
+   "h": 228.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 984,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100043,
+   "name": "Lynda Lohan",
+   "stable_id": 7335,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110130,
+    2110131
+   ],
+   "x": -161.6,
+   "y": 387.9,
+   "h": 228.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 889,
+    "skin": 751,
+    "hair": 500,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100044,
+   "name": "Patrick 'Black Paddy' Mulligan",
+   "stable_id": 7358,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110103,
+    2110104
+   ],
+   "x": -12.46,
+   "y": 332.8,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1016,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100045,
+   "name": "Mr. Rogers",
+   "stable_id": 14530,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110106,
+    2110107
+   ],
+   "x": -228.06,
+   "y": 175.6,
+   "h": 90.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1028,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100046,
+   "name": "Donald 'Doc' O'Keefe",
+   "stable_id": 7311,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110159,
+    2110109,
+    2110110,
+    2110111,
+    2110201
+   ],
+   "x": -93.51,
+   "y": 284.18,
+   "h": 358.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1041,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100047,
+   "name": "Bobo's Manager",
+   "stable_id": 18627,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110156
+   ],
+   "x": -67.58,
+   "y": 280.94,
+   "h": 358.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1054,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100048,
+   "name": "Rorke O'Hara",
+   "stable_id": 7369,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110120
+   ],
+   "x": -156.73,
+   "y": 483.51,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 960,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100049,
+   "name": "[C] 'Fatty' Manning",
+   "stable_id": 22763,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110145
+   ],
+   "x": -159.97,
+   "y": 504.58,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 979,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100050,
+   "name": "Smash & Grab Sally",
+   "stable_id": 7376,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110132,
+    2110133
+   ],
+   "x": -172.94,
+   "y": 128.61,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 879,
+    "skin": 752,
+    "hair": 473,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100051,
+   "name": "Black Market Billy",
+   "stable_id": 11347,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110137
+   ],
+   "x": -172.94,
+   "y": 125.36,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1005,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100052,
+   "name": "Elisabeth 'Lucky Edi' Davis",
+   "stable_id": 11273,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110134,
+    2110135
+   ],
+   "x": 216.1,
+   "y": 460.82,
+   "h": 170.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 769,
+    "skin": 754,
+    "hair": 1150,
+    "shirt_id": 2382,
+    "legs_id": 2383,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100053,
+   "name": "Virtuous Vinnie",
+   "stable_id": 7382,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110136,
+    2110137
+   ],
+   "x": -59.47,
+   "y": 206.39,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1030,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100054,
+   "name": "'Truck' Morrison",
+   "stable_id": 7378,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110139,
+    2110140
+   ],
+   "x": 112.36,
+   "y": 410.59,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1043,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100055,
+   "name": "Posie' Simmons",
+   "stable_id": 7366,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110141
+   ],
+   "x": 65.35,
+   "y": 496.48,
+   "h": 5.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 762,
+    "skin": 751,
+    "hair": 461,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100056,
+   "name": "Jon 'Saturday Johnny' McLaughlin",
+   "stable_id": 13594,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110142
+   ],
+   "x": 183.68,
+   "y": 363.59,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100057,
+   "name": "Sammy Davis Senior",
+   "stable_id": 30307,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110144
+   ],
+   "x": 122.08,
+   "y": 486.75,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 981,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100058,
+   "name": "Anonymous Officer",
+   "stable_id": 18631,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110150,
+    2110151,
+    2110152,
+    2110153,
+    2110154,
+    2110155
+   ],
+   "x": -148.63,
+   "y": 209.63,
+   "h": 87.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 994,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100059,
+   "name": "Caitleen 'Cat' MacDermott",
+   "stable_id": 48687,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110158
+   ],
+   "x": -166.46,
+   "y": 256.63,
+   "h": 87.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 892,
+    "skin": 755,
+    "hair": 470,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100060,
+   "name": "Muirenn Margáil",
+   "stable_id": 27306,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -135.66,
+   "y": 433.27,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1020,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100061,
+   "name": "Megan Margáil",
+   "stable_id": 27337,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [],
+   "x": -44.88,
+   "y": 434.89,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 922,
+    "skin": 751,
+    "hair": 508,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100062,
+   "name": "Maire Margáil",
+   "stable_id": 27340,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -17.32,
+   "y": 319.83,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1051,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100063,
+   "name": "The Plaza Man",
+   "stable_id": 18624,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110154,
+    2110155
+   ],
+   "x": -288.04,
+   "y": 232.32,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 957,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100064,
+   "name": "Bobo",
+   "stable_id": 18626,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": 284.19,
+   "y": 519.16,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 970,
+    "skin": 811,
+    "hair": 521,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100065,
+   "name": "Dirty Dan",
+   "stable_id": 49065,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -54.61,
+   "y": 68.64,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 983,
+    "skin": 812,
+    "hair": 1137,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100066,
+   "name": "Booty's Market Recruiter",
+   "stable_id": 54410,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110302
+   ],
+   "x": 188.55,
+   "y": 387.9,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 996,
+    "skin": 813,
+    "hair": 493,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100067,
+   "name": "Guard",
+   "stable_id": 18648,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [],
+   "x": -116.21,
+   "y": 549.95,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1028,
+    "skin": 809,
+    "hair": 488,
+    "shirt_id": 2459,
+    "legs_id": 2387,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  }
+ ]
+}

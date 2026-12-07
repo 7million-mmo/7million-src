@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Mailbox <wos> 'wo_mailbox_001' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_mailbox_blue.ini' 794.832000 -20.397000 0.000000 270.910000 {'objectID': 70112001, 'textId': 42003}
+Container <wos> 'wo_dumpster_057' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' 757.000000 -62.400000 0.000000 180.000000 {'objectID': 70112057, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_078' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 769.000000 -17.000000 0.000000 90.000000 {'objectID': 70112078, 'textId': 1282}

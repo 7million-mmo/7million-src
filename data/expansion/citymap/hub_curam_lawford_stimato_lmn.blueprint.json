@@ -1,0 +1,6514 @@
+{
+ "schema": "7m.citymap.blueprint",
+ "version": 1,
+ "generated_by": "tools/expansion/citymap.py",
+ "hub": {
+  "key": "hubCentral",
+  "scene": "hub_curam_lawford_stimato_lmn",
+  "sector_id": 100287,
+  "hub_name_key": "hubNameCentral",
+  "display_name": "Central",
+  "world_bounds": {
+   "left": -45.0,
+   "top": 150.0,
+   "right": 1734.4,
+   "bottom": -1103.1
+  },
+  "image_size": [
+   994,
+   700
+  ],
+  "units_per_px": [
+   1.790141,
+   1.790143
+  ],
+  "explored_png": "data/textures/gui/CityMap/hub_curam_lawford_stimato_lmn_Explored.png",
+  "unknown_png": "data/textures/gui/CityMap/hub_curam_lawford_stimato_lmn_Unknown.png",
+  "explored_layout": "data/config/dialogs/hubs/hub_curam_lawford_stimato_lmnExplored_Layout.ini",
+  "overview_click_rects_px": [
+   [
+    608,
+    305,
+    13,
+    6
+   ],
+   [
+    591,
+    293,
+    17,
+    18
+   ],
+   [
+    538,
+    284,
+    53,
+    27
+   ],
+   [
+    437,
+    272,
+    5,
+    39
+   ],
+   [
+    442,
+    256,
+    96,
+    55
+   ],
+   [
+    462,
+    471,
+    99,
+    11
+   ],
+   [
+    437,
+    450,
+    124,
+    21
+   ],
+   [
+    437,
+    311,
+    209,
+    139
+   ]
+  ]
+ },
+ "pixel_convention": {
+  "origin": "top-left corner of the 994x700 hub image; +x right, +y down; pixel i spans [i,i+1)",
+  "px_to_world": "x = left + px*units_per_px[0]; y = top - py*units_per_px[1]",
+  "door_icon": "layout pos Vec(px,0,py) is the CENTRE of a 10x10 px icon in the same space",
+  "world": "Z-up, x east, y north, 1 unit ~ 0.45 m, chunks 80x80 (sm_common.encode_coords)",
+  "polygons": "world coords, counter-clockwise (y up), not closed (first != last)",
+  "heading": "Panda3D H in degrees: 0 faces +Y (north), 90 faces -X (west); facing = (-sin H, cos H)"
+ },
+ "classes": {
+  "png": "hub_curam_lawford_stimato_lmn.classes.png",
+  "palette": [
+   {
+    "id": 0,
+    "name": "outside",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "desc": "not owned by this hub (neighbour / off-map)"
+   },
+   {
+    "id": 1,
+    "name": "void",
+    "rgb": [
+     40,
+     0,
+     40
+    ],
+    "desc": "owned but black fog: beyond the world edge, no geometry"
+   },
+   {
+    "id": 2,
+    "name": "road",
+    "rgb": [
+     90,
+     90,
+     96
+    ],
+    "desc": "asphalt carriageway (markings folded in)"
+   },
+   {
+    "id": 3,
+    "name": "sidewalk",
+    "rgb": [
+     190,
+     186,
+     170
+    ],
+    "desc": "paved pedestrian strip / kerb next to roads"
+   },
+   {
+    "id": 4,
+    "name": "plaza",
+    "rgb": [
+     226,
+     196,
+     140
+    ],
+    "desc": "larger paved pedestrian area, courtyard, tiled square"
+   },
+   {
+    "id": 5,
+    "name": "parking",
+    "rgb": [
+     130,
+     130,
+     160
+    ],
+    "desc": "parking lot / paved yard (grey, striped)"
+   },
+   {
+    "id": 6,
+    "name": "building",
+    "rgb": [
+     200,
+     40,
+     40
+    ],
+    "desc": "roof = building footprint (see buildings[] for roof colour)"
+   },
+   {
+    "id": 7,
+    "name": "grass",
+    "rgb": [
+     90,
+     200,
+     60
+    ],
+    "desc": "lawn / park grass"
+   },
+   {
+    "id": 8,
+    "name": "trees",
+    "rgb": [
+     20,
+     110,
+     30
+    ],
+    "desc": "dense vegetation, tree canopy, hedges, jungle"
+   },
+   {
+    "id": 9,
+    "name": "sand",
+    "rgb": [
+     230,
+     170,
+     90
+    ],
+    "desc": "desert sand / dirt"
+   },
+   {
+    "id": 10,
+    "name": "rock",
+    "rgb": [
+     140,
+     80,
+     50
+    ],
+    "desc": "rock, cliff, rough desert scrub"
+   },
+   {
+    "id": 11,
+    "name": "water",
+    "rgb": [
+     20,
+     50,
+     160
+    ],
+    "desc": "deep water (river, sea, canal)"
+   },
+   {
+    "id": 12,
+    "name": "shallow_water",
+    "rgb": [
+     60,
+     170,
+     200
+    ],
+    "desc": "shallow / coastal water"
+   },
+   {
+    "id": 13,
+    "name": "beach",
+    "rgb": [
+     250,
+     230,
+     160
+    ],
+    "desc": "beach sand next to water"
+   },
+   {
+    "id": 14,
+    "name": "pool",
+    "rgb": [
+     0,
+     230,
+     255
+    ],
+    "desc": "swimming pool / fountain basin"
+   },
+   {
+    "id": 15,
+    "name": "sports",
+    "rgb": [
+     240,
+     120,
+     200
+    ],
+    "desc": "sports field / track / court"
+   },
+   {
+    "id": 16,
+    "name": "bridge",
+    "rgb": [
+     255,
+     255,
+     0
+    ],
+    "desc": "bridge / pier / boardwalk over water"
+   },
+   {
+    "id": 17,
+    "name": "unknown",
+    "rgb": [
+     255,
+     0,
+     255
+    ],
+    "desc": "unclassified"
+   },
+   {
+    "id": 18,
+    "name": "rail",
+    "rgb": [
+     255,
+     90,
+     0
+    ],
+    "desc": "elevated rail / viaduct (long straight dark strip)"
+   }
+  ],
+  "pixel_counts": {
+   "outside": 344293,
+   "void": 39091,
+   "road": 61339,
+   "sidewalk": 17539,
+   "plaza": 39351,
+   "parking": 40562,
+   "building": 52025,
+   "grass": 15542,
+   "trees": 57442,
+   "sand": 95,
+   "rock": 1648,
+   "water": 22634,
+   "shallow_water": 75,
+   "beach": 0,
+   "pool": 0,
+   "sports": 0,
+   "bridge": 400,
+   "unknown": 0,
+   "rail": 3764
+  },
+  "area_world": {
+   "void": 125271.3,
+   "road": 196567.4,
+   "sidewalk": 56205.6,
+   "plaza": 126104.5,
+   "parking": 129985.3,
+   "building": 166719.7,
+   "grass": 49806.0,
+   "trees": 184079.1,
+   "sand": 304.4,
+   "rock": 5281.2,
+   "water": 72533.1,
+   "shallow_water": 240.3,
+   "beach": 0.0,
+   "pool": 0.0,
+   "sports": 0.0,
+   "bridge": 1281.8,
+   "unknown": 0.0,
+   "rail": 12062.1
+  }
+ },
+ "ownership": {
+  "owned_px": 351601,
+  "geometry_px": 312510,
+  "owned_area": 1126743.3,
+  "bbox_px": [
+   207,
+   13,
+   831,
+   685
+  ],
+  "bbox_world": [
+   325.56,
+   -1076.25,
+   1442.61,
+   126.73
+  ],
+  "chunks": [
+   {
+    "cx": 5,
+    "cy": -14,
+    "code": "80057ff2",
+    "fraction": 0.09
+   },
+   {
+    "cx": 6,
+    "cy": -14,
+    "code": "80067ff2",
+    "fraction": 0.444
+   },
+   {
+    "cx": 7,
+    "cy": -14,
+    "code": "80077ff2",
+    "fraction": 0.447
+   },
+   {
+    "cx": 8,
+    "cy": -14,
+    "code": "80087ff2",
+    "fraction": 0.441
+   },
+   {
+    "cx": 9,
+    "cy": -14,
+    "code": "80097ff2",
+    "fraction": 0.451
+   },
+   {
+    "cx": 10,
+    "cy": -14,
+    "code": "800a7ff2",
+    "fraction": 0.447
+   },
+   {
+    "cx": 11,
+    "cy": -14,
+    "code": "800b7ff2",
+    "fraction": 0.439
+   },
+   {
+    "cx": 12,
+    "cy": -14,
+    "code": "800c7ff2",
+    "fraction": 0.143
+   },
+   {
+    "cx": 4,
+    "cy": -13,
+    "code": "80047ff3",
+    "fraction": 0.69
+   },
+   {
+    "cx": 5,
+    "cy": -13,
+    "code": "80057ff3",
+    "fraction": 0.799
+   },
+   {
+    "cx": 6,
+    "cy": -13,
+    "code": "80067ff3",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -13,
+    "code": "80077ff3",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -13,
+    "code": "80087ff3",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -13,
+    "code": "80097ff3",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": -13,
+    "code": "800a7ff3",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": -13,
+    "code": "800b7ff3",
+    "fraction": 0.991
+   },
+   {
+    "cx": 12,
+    "cy": -13,
+    "code": "800c7ff3",
+    "fraction": 0.361
+   },
+   {
+    "cx": 4,
+    "cy": -12,
+    "code": "80047ff4",
+    "fraction": 0.946
+   },
+   {
+    "cx": 5,
+    "cy": -12,
+    "code": "80057ff4",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -12,
+    "code": "80067ff4",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -12,
+    "code": "80077ff4",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -12,
+    "code": "80087ff4",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -12,
+    "code": "80097ff4",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": -12,
+    "code": "800a7ff4",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": -12,
+    "code": "800b7ff4",
+    "fraction": 0.991
+   },
+   {
+    "cx": 12,
+    "cy": -12,
+    "code": "800c7ff4",
+    "fraction": 0.583
+   },
+   {
+    "cx": 13,
+    "cy": -12,
+    "code": "800d7ff4",
+    "fraction": 0.338
+   },
+   {
+    "cx": 14,
+    "cy": -12,
+    "code": "800e7ff4",
+    "fraction": 0.33
+   },
+   {
+    "cx": 15,
+    "cy": -12,
+    "code": "800f7ff4",
+    "fraction": 0.338
+   },
+   {
+    "cx": 16,
+    "cy": -12,
+    "code": "80107ff4",
+    "fraction": 0.338
+   },
+   {
+    "cx": 17,
+    "cy": -12,
+    "code": "80117ff4",
+    "fraction": 0.329
+   },
+   {
+    "cx": 4,
+    "cy": -11,
+    "code": "80047ff5",
+    "fraction": 0.925
+   },
+   {
+    "cx": 5,
+    "cy": -11,
+    "code": "80057ff5",
+    "fraction": 0.969
+   },
+   {
+    "cx": 6,
+    "cy": -11,
+    "code": "80067ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 7,
+    "cy": -11,
+    "code": "80077ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 8,
+    "cy": -11,
+    "code": "80087ff5",
+    "fraction": 0.969
+   },
+   {
+    "cx": 9,
+    "cy": -11,
+    "code": "80097ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 10,
+    "cy": -11,
+    "code": "800a7ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 11,
+    "cy": -11,
+    "code": "800b7ff5",
+    "fraction": 0.969
+   },
+   {
+    "cx": 12,
+    "cy": -11,
+    "code": "800c7ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 13,
+    "cy": -11,
+    "code": "800d7ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 14,
+    "cy": -11,
+    "code": "800e7ff5",
+    "fraction": 0.969
+   },
+   {
+    "cx": 15,
+    "cy": -11,
+    "code": "800f7ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 16,
+    "cy": -11,
+    "code": "80107ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 17,
+    "cy": -11,
+    "code": "80117ff5",
+    "fraction": 0.991
+   },
+   {
+    "cx": 4,
+    "cy": -10,
+    "code": "80047ff6",
+    "fraction": 0.946
+   },
+   {
+    "cx": 5,
+    "cy": -10,
+    "code": "80057ff6",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -10,
+    "code": "80067ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -10,
+    "code": "80077ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -10,
+    "code": "80087ff6",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -10,
+    "code": "80097ff6",
+    "fraction": 0.816
+   },
+   {
+    "cx": 10,
+    "cy": -10,
+    "code": "800a7ff6",
+    "fraction": 0.617
+   },
+   {
+    "cx": 11,
+    "cy": -10,
+    "code": "800b7ff6",
+    "fraction": 0.609
+   },
+   {
+    "cx": 12,
+    "cy": -10,
+    "code": "800c7ff6",
+    "fraction": 0.957
+   },
+   {
+    "cx": 13,
+    "cy": -10,
+    "code": "800d7ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -10,
+    "code": "800e7ff6",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -10,
+    "code": "800f7ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -10,
+    "code": "80107ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 17,
+    "cy": -10,
+    "code": "80117ff6",
+    "fraction": 1.014
+   },
+   {
+    "cx": 18,
+    "cy": -10,
+    "code": "80127ff6",
+    "fraction": 0.003
+   },
+   {
+    "cx": 4,
+    "cy": -9,
+    "code": "80047ff7",
+    "fraction": 0.946
+   },
+   {
+    "cx": 5,
+    "cy": -9,
+    "code": "80057ff7",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -9,
+    "code": "80067ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -9,
+    "code": "80077ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -9,
+    "code": "80087ff7",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -9,
+    "code": "80097ff7",
+    "fraction": 0.197
+   },
+   {
+    "cx": 12,
+    "cy": -9,
+    "code": "800c7ff7",
+    "fraction": 0.537
+   },
+   {
+    "cx": 13,
+    "cy": -9,
+    "code": "800d7ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -9,
+    "code": "800e7ff7",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -9,
+    "code": "800f7ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -9,
+    "code": "80107ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 17,
+    "cy": -9,
+    "code": "80117ff7",
+    "fraction": 1.014
+   },
+   {
+    "cx": 18,
+    "cy": -9,
+    "code": "80127ff7",
+    "fraction": 0.001
+   },
+   {
+    "cx": 4,
+    "cy": -8,
+    "code": "80047ff8",
+    "fraction": 0.925
+   },
+   {
+    "cx": 5,
+    "cy": -8,
+    "code": "80057ff8",
+    "fraction": 0.969
+   },
+   {
+    "cx": 6,
+    "cy": -8,
+    "code": "80067ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 7,
+    "cy": -8,
+    "code": "80077ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 8,
+    "cy": -8,
+    "code": "80087ff8",
+    "fraction": 0.969
+   },
+   {
+    "cx": 9,
+    "cy": -8,
+    "code": "80097ff8",
+    "fraction": 0.164
+   },
+   {
+    "cx": 12,
+    "cy": -8,
+    "code": "800c7ff8",
+    "fraction": 0.491
+   },
+   {
+    "cx": 13,
+    "cy": -8,
+    "code": "800d7ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 14,
+    "cy": -8,
+    "code": "800e7ff8",
+    "fraction": 0.969
+   },
+   {
+    "cx": 15,
+    "cy": -8,
+    "code": "800f7ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 16,
+    "cy": -8,
+    "code": "80107ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 17,
+    "cy": -8,
+    "code": "80117ff8",
+    "fraction": 0.991
+   },
+   {
+    "cx": 18,
+    "cy": -8,
+    "code": "80127ff8",
+    "fraction": 0.002
+   },
+   {
+    "cx": 4,
+    "cy": -7,
+    "code": "80047ff9",
+    "fraction": 0.944
+   },
+   {
+    "cx": 5,
+    "cy": -7,
+    "code": "80057ff9",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -7,
+    "code": "80067ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -7,
+    "code": "80077ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -7,
+    "code": "80087ff9",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -7,
+    "code": "80097ff9",
+    "fraction": 0.137
+   },
+   {
+    "cx": 12,
+    "cy": -7,
+    "code": "800c7ff9",
+    "fraction": 0.564
+   },
+   {
+    "cx": 13,
+    "cy": -7,
+    "code": "800d7ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -7,
+    "code": "800e7ff9",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -7,
+    "code": "800f7ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -7,
+    "code": "80107ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 17,
+    "cy": -7,
+    "code": "80117ff9",
+    "fraction": 1.014
+   },
+   {
+    "cx": 18,
+    "cy": -7,
+    "code": "80127ff9",
+    "fraction": 0.001
+   },
+   {
+    "cx": 4,
+    "cy": -6,
+    "code": "80047ffa",
+    "fraction": 0.942
+   },
+   {
+    "cx": 5,
+    "cy": -6,
+    "code": "80057ffa",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -6,
+    "code": "80067ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -6,
+    "code": "80077ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -6,
+    "code": "80087ffa",
+    "fraction": 0.871
+   },
+   {
+    "cx": 12,
+    "cy": -6,
+    "code": "800c7ffa",
+    "fraction": 0.604
+   },
+   {
+    "cx": 13,
+    "cy": -6,
+    "code": "800d7ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -6,
+    "code": "800e7ffa",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -6,
+    "code": "800f7ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -6,
+    "code": "80107ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 17,
+    "cy": -6,
+    "code": "80117ffa",
+    "fraction": 1.014
+   },
+   {
+    "cx": 18,
+    "cy": -6,
+    "code": "80127ffa",
+    "fraction": 0.006
+   },
+   {
+    "cx": 4,
+    "cy": -5,
+    "code": "80047ffb",
+    "fraction": 0.924
+   },
+   {
+    "cx": 5,
+    "cy": -5,
+    "code": "80057ffb",
+    "fraction": 0.969
+   },
+   {
+    "cx": 6,
+    "cy": -5,
+    "code": "80067ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 7,
+    "cy": -5,
+    "code": "80077ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 8,
+    "cy": -5,
+    "code": "80087ffb",
+    "fraction": 0.929
+   },
+   {
+    "cx": 9,
+    "cy": -5,
+    "code": "80097ffb",
+    "fraction": 0.148
+   },
+   {
+    "cx": 10,
+    "cy": -5,
+    "code": "800a7ffb",
+    "fraction": 0.013
+   },
+   {
+    "cx": 11,
+    "cy": -5,
+    "code": "800b7ffb",
+    "fraction": 0.017
+   },
+   {
+    "cx": 12,
+    "cy": -5,
+    "code": "800c7ffb",
+    "fraction": 0.713
+   },
+   {
+    "cx": 13,
+    "cy": -5,
+    "code": "800d7ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 14,
+    "cy": -5,
+    "code": "800e7ffb",
+    "fraction": 0.969
+   },
+   {
+    "cx": 15,
+    "cy": -5,
+    "code": "800f7ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 16,
+    "cy": -5,
+    "code": "80107ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 17,
+    "cy": -5,
+    "code": "80117ffb",
+    "fraction": 0.991
+   },
+   {
+    "cx": 18,
+    "cy": -5,
+    "code": "80127ffb",
+    "fraction": 0.004
+   },
+   {
+    "cx": 4,
+    "cy": -4,
+    "code": "80047ffc",
+    "fraction": 0.946
+   },
+   {
+    "cx": 5,
+    "cy": -4,
+    "code": "80057ffc",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -4,
+    "code": "80067ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -4,
+    "code": "80077ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -4,
+    "code": "80087ffc",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -4,
+    "code": "80097ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": -4,
+    "code": "800a7ffc",
+    "fraction": 0.879
+   },
+   {
+    "cx": 11,
+    "cy": -4,
+    "code": "800b7ffc",
+    "fraction": 0.949
+   },
+   {
+    "cx": 12,
+    "cy": -4,
+    "code": "800c7ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 13,
+    "cy": -4,
+    "code": "800d7ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -4,
+    "code": "800e7ffc",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -4,
+    "code": "800f7ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -4,
+    "code": "80107ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 17,
+    "cy": -4,
+    "code": "80117ffc",
+    "fraction": 1.014
+   },
+   {
+    "cx": 18,
+    "cy": -4,
+    "code": "80127ffc",
+    "fraction": 0.008
+   },
+   {
+    "cx": 4,
+    "cy": -3,
+    "code": "80047ffd",
+    "fraction": 0.62
+   },
+   {
+    "cx": 5,
+    "cy": -3,
+    "code": "80057ffd",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -3,
+    "code": "80067ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -3,
+    "code": "80077ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -3,
+    "code": "80087ffd",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -3,
+    "code": "80097ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": -3,
+    "code": "800a7ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": -3,
+    "code": "800b7ffd",
+    "fraction": 0.991
+   },
+   {
+    "cx": 12,
+    "cy": -3,
+    "code": "800c7ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 13,
+    "cy": -3,
+    "code": "800d7ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -3,
+    "code": "800e7ffd",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -3,
+    "code": "800f7ffd",
+    "fraction": 1.014
+   },
+   {
+    "cx": 16,
+    "cy": -3,
+    "code": "80107ffd",
+    "fraction": 0.968
+   },
+   {
+    "cx": 17,
+    "cy": -3,
+    "code": "80117ffd",
+    "fraction": 0.94
+   },
+   {
+    "cx": 18,
+    "cy": -3,
+    "code": "80127ffd",
+    "fraction": 0.018
+   },
+   {
+    "cx": 4,
+    "cy": -2,
+    "code": "80047ffe",
+    "fraction": 0.15
+   },
+   {
+    "cx": 5,
+    "cy": -2,
+    "code": "80057ffe",
+    "fraction": 0.991
+   },
+   {
+    "cx": 6,
+    "cy": -2,
+    "code": "80067ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": -2,
+    "code": "80077ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": -2,
+    "code": "80087ffe",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": -2,
+    "code": "80097ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": -2,
+    "code": "800a7ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": -2,
+    "code": "800b7ffe",
+    "fraction": 0.991
+   },
+   {
+    "cx": 12,
+    "cy": -2,
+    "code": "800c7ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 13,
+    "cy": -2,
+    "code": "800d7ffe",
+    "fraction": 1.014
+   },
+   {
+    "cx": 14,
+    "cy": -2,
+    "code": "800e7ffe",
+    "fraction": 0.991
+   },
+   {
+    "cx": 15,
+    "cy": -2,
+    "code": "800f7ffe",
+    "fraction": 0.655
+   },
+   {
+    "cx": 16,
+    "cy": -2,
+    "code": "80107ffe",
+    "fraction": 0.089
+   },
+   {
+    "cx": 4,
+    "cy": -1,
+    "code": "80047fff",
+    "fraction": 0.134
+   },
+   {
+    "cx": 5,
+    "cy": -1,
+    "code": "80057fff",
+    "fraction": 0.967
+   },
+   {
+    "cx": 6,
+    "cy": -1,
+    "code": "80067fff",
+    "fraction": 0.991
+   },
+   {
+    "cx": 7,
+    "cy": -1,
+    "code": "80077fff",
+    "fraction": 0.991
+   },
+   {
+    "cx": 8,
+    "cy": -1,
+    "code": "80087fff",
+    "fraction": 0.969
+   },
+   {
+    "cx": 9,
+    "cy": -1,
+    "code": "80097fff",
+    "fraction": 0.991
+   },
+   {
+    "cx": 10,
+    "cy": -1,
+    "code": "800a7fff",
+    "fraction": 0.951
+   },
+   {
+    "cx": 11,
+    "cy": -1,
+    "code": "800b7fff",
+    "fraction": 0.723
+   },
+   {
+    "cx": 12,
+    "cy": -1,
+    "code": "800c7fff",
+    "fraction": 0.744
+   },
+   {
+    "cx": 13,
+    "cy": -1,
+    "code": "800d7fff",
+    "fraction": 0.738
+   },
+   {
+    "cx": 14,
+    "cy": -1,
+    "code": "800e7fff",
+    "fraction": 0.332
+   },
+   {
+    "cx": 15,
+    "cy": -1,
+    "code": "800f7fff",
+    "fraction": 0.046
+   },
+   {
+    "cx": 5,
+    "cy": 0,
+    "code": "80058000",
+    "fraction": 0.776
+   },
+   {
+    "cx": 6,
+    "cy": 0,
+    "code": "80068000",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 0,
+    "code": "80078000",
+    "fraction": 1.014
+   },
+   {
+    "cx": 8,
+    "cy": 0,
+    "code": "80088000",
+    "fraction": 0.991
+   },
+   {
+    "cx": 9,
+    "cy": 0,
+    "code": "80098000",
+    "fraction": 1.014
+   },
+   {
+    "cx": 10,
+    "cy": 0,
+    "code": "800a8000",
+    "fraction": 0.834
+   },
+   {
+    "cx": 5,
+    "cy": 1,
+    "code": "80058001",
+    "fraction": 0.359
+   },
+   {
+    "cx": 6,
+    "cy": 1,
+    "code": "80068001",
+    "fraction": 0.57
+   },
+   {
+    "cx": 7,
+    "cy": 1,
+    "code": "80078001",
+    "fraction": 0.564
+   },
+   {
+    "cx": 8,
+    "cy": 1,
+    "code": "80088001",
+    "fraction": 0.556
+   },
+   {
+    "cx": 9,
+    "cy": 1,
+    "code": "80098001",
+    "fraction": 0.563
+   },
+   {
+    "cx": 10,
+    "cy": 1,
+    "code": "800a8001",
+    "fraction": 0.467
+   }
+  ]
+ },
+ "buildings": {
+  "file": "hub_curam_lawford_stimato_lmn.buildings.json",
+  "count": 100,
+  "by_roof_class": {
+   "dark_grey": 87,
+   "brown": 8,
+   "grey": 3,
+   "red": 1,
+   "terracotta": 1
+  },
+  "total_footprint": 166720.0
+ },
+ "roads": {
+  "nodes": [
+   {
+    "id": 0,
+    "x": 832.17,
+    "y": 95.85,
+    "px": [
+     490.0,
+     30.2
+    ],
+    "degree": 1
+   },
+   {
+    "id": 1,
+    "x": 797.26,
+    "y": 73.02,
+    "px": [
+     470.5,
+     43.0
+    ],
+    "degree": 3
+   },
+   {
+    "id": 2,
+    "x": 777.57,
+    "y": 71.68,
+    "px": [
+     459.5,
+     43.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 3,
+    "x": 845.6,
+    "y": -22.75,
+    "px": [
+     497.5,
+     96.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 4,
+    "x": 1026.4,
+    "y": -24.54,
+    "px": [
+     598.5,
+     97.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 5,
+    "x": 1038.93,
+    "y": -24.54,
+    "px": [
+     605.5,
+     97.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 6,
+    "x": 687.81,
+    "y": -43.72,
+    "px": [
+     409.4,
+     108.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 7,
+    "x": 491.15,
+    "y": -43.78,
+    "px": [
+     299.5,
+     108.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 8,
+    "x": 622.85,
+    "y": -45.25,
+    "px": [
+     373.1,
+     109.1
+    ],
+    "degree": 4
+   },
+   {
+    "id": 9,
+    "x": 779.36,
+    "y": -43.78,
+    "px": [
+     460.5,
+     108.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 10,
+    "x": 902.88,
+    "y": -43.78,
+    "px": [
+     529.5,
+     108.2
+    ],
+    "degree": 1
+   },
+   {
+    "id": 11,
+    "x": 845.6,
+    "y": -47.81,
+    "px": [
+     497.5,
+     110.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 12,
+    "x": 682.69,
+    "y": -69.29,
+    "px": [
+     406.5,
+     122.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 13,
+    "x": 944.43,
+    "y": -85.7,
+    "px": [
+     552.7,
+     131.7
+    ],
+    "degree": 4
+   },
+   {
+    "id": 14,
+    "x": 987.17,
+    "y": -90.7,
+    "px": [
+     576.6,
+     134.5
+    ],
+    "degree": 4
+   },
+   {
+    "id": 15,
+    "x": 1151.71,
+    "y": -78.24,
+    "px": [
+     668.5,
+     127.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 16,
+    "x": 779.36,
+    "y": -81.82,
+    "px": [
+     460.5,
+     129.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 17,
+    "x": 1151.2,
+    "y": -94.61,
+    "px": [
+     668.2,
+     136.6
+    ],
+    "degree": 1
+   },
+   {
+    "id": 18,
+    "x": 912.01,
+    "y": -103.31,
+    "px": [
+     534.6,
+     141.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 19,
+    "x": 1098.0,
+    "y": -119.42,
+    "px": [
+     638.5,
+     150.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 20,
+    "x": 483.39,
+    "y": -125.98,
+    "px": [
+     295.2,
+     154.2
+    ],
+    "degree": 1
+   },
+   {
+    "id": 21,
+    "x": 624.07,
+    "y": -130.16,
+    "px": [
+     373.8,
+     156.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 22,
+    "x": 744.15,
+    "y": -128.96,
+    "px": [
+     440.8,
+     155.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 23,
+    "x": 834.85,
+    "y": -131.95,
+    "px": [
+     491.5,
+     157.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 24,
+    "x": 546.71,
+    "y": -167.08,
+    "px": [
+     330.5,
+     177.1
+    ],
+    "degree": 3
+   },
+   {
+    "id": 25,
+    "x": 421.33,
+    "y": -157.01,
+    "px": [
+     260.5,
+     171.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 26,
+    "x": 972.02,
+    "y": -160.59,
+    "px": [
+     568.1,
+     173.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 27,
+    "x": 740.49,
+    "y": -170.31,
+    "px": [
+     438.8,
+     178.9
+    ],
+    "degree": 3
+   },
+   {
+    "id": 28,
+    "x": 809.79,
+    "y": -176.7,
+    "px": [
+     477.5,
+     182.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 29,
+    "x": 1382.64,
+    "y": -176.7,
+    "px": [
+     797.5,
+     182.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 30,
+    "x": 1425.6,
+    "y": -180.28,
+    "px": [
+     821.5,
+     184.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 31,
+    "x": 1033.56,
+    "y": -183.86,
+    "px": [
+     602.5,
+     186.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 32,
+    "x": 1067.57,
+    "y": -183.86,
+    "px": [
+     621.5,
+     186.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 33,
+    "x": 1085.47,
+    "y": -185.65,
+    "px": [
+     631.5,
+     187.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 34,
+    "x": 421.33,
+    "y": -192.81,
+    "px": [
+     260.5,
+     191.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 35,
+    "x": 624.21,
+    "y": -213.1,
+    "px": [
+     373.8,
+     202.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 36,
+    "x": 881.4,
+    "y": -214.29,
+    "px": [
+     517.5,
+     203.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 37,
+    "x": 684.48,
+    "y": -221.45,
+    "px": [
+     407.5,
+     207.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 38,
+    "x": 1128.44,
+    "y": -227.72,
+    "px": [
+     655.5,
+     211.0
+    ],
+    "degree": 4
+   },
+   {
+    "id": 39,
+    "x": 1019.84,
+    "y": -229.21,
+    "px": [
+     594.8,
+     211.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 40,
+    "x": 455.34,
+    "y": -247.86,
+    "px": [
+     279.5,
+     222.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 41,
+    "x": 623.62,
+    "y": -246.52,
+    "px": [
+     373.5,
+     221.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 42,
+    "x": 337.2,
+    "y": -250.1,
+    "px": [
+     213.5,
+     223.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 43,
+    "x": 512.63,
+    "y": -252.33,
+    "px": [
+     311.5,
+     224.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 44,
+    "x": 1312.82,
+    "y": -268.0,
+    "px": [
+     758.5,
+     233.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 45,
+    "x": 1259.12,
+    "y": -282.32,
+    "px": [
+     728.5,
+     241.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 46,
+    "x": 1203.62,
+    "y": -284.11,
+    "px": [
+     697.5,
+     242.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 47,
+    "x": 1285.97,
+    "y": -284.11,
+    "px": [
+     743.5,
+     242.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 48,
+    "x": 333.61,
+    "y": -353.93,
+    "px": [
+     211.5,
+     281.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 49,
+    "x": 405.22,
+    "y": -357.51,
+    "px": [
+     251.5,
+     283.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 50,
+    "x": 1017.45,
+    "y": -395.1,
+    "px": [
+     593.5,
+     304.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 51,
+    "x": 1128.88,
+    "y": -405.84,
+    "px": [
+     655.8,
+     310.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 52,
+    "x": 1416.2,
+    "y": -405.84,
+    "px": [
+     816.2,
+     310.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 53,
+    "x": 591.4,
+    "y": -454.17,
+    "px": [
+     355.5,
+     337.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 54,
+    "x": 510.39,
+    "y": -464.91,
+    "px": [
+     310.2,
+     343.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 55,
+    "x": 571.7,
+    "y": -464.91,
+    "px": [
+     344.5,
+     343.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 56,
+    "x": 569.91,
+    "y": -488.19,
+    "px": [
+     343.5,
+     356.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 57,
+    "x": 630.78,
+    "y": -489.98,
+    "px": [
+     377.5,
+     357.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 58,
+    "x": 513.52,
+    "y": -493.85,
+    "px": [
+     312.0,
+     359.7
+    ],
+    "degree": 3
+   },
+   {
+    "id": 59,
+    "x": 720.29,
+    "y": -502.51,
+    "px": [
+     427.5,
+     364.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 60,
+    "x": 630.78,
+    "y": -506.09,
+    "px": [
+     377.5,
+     366.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 61,
+    "x": 1038.93,
+    "y": -513.25,
+    "px": [
+     605.5,
+     370.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 62,
+    "x": 549.97,
+    "y": -542.66,
+    "px": [
+     332.4,
+     386.9
+    ],
+    "degree": 4
+   },
+   {
+    "id": 63,
+    "x": 497.32,
+    "y": -559.3,
+    "px": [
+     302.9,
+     396.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 64,
+    "x": 491.51,
+    "y": -667.48,
+    "px": [
+     299.7,
+     456.7
+    ],
+    "degree": 5
+   },
+   {
+    "id": 65,
+    "x": 1038.93,
+    "y": -634.98,
+    "px": [
+     605.5,
+     438.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 66,
+    "x": 645.1,
+    "y": -738.81,
+    "px": [
+     385.5,
+     496.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 67,
+    "x": 1415.22,
+    "y": -765.66,
+    "px": [
+     815.7,
+     511.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 68,
+    "x": 1128.88,
+    "y": -767.45,
+    "px": [
+     655.8,
+     512.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 69,
+    "x": 695.22,
+    "y": -812.2,
+    "px": [
+     413.5,
+     537.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 70,
+    "x": 709.54,
+    "y": -822.94,
+    "px": [
+     421.5,
+     543.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 71,
+    "x": 720.29,
+    "y": -828.31,
+    "px": [
+     427.5,
+     546.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 72,
+    "x": 457.13,
+    "y": -839.05,
+    "px": [
+     280.5,
+     552.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 73,
+    "x": 515.44,
+    "y": -848.77,
+    "px": [
+     313.1,
+     557.9
+    ],
+    "degree": 4
+   },
+   {
+    "id": 74,
+    "x": 612.28,
+    "y": -849.79,
+    "px": [
+     367.2,
+     558.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 75,
+    "x": 911.83,
+    "y": -862.33,
+    "px": [
+     534.5,
+     565.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 76,
+    "x": 412.38,
+    "y": -864.12,
+    "px": [
+     255.5,
+     566.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 77,
+    "x": 441.02,
+    "y": -871.28,
+    "px": [
+     271.5,
+     570.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 78,
+    "x": 1414.86,
+    "y": -882.02,
+    "px": [
+     815.5,
+     576.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 79,
+    "x": 1128.44,
+    "y": -885.6,
+    "px": [
+     655.5,
+     578.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 80,
+    "x": 1043.11,
+    "y": -889.18,
+    "px": [
+     607.8,
+     580.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 81,
+    "x": 940.47,
+    "y": -899.92,
+    "px": [
+     550.5,
+     586.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 82,
+    "x": 976.28,
+    "y": -928.56,
+    "px": [
+     570.5,
+     602.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 83,
+    "x": 512.63,
+    "y": -959.35,
+    "px": [
+     311.5,
+     619.7
+    ],
+    "degree": 3
+   },
+   {
+    "id": 84,
+    "x": 634.36,
+    "y": -964.36,
+    "px": [
+     379.5,
+     622.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 85,
+    "x": 802.63,
+    "y": -964.36,
+    "px": [
+     473.5,
+     622.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 86,
+    "x": 694.03,
+    "y": -966.75,
+    "px": [
+     412.8,
+     623.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 87,
+    "x": 635.43,
+    "y": -990.86,
+    "px": [
+     380.1,
+     637.3
+    ],
+    "degree": 1
+   },
+   {
+    "id": 88,
+    "x": 654.05,
+    "y": -989.43,
+    "px": [
+     390.5,
+     636.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 89,
+    "x": 797.26,
+    "y": -994.8,
+    "px": [
+     470.5,
+     639.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 90,
+    "x": 632.57,
+    "y": -1023.44,
+    "px": [
+     378.5,
+     655.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 91,
+    "x": 693.43,
+    "y": -1038.91,
+    "px": [
+     412.5,
+     664.1
+    ],
+    "degree": 4
+   },
+   {
+    "id": 92,
+    "x": 906.46,
+    "y": -1032.39,
+    "px": [
+     531.5,
+     660.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 93,
+    "x": 530.53,
+    "y": -1041.34,
+    "px": [
+     321.5,
+     665.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 94,
+    "x": 902.88,
+    "y": -1064.61,
+    "px": [
+     529.5,
+     678.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 95,
+    "x": 528.74,
+    "y": -1066.4,
+    "px": [
+     320.5,
+     679.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 96,
+    "x": 473.25,
+    "y": -1068.19,
+    "px": [
+     289.5,
+     680.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 97,
+    "x": 589.6,
+    "y": -1068.19,
+    "px": [
+     354.5,
+     680.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 98,
+    "x": 688.06,
+    "y": -1069.53,
+    "px": [
+     409.5,
+     681.2
+    ],
+    "degree": 3
+   }
+  ],
+  "edges": [
+   {
+    "id": 0,
+    "a": 0,
+    "b": 1,
+    "length": 58.2,
+    "width_median": 20.08,
+    "width_min": 11.32,
+    "width_max": 25.82,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      836.64,
+      91.82,
+      12.91
+     ],
+     [
+      840.22,
+      79.29,
+      20.88
+     ],
+     [
+      840.22,
+      75.71,
+      25.32
+     ],
+     [
+      836.64,
+      73.92,
+      25.82
+     ],
+     [
+      799.05,
+      73.92,
+      20.88
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "a": 7,
+    "b": 8,
+    "length": 350.71,
+    "width_median": 20.88,
+    "width_min": 17.9,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.04,
+    "points": [
+     [
+      491.15,
+      -42.44,
+      28.64
+     ],
+     [
+      491.15,
+      64.97,
+      18.26
+     ],
+     [
+      500.1,
+      73.92,
+      21.48
+     ],
+     [
+      609.3,
+      73.92,
+      21.48
+     ],
+     [
+      616.46,
+      68.55,
+      20.25
+     ],
+     [
+      621.83,
+      59.6,
+      21.48
+     ],
+     [
+      623.62,
+      -42.44,
+      33.01
+     ]
+    ]
+   },
+   {
+    "id": 2,
+    "a": 6,
+    "b": 2,
+    "length": 190.84,
+    "width_median": 18.26,
+    "width_min": 17.9,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      695.22,
+      -40.65,
+      27.96
+     ],
+     [
+      695.22,
+      66.76,
+      17.9
+     ],
+     [
+      698.8,
+      72.13,
+      25.06
+     ],
+     [
+      775.78,
+      72.13,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 3,
+    "a": 1,
+    "b": 2,
+    "length": 16.11,
+    "width_median": 23.33,
+    "width_min": 21.48,
+    "width_max": 26.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      795.47,
+      72.13,
+      21.78
+     ],
+     [
+      779.36,
+      72.13,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 4,
+    "a": 1,
+    "b": 3,
+    "length": 136.15,
+    "width_median": 10.74,
+    "width_min": 7.16,
+    "width_max": 22.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      797.26,
+      72.13,
+      22.64
+     ],
+     [
+      802.63,
+      36.33,
+      14.32
+     ],
+     [
+      802.63,
+      -19.17,
+      14.32
+     ],
+     [
+      806.21,
+      -22.75,
+      10.74
+     ],
+     [
+      845.6,
+      -22.75,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 5,
+    "a": 2,
+    "b": 9,
+    "length": 112.79,
+    "width_median": 21.48,
+    "width_min": 21.48,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      777.57,
+      70.34,
+      28.64
+     ],
+     [
+      779.36,
+      -42.44,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 6,
+    "a": 4,
+    "b": 5,
+    "length": 12.53,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 10.74,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      1026.4,
+      -24.54,
+      10.74
+     ],
+     [
+      1038.93,
+      -24.54,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 7,
+    "a": 6,
+    "b": 9,
+    "length": 83.06,
+    "width_median": 20.25,
+    "width_min": 10.74,
+    "width_max": 25.82,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      695.22,
+      -42.44,
+      25.32
+     ],
+     [
+      707.75,
+      -46.02,
+      22.64
+     ],
+     [
+      734.61,
+      -47.81,
+      20.25
+     ],
+     [
+      777.57,
+      -44.23,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 8,
+    "a": 7,
+    "b": 40,
+    "length": 232.85,
+    "width_median": 17.9,
+    "width_min": 17.9,
+    "width_max": 28.87,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      489.36,
+      -44.23,
+      25.06
+     ],
+     [
+      480.41,
+      -44.23,
+      22.64
+     ],
+     [
+      476.83,
+      -47.81,
+      21.48
+     ],
+     [
+      457.13,
+      -47.81,
+      21.78
+     ],
+     [
+      455.34,
+      -51.39,
+      25.82
+     ],
+     [
+      455.34,
+      -246.52,
+      28.87
+     ]
+    ]
+   },
+   {
+    "id": 9,
+    "a": 7,
+    "b": 8,
+    "length": 127.11,
+    "width_median": 18.26,
+    "width_min": 17.9,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.11,
+    "points": [
+     [
+      492.94,
+      -44.23,
+      25.06
+     ],
+     [
+      620.04,
+      -46.02,
+      33.01
+     ]
+    ]
+   },
+   {
+    "id": 10,
+    "a": 8,
+    "b": 6,
+    "length": 55.52,
+    "width_median": 18.77,
+    "width_min": 17.9,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.31,
+    "points": [
+     [
+      625.41,
+      -44.23,
+      33.01
+     ],
+     [
+      680.9,
+      -46.02,
+      22.64
+     ]
+    ]
+   },
+   {
+    "id": 11,
+    "a": 8,
+    "b": 21,
+    "length": 80.58,
+    "width_median": 21.48,
+    "width_min": 21.48,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.17,
+    "points": [
+     [
+      621.83,
+      -47.81,
+      33.01
+     ],
+     [
+      623.62,
+      -128.37,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 12,
+    "a": 9,
+    "b": 11,
+    "length": 64.55,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      781.15,
+      -44.23,
+      25.06
+     ],
+     [
+      845.6,
+      -47.81,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 13,
+    "a": 10,
+    "b": 38,
+    "length": 396.68,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 45.85,
+    "bridge": false,
+    "parking_fraction": 0.06,
+    "points": [
+     [
+      904.67,
+      -44.23,
+      24.02
+     ],
+     [
+      1035.35,
+      -44.23,
+      14.32
+     ],
+     [
+      1063.99,
+      -47.81,
+      17.9
+     ],
+     [
+      1098.0,
+      -47.81,
+      14.32
+     ],
+     [
+      1112.33,
+      -44.23,
+      14.32
+     ],
+     [
+      1121.28,
+      -47.81,
+      18.26
+     ],
+     [
+      1126.65,
+      -56.76,
+      18.26
+     ],
+     [
+      1128.44,
+      -225.03,
+      45.85
+     ]
+    ]
+   },
+   {
+    "id": 14,
+    "a": 12,
+    "b": 22,
+    "length": 106.69,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      682.69,
+      -69.29,
+      14.32
+     ],
+     [
+      686.27,
+      -72.87,
+      21.48
+     ],
+     [
+      689.85,
+      -117.63,
+      21.48
+     ],
+     [
+      702.38,
+      -121.21,
+      17.9
+     ],
+     [
+      734.61,
+      -121.21,
+      14.32
+     ],
+     [
+      743.56,
+      -128.37,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 15,
+    "a": 13,
+    "b": 14,
+    "length": 47.49,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 20.88,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      951.21,
+      -71.08,
+      17.9
+     ],
+     [
+      963.74,
+      -67.5,
+      10.74
+     ],
+     [
+      981.65,
+      -67.5,
+      10.74
+     ],
+     [
+      992.39,
+      -69.29,
+      14.32
+     ],
+     [
+      994.18,
+      -74.66,
+      19.28
+     ]
+    ]
+   },
+   {
+    "id": 16,
+    "a": 13,
+    "b": 18,
+    "length": 124.45,
+    "width_median": 14.32,
+    "width_min": 14.32,
+    "width_max": 35.8,
+    "bridge": false,
+    "parking_fraction": 0.23,
+    "points": [
+     [
+      947.63,
+      -72.87,
+      21.48
+     ],
+     [
+      944.05,
+      -69.29,
+      14.32
+     ],
+     [
+      881.4,
+      -69.29,
+      14.32
+     ],
+     [
+      879.61,
+      -92.56,
+      17.9
+     ],
+     [
+      888.56,
+      -105.1,
+      32.22
+     ],
+     [
+      906.46,
+      -106.89,
+      33.01
+     ]
+    ]
+   },
+   {
+    "id": 17,
+    "a": 14,
+    "b": 19,
+    "length": 145.15,
+    "width_median": 14.76,
+    "width_min": 10.74,
+    "width_max": 21.48,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      997.76,
+      -76.45,
+      20.25
+     ],
+     [
+      1015.66,
+      -74.66,
+      14.32
+     ],
+     [
+      1021.03,
+      -71.08,
+      17.9
+     ],
+     [
+      1031.77,
+      -71.08,
+      17.9
+     ],
+     [
+      1037.14,
+      -74.66,
+      14.32
+     ],
+     [
+      1053.25,
+      -74.66,
+      14.76
+     ],
+     [
+      1058.62,
+      -71.08,
+      17.9
+     ],
+     [
+      1085.47,
+      -71.08,
+      17.9
+     ],
+     [
+      1098.0,
+      -81.82,
+      17.9
+     ],
+     [
+      1098.0,
+      -119.42,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 18,
+    "a": 15,
+    "b": 17,
+    "length": 14.19,
+    "width_median": 18.77,
+    "width_min": 10.74,
+    "width_max": 21.48,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      1151.71,
+      -78.24,
+      10.74
+     ],
+     [
+      1155.29,
+      -81.82,
+      18.26
+     ],
+     [
+      1153.5,
+      -90.77,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 19,
+    "a": 16,
+    "b": 22,
+    "length": 76.01,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 29.52,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      779.36,
+      -81.82,
+      14.32
+     ],
+     [
+      781.15,
+      -119.42,
+      17.9
+     ],
+     [
+      766.83,
+      -128.37,
+      28.64
+     ],
+     [
+      745.35,
+      -128.37,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 20,
+    "a": 13,
+    "b": 18,
+    "length": 16.5,
+    "width_median": 11.03,
+    "width_min": 7.16,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      933.31,
+      -96.14,
+      7.16
+     ],
+     [
+      917.2,
+      -99.72,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 21,
+    "a": 13,
+    "b": 14,
+    "length": 19.5,
+    "width_median": 14.32,
+    "width_min": 7.16,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      958.37,
+      -92.56,
+      8.01
+     ],
+     [
+      961.95,
+      -97.93,
+      14.32
+     ],
+     [
+      974.49,
+      -101.52,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 22,
+    "a": 14,
+    "b": 26,
+    "length": 55.89,
+    "width_median": 11.32,
+    "width_min": 10.74,
+    "width_max": 18.26,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      976.28,
+      -101.52,
+      17.9
+     ],
+     [
+      978.07,
+      -139.11,
+      10.74
+     ],
+     [
+      974.49,
+      -157.01,
+      18.26
+     ]
+    ]
+   },
+   {
+    "id": 23,
+    "a": 18,
+    "b": 26,
+    "length": 105.32,
+    "width_median": 22.75,
+    "width_min": 10.74,
+    "width_max": 32.42,
+    "bridge": false,
+    "parking_fraction": 0.02,
+    "points": [
+     [
+      908.25,
+      -106.89,
+      32.42
+     ],
+     [
+      918.99,
+      -117.63,
+      10.74
+     ],
+     [
+      918.99,
+      -153.43,
+      10.74
+     ],
+     [
+      924.36,
+      -160.59,
+      21.48
+     ],
+     [
+      935.1,
+      -164.17,
+      28.64
+     ],
+     [
+      969.11,
+      -162.38,
+      25.32
+     ]
+    ]
+   },
+   {
+    "id": 24,
+    "a": 20,
+    "b": 24,
+    "length": 57.4,
+    "width_median": 10.74,
+    "width_min": 8.01,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      485.78,
+      -128.37,
+      17.9
+     ],
+     [
+      521.58,
+      -130.16,
+      10.74
+     ],
+     [
+      535.9,
+      -146.27,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 25,
+    "a": 21,
+    "b": 35,
+    "length": 138.43,
+    "width_median": 18.26,
+    "width_min": 10.74,
+    "width_max": 30.8,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      625.41,
+      -130.16,
+      28.64
+     ],
+     [
+      646.89,
+      -130.16,
+      17.9
+     ],
+     [
+      654.05,
+      -133.74,
+      22.64
+     ],
+     [
+      657.63,
+      -140.9,
+      19.28
+     ],
+     [
+      659.42,
+      -160.59,
+      10.74
+     ],
+     [
+      659.42,
+      -174.91,
+      17.9
+     ],
+     [
+      655.84,
+      -182.07,
+      17.9
+     ],
+     [
+      655.84,
+      -208.92,
+      22.64
+     ],
+     [
+      646.89,
+      -214.29,
+      21.78
+     ],
+     [
+      625.41,
+      -212.5,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 26,
+    "a": 21,
+    "b": 35,
+    "length": 80.55,
+    "width_median": 21.48,
+    "width_min": 21.48,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      623.62,
+      -131.95,
+      25.06
+     ],
+     [
+      623.62,
+      -212.5,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 27,
+    "a": 22,
+    "b": 27,
+    "length": 37.63,
+    "width_median": 28.64,
+    "width_min": 28.64,
+    "width_max": 29.52,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      743.56,
+      -130.16,
+      28.87
+     ],
+     [
+      741.77,
+      -167.75,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 28,
+    "a": 23,
+    "b": 41,
+    "length": 323.71,
+    "width_median": 17.9,
+    "width_min": 17.9,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      834.85,
+      -131.95,
+      17.9
+     ],
+     [
+      836.64,
+      -223.24,
+      22.64
+     ],
+     [
+      834.85,
+      -239.36,
+      21.78
+     ],
+     [
+      824.11,
+      -250.1,
+      20.88
+     ],
+     [
+      636.15,
+      -250.1,
+      17.9
+     ],
+     [
+      623.62,
+      -246.52,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 29,
+    "a": 24,
+    "b": 24,
+    "length": 58.66,
+    "width_median": 14.54,
+    "width_min": 8.01,
+    "width_max": 32.22,
+    "bridge": false,
+    "parking_fraction": 0.19,
+    "points": [
+     [
+      530.53,
+      -153.43,
+      17.9
+     ],
+     [
+      526.95,
+      -162.38,
+      15.19
+     ],
+     [
+      519.79,
+      -165.96,
+      14.32
+     ],
+     [
+      516.21,
+      -173.12,
+      21.48
+     ],
+     [
+      537.69,
+      -198.18,
+      32.22
+     ]
+    ]
+   },
+   {
+    "id": 30,
+    "a": 25,
+    "b": 34,
+    "length": 35.8,
+    "width_median": 16.01,
+    "width_min": 10.74,
+    "width_max": 22.93,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      421.33,
+      -157.01,
+      10.74
+     ],
+     [
+      421.33,
+      -192.81,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 31,
+    "a": 26,
+    "b": 31,
+    "length": 70.49,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 25.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      970.9,
+      -164.17,
+      25.32
+     ],
+     [
+      976.28,
+      -169.54,
+      16.01
+     ],
+     [
+      987.02,
+      -169.54,
+      10.74
+     ],
+     [
+      995.97,
+      -180.28,
+      21.48
+     ],
+     [
+      1006.71,
+      -183.86,
+      14.32
+     ],
+     [
+      1033.56,
+      -183.86,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 32,
+    "a": 27,
+    "b": 28,
+    "length": 68.74,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 28.87,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      743.56,
+      -169.54,
+      28.87
+     ],
+     [
+      752.51,
+      -176.7,
+      16.01
+     ],
+     [
+      809.79,
+      -176.7,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 33,
+    "a": 27,
+    "b": 37,
+    "length": 97.68,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 21.48,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      738.19,
+      -173.12,
+      21.48
+     ],
+     [
+      734.61,
+      -182.07,
+      14.32
+     ],
+     [
+      734.61,
+      -219.66,
+      17.9
+     ],
+     [
+      709.54,
+      -223.24,
+      17.9
+     ],
+     [
+      684.48,
+      -221.45,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 34,
+    "a": 29,
+    "b": 30,
+    "length": 44.29,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      1382.64,
+      -176.7,
+      25.06
+     ],
+     [
+      1389.8,
+      -176.7,
+      25.06
+     ],
+     [
+      1400.54,
+      -182.07,
+      17.9
+     ],
+     [
+      1425.6,
+      -180.28,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 35,
+    "a": 32,
+    "b": 33,
+    "length": 17.99,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 10.74,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      1067.57,
+      -183.86,
+      10.74
+     ],
+     [
+      1085.47,
+      -185.65,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 36,
+    "a": 35,
+    "b": 41,
+    "length": 32.23,
+    "width_median": 21.48,
+    "width_min": 21.48,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      623.62,
+      -214.29,
+      25.06
+     ],
+     [
+      623.62,
+      -246.52,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 37,
+    "a": 36,
+    "b": 39,
+    "length": 142.94,
+    "width_median": 35.8,
+    "width_min": 17.9,
+    "width_max": 42.96,
+    "bridge": false,
+    "parking_fraction": 0.91,
+    "points": [
+     [
+      881.4,
+      -214.29,
+      17.9
+     ],
+     [
+      888.56,
+      -212.5,
+      18.26
+     ],
+     [
+      893.93,
+      -217.87,
+      27.27
+     ],
+     [
+      915.41,
+      -225.03,
+      35.8
+     ],
+     [
+      1015.66,
+      -225.03,
+      35.8
+     ],
+     [
+      1019.24,
+      -228.62,
+      42.96
+     ]
+    ]
+   },
+   {
+    "id": 38,
+    "a": 38,
+    "b": 39,
+    "length": 106.22,
+    "width_median": 35.8,
+    "width_min": 35.8,
+    "width_max": 46.68,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1126.65,
+      -226.83,
+      46.68
+     ],
+     [
+      1031.77,
+      -225.03,
+      35.8
+     ],
+     [
+      1021.03,
+      -228.62,
+      42.96
+     ]
+    ]
+   },
+   {
+    "id": 39,
+    "a": 38,
+    "b": 52,
+    "length": 453.45,
+    "width_median": 35.98,
+    "width_min": 32.22,
+    "width_max": 51.64,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1130.23,
+      -228.62,
+      51.64
+     ],
+     [
+      1140.97,
+      -225.03,
+      36.51
+     ],
+     [
+      1386.22,
+      -225.03,
+      39.38
+     ],
+     [
+      1402.33,
+      -228.62,
+      37.38
+     ],
+     [
+      1411.28,
+      -239.36,
+      36.86
+     ],
+     [
+      1413.07,
+      -255.47,
+      35.8
+     ],
+     [
+      1418.44,
+      -266.21,
+      39.38
+     ],
+     [
+      1414.86,
+      -309.17,
+      39.55
+     ],
+     [
+      1418.44,
+      -350.34,
+      39.38
+     ],
+     [
+      1416.65,
+      -404.05,
+      42.96
+     ]
+    ]
+   },
+   {
+    "id": 40,
+    "a": 38,
+    "b": 51,
+    "length": 173.64,
+    "width_median": 39.38,
+    "width_min": 33.97,
+    "width_max": 51.64,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1128.44,
+      -230.41,
+      51.64
+     ],
+     [
+      1128.44,
+      -404.05,
+      42.96
+     ]
+    ]
+   },
+   {
+    "id": 41,
+    "a": 39,
+    "b": 50,
+    "length": 166.02,
+    "width_median": 39.38,
+    "width_min": 32.22,
+    "width_max": 51.26,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1019.24,
+      -230.41,
+      46.54
+     ],
+     [
+      1022.82,
+      -266.21,
+      39.38
+     ],
+     [
+      1022.82,
+      -310.96,
+      39.38
+     ],
+     [
+      1019.24,
+      -316.33,
+      39.38
+     ],
+     [
+      1017.45,
+      -339.6,
+      35.98
+     ],
+     [
+      1017.45,
+      -395.1,
+      32.22
+     ]
+    ]
+   },
+   {
+    "id": 42,
+    "a": 40,
+    "b": 42,
+    "length": 116.36,
+    "width_median": 18.77,
+    "width_min": 17.9,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      453.55,
+      -248.31,
+      25.06
+     ],
+     [
+      337.2,
+      -250.1,
+      21.48
+     ]
+    ]
+   },
+   {
+    "id": 43,
+    "a": 40,
+    "b": 43,
+    "length": 53.83,
+    "width_median": 21.48,
+    "width_min": 17.9,
+    "width_max": 25.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      457.13,
+      -248.31,
+      25.32
+     ],
+     [
+      510.84,
+      -251.89,
+      21.48
+     ]
+    ]
+   },
+   {
+    "id": 44,
+    "a": 41,
+    "b": 43,
+    "length": 109.99,
+    "width_median": 18.26,
+    "width_min": 17.9,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      623.62,
+      -246.52,
+      28.64
+     ],
+     [
+      605.72,
+      -251.89,
+      21.78
+     ],
+     [
+      514.42,
+      -251.89,
+      21.48
+     ]
+    ]
+   },
+   {
+    "id": 45,
+    "a": 43,
+    "b": 54,
+    "length": 209.51,
+    "width_median": 18.26,
+    "width_min": 17.9,
+    "width_max": 27.96,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      512.63,
+      -253.68,
+      25.06
+     ],
+     [
+      514.42,
+      -307.38,
+      21.48
+     ],
+     [
+      510.84,
+      -463.12,
+      25.06
+     ]
+    ]
+   },
+   {
+    "id": 46,
+    "a": 44,
+    "b": 46,
+    "length": 401.83,
+    "width_median": 25.32,
+    "width_min": 10.74,
+    "width_max": 46.68,
+    "bridge": false,
+    "parking_fraction": 0.35,
+    "points": [
+     [
+      1312.82,
+      -268.0,
+      10.74
+     ],
+     [
+      1328.93,
+      -269.79,
+      10.74
+     ],
+     [
+      1343.25,
+      -284.11,
+      28.64
+     ],
+     [
+      1364.74,
+      -284.11,
+      32.22
+     ],
+     [
+      1364.74,
+      -341.39,
+      28.64
+     ],
+     [
+      1334.3,
+      -361.09,
+      41.75
+     ],
+     [
+      1302.08,
+      -359.3,
+      14.32
+     ],
+     [
+      1291.34,
+      -370.04,
+      25.06
+     ],
+     [
+      1251.96,
+      -370.04,
+      21.78
+     ],
+     [
+      1244.8,
+      -359.3,
+      14.32
+     ],
+     [
+      1225.1,
+      -361.09,
+      20.88
+     ],
+     [
+      1189.3,
+      -352.14,
+      46.68
+     ],
+     [
+      1178.56,
+      -337.81,
+      25.32
+     ],
+     [
+      1178.56,
+      -289.48,
+      25.32
+     ],
+     [
+      1187.51,
+      -282.32,
+      38.56
+     ],
+     [
+      1203.62,
+      -284.11,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 47,
+    "a": 45,
+    "b": 47,
+    "length": 26.91,
+    "width_median": 32.12,
+    "width_min": 28.64,
+    "width_max": 33.97,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1259.12,
+      -282.32,
+      29.52
+     ],
+     [
+      1285.97,
+      -284.11,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 48,
+    "a": 48,
+    "b": 49,
+    "length": 73.12,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      333.61,
+      -353.93,
+      17.9
+     ],
+     [
+      342.57,
+      -359.3,
+      12.91
+     ],
+     [
+      405.22,
+      -357.51,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 49,
+    "a": 51,
+    "b": 52,
+    "length": 284.63,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 46.54,
+    "bridge": false,
+    "parking_fraction": 0.16,
+    "points": [
+     [
+      1130.23,
+      -405.84,
+      46.54
+     ],
+     [
+      1414.86,
+      -405.84,
+      46.54
+     ]
+    ]
+   },
+   {
+    "id": 50,
+    "a": 51,
+    "b": 68,
+    "length": 359.28,
+    "width_median": 39.38,
+    "width_min": 32.42,
+    "width_max": 42.96,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1128.44,
+      -407.63,
+      42.96
+     ],
+     [
+      1126.65,
+      -420.16,
+      39.38
+     ],
+     [
+      1130.23,
+      -450.59,
+      39.38
+     ],
+     [
+      1132.02,
+      -649.3,
+      35.8
+     ],
+     [
+      1130.23,
+      -692.26,
+      35.8
+     ],
+     [
+      1126.65,
+      -699.42,
+      39.38
+     ],
+     [
+      1128.44,
+      -765.66,
+      39.55
+     ]
+    ]
+   },
+   {
+    "id": 51,
+    "a": 52,
+    "b": 67,
+    "length": 356.24,
+    "width_median": 42.96,
+    "width_min": 39.38,
+    "width_max": 42.96,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1416.65,
+      -407.63,
+      42.96
+     ],
+     [
+      1416.65,
+      -763.87,
+      42.96
+     ]
+    ]
+   },
+   {
+    "id": 52,
+    "a": 53,
+    "b": 55,
+    "length": 22.44,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 15.19,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      591.4,
+      -454.17,
+      11.32
+     ],
+     [
+      571.7,
+      -464.91,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 53,
+    "a": 54,
+    "b": 64,
+    "length": 447.33,
+    "width_median": 21.48,
+    "width_min": 17.9,
+    "width_max": 30.38,
+    "bridge": false,
+    "parking_fraction": 0.04,
+    "points": [
+     [
+      509.05,
+      -464.91,
+      28.64
+     ],
+     [
+      374.79,
+      -464.91,
+      22.64
+     ],
+     [
+      360.47,
+      -472.07,
+      21.48
+     ],
+     [
+      356.89,
+      -482.82,
+      17.9
+     ],
+     [
+      356.89,
+      -631.4,
+      17.9
+     ],
+     [
+      360.47,
+      -647.51,
+      21.48
+     ],
+     [
+      356.89,
+      -663.62,
+      22.93
+     ],
+     [
+      358.68,
+      -731.65,
+      21.48
+     ],
+     [
+      364.05,
+      -738.81,
+      22.64
+     ],
+     [
+      369.42,
+      -740.6,
+      22.64
+     ],
+     [
+      390.9,
+      -740.6,
+      30.38
+     ]
+    ]
+   },
+   {
+    "id": 54,
+    "a": 54,
+    "b": 58,
+    "length": 25.32,
+    "width_median": 25.06,
+    "width_min": 21.78,
+    "width_max": 27.27,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      510.84,
+      -466.7,
+      25.32
+     ],
+     [
+      514.42,
+      -491.77,
+      27.27
+     ]
+    ]
+   },
+   {
+    "id": 55,
+    "a": 56,
+    "b": 62,
+    "length": 55.99,
+    "width_median": 10.74,
+    "width_min": 3.58,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      569.91,
+      -488.19,
+      10.74
+     ],
+     [
+      562.75,
+      -491.77,
+      10.74
+     ],
+     [
+      566.33,
+      -515.04,
+      14.76
+     ],
+     [
+      562.75,
+      -520.41,
+      10.74
+     ],
+     [
+      560.96,
+      -538.31,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 56,
+    "a": 57,
+    "b": 60,
+    "length": 16.11,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 10.74,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      630.78,
+      -489.98,
+      10.74
+     ],
+     [
+      630.78,
+      -506.09,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 57,
+    "a": 58,
+    "b": 62,
+    "length": 66.85,
+    "width_median": 17.9,
+    "width_min": 14.32,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.16,
+    "points": [
+     [
+      516.21,
+      -493.56,
+      26.06
+     ],
+     [
+      537.69,
+      -497.14,
+      17.9
+     ],
+     [
+      543.06,
+      -541.89,
+      33.01
+     ]
+    ]
+   },
+   {
+    "id": 58,
+    "a": 58,
+    "b": 63,
+    "length": 83.43,
+    "width_median": 20.88,
+    "width_min": 3.58,
+    "width_max": 57.28,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      510.84,
+      -495.35,
+      21.48
+     ],
+     [
+      489.36,
+      -497.14,
+      22.64
+     ],
+     [
+      478.62,
+      -506.09,
+      17.9
+     ],
+     [
+      483.99,
+      -520.41,
+      3.58
+     ],
+     [
+      483.99,
+      -531.15,
+      19.28
+     ],
+     [
+      491.15,
+      -541.89,
+      39.38
+     ],
+     [
+      491.15,
+      -550.84,
+      57.28
+     ]
+    ]
+   },
+   {
+    "id": 59,
+    "a": 59,
+    "b": 80,
+    "length": 633.46,
+    "width_median": 21.48,
+    "width_min": 14.32,
+    "width_max": 68.03,
+    "bridge": false,
+    "parking_fraction": 0.3,
+    "points": [
+     [
+      720.29,
+      -502.51,
+      14.32
+     ],
+     [
+      722.08,
+      -532.94,
+      21.48
+     ],
+     [
+      718.5,
+      -541.89,
+      14.32
+     ],
+     [
+      718.5,
+      -563.37,
+      14.32
+     ],
+     [
+      722.08,
+      -592.01,
+      21.48
+     ],
+     [
+      723.87,
+      -706.58,
+      21.78
+     ],
+     [
+      727.45,
+      -717.32,
+      22.93
+     ],
+     [
+      763.25,
+      -754.92,
+      17.9
+     ],
+     [
+      779.36,
+      -758.5,
+      17.9
+     ],
+     [
+      895.72,
+      -758.5,
+      14.32
+     ],
+     [
+      901.09,
+      -762.08,
+      18.26
+     ],
+     [
+      933.31,
+      -762.08,
+      21.48
+     ],
+     [
+      960.16,
+      -767.45,
+      35.98
+     ],
+     [
+      976.28,
+      -763.87,
+      48.7
+     ],
+     [
+      983.44,
+      -769.24,
+      52.13
+     ],
+     [
+      999.55,
+      -772.82,
+      57.28
+     ],
+     [
+      1006.71,
+      -783.56,
+      59.05
+     ],
+     [
+      1013.87,
+      -805.04,
+      45.29
+     ],
+     [
+      1013.87,
+      -813.99,
+      49.74
+     ],
+     [
+      1024.61,
+      -830.1,
+      40.82
+     ],
+     [
+      1028.19,
+      -862.33,
+      30.59
+     ],
+     [
+      1033.56,
+      -867.7,
+      27.27
+     ],
+     [
+      1038.93,
+      -887.39,
+      35.26
+     ]
+    ]
+   },
+   {
+    "id": 60,
+    "a": 61,
+    "b": 65,
+    "length": 121.73,
+    "width_median": 28.64,
+    "width_min": 21.48,
+    "width_max": 28.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      1038.93,
+      -513.25,
+      28.64
+     ],
+     [
+      1038.93,
+      -634.98,
+      28.64
+     ]
+    ]
+   },
+   {
+    "id": 61,
+    "a": 62,
+    "b": 64,
+    "length": 30.15,
+    "width_median": 17.9,
+    "width_min": 10.74,
+    "width_max": 28.87,
+    "bridge": false,
+    "parking_fraction": 0.4,
+    "points": [
+     [
+      557.38,
+      -543.68,
+      25.06
+     ],
+     [
+      562.75,
+      -549.05,
+      14.32
+     ],
+     [
+      562.75,
+      -556.21,
+      10.74
+     ],
+     [
+      571.7,
+      -568.74,
+      28.87
+     ]
+    ]
+   },
+   {
+    "id": 62,
+    "a": 62,
+    "b": 63,
+    "length": 23.96,
+    "width_median": 32.32,
+    "width_min": 32.02,
+    "width_max": 33.97,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      537.69,
+      -545.47,
+      32.02
+     ],
+     [
+      528.74,
+      -549.05,
+      32.42
+     ],
+     [
+      514.42,
+      -549.05,
+      32.22
+     ]
+    ]
+   },
+   {
+    "id": 63,
+    "a": 63,
+    "b": 64,
+    "length": 62.69,
+    "width_median": 107.97,
+    "width_min": 79.09,
+    "width_max": 153.95,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      491.15,
+      -572.32,
+      79.09
+     ],
+     [
+      489.36,
+      -634.98,
+      153.95
+     ]
+    ]
+   },
+   {
+    "id": 64,
+    "a": 66,
+    "b": 69,
+    "length": 105.24,
+    "width_median": 17.9,
+    "width_min": 3.58,
+    "width_max": 38.56,
+    "bridge": false,
+    "parking_fraction": 0.36,
+    "points": [
+     [
+      645.1,
+      -738.81,
+      10.74
+     ],
+     [
+      643.31,
+      -754.92,
+      7.16
+     ],
+     [
+      648.68,
+      -762.08,
+      17.9
+     ],
+     [
+      650.47,
+      -787.14,
+      21.48
+     ],
+     [
+      655.84,
+      -796.09,
+      32.22
+     ],
+     [
+      671.95,
+      -808.62,
+      17.9
+     ],
+     [
+      688.06,
+      -808.62,
+      16.01
+     ],
+     [
+      695.22,
+      -812.2,
+      12.91
+     ]
+    ]
+   },
+   {
+    "id": 65,
+    "a": 64,
+    "b": 73,
+    "length": 102.43,
+    "width_median": 21.48,
+    "width_min": 17.9,
+    "width_max": 30.8,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      514.42,
+      -744.18,
+      30.8
+     ],
+     [
+      510.84,
+      -778.19,
+      18.26
+     ],
+     [
+      510.84,
+      -815.78,
+      21.48
+     ],
+     [
+      514.42,
+      -846.21,
+      25.82
+     ]
+    ]
+   },
+   {
+    "id": 66,
+    "a": 67,
+    "b": 68,
+    "length": 285.13,
+    "width_median": 17.9,
+    "width_min": 7.16,
+    "width_max": 43.7,
+    "bridge": false,
+    "parking_fraction": 0.16,
+    "points": [
+     [
+      1413.07,
+      -765.66,
+      43.7
+     ],
+     [
+      1364.74,
+      -763.87,
+      14.32
+     ],
+     [
+      1359.37,
+      -760.29,
+      7.16
+     ],
+     [
+      1350.41,
+      -760.29,
+      7.16
+     ],
+     [
+      1343.25,
+      -763.87,
+      14.32
+     ],
+     [
+      1323.56,
+      -765.66,
+      17.9
+     ],
+     [
+      1157.08,
+      -763.87,
+      14.32
+     ],
+     [
+      1130.23,
+      -767.45,
+      43.56
+     ]
+    ]
+   },
+   {
+    "id": 67,
+    "a": 67,
+    "b": 78,
+    "length": 114.57,
+    "width_median": 39.55,
+    "width_min": 39.38,
+    "width_max": 44.86,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1414.86,
+      -767.45,
+      44.86
+     ],
+     [
+      1414.86,
+      -882.02,
+      39.55
+     ]
+    ]
+   },
+   {
+    "id": 68,
+    "a": 68,
+    "b": 79,
+    "length": 116.36,
+    "width_median": 42.43,
+    "width_min": 39.38,
+    "width_max": 42.96,
+    "bridge": false,
+    "parking_fraction": 1.0,
+    "points": [
+     [
+      1128.44,
+      -769.24,
+      40.82
+     ],
+     [
+      1128.44,
+      -885.6,
+      39.55
+     ]
+    ]
+   },
+   {
+    "id": 69,
+    "a": 64,
+    "b": 83,
+    "length": 363.33,
+    "width_median": 17.9,
+    "width_min": 10.74,
+    "width_max": 39.38,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      385.53,
+      -778.19,
+      36.51
+     ],
+     [
+      392.69,
+      -785.35,
+      21.48
+     ],
+     [
+      396.27,
+      -824.73,
+      21.48
+     ],
+     [
+      389.11,
+      -837.26,
+      17.9
+     ],
+     [
+      374.79,
+      -839.05,
+      20.25
+     ],
+     [
+      364.05,
+      -844.42,
+      14.76
+     ],
+     [
+      362.26,
+      -848.0,
+      19.28
+     ],
+     [
+      362.26,
+      -862.33,
+      17.9
+     ],
+     [
+      358.68,
+      -873.07,
+      18.26
+     ],
+     [
+      360.47,
+      -890.97,
+      14.76
+     ],
+     [
+      356.89,
+      -907.08,
+      17.9
+     ],
+     [
+      356.89,
+      -932.14,
+      20.25
+     ],
+     [
+      362.26,
+      -948.25,
+      17.9
+     ],
+     [
+      362.26,
+      -958.99,
+      17.9
+     ],
+     [
+      369.42,
+      -964.36,
+      22.64
+     ],
+     [
+      387.32,
+      -966.15,
+      25.06
+     ],
+     [
+      396.27,
+      -973.31,
+      39.38
+     ],
+     [
+      415.96,
+      -962.57,
+      17.9
+     ],
+     [
+      444.6,
+      -964.36,
+      21.48
+     ],
+     [
+      510.84,
+      -960.78,
+      21.48
+     ]
+    ]
+   },
+   {
+    "id": 70,
+    "a": 70,
+    "b": 71,
+    "length": 12.02,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 12.91,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      709.54,
+      -822.94,
+      10.74
+     ],
+     [
+      720.29,
+      -828.31,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 71,
+    "a": 72,
+    "b": 73,
+    "length": 62.17,
+    "width_median": 20.25,
+    "width_min": 17.9,
+    "width_max": 25.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      457.13,
+      -839.05,
+      21.48
+     ],
+     [
+      462.5,
+      -849.79,
+      21.48
+     ],
+     [
+      512.63,
+      -848.0,
+      25.32
+     ]
+    ]
+   },
+   {
+    "id": 72,
+    "a": 73,
+    "b": 74,
+    "length": 93.6,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 33.01,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      518.0,
+      -849.79,
+      33.01
+     ],
+     [
+      546.64,
+      -851.58,
+      21.48
+     ],
+     [
+      582.44,
+      -846.21,
+      10.74
+     ],
+     [
+      611.09,
+      -848.0,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 73,
+    "a": 73,
+    "b": 83,
+    "length": 106.31,
+    "width_median": 20.88,
+    "width_min": 17.9,
+    "width_max": 30.38,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      516.21,
+      -851.58,
+      30.38
+     ],
+     [
+      516.21,
+      -865.91,
+      21.48
+     ],
+     [
+      512.63,
+      -874.86,
+      17.9
+     ],
+     [
+      512.63,
+      -957.2,
+      24.02
+     ]
+    ]
+   },
+   {
+    "id": 74,
+    "a": 75,
+    "b": 81,
+    "length": 54.11,
+    "width_median": 12.12,
+    "width_min": 10.74,
+    "width_max": 14.76,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      911.83,
+      -862.33,
+      12.91
+     ],
+     [
+      922.57,
+      -864.12,
+      11.32
+     ],
+     [
+      931.52,
+      -876.65,
+      14.76
+     ],
+     [
+      933.31,
+      -889.18,
+      14.32
+     ],
+     [
+      940.47,
+      -892.76,
+      10.74
+     ],
+     [
+      940.47,
+      -899.92,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 75,
+    "a": 76,
+    "b": 77,
+    "length": 32.22,
+    "width_median": 10.74,
+    "width_min": 8.01,
+    "width_max": 14.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      412.38,
+      -864.12,
+      10.74
+     ],
+     [
+      430.28,
+      -864.12,
+      10.74
+     ],
+     [
+      435.65,
+      -871.28,
+      10.74
+     ],
+     [
+      441.02,
+      -871.28,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 76,
+    "a": 82,
+    "b": 98,
+    "length": 414.46,
+    "width_median": 17.9,
+    "width_min": 10.74,
+    "width_max": 26.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      976.28,
+      -928.56,
+      17.9
+     ],
+     [
+      836.64,
+      -930.35,
+      21.78
+     ],
+     [
+      827.69,
+      -939.3,
+      21.78
+     ],
+     [
+      825.9,
+      -948.25,
+      22.64
+     ],
+     [
+      825.9,
+      -1055.66,
+      21.78
+     ],
+     [
+      824.11,
+      -1064.61,
+      20.88
+     ],
+     [
+      818.74,
+      -1069.98,
+      14.32
+     ],
+     [
+      689.85,
+      -1069.98,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 77,
+    "a": 83,
+    "b": 98,
+    "length": 266.41,
+    "width_median": 17.9,
+    "width_min": 10.74,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      514.42,
+      -958.99,
+      25.06
+     ],
+     [
+      530.53,
+      -964.36,
+      21.48
+     ],
+     [
+      589.6,
+      -962.57,
+      17.9
+     ],
+     [
+      593.19,
+      -966.15,
+      21.48
+     ],
+     [
+      602.14,
+      -966.15,
+      21.48
+     ],
+     [
+      612.88,
+      -984.06,
+      21.48
+     ],
+     [
+      612.88,
+      -1064.61,
+      21.78
+     ],
+     [
+      621.83,
+      -1069.98,
+      12.91
+     ],
+     [
+      686.27,
+      -1069.98,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 78,
+    "a": 84,
+    "b": 86,
+    "length": 59.1,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 14.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      634.36,
+      -964.36,
+      10.74
+     ],
+     [
+      693.43,
+      -966.15,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 79,
+    "a": 85,
+    "b": 86,
+    "length": 107.42,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 14.32,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      802.63,
+      -964.36,
+      10.74
+     ],
+     [
+      695.22,
+      -966.15,
+      14.32
+     ]
+    ]
+   },
+   {
+    "id": 80,
+    "a": 86,
+    "b": 91,
+    "length": 63.77,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 22.64,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      693.43,
+      -967.94,
+      15.19
+     ],
+     [
+      695.22,
+      -1025.23,
+      14.32
+     ],
+     [
+      698.8,
+      -1030.6,
+      22.64
+     ]
+    ]
+   },
+   {
+    "id": 81,
+    "a": 87,
+    "b": 88,
+    "length": 16.11,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 10.74,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      637.94,
+      -989.43,
+      10.74
+     ],
+     [
+      654.05,
+      -989.43,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 82,
+    "a": 89,
+    "b": 91,
+    "length": 108.76,
+    "width_median": 22.78,
+    "width_min": 17.9,
+    "width_max": 54.65,
+    "bridge": false,
+    "parking_fraction": 0.28,
+    "points": [
+     [
+      797.26,
+      -994.8,
+      21.48
+     ],
+     [
+      784.73,
+      -998.38,
+      21.48
+     ],
+     [
+      768.62,
+      -1012.7,
+      53.7
+     ],
+     [
+      745.35,
+      -1012.7,
+      47.77
+     ],
+     [
+      731.03,
+      -1027.02,
+      28.64
+     ],
+     [
+      700.59,
+      -1030.6,
+      25.32
+     ]
+    ]
+   },
+   {
+    "id": 83,
+    "a": 90,
+    "b": 91,
+    "length": 78.82,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 20.25,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      632.57,
+      -1023.44,
+      10.74
+     ],
+     [
+      634.36,
+      -1050.29,
+      14.32
+     ],
+     [
+      686.27,
+      -1050.29,
+      20.25
+     ]
+    ]
+   },
+   {
+    "id": 84,
+    "a": 92,
+    "b": 94,
+    "length": 33.3,
+    "width_median": 21.78,
+    "width_min": 21.48,
+    "width_max": 25.06,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      906.46,
+      -1032.39,
+      21.48
+     ],
+     [
+      906.46,
+      -1041.34,
+      21.48
+     ],
+     [
+      902.88,
+      -1046.71,
+      25.06
+     ],
+     [
+      902.88,
+      -1064.61,
+      22.64
+     ]
+    ]
+   },
+   {
+    "id": 85,
+    "a": 93,
+    "b": 95,
+    "length": 25.12,
+    "width_median": 10.74,
+    "width_min": 10.74,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      530.53,
+      -1041.34,
+      10.74
+     ],
+     [
+      528.74,
+      -1066.4,
+      17.9
+     ]
+    ]
+   },
+   {
+    "id": 86,
+    "a": 91,
+    "b": 98,
+    "length": 16.11,
+    "width_median": 14.76,
+    "width_min": 14.32,
+    "width_max": 20.25,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      688.06,
+      -1052.08,
+      20.25
+     ],
+     [
+      688.06,
+      -1068.19,
+      16.01
+     ]
+    ]
+   },
+   {
+    "id": 87,
+    "a": 95,
+    "b": 97,
+    "length": 61.47,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      528.74,
+      -1066.4,
+      17.9
+     ],
+     [
+      539.48,
+      -1069.98,
+      14.32
+     ],
+     [
+      589.6,
+      -1068.19,
+      10.74
+     ]
+    ]
+   },
+   {
+    "id": 88,
+    "a": 95,
+    "b": 96,
+    "length": 55.83,
+    "width_median": 14.32,
+    "width_min": 10.74,
+    "width_max": 17.9,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      528.74,
+      -1066.4,
+      17.9
+     ],
+     [
+      507.26,
+      -1069.98,
+      14.32
+     ],
+     [
+      473.25,
+      -1068.19,
+      14.32
+     ]
+    ]
+   }
+  ],
+  "total_length": 11070.1,
+  "note": "centrelines of the road raster (classes 'road' + 'parking' + road bridges; parking_fraction>0.5 means the edge crosses a square/lot); points are [x, y, width] in world units; sidewalks are class 'sidewalk' in the raster"
+ },
+ "doors": [
+  {
+   "id": 0,
+   "text_id": 20061,
+   "name": "Snake Pit",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    294.0,
+    590.0
+   ],
+   "icon_world": [
+    481.3,
+    -906.18
+   ],
+   "pixel_class": "trees",
+   "inside_owned_area": true,
+   "building_id": 80,
+   "building_distance_px": 5.0,
+   "door_world": [
+    481.3,
+    -897.23
+   ],
+   "door_px": [
+    294.0,
+    585.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    1.0,
+    0.0
+   ],
+   "heading_deg": 270.0,
+   "facade_edge_index": 15,
+   "facade_length": 5.37,
+   "faces_pavement": true,
+   "snap_distance_px": 5.0,
+   "target": {
+    "text_key": "target_nightclub1_ln",
+    "scene": "target_nightclub1_ln",
+    "sector_id": 100292,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643760
+    ],
+    "target_inbound_portals": [
+     2643760
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 1,
+   "text_id": 20052,
+   "name": "City Hall",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    641.0,
+    404.0
+   ],
+   "icon_world": [
+    1102.48,
+    -573.22
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 51,
+   "building_distance_px": 13.0,
+   "door_world": [
+    1081.0,
+    -573.22
+   ],
+   "door_px": [
+    629.0,
+    404.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    1.0,
+    0.0
+   ],
+   "heading_deg": 270.0,
+   "facade_edge_index": 1,
+   "facade_length": 42.96,
+   "faces_pavement": true,
+   "snap_distance_px": 12.0,
+   "target": {
+    "text_key": "target_cityhall_sn",
+    "scene": "target_cityhall_sn",
+    "sector_id": 100286,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643755
+    ],
+    "target_inbound_portals": [
+     2643755
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "recovered"
+  },
+  {
+   "id": 2,
+   "text_id": 20056,
+   "name": "Art Museum",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    736.0,
+    289.0
+   ],
+   "icon_world": [
+    1272.54,
+    -367.35
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 37,
+   "building_distance_px": 8.06,
+   "door_world": [
+    1272.91,
+    -354.23
+   ],
+   "door_px": [
+    736.2,
+    281.67
+   ],
+   "facade_side": "S",
+   "facing": [
+    -0.0278,
+    -0.9996
+   ],
+   "heading_deg": 178.4,
+   "facade_edge_index": 7,
+   "facade_length": 64.47,
+   "faces_pavement": true,
+   "snap_distance_px": 7.33,
+   "target": {
+    "text_key": "target_artmuseum_sl",
+    "scene": "target_artmuseum_sl",
+    "sector_id": 100288,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643756,
+     2643757
+    ],
+    "target_inbound_portals": [
+     2643756,
+     2643757
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 3,
+   "text_id": 20057,
+   "name": "Crane & Gable Offices",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    404.0,
+    604.0
+   ],
+   "icon_world": [
+    678.22,
+    -931.25
+   ],
+   "pixel_class": "trees",
+   "inside_owned_area": true,
+   "building_id": 89,
+   "building_distance_px": 1.0,
+   "door_world": [
+    678.46,
+    -933.41
+   ],
+   "door_px": [
+    404.13,
+    605.21
+   ],
+   "facade_side": "N",
+   "facing": [
+    -0.1104,
+    0.9939
+   ],
+   "heading_deg": 6.3,
+   "facade_edge_index": 4,
+   "facade_length": 16.21,
+   "faces_pavement": true,
+   "snap_distance_px": 1.21,
+   "target": {
+    "text_key": "target_office1_lm",
+    "scene": "target_office01_lm",
+    "sector_id": 100293,
+    "resolution": "fuzzy",
+    "candidates": [
+     "target_office01_lm"
+    ],
+    "portal_oids": [
+     2643759
+    ],
+    "target_inbound_portals": [
+     2643759
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 4,
+   "text_id": 20060,
+   "name": "Science & Technology Museum",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    342.0,
+    448.0
+   ],
+   "icon_world": [
+    567.23,
+    -651.98
+   ],
+   "pixel_class": "parking",
+   "inside_owned_area": true,
+   "building_id": 58,
+   "building_distance_px": 9.9,
+   "door_world": [
+    556.49,
+    -664.51
+   ],
+   "door_px": [
+    336.0,
+    455.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 0,
+   "facade_length": 8.95,
+   "faces_pavement": true,
+   "snap_distance_px": 9.22,
+   "target": {
+    "text_key": "target_sciencemuseum_ll",
+    "scene": "target_sciencemuseum_ll",
+    "sector_id": 100289,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643761
+    ],
+    "target_inbound_portals": [
+     2643761
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 5,
+   "text_id": 20054,
+   "name": "City Bank",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    631.0,
+    132.0
+   ],
+   "icon_world": [
+    1084.58,
+    -86.3
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 20,
+   "building_distance_px": 2.0,
+   "door_world": [
+    1084.06,
+    -90.49
+   ],
+   "door_px": [
+    630.71,
+    134.34
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.124,
+    0.9923
+   ],
+   "heading_deg": 352.9,
+   "facade_edge_index": 4,
+   "facade_length": 14.43,
+   "faces_pavement": true,
+   "snap_distance_px": 2.36,
+   "target": {
+    "text_key": "target_mainbank_sm",
+    "scene": "target_mainbank_sm",
+    "sector_id": 100069,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643767
+    ],
+    "target_inbound_portals": [
+     2643767
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 6,
+   "text_id": 20062,
+   "name": "Dice Enterprises Offices",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    451.0,
+    604.0
+   ],
+   "icon_world": [
+    762.35,
+    -931.25
+   ],
+   "pixel_class": "building",
+   "inside_owned_area": true,
+   "building_id": 90,
+   "building_distance_px": 0.0,
+   "door_world": [
+    762.32,
+    -931.57
+   ],
+   "door_px": [
+    450.98,
+    604.18
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0905,
+    0.9959
+   ],
+   "heading_deg": 354.8,
+   "facade_edge_index": 0,
+   "facade_length": 19.77,
+   "faces_pavement": true,
+   "snap_distance_px": 0.18,
+   "target": {
+    "text_key": "target_office2_lm",
+    "scene": "target_office02_lm",
+    "sector_id": 100295,
+    "resolution": "fuzzy",
+    "candidates": [
+     "target_office02_lm"
+    ],
+    "portal_oids": [
+     2643758
+    ],
+    "target_inbound_portals": [
+     2643758
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 7,
+   "text_id": 20053,
+   "name": "City Mausoleum",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    336.0,
+    69.0
+   ],
+   "icon_world": [
+    556.49,
+    26.48
+   ],
+   "pixel_class": "building",
+   "inside_owned_area": true,
+   "building_id": 9,
+   "building_distance_px": 0.0,
+   "door_world": [
+    556.49,
+    35.43
+   ],
+   "door_px": [
+    336.0,
+    64.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 0,
+   "facade_length": 28.64,
+   "faces_pavement": true,
+   "snap_distance_px": 5.0,
+   "target": {
+    "text_key": "target_mausoleum_cn",
+    "scene": "target_mausoleum_cn",
+    "sector_id": 100060,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643766
+    ],
+    "target_inbound_portals": [
+     2643766
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 8,
+   "text_id": 20058,
+   "name": "Royal Hotel",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    400.0,
+    179.0
+   ],
+   "icon_world": [
+    671.06,
+    -170.44
+   ],
+   "pixel_class": "sidewalk",
+   "inside_owned_area": true,
+   "building_id": 26,
+   "building_distance_px": 5.39,
+   "door_world": [
+    669.27,
+    -179.39
+   ],
+   "door_px": [
+    399.0,
+    184.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 0,
+   "facade_length": 5.37,
+   "faces_pavement": true,
+   "snap_distance_px": 5.1,
+   "target": {
+    "text_key": "target_grandhotel_cl",
+    "scene": "target_grandhotel_cl",
+    "sector_id": 100294,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643763
+    ],
+    "target_inbound_portals": [
+     2643763
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 9,
+   "text_id": 20055,
+   "name": "City Library",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    326.0,
+    156.0
+   ],
+   "icon_world": [
+    538.59,
+    -129.26
+   ],
+   "pixel_class": "building",
+   "inside_owned_area": true,
+   "building_id": 14,
+   "building_distance_px": 0.0,
+   "door_world": [
+    538.59,
+    -132.84
+   ],
+   "door_px": [
+    326.0,
+    158.0
+   ],
+   "facade_side": "S",
+   "facing": [
+    0.0,
+    -1.0
+   ],
+   "heading_deg": 180.0,
+   "facade_edge_index": 15,
+   "facade_length": 14.32,
+   "faces_pavement": true,
+   "snap_distance_px": 2.0,
+   "target": {
+    "text_key": "target_citylibrary01_cl",
+    "scene": "target_citylibrary01_cl",
+    "sector_id": 100070,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643764
+    ],
+    "target_inbound_portals": [
+     2643764
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 10,
+   "text_id": 20093,
+   "name": "City Library Archive Department",
+   "leave_text_id": 20094,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    332.0,
+    116.0
+   ],
+   "icon_world": [
+    549.33,
+    -57.66
+   ],
+   "pixel_class": "sidewalk",
+   "inside_owned_area": true,
+   "building_id": 14,
+   "building_distance_px": 3.0,
+   "door_world": [
+    549.33,
+    -63.03
+   ],
+   "door_px": [
+    332.0,
+    119.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 4,
+   "facade_length": 39.38,
+   "faces_pavement": true,
+   "snap_distance_px": 3.0,
+   "target": {
+    "text_key": "target_citylibrary02_cl",
+    "scene": "target_citylibrary02_cl",
+    "sector_id": 100291,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643765
+    ],
+    "target_inbound_portals": [
+     2643765
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "recovered"
+  },
+  {
+   "id": 11,
+   "text_id": 20059,
+   "name": "Seal Of The Rose Labyrinth",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    477.0,
+    253.0
+   ],
+   "icon_world": [
+    808.9,
+    -302.91
+   ],
+   "pixel_class": "grass",
+   "inside_owned_area": true,
+   "building_id": 38,
+   "building_distance_px": 2.24,
+   "door_world": [
+    810.69,
+    -306.49
+   ],
+   "door_px": [
+    478.0,
+    255.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    -0.5547,
+    0.8321
+   ],
+   "heading_deg": 33.7,
+   "facade_edge_index": 4,
+   "facade_length": 6.45,
+   "faces_pavement": false,
+   "snap_distance_px": 2.24,
+   "target": {
+    "text_key": "target_labyrinth_cm",
+    "scene": "target_labyrinth_cm",
+    "sector_id": 100285,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2643762
+    ],
+    "target_inbound_portals": [
+     2643762
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "recovered"
+  },
+  {
+   "id": 12,
+   "text_id": 20068,
+   "name": "Linkin's Rest",
+   "leave_text_id": null,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    638.0,
+    329.0
+   ],
+   "icon_world": [
+    1097.11,
+    -438.96
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 44,
+   "building_distance_px": 3.0,
+   "door_world": [
+    1093.53,
+    -438.96
+   ],
+   "door_px": [
+    636.0,
+    329.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    1.0,
+    0.0
+   ],
+   "heading_deg": 270.0,
+   "facade_edge_index": 4,
+   "facade_length": 30.43,
+   "faces_pavement": true,
+   "snap_distance_px": 2.0,
+   "target": {
+    "text_key": "pub_sn",
+    "scene": "pub_sn",
+    "sector_id": 100307,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2644403
+    ],
+    "target_inbound_portals": [
+     2644403
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 13,
+   "text_id": 20070,
+   "name": "Erudite's Cafe",
+   "leave_text_id": null,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    345.0,
+    356.0
+   ],
+   "icon_world": [
+    572.6,
+    -487.29
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 45,
+   "building_distance_px": 3.0,
+   "door_world": [
+    577.97,
+    -487.29
+   ],
+   "door_px": [
+    348.0,
+    356.0
+   ],
+   "facade_side": "W",
+   "facing": [
+    -1.0,
+    0.0
+   ],
+   "heading_deg": 90.0,
+   "facade_edge_index": 20,
+   "facade_length": 30.43,
+   "faces_pavement": true,
+   "snap_distance_px": 3.0,
+   "target": {
+    "text_key": "pub_ll",
+    "scene": "pub_ll",
+    "sector_id": 100311,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2644433
+    ],
+    "target_inbound_portals": [
+     2644433
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 14,
+   "text_id": 20066,
+   "name": "The Scholar",
+   "leave_text_id": null,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    259.0,
+    195.0
+   ],
+   "icon_world": [
+    418.65,
+    -199.08
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 27,
+   "building_distance_px": 5.0,
+   "door_world": [
+    411.07,
+    -197.56
+   ],
+   "door_px": [
+    254.77,
+    194.15
+   ],
+   "facade_side": "E",
+   "facing": [
+    0.9806,
+    -0.1961
+   ],
+   "heading_deg": 258.7,
+   "facade_edge_index": 1,
+   "facade_length": 18.26,
+   "faces_pavement": true,
+   "snap_distance_px": 4.31,
+   "target": {
+    "text_key": "pub_cl",
+    "scene": "pub_cl",
+    "sector_id": 100308,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2644432
+    ],
+    "target_inbound_portals": [
+     2644432
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  }
+ ],
+ "stats": {
+  "building_count": 100,
+  "door_count": 15,
+  "doors_with_building": 15,
+  "doors_resolved": 15,
+  "road_nodes": 99,
+  "road_edges": 89,
+  "chunk_count": 193
+ }
+}

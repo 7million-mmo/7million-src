@@ -1,0 +1,134 @@
+{
+ "_comment": "Lawford storyline quest NPCs (generated; positions validated against the citymap class raster / interior rooms).",
+ "sector_id": 100208,
+ "npcs": [
+  {
+   "oid": 62200059,
+   "name": "Natalie 'Sugar' Coleman",
+   "stable_id": 30220,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120060,
+    2120061,
+    2120062,
+    2120063,
+    2120064
+   ],
+   "x": 158.3,
+   "y": -731.5,
+   "h": 231.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 882,
+    "skin": 755,
+    "hair": 472,
+    "shirt_id": 2446,
+    "legs_id": 2447,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200060,
+   "name": "Dr. 'Pills' Donovan",
+   "stable_id": 29198,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120053,
+    2120054,
+    2120055
+   ],
+   "x": -85.3,
+   "y": -37.6,
+   "h": 201.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1023,
+    "skin": 815,
+    "hair": 519,
+    "shirt_id": 2488,
+    "legs_id": 2367,
+    "shoes_id": 2388
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200061,
+   "name": "Bill Jobs",
+   "stable_id": 29197,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120056,
+    2120057,
+    2120058
+   ],
+   "x": -41.2,
+   "y": -823.5,
+   "h": 111.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1016,
+    "skin": 811,
+    "hair": 1521,
+    "shirt_id": 2488,
+    "legs_id": 2487,
+    "shoes_id": 2479
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200062,
+   "name": "Dr. Everett V. Scott",
+   "stable_id": 30540,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [
+    2120118
+   ],
+   "x": -39.7,
+   "y": -839.5,
+   "h": 70.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1053,
+    "skin": 813,
+    "hair": 1548,
+    "shirt_id": 2488,
+    "legs_id": 2476,
+    "shoes_id": 2489
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62200063,
+   "name": "Nellie Young",
+   "stable_id": 30323,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "F",
+   "quest_ids": [
+    2120119
+   ],
+   "x": -38.3,
+   "y": -91.0,
+   "h": 168.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 948,
+    "skin": 759,
+    "hair": 1412,
+    "shirt_id": 2446,
+    "legs_id": 2383,
+    "shoes_id": 2465
+   },
+   "behavior": "idle"
+  }
+ ]
+}

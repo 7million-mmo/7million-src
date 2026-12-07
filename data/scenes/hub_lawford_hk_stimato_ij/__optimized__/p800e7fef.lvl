@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_news_007' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_newspaper_boxes_3.ini' 1186.329000 -1330.720000 0.000000 116.540000 {'objectID': 70111007, 'textId': 42002, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

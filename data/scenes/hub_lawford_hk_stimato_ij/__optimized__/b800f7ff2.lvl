@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_800f7ff2' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/collision_800f7ff2.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/static_800f7ff2_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}

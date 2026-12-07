@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_piazza_table_a' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_table.ini' 2235.000000 -600.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_piazza_chair_a1' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_chair.ini' 2233.400000 -600.000000 0.000000 90.000000 {}
+Entity <env> 'dress_canon_piazza_chair_a2' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_chair.ini' 2236.600000 -600.000000 0.000000 270.000000 {}
+Entity <env> 'dress_canon_piazza_table_b' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_table.ini' 2228.000000 -606.000000 0.000000 0.000000 {}
+Entity <env> 'dress_canon_piazza_chair_b1' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_chair.ini' 2228.000000 -604.400000 0.000000 0.000000 {}

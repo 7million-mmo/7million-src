@@ -1,0 +1,108 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_motel_lc",
+ "sector_id": 100080,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60008000,
+   "name": "Victoria Buckingham",
+   "stable_id": 34612,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 4.0,
+   "y": 12.3,
+   "h": 337.8,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60008000,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 60008001,
+   "name": "Jon Bovi",
+   "stable_id": 34613,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -7.5,
+   "y": 8.0,
+   "h": 53.7,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60008001,
+    "greet": [
+     "Step right up!",
+     "Take a look at my wares!"
+    ]
+   }
+  },
+  {
+   "oid": 61150000,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -6.54,
+   "y": 29.26,
+   "h": 128.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 896,
+    "skin": 751,
+    "hair": 1426,
+    "beard": 0,
+    "shirt_id": 1103,
+    "legs_id": 1654,
+    "shoes_id": 1344
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -6.54,
+     29.26
+    ],
+    "roam": 0.0,
+    "seed": 61150000
+   }
+  },
+  {
+   "oid": 61150001,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -5.05,
+   "y": 36.09,
+   "h": 197.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 918,
+    "skin": 755,
+    "hair": 1323,
+    "beard": 0,
+    "shirt_id": 1823,
+    "legs_id": 1635,
+    "shoes_id": 2034
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     -5.05,
+     36.09
+    ],
+    "roam": 0.0,
+    "seed": 61150001
+   }
+  }
+ ]
+}

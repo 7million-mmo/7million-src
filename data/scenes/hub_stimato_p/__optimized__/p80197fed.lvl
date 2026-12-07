@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_atm_003' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_lawford_street/atm_kiosk.ini' 2054.700000 -1461.000000 0.000000 270.000000 {'objectID': 70109003, 'textId': 42001, 'miniGameType': 1, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_crates_047' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 2054.800000 -1445.000000 0.000000 270.000000 {'objectID': 70109047, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

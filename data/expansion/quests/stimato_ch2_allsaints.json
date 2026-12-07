@@ -1,0 +1,942 @@
+{
+ "_comment": "Stimato main story, chapter 2 'All Saints' - Sal Pacini, DiNero's scam, the Rose Window, Veretti's ashes, Judy Baritone. Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2130016,
+   "stable_id": 25876,
+   "_title": "Sal Pacini's Test",
+   "chain": "stimato_main",
+   "chain_step": 16,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1804.0,
+       "y": -431.5,
+       "radius": 8.0,
+       "hint": "outside the door of All Saints Hotel",
+       "give": [
+        {
+         "stable_id": 23119,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23136,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      },
+      {
+       "type": "deliver",
+       "item": 23119,
+       "npc": 62300029
+      },
+      {
+       "type": "deliver",
+       "item": 23136,
+       "npc": 62300029
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2130017
+  },
+  {
+   "quest_id": 2130017,
+   "stable_id": 25870,
+   "_title": "Sal's Big Sister",
+   "chain": "stimato_main",
+   "chain_step": 17,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300033,
+   "skill_required": 4,
+   "cash_reward": 166,
+   "skill_points_reward": 40,
+   "reputation_rewards": [
+    [
+     979,
+     8
+    ]
+   ],
+   "next_quest_id": 2130018
+  },
+  {
+   "quest_id": 2130018,
+   "stable_id": 25875,
+   "_title": "Against The Odds",
+   "chain": "stimato_main",
+   "chain_step": 18,
+   "hub": "Stimato",
+   "giver": 62300033,
+   "skill_required": 4,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1583.1,
+       "y": -57.3,
+       "radius": 8.0,
+       "hint": "outside the door of Bigga Bets",
+       "give": {
+        "stable_id": 23133,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1533.8,
+       "y": 145.2,
+       "radius": 8.0,
+       "hint": "outside the door of Brazza Bookie",
+       "give": {
+        "stable_id": 23134,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1723.7,
+       "y": -66.5,
+       "radius": 8.0,
+       "hint": "outside the door of Fortuna",
+       "give": {
+        "stable_id": 23135,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23133,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23134,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23135,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2130019
+  },
+  {
+   "quest_id": 2130019,
+   "stable_id": 25871,
+   "_title": "Back To Sal",
+   "chain": "stimato_main",
+   "chain_step": 19,
+   "hub": "Stimato",
+   "giver": 62300033,
+   "turn_in": 62300029,
+   "skill_required": 4,
+   "accept_items": [
+    {
+     "stable_id": 26116,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26116,
+       "npc": 62300029
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2130020
+  },
+  {
+   "quest_id": 2130020,
+   "stable_id": 25872,
+   "_title": "DiNero's Scam",
+   "chain": "stimato_main",
+   "chain_step": 20,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300033,
+   "skill_required": 4,
+   "accept_items": [
+    {
+     "stable_id": 46796,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 46796,
+       "npc": 62300033
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2130021
+  },
+  {
+   "quest_id": 2130021,
+   "stable_id": 25873,
+   "_title": "Pitch Black",
+   "chain": "stimato_main",
+   "chain_step": 21,
+   "hub": "Stimato",
+   "giver": 62300033,
+   "skill_required": 5,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1566.7,
+       "y": 123.3,
+       "radius": 8.0,
+       "hint": "outside the door of Arena Basement"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ],
+   "next_quest_id": 2130022
+  },
+  {
+   "quest_id": 2130022,
+   "stable_id": 25901,
+   "_title": "Scam Foiled",
+   "chain": "stimato_main",
+   "chain_step": 22,
+   "hub": "Stimato",
+   "giver": 62300033,
+   "turn_in": 62300029,
+   "skill_required": 5,
+   "cash_reward": 229,
+   "skill_points_reward": 50,
+   "reputation_rewards": [
+    [
+     979,
+     10
+    ]
+   ],
+   "next_quest_id": 2130023
+  },
+  {
+   "quest_id": 2130023,
+   "stable_id": 25874,
+   "_title": "Smashing DiNero's Antiques",
+   "chain": "stimato_main",
+   "chain_step": 23,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "skill_required": 5,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1515.6,
+       "y": -657.8,
+       "radius": 8.0,
+       "hint": "outside the door of House Of Deco"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ],
+   "next_quest_id": 2130024
+  },
+  {
+   "quest_id": 2130024,
+   "stable_id": 25884,
+   "_title": "The Rose Window",
+   "chain": "stimato_main",
+   "chain_step": 24,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "skill_required": 5,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1696.3,
+       "y": -292.8,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1743.7,
+       "y": -312.8,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1811.3,
+       "y": -316.5,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1687.2,
+       "y": -343.9,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1751.1,
+       "y": -477.1,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1605.0,
+       "y": -555.6,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ],
+   "next_quest_id": 2130025
+  },
+  {
+   "quest_id": 2130025,
+   "stable_id": 25877,
+   "_title": "The Frame Of The Rose",
+   "chain": "stimato_main",
+   "chain_step": 25,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1597.7,
+       "y": -760.0,
+       "radius": 8.0,
+       "hint": "outside the door of DiNero's Penthouse",
+       "give": {
+        "stable_id": 23137,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 23137,
+       "npc": 62300034
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2130026
+  },
+  {
+   "quest_id": 2130026,
+   "stable_id": 25886,
+   "_title": "Helping Out Vito",
+   "chain": "stimato_main",
+   "chain_step": 26,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300035,
+   "skill_required": 6,
+   "cash_reward": 300,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130027
+  },
+  {
+   "quest_id": 2130027,
+   "stable_id": 25887,
+   "_title": "Big Vito's Thanks To Sal",
+   "chain": "stimato_main",
+   "chain_step": 27,
+   "hub": "Stimato",
+   "giver": 62300035,
+   "turn_in": 62300029,
+   "skill_required": 6,
+   "cash_reward": 300,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130028
+  },
+  {
+   "quest_id": 2130028,
+   "stable_id": 25902,
+   "_title": "Sister Fidanza",
+   "chain": "stimato_main",
+   "chain_step": 28,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300037,
+   "skill_required": 6,
+   "cash_reward": 300,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130029
+  },
+  {
+   "quest_id": 2130029,
+   "stable_id": 25897,
+   "_title": "The Anchovy Connection",
+   "chain": "stimato_main",
+   "chain_step": 29,
+   "hub": "Stimato",
+   "giver": 62300037,
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1804.0,
+       "y": -431.5,
+       "radius": 8.0,
+       "hint": "outside the door of All Saints Hotel"
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1794.9,
+       "y": -354.8,
+       "radius": 8.0,
+       "hint": "outside the door of Neptune's Locker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2130030
+  },
+  {
+   "quest_id": 2130030,
+   "stable_id": 25891,
+   "_title": "Fidanza's Plea To Sal",
+   "chain": "stimato_main",
+   "chain_step": 30,
+   "hub": "Stimato",
+   "giver": 62300037,
+   "turn_in": 62300029,
+   "skill_required": 6,
+   "accept_items": [
+    {
+     "stable_id": 26176,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26176,
+       "npc": 62300029
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2130031
+  },
+  {
+   "quest_id": 2130031,
+   "stable_id": 27963,
+   "_title": "Offer Help To Forgetful Frank",
+   "chain": "stimato_main",
+   "chain_step": 31,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "turn_in": 62300041,
+   "skill_required": 7,
+   "cash_reward": 379,
+   "skill_points_reward": 70,
+   "reputation_rewards": [
+    [
+     979,
+     13
+    ]
+   ],
+   "next_quest_id": 2130032
+  },
+  {
+   "quest_id": 2130032,
+   "stable_id": 25896,
+   "_title": "Veretti's Ashes",
+   "chain": "stimato_main",
+   "chain_step": 32,
+   "hub": "Stimato",
+   "giver": 62300041,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1674.4,
+       "y": -274.5,
+       "radius": 8.0,
+       "hint": "outside the door of All Saints Cathedral",
+       "give": {
+        "stable_id": 23116,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 23116,
+       "npc": 62300041
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2130033
+  },
+  {
+   "quest_id": 2130033,
+   "stable_id": 25892,
+   "_title": "Field Of Dreams",
+   "chain": "stimato_main",
+   "chain_step": 33,
+   "hub": "Stimato",
+   "giver": 62300041,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1566.7,
+       "y": 123.3,
+       "radius": 8.0,
+       "hint": "outside the door of Arena Basement"
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1687.2,
+       "y": 137.9,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2130034
+  },
+  {
+   "quest_id": 2130034,
+   "stable_id": 25890,
+   "_title": "Flowers For Judy",
+   "chain": "stimato_main",
+   "chain_step": 34,
+   "hub": "Stimato",
+   "giver": 62300041,
+   "turn_in": 62300042,
+   "skill_required": 7,
+   "accept_items": [
+    {
+     "stable_id": 26124,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26124,
+       "npc": 62300042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2130035
+  },
+  {
+   "quest_id": 2130035,
+   "stable_id": 25898,
+   "_title": "Daddy's Little Brat",
+   "chain": "stimato_main",
+   "chain_step": 35,
+   "hub": "Stimato",
+   "giver": 62300042,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1701.8,
+       "y": -535.5,
+       "radius": 8.0,
+       "hint": "outside the door of Cones' Parlour",
+       "give": {
+        "stable_id": 23141,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 23141,
+       "npc": 62300042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2130036
+  },
+  {
+   "quest_id": 2130036,
+   "stable_id": 25894,
+   "_title": "Daddy's Little Girl",
+   "chain": "stimato_main",
+   "chain_step": 36,
+   "hub": "Stimato",
+   "giver": 62300042,
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 26101,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1515.6,
+       "y": -657.8,
+       "radius": 8.0,
+       "hint": "outside the door of House Of Deco"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2130037
+  },
+  {
+   "quest_id": 2130037,
+   "stable_id": 25900,
+   "_title": "Daddy's Old Pal",
+   "chain": "stimato_main",
+   "chain_step": 37,
+   "hub": "Stimato",
+   "giver": 62300042,
+   "turn_in": 62300029,
+   "skill_required": 8,
+   "accept_items": [
+    {
+     "stable_id": 26125,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26125,
+       "npc": 62300029
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2130038
+  },
+  {
+   "quest_id": 2130038,
+   "stable_id": 33112,
+   "_title": "A Duel With Sal Pacini",
+   "chain": "stimato_main",
+   "chain_step": 38,
+   "hub": "Stimato",
+   "giver": 62300029,
+   "skill_required": 8,
+   "objectives": [
+    {
+     "flag": 34916,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300030
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ],
+   "next_quest_id": 2130039
+  }
+ ]
+}

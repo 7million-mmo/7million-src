@@ -1,0 +1,293 @@
+{
+ "_comment": "Stimato heart-collection quests (social; hearts are IT_HEART items 2194-2205). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2131004,
+   "stable_id": 27953,
+   "_title": "Amore",
+   "hub": "Stimato",
+   "giver": 62300011,
+   "prerequisites": [
+    2131002
+   ],
+   "skill_required": 2,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131036,
+   "stable_id": 28013,
+   "_title": "Wrecking Crew",
+   "hub": "Stimato",
+   "giver": 62300035,
+   "prerequisites": [
+    2131035
+   ],
+   "skill_required": 7,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131040,
+   "stable_id": 28014,
+   "_title": "Fisher Of Men",
+   "hub": "Stimato",
+   "giver": 62300037,
+   "prerequisites": [
+    2130029
+   ],
+   "skill_required": 6,
+   "collect": [
+    {
+     "item": 2201,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131041,
+   "stable_id": 28015,
+   "_title": "Matchmaker",
+   "hub": "Stimato",
+   "giver": 62300048,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 5,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 10,
+     "take": true
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131042,
+   "stable_id": 27954,
+   "_title": "The Flock",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 60028701,
+   "prerequisites": [
+    2131016
+   ],
+   "skill_required": 4,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131047,
+   "stable_id": 27955,
+   "_title": "Just Cause",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 60027301,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 8,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 1400,
+   "skill_points_reward": 240,
+   "reputation_rewards": [
+    [
+     979,
+     29
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131048,
+   "stable_id": 34663,
+   "_title": "Rallying Call",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300061,
+   "prerequisites": [
+    2130047
+   ],
+   "skill_required": 10,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 10,
+     "take": true
+    },
+    {
+     "item": 2194,
+     "count": 10,
+     "take": true
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131050,
+   "stable_id": 51559,
+   "_title": "Foxy Mind",
+   "hub": "Stimato",
+   "giver": 60013300,
+   "prerequisites": [
+    2131049
+   ],
+   "skill_required": 9,
+   "collect": [
+    {
+     "item": 2199,
+     "count": 10,
+     "take": true
+    },
+    {
+     "item": 2198,
+     "count": 10,
+     "take": true
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131054,
+   "stable_id": 51560,
+   "_title": "Vinnie's Friends",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300068,
+   "prerequisites": [
+    2131053
+   ],
+   "skill_required": 10,
+   "collect": [
+    {
+     "item": 2201,
+     "count": 10,
+     "take": true
+    },
+    {
+     "item": 2202,
+     "count": 10,
+     "take": true
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131056,
+   "stable_id": 51556,
+   "_title": "Man On The Street",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300069,
+   "prerequisites": [
+    2131055
+   ],
+   "skill_required": 11,
+   "is_daily": true,
+   "collect": [
+    {
+     "item": 2203,
+     "count": 9,
+     "take": true
+    },
+    {
+     "item": 2194,
+     "count": 9,
+     "take": true
+    },
+    {
+     "item": 2200,
+     "count": 9,
+     "take": true
+    }
+   ],
+   "cash_reward": 1168,
+   "skill_points_reward": 165,
+   "reputation_rewards": [
+    [
+     979,
+     19
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,928 @@
+{
+ "_comment": "Lawford storyline (lawford_sprawl), chapter 1-2. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "Lawford",
+ "quests": [
+  {
+   "quest_id": 2120001,
+   "stable_id": 18427,
+   "_title": "Welcome To Paradise City",
+   "chain": "lawford_main",
+   "giver": 62200001,
+   "turn_in": 62200002,
+   "skill_required": 1,
+   "auto_accept": true,
+   "next_quest_id": 2120002,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 451.6,
+       "y": -2053.9,
+       "radius": 18,
+       "hint": "Trailer No. 3"
+      },
+      {
+       "type": "talk",
+       "npc": 62200002
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120002,
+   "stable_id": 21347,
+   "_title": "A Solid Plan",
+   "chain": "lawford_main",
+   "giver": 62200002,
+   "skill_required": 1,
+   "next_quest_id": 2120003,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 486.8,
+       "y": -2133.2,
+       "radius": 12.0,
+       "hint": "Queen's Bar"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reward_items": [
+    {
+     "stable_id": 11911,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120003,
+   "stable_id": 1697,
+   "_title": "Rescue The Camera",
+   "chain": "lawford_main",
+   "giver": 62200002,
+   "skill_required": 1,
+   "next_quest_id": 2120004,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 452.9,
+       "y": -2053.2,
+       "radius": 12.0,
+       "hint": "Trailer No. 3"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120004,
+   "stable_id": 55104,
+   "_title": "Hey Lilly",
+   "chain": "lawford_main",
+   "giver": 62200002,
+   "turn_in": 62200001,
+   "skill_required": 1,
+   "next_quest_id": 2120005,
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120005,
+   "stable_id": 1695,
+   "_title": "The Trailer Flats",
+   "chain": "lawford_main",
+   "giver": 62200001,
+   "turn_in": 62200005,
+   "skill_required": 1,
+   "next_quest_id": 2120006,
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120006,
+   "stable_id": 1698,
+   "_title": "Mystery Man",
+   "chain": "lawford_main",
+   "giver": 62200005,
+   "skill_required": 1,
+   "next_quest_id": 2120007,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 400.1,
+       "y": -2059.3,
+       "radius": 12.0,
+       "hint": "Trailer No. 7"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reward_items": [
+    {
+     "stable_id": 1755,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120007,
+   "stable_id": 1699,
+   "_title": "Meeting Ms. Smith",
+   "chain": "lawford_main",
+   "giver": 62200005,
+   "turn_in": 62200006,
+   "skill_required": 1,
+   "next_quest_id": 2120008,
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2120008,
+   "stable_id": 1700,
+   "_title": "The Bowling Shoes",
+   "chain": "lawford_main",
+   "giver": 62200006,
+   "skill_required": 2,
+   "next_quest_id": 2120014,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 398.4,
+       "y": -2141.0,
+       "radius": 12.0,
+       "hint": "Bowling Alley"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120009,
+   "stable_id": 2005,
+   "_title": "Urgent Delivery",
+   "chain": "lawford_barton",
+   "giver": 62200002,
+   "turn_in": 62200003,
+   "skill_required": 1,
+   "prerequisites": [
+    2120003
+   ],
+   "next_quest_id": 2120010,
+   "accept_items": [
+    {
+     "stable_id": 1762,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 1762,
+       "npc": 62200003
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2120010,
+   "stable_id": 8282,
+   "_title": "Pale As A Ghost",
+   "chain": "lawford_barton",
+   "giver": 62200003,
+   "skill_required": 1,
+   "next_quest_id": 2120011,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 303.4,
+       "y": -2085.7,
+       "radius": 12.0,
+       "hint": "Sun Fun Salon"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     978,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2120011,
+   "stable_id": 21348,
+   "_title": "Stalkerazzi",
+   "chain": "lawford_barton",
+   "giver": 62200002,
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 21849,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200004
+      },
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120012,
+   "stable_id": 8319,
+   "_title": "Barton Pink's Photos",
+   "chain": "lawford_gerli",
+   "giver": 62200007,
+   "skill_required": 2,
+   "prerequisites": [
+    2120008
+   ],
+   "next_quest_id": 2120013,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100174
+      },
+      {
+       "type": "visit",
+       "sector": 100174,
+       "x": -6.9,
+       "y": 18.5,
+       "radius": 5
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120013,
+   "stable_id": 14780,
+   "_title": "Itchy Wig",
+   "chain": "lawford_gerli",
+   "giver": 62200007,
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 303.3,
+       "y": -2085.8,
+       "radius": 12.0,
+       "hint": "Sun Fun Salon"
+      }
+     ]
+    },
+    {
+     "flag": 15291,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 290.3,
+       "y": -1496.3,
+       "radius": 12.0,
+       "hint": "'Empire Of The Sun' Tanning Salon"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2120014,
+   "stable_id": 13603,
+   "_title": "Joey Fingers",
+   "chain": "lawford_main",
+   "giver": 62200006,
+   "turn_in": 62200008,
+   "skill_required": 2,
+   "next_quest_id": 2120015,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120015,
+   "stable_id": 8284,
+   "_title": "Bug Tanning",
+   "chain": "lawford_main",
+   "giver": 62200008,
+   "skill_required": 2,
+   "next_quest_id": 2120016,
+   "accept_items": [
+    {
+     "stable_id": 1764,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 17362,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 270.4,
+       "y": -2079.3,
+       "radius": 8,
+       "hint": "Sun Fun Salon"
+      }
+     ]
+    },
+    {
+     "flag": 17363,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 303.2,
+       "y": -2085.8,
+       "radius": 8,
+       "hint": "Sun Fun Salon"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120016,
+   "stable_id": 8286,
+   "_title": "Gilda Vamp",
+   "chain": "lawford_main",
+   "giver": 62200008,
+   "turn_in": 62200009,
+   "skill_required": 2,
+   "next_quest_id": 2120017,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120017,
+   "stable_id": 8288,
+   "_title": "The Lawyer",
+   "chain": "lawford_main",
+   "giver": 62200009,
+   "skill_required": 2,
+   "next_quest_id": 2120018,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100080
+      },
+      {
+       "type": "talk",
+       "npc": 60008000
+      },
+      {
+       "type": "visit",
+       "sector": 100080,
+       "x": 7.9,
+       "y": 21.0,
+       "radius": 5
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reward_items": [
+    {
+     "stable_id": 1767,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 3,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120018,
+   "stable_id": 13604,
+   "_title": "Shuffling Over",
+   "chain": "lawford_main",
+   "giver": 62200009,
+   "turn_in": 62200011,
+   "skill_required": 2,
+   "next_quest_id": 2120019,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120019,
+   "stable_id": 8296,
+   "_title": "One Shady Bowler",
+   "chain": "lawford_main",
+   "giver": 62200011,
+   "skill_required": 2,
+   "next_quest_id": 2120020,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 240.2,
+       "y": -1987.6,
+       "radius": 12.0,
+       "hint": "Desert Drive 250"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120020,
+   "stable_id": 13605,
+   "_title": "Dusty Devotee",
+   "chain": "lawford_main",
+   "giver": 62200011,
+   "turn_in": 62200012,
+   "skill_required": 2,
+   "next_quest_id": 2120021,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120021,
+   "stable_id": 8294,
+   "_title": "Cleaning Service",
+   "chain": "lawford_main",
+   "giver": 62200012,
+   "skill_required": 2,
+   "next_quest_id": 2120022,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100051
+      },
+      {
+       "type": "visit",
+       "sector": 100051,
+       "x": -4.0,
+       "y": 9.5,
+       "radius": 4
+      },
+      {
+       "type": "visit",
+       "sector": 100051,
+       "x": 7.0,
+       "y": 18.0,
+       "radius": 4
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120022,
+   "stable_id": 13606,
+   "_title": "Shuffling Back",
+   "chain": "lawford_main",
+   "giver": 62200012,
+   "turn_in": 62200011,
+   "skill_required": 2,
+   "next_quest_id": 2120023,
+   "cash_reward": 240,
+   "reputation_rewards": [
+    [
+     978,
+     20
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2120023,
+   "stable_id": 13608,
+   "_title": "A Quick Shuffle",
+   "chain": "lawford_main",
+   "giver": 62200011,
+   "skill_required": 3,
+   "next_quest_id": 2120026,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 191.9,
+       "y": -2019.1,
+       "radius": 12.0,
+       "hint": "Stakeout Trailer"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "lockcracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 130
+  },
+  {
+   "quest_id": 2120024,
+   "stable_id": 8318,
+   "_title": "Watching The Detective",
+   "chain": "lawford_lucywoo",
+   "giver": 62200010,
+   "skill_required": 3,
+   "prerequisites": [
+    2120017
+   ],
+   "next_quest_id": 2120025,
+   "accept_items": [
+    {
+     "stable_id": 8855,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -53.6,
+       "y": -1027.6,
+       "radius": 12.0,
+       "hint": "Strip Hotel"
+      }
+     ]
+    },
+    {
+     "flag": 21881,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      }
+     ]
+    },
+    {
+     "flag": 21882,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "securityhacker"
+      }
+     ]
+    },
+    {
+     "flag": 21883,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "securityhacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2120025,
+   "stable_id": 13620,
+   "_title": "Bootlegs",
+   "chain": "lawford_lucywoo",
+   "giver": 62200010,
+   "skill_required": 3,
+   "accept_items": [
+    {
+     "stable_id": 14787,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    },
+    {
+     "stable_id": 14788,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 15300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -48.8,
+       "y": -1088.8,
+       "radius": 8,
+       "hint": "Guitar Rockstar Music Store"
+      }
+     ]
+    },
+    {
+     "flag": 15301,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": -47.3,
+       "y": -1094.2,
+       "radius": 8,
+       "hint": "Guitar Rockstar Music Store"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 330,
+   "reputation_rewards": [
+    [
+     978,
+     25
+    ]
+   ],
+   "skill_points_reward": 80
+  }
+ ]
+}

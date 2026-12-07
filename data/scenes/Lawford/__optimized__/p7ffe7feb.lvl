@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_penthouse_le' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_lounge/door_leaf_double_4x5.ini' -88.350000 -1624.433000 0.000000 89.260000 {'objectID': 1331057, 'textId': 11098, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'sign_target_penthouse_le' '' StaticModel 'data/models/world/indoor/kit_lawford_lounge/sign_neon_4x1.ini' -88.250000 -1624.435000 5.600000 89.260000 {}
+Entity <env> 'dress_target_penthouse_le_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -87.199000 -1628.248000 0.000000 0.000000 {}
+Entity <env> 'dress_target_penthouse_le_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' -87.101000 -1620.649000 0.000000 0.000000 {}

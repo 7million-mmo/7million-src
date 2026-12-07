@@ -1,4 +1,14 @@
 {
+  "1040977": {
+    "dest_sector": 100161,
+    "pos": [
+      34.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford door -> target_apartment2_ld"
+  },
   "1040981": {
     "dest_sector": 100174,
     "pos": [
@@ -7,7 +17,7 @@
       0.0
     ],
     "h": 0.0,
-    "note": "hub_lawford_palmview door -> target_cheaphotel_lg"
+    "note": "Lawford door -> target_cheaphotel_lg"
   },
   "1229650": {
     "dest_sector": 100066,
@@ -17,7 +27,27 @@
       0.0
     ],
     "h": 0.0,
-    "note": "cc_scene_lawford2 door -> target_casino1_lg"
+    "note": "Lawford door -> target_casino1_lg"
+  },
+  "1331057": {
+    "dest_sector": 100207,
+    "pos": [
+      40.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford door -> target_penthouse_le"
+  },
+  "1632924": {
+    "dest_sector": 100221,
+    "pos": [
+      40.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford door -> target_junkshop_ld"
   },
   "775783": {
     "dest_sector": 100051,
@@ -27,7 +57,7 @@
       0.0
     ],
     "h": 0.0,
-    "note": "hub_lawford_palmview door -> target_diner_lc"
+    "note": "Lawford door -> target_diner_lc"
   },
   "822828": {
     "dest_sector": 100080,
@@ -37,47 +67,77 @@
       0.0
     ],
     "h": 0.0,
-    "note": "cc_scene_lawford2 door -> target_motel_lc"
+    "note": "Lawford door -> target_motel_lc"
   },
   "90100051": {
-    "dest_sector": 100400,
+    "dest_sector": 100131,
     "pos": [
-      13.0,
-      -18.0,
+      165.39,
+      -1908.16,
       0.0
     ],
     "h": 0.0,
-    "note": "target_diner_lc:exit_palmview -> hub_lawford_palmview"
+    "note": "target_diner_lc:exit_palmview -> Lawford"
   },
   "90100066": {
-    "dest_sector": 100124,
+    "dest_sector": 100131,
     "pos": [
-      -5.0,
-      27.0,
+      112.92,
+      -1336.21,
       0.0
     ],
-    "h": 90.0,
-    "note": "target_casino1_lg:exit_lawford -> cc_scene_lawford2"
+    "h": 180.4,
+    "note": "target_casino1_lg:exit_lawford -> Lawford"
   },
   "90100080": {
-    "dest_sector": 100124,
+    "dest_sector": 100131,
     "pos": [
-      -131.0,
-      38.0,
+      278.48,
+      -2000.4,
       0.0
     ],
-    "h": 270.0,
-    "note": "target_motel_lc:exit_lawford -> cc_scene_lawford2"
+    "h": 180.8,
+    "note": "target_motel_lc:exit_lawford -> Lawford"
+  },
+  "90100161": {
+    "dest_sector": 100131,
+    "pos": [
+      137.61,
+      -1750.63,
+      0.0
+    ],
+    "h": 88.6,
+    "note": "target_apartment2_ld:exit_lawford -> Lawford"
   },
   "90100174": {
-    "dest_sector": 100400,
+    "dest_sector": 100131,
     "pos": [
-      -35.0,
-      -18.0,
+      322.88,
+      -1352.49,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "target_cheaphotel_lg:exit_palmview -> Lawford"
+  },
+  "90100207": {
+    "dest_sector": 100131,
+    "pos": [
+      -84.1,
+      -1624.49,
+      0.0
+    ],
+    "h": 269.3,
+    "note": "target_penthouse_le:exit_lawford -> Lawford"
+  },
+  "90100221": {
+    "dest_sector": 100131,
+    "pos": [
+      78.5,
+      -1900.92,
       0.0
     ],
     "h": 0.0,
-    "note": "target_cheaphotel_lg:exit_palmview -> hub_lawford_palmview"
+    "note": "target_junkshop_ld:exit_lawford -> Lawford"
   },
   "90100400": {
     "dest_sector": 100124,
@@ -98,5 +158,545 @@
     ],
     "h": 0.0,
     "note": "-> hub_lawford_palmview"
+  },
+  "92093011": {
+    "dest_sector": 100131,
+    "pos": [
+      -226.0,
+      -1510.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_q gate -> Lawford"
+  },
+  "92107011": {
+    "dest_sector": 100273,
+    "pos": [
+      600.0,
+      668.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_p gate -> hub_curam_stimato_hk"
+  },
+  "92124001": {
+    "dest_sector": 100131,
+    "pos": [
+      422.0,
+      -1026.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "cc_scene_lawford2 -> Lawford"
+  },
+  "92131001": {
+    "dest_sector": 100124,
+    "pos": [
+      -130.5,
+      86.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "Lawford gate -> cc_scene_lawford2"
+  },
+  "92131011": {
+    "dest_sector": 100287,
+    "pos": [
+      389.0,
+      -1008.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92131013": {
+    "dest_sector": 100208,
+    "pos": [
+      -24.0,
+      -928.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford gate -> hub_curam_lawford_ij"
+  },
+  "92131014": {
+    "dest_sector": 100208,
+    "pos": [
+      65.0,
+      -930.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford gate -> hub_curam_lawford_ij"
+  },
+  "92131015": {
+    "dest_sector": 100093,
+    "pos": [
+      -242.0,
+      -1510.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "Lawford gate -> hub_lawford_q"
+  },
+  "92131016": {
+    "dest_sector": 100287,
+    "pos": [
+      475.0,
+      -1062.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Lawford gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92132011": {
+    "dest_sector": 100208,
+    "pos": [
+      -100.0,
+      28.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "Curam gate -> hub_curam_lawford_ij"
+  },
+  "92132012": {
+    "dest_sector": 100322,
+    "pos": [
+      80.0,
+      586.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "Curam gate -> hub_dockside"
+  },
+  "92208011": {
+    "dest_sector": 100131,
+    "pos": [
+      72.0,
+      -946.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_ij gate -> Lawford"
+  },
+  "92208012": {
+    "dest_sector": 100131,
+    "pos": [
+      -32.0,
+      -948.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_ij gate -> Lawford"
+  },
+  "92208013": {
+    "dest_sector": 100132,
+    "pos": [
+      -130.0,
+      46.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_ij gate -> Curam"
+  },
+  "92208014": {
+    "dest_sector": 100287,
+    "pos": [
+      338.0,
+      -705.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_curam_lawford_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92208015": {
+    "dest_sector": 100287,
+    "pos": [
+      338.0,
+      -669.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_curam_lawford_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92208016": {
+    "dest_sector": 100287,
+    "pos": [
+      338.0,
+      -354.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_curam_lawford_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92208017": {
+    "dest_sector": 100287,
+    "pos": [
+      338.0,
+      -273.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_curam_lawford_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92208018": {
+    "dest_sector": 100287,
+    "pos": [
+      338.0,
+      -501.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_curam_lawford_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92259011": {
+    "dest_sector": 100274,
+    "pos": [
+      1674.0,
+      -1851.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_stimato_p gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92259012": {
+    "dest_sector": 100274,
+    "pos": [
+      1672.0,
+      -1826.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_stimato_p gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92259013": {
+    "dest_sector": 100274,
+    "pos": [
+      1674.0,
+      -1656.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_stimato_p gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92259014": {
+    "dest_sector": 100274,
+    "pos": [
+      1674.0,
+      -1396.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_stimato_p gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92273011": {
+    "dest_sector": 100287,
+    "pos": [
+      1159.0,
+      -82.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92273012": {
+    "dest_sector": 100287,
+    "pos": [
+      902.0,
+      -32.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92273013": {
+    "dest_sector": 100287,
+    "pos": [
+      933.0,
+      -32.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92273014": {
+    "dest_sector": 100287,
+    "pos": [
+      1033.0,
+      -32.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92273015": {
+    "dest_sector": 100287,
+    "pos": [
+      1127.0,
+      -32.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92273016": {
+    "dest_sector": 100107,
+    "pos": [
+      599.0,
+      686.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_stimato_hk gate -> hub_curam_p"
+  },
+  "92274011": {
+    "dest_sector": 100287,
+    "pos": [
+      498.0,
+      -1064.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92274012": {
+    "dest_sector": 100287,
+    "pos": [
+      580.0,
+      -1064.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92274013": {
+    "dest_sector": 100287,
+    "pos": [
+      719.0,
+      -1064.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92274014": {
+    "dest_sector": 100287,
+    "pos": [
+      888.0,
+      -1066.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_curam_lawford_stimato_lmn"
+  },
+  "92274015": {
+    "dest_sector": 100259,
+    "pos": [
+      1690.0,
+      -1799.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_stimato_p"
+  },
+  "92274016": {
+    "dest_sector": 100259,
+    "pos": [
+      1690.0,
+      -1850.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_stimato_p"
+  },
+  "92274017": {
+    "dest_sector": 100259,
+    "pos": [
+      1690.0,
+      -1675.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_stimato_p"
+  },
+  "92274018": {
+    "dest_sector": 100259,
+    "pos": [
+      1690.0,
+      -1395.0,
+      0.0
+    ],
+    "h": 270.0,
+    "note": "hub_lawford_hk_stimato_ij gate -> hub_stimato_p"
+  },
+  "92287011": {
+    "dest_sector": 100274,
+    "pos": [
+      897.0,
+      -1082.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92287012": {
+    "dest_sector": 100274,
+    "pos": [
+      486.0,
+      -1082.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92287013": {
+    "dest_sector": 100274,
+    "pos": [
+      586.0,
+      -1082.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92287014": {
+    "dest_sector": 100274,
+    "pos": [
+      719.0,
+      -1082.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_lawford_hk_stimato_ij"
+  },
+  "92287015": {
+    "dest_sector": 100131,
+    "pos": [
+      456.0,
+      -1071.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> Lawford"
+  },
+  "92287016": {
+    "dest_sector": 100131,
+    "pos": [
+      386.0,
+      -1026.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> Lawford"
+  },
+  "92287017": {
+    "dest_sector": 100273,
+    "pos": [
+      1172.0,
+      -66.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_stimato_hk"
+  },
+  "92287018": {
+    "dest_sector": 100273,
+    "pos": [
+      904.0,
+      -16.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_stimato_hk"
+  },
+  "92287019": {
+    "dest_sector": 100273,
+    "pos": [
+      937.0,
+      -16.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_stimato_hk"
+  },
+  "92287020": {
+    "dest_sector": 100273,
+    "pos": [
+      1021.0,
+      -16.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_stimato_hk"
+  },
+  "92287021": {
+    "dest_sector": 100273,
+    "pos": [
+      1099.0,
+      -16.0,
+      0.0
+    ],
+    "h": 0.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_stimato_hk"
+  },
+  "92287022": {
+    "dest_sector": 100208,
+    "pos": [
+      320.0,
+      -704.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_lawford_ij"
+  },
+  "92287023": {
+    "dest_sector": 100208,
+    "pos": [
+      320.0,
+      -670.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_lawford_ij"
+  },
+  "92287024": {
+    "dest_sector": 100208,
+    "pos": [
+      322.0,
+      -501.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_lawford_ij"
+  },
+  "92287025": {
+    "dest_sector": 100208,
+    "pos": [
+      320.0,
+      -338.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_lawford_ij"
+  },
+  "92287026": {
+    "dest_sector": 100208,
+    "pos": [
+      320.0,
+      -283.0,
+      0.0
+    ],
+    "h": 90.0,
+    "note": "hub_curam_lawford_stimato_lmn gate -> hub_curam_lawford_ij"
+  },
+  "92322011": {
+    "dest_sector": 100132,
+    "pos": [
+      67.0,
+      570.0,
+      0.0
+    ],
+    "h": 180.0,
+    "note": "hub_dockside gate -> Curam"
   }
 }

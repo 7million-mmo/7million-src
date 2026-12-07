@@ -1,0 +1,964 @@
+{
+ "scene": "Stimato",
+ "sector_id": 100133,
+ "style": "green",
+ "chunks": 199,
+ "tris_total": 673799,
+ "tris_per_chunk_avg": 3386,
+ "tris_per_chunk_max": 11242,
+ "max_chunk": "801d7ffa",
+ "collision_polys": 8741,
+ "buildings": 134,
+ "building_fails": 0,
+ "doors": 30,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 3.36,
+ "props_baked": 1321,
+ "lights": 155,
+ "gates": [],
+ "barriers": 6,
+ "spawn": {
+  "pos": [
+   1573.0,
+   -901.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 42,
+ "stalls": 221,
+ "build_seconds": 29.7,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Captain Fishy's",
+   "text_id": 11106,
+   "kind": "portal",
+   "x": 2299.57,
+   "y": -551.0,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 102,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_fishmongers_sa",
+   "target_sector": 100200,
+   "inbound": 1818862,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    2299.57,
+    -551.0
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2299.82,
+    -551.0,
+    90.0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Paradise Pizzas",
+   "text_id": 11112,
+   "kind": "portal",
+   "x": 2133.982746537854,
+   "y": -174.29311435591316,
+   "heading": 178.35688884058777,
+   "facing": [
+    -0.02867376906293469,
+    -0.9995888229505797
+   ],
+   "building_id": 39,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pizzashack_sc",
+   "target_sector": 100205,
+   "inbound": 1819511,
+   "plan": null,
+   "shift": 0.94,
+   "blueprint_xy": [
+    2134.92,
+    -174.32
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2133.976,
+    -174.543,
+    358.36
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Funwalk Pizzas",
+   "text_id": 11126,
+   "kind": "portal",
+   "x": 2018.24,
+   "y": -91.01,
+   "heading": 180.28541551405306,
+   "facing": [
+    0.004981419854324167,
+    -0.9999875926511463
+   ],
+   "building_id": 18,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pizzashack_sd",
+   "target_sector": 100206,
+   "inbound": 1819517,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    2018.24,
+    -91.01
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2018.241,
+    -91.26,
+    0.29
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Paradise Amusements",
+   "text_id": 11110,
+   "kind": "portal",
+   "x": 2201.47,
+   "y": -142.53,
+   "heading": 179.53237222955886,
+   "facing": [
+    -0.008161553657090554,
+    -0.9999666939663053
+   ],
+   "building_id": 32,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pennyarcade_sb",
+   "target_sector": 100203,
+   "inbound": 1819500,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    2201.47,
+    -142.53
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2201.468,
+    -142.78,
+    359.53
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Funwalk Spooky Mansion",
+   "text_id": 11114,
+   "kind": "portal",
+   "x": 2063.858328343912,
+   "y": -198.7934101072366,
+   "heading": 185.5328314214169,
+   "facing": [
+    0.09641611510162783,
+    -0.9953411137638742
+   ],
+   "building_id": 58,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_hauntedhouse_sc",
+   "target_sector": 100261,
+   "inbound": 1819502,
+   "plan": null,
+   "shift": 0.24,
+   "blueprint_xy": [
+    2064.1,
+    -198.77
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2063.882,
+    -199.042,
+    5.53
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Neptune's Locker",
+   "text_id": 11150,
+   "kind": "portal",
+   "x": 1789.64,
+   "y": -354.4,
+   "heading": 269.246628558506,
+   "facing": [
+    0.9999135556150608,
+    -0.013148433262056475
+   ],
+   "building_id": 79,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_fishmongers_se",
+   "target_sector": 100242,
+   "inbound": 1820029,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1789.64,
+    -354.4
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1789.89,
+    -354.403,
+    89.25
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Bigga Bets",
+   "text_id": 11134,
+   "kind": "portal",
+   "x": 1584.03,
+   "y": -63.72,
+   "heading": 0.6519262098464651,
+   "facing": [
+    -0.011378013329505462,
+    0.999935268311241
+   ],
+   "building_id": 11,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_bettingshop1_sg",
+   "target_sector": 100238,
+   "inbound": 1819960,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1584.03,
+    -63.72
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1584.027,
+    -63.47,
+    180.65
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Brazza Bookie",
+   "text_id": 11136,
+   "kind": "portal",
+   "x": 1527.45,
+   "y": 146.15,
+   "heading": 271.71000721108817,
+   "facing": [
+    0.9995546634032075,
+    0.029840825539863332
+   ],
+   "building_id": 2,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_bettingshop2_sg",
+   "target_sector": 100239,
+   "inbound": 1819962,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1527.45,
+    146.15
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1527.7,
+    146.157,
+    91.71
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Tycoon's Penthouse",
+   "text_id": 11140,
+   "kind": "portal",
+   "x": 1500.76,
+   "y": -584.34,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 86,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_penthouse1_sf",
+   "target_sector": 100237,
+   "inbound": 1821065,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1500.76,
+    -584.34
+   ],
+   "style": "civic",
+   "door_pos": [
+    1501.01,
+    -584.34,
+    90.0
+   ]
+  },
+  {
+   "id": 9,
+   "name": "DiNero's Penthouse",
+   "text_id": 11164,
+   "kind": "portal",
+   "x": 1596.81,
+   "y": -766.35,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 120,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_penthouse2_sf",
+   "target_sector": 100240,
+   "inbound": 1821066,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1596.81,
+    -766.35
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1596.81,
+    -766.1,
+    180.0
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Paulie Shark",
+   "text_id": 11108,
+   "kind": "portal",
+   "x": 2395.73047313993,
+   "y": -642.2379683714106,
+   "heading": 180.17318530113732,
+   "facing": [
+    0.003022649118192668,
+    -0.9999954317857198
+   ],
+   "building_id": 113,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_fishingtrawler2_sa",
+   "target_sector": 100197,
+   "inbound": 1818861,
+   "plan": null,
+   "shift": 0.58,
+   "blueprint_xy": [
+    2396.31,
+    -642.25
+   ],
+   "style": "boat",
+   "door_pos": [
+    2395.731,
+    -642.488,
+    0.17
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Cones' Parlour",
+   "text_id": 11144,
+   "kind": "portal",
+   "x": 1706.69,
+   "y": -531.65,
+   "heading": 80.56441138338943,
+   "facing": [
+    -0.9864705232481848,
+    0.16393872868377488
+   ],
+   "building_id": 92,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_icecreamparlour_sf",
+   "target_sector": 100245,
+   "inbound": 1821063,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1706.69,
+    -531.65
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1706.443,
+    -531.609,
+    260.56
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Sea Queen",
+   "text_id": 11104,
+   "kind": "portal",
+   "x": 2350.6561879749947,
+   "y": -621.7894305707183,
+   "heading": 89.0522612700953,
+   "facing": [
+    -0.9998631981109034,
+    0.016540406991256272
+   ],
+   "building_id": 110,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_fishingtrawler1_sa",
+   "target_sector": 100195,
+   "inbound": 1818860,
+   "plan": null,
+   "shift": 1.44,
+   "blueprint_xy": [
+    2350.68,
+    -620.35
+   ],
+   "style": "boat",
+   "door_pos": [
+    2350.406,
+    -621.785,
+    269.05
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Arena Basement",
+   "text_id": 11128,
+   "kind": "portal",
+   "x": 1573.27,
+   "y": 123.80368493150687,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 5,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_arenabasement_sg",
+   "target_sector": 100247,
+   "inbound": 1819957,
+   "plan": null,
+   "shift": 0.01,
+   "blueprint_xy": [
+    1573.27,
+    123.81
+   ],
+   "style": "stadium",
+   "door_pos": [
+    1573.02,
+    123.804,
+    270.0
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Cones Corlione's Ice Cream Parlour",
+   "text_id": 11120,
+   "kind": "portal",
+   "x": 2104.238106329273,
+   "y": -309.2868295941464,
+   "heading": 88.01309103767335,
+   "facing": [
+    -0.9993987748296626,
+    0.03467115326852482
+   ],
+   "building_id": 78,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_icecreamparlour1_sd",
+   "target_sector": 100196,
+   "inbound": 1819515,
+   "plan": null,
+   "shift": 1.96,
+   "blueprint_xy": [
+    2104.17,
+    -311.25
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2103.988,
+    -309.278,
+    268.01
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Funwalk Penny Arcade",
+   "text_id": 11166,
+   "kind": "portal",
+   "x": 2129.79146502633,
+   "y": -112.97826359383718,
+   "heading": 181.39675430890054,
+   "facing": [
+    0.024375547027299396,
+    -0.9997028722110984
+   ],
+   "building_id": 26,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pennyarcade_sc",
+   "target_sector": 100204,
+   "inbound": 1822173,
+   "plan": null,
+   "shift": 0.03,
+   "blueprint_xy": [
+    2129.81,
+    -113.0
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2129.798,
+    -113.228,
+    1.4
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Off-License",
+   "text_id": 11118,
+   "kind": "portal",
+   "x": 2076.88,
+   "y": -131.25,
+   "heading": 179.46648540294711,
+   "facing": [
+    -0.009311451765431904,
+    -0.99995664749329
+   ],
+   "building_id": 28,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_offlicense_sc",
+   "target_sector": 100234,
+   "inbound": 1819512,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    2076.88,
+    -131.25
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2076.878,
+    -131.5,
+    359.47
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Funwalk Theatre",
+   "text_id": 11116,
+   "kind": "portal",
+   "x": 1953.0937939061844,
+   "y": -148.16511848070994,
+   "heading": 180.08314726299912,
+   "facing": [
+    0.0014511929939963794,
+    -0.9999989470188927
+   ],
+   "building_id": 22,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_theatre_sd",
+   "target_sector": 100235,
+   "inbound": 1819513,
+   "plan": null,
+   "shift": 3.36,
+   "blueprint_xy": [
+    1949.73,
+    -148.17
+   ],
+   "style": "civic",
+   "door_pos": [
+    1953.094,
+    -148.415,
+    0.08
+   ]
+  },
+  {
+   "id": 18,
+   "name": "All Saints Cathedral",
+   "text_id": 11142,
+   "kind": "portal",
+   "x": 1668.0,
+   "y": -275.42,
+   "heading": 270.21207707684033,
+   "facing": [
+    0.9999931496667219,
+    0.003701434806825098
+   ],
+   "building_id": 65,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cathedral_se",
+   "target_sector": 100211,
+   "inbound": 570083,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1668.0,
+    -275.42
+   ],
+   "style": "church",
+   "door_pos": [
+    1668.25,
+    -275.419,
+    90.21
+   ]
+  },
+  {
+   "id": 19,
+   "name": "All Slots",
+   "text_id": 11148,
+   "kind": "portal",
+   "x": 1719.11,
+   "y": -375.8,
+   "heading": 89.24662855850562,
+   "facing": [
+    -0.9999135556150607,
+    0.013148433262063013
+   ],
+   "building_id": 79,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_pennyarcade_se",
+   "target_sector": 100244,
+   "inbound": 1820030,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1719.11,
+    -375.8
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1718.86,
+    -375.797,
+    269.25
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Scoops Sarpico's Ice Cream Parlour",
+   "text_id": 11122,
+   "kind": "portal",
+   "x": 2071.3905366842537,
+   "y": -68.87688392387672,
+   "heading": 91.6775801106761,
+   "facing": [
+    -0.9995713920222068,
+    -0.029275113164389015
+   ],
+   "building_id": 14,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_icecreamparlour2_sd",
+   "target_sector": 100231,
+   "inbound": 1819516,
+   "plan": null,
+   "shift": 0.32,
+   "blueprint_xy": [
+    2071.4,
+    -69.2
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2071.141,
+    -68.884,
+    271.68
+   ]
+  },
+  {
+   "id": 21,
+   "name": "House Of Deco",
+   "text_id": 11146,
+   "kind": "portal",
+   "x": 1521.97,
+   "y": -656.85,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 112,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_auctioneers_sf",
+   "target_sector": 100243,
+   "inbound": 1819977,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1521.97,
+    -656.85
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1521.72,
+    -656.85,
+    270.0
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Fortuna",
+   "text_id": 11138,
+   "kind": "portal",
+   "x": 1718.0478858752724,
+   "y": -69.96079577698416,
+   "heading": 315.0785949843278,
+   "facing": [
+    0.7061361486772263,
+    0.7080760831515878
+   ],
+   "building_id": 21,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_bettingshop3_sg",
+   "target_sector": 100241,
+   "inbound": 1819963,
+   "plan": null,
+   "shift": 1.5,
+   "blueprint_xy": [
+    1719.11,
+    -71.02
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1718.224,
+    -69.784,
+    135.08
+   ]
+  },
+  {
+   "id": 23,
+   "name": "All Saints Hotel",
+   "text_id": 11162,
+   "kind": "portal",
+   "x": 1797.6,
+   "y": -430.55,
+   "heading": 271.0176071479358,
+   "facing": [
+    0.9998422847745133,
+    0.017759661508064198
+   ],
+   "building_id": 82,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cheaphotel_se",
+   "target_sector": 100236,
+   "inbound": 1819942,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1797.6,
+    -430.55
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1797.85,
+    -430.546,
+    91.02
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Donny Dampo's Apartment",
+   "text_id": 11124,
+   "kind": "portal",
+   "x": 2089.5716379762534,
+   "y": -68.34440190005667,
+   "heading": 271.67758011067804,
+   "facing": [
+    0.9995713920222058,
+    0.029275113164422852
+   ],
+   "building_id": 14,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_apartment1_sd",
+   "target_sector": 100233,
+   "inbound": 1819518,
+   "plan": null,
+   "shift": 2.68,
+   "blueprint_xy": [
+    2089.65,
+    -71.02
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2089.822,
+    -68.337,
+    91.68
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Mermaid Taverna",
+   "text_id": 11152,
+   "kind": "pub",
+   "x": 2321.47,
+   "y": -543.7,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 96,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sa",
+   "target_sector": 100250,
+   "inbound": 1819501,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    2321.47,
+    -543.7
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2321.47,
+    -543.95,
+    0.0
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Deco Bar",
+   "text_id": 11160,
+   "kind": "pub",
+   "x": 1593.16,
+   "y": -476.17,
+   "heading": 270.60683997566196,
+   "facing": [
+    0.9999439121175084,
+    0.01059115759171351
+   ],
+   "building_id": 87,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sf",
+   "target_sector": 100254,
+   "inbound": 1820031,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1593.16,
+    -476.17
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1593.41,
+    -476.167,
+    90.61
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Stallions Bar",
+   "text_id": 11158,
+   "kind": "pub",
+   "x": 1527.27,
+   "y": 56.95,
+   "heading": 271.4669092571279,
+   "facing": [
+    0.9996722765521957,
+    0.02559959946855262
+   ],
+   "building_id": 8,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_sg",
+   "target_sector": 100252,
+   "inbound": 1820427,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1527.27,
+    56.95
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1527.52,
+    56.956,
+    91.47
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Funwalk Bar",
+   "text_id": 11154,
+   "kind": "pub",
+   "x": 2022.12,
+   "y": -187.5,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 56,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sc",
+   "target_sector": 100251,
+   "inbound": 1819510,
+   "plan": null,
+   "shift": 1.5,
+   "blueprint_xy": [
+    2022.12,
+    -186.0
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    2021.87,
+    -187.5,
+    270.0
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Saints & Sinners",
+   "text_id": 11156,
+   "kind": "pub",
+   "x": 1731.39,
+   "y": -321.47,
+   "heading": 359.2466285585057,
+   "facing": [
+    0.013148433262061865,
+    0.9999135556150607
+   ],
+   "building_id": 79,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_se",
+   "target_sector": 100260,
+   "inbound": 1820426,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1731.39,
+    -321.47
+   ],
+   "style": "stimato_mediterranean",
+   "door_pos": [
+    1731.393,
+    -321.22,
+    179.25
+   ]
+  }
+ ]
+}

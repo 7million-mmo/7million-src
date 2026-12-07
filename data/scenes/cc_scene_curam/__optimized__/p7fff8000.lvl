@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_lane_pots' '' StaticModel 'data/models/world/outdoor/kit_canonical/potted_plant_pair.ini' -15.000000 36.000000 -0.002000 120.000000 {}
+Entity <env> 'dress_canon_lane_cafe_table' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_table.ini' -3.000000 41.000000 -0.002000 30.000000 {}
+Entity <env> 'dress_canon_lane_cafe_chair_a' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_chair.ini' -4.400000 41.800000 -0.002000 60.000000 {}
+Entity <env> 'dress_canon_lane_cafe_chair_b' '' StaticModel 'data/models/world/outdoor/kit_canonical/cafe_chair.ini' -1.600000 40.200000 -0.002000 240.000000 {}

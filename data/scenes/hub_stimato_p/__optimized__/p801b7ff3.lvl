@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_terminal_023' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/info_terminal.ini' 2237.000000 -989.000000 0.000000 267.290000 {'objectID': 70109023, 'textId': 31, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_dumpster_035' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' 2199.162000 -975.162000 0.000000 225.000000 {'objectID': 70109035, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}

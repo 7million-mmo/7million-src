@@ -1,0 +1,518 @@
+{
+ "_comment": "Stimato main story, chapter 1 'Fresh Off The Boat' - Boardwalk, the Fidanza and the DiNero (canonical quests 25822-25856). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2130001,
+   "stable_id": 25822,
+   "_title": "Welcome To Paradise City",
+   "chain": "stimato_main",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300001,
+   "turn_in": 62300002,
+   "auto_accept": true,
+   "skill_required": 1,
+   "cash_reward": 29,
+   "skill_points_reward": 10,
+   "reputation_rewards": [
+    [
+     979,
+     4
+    ]
+   ],
+   "next_quest_id": 2130002
+  },
+  {
+   "quest_id": 2130002,
+   "stable_id": 25824,
+   "_title": "A Solid Plan",
+   "chain": "stimato_main",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300002,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 11911,
+       "npc": 62300002,
+       "from_npc": 62300003
+      }
+     ]
+    }
+   ],
+   "cash_reward": 87,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     8
+    ]
+   ],
+   "next_quest_id": 2130003
+  },
+  {
+   "quest_id": 2130003,
+   "stable_id": 25825,
+   "_title": "The Old Man And The Sea",
+   "chain": "stimato_main",
+   "chain_step": 3,
+   "hub": "Stimato",
+   "giver": 62300002,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2344.3,
+       "y": -621.3,
+       "radius": 8.0,
+       "hint": "outside the door of Sea Queen",
+       "give": {
+        "stable_id": 11887,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 11887,
+       "npc": 62300002
+      }
+     ]
+    }
+   ],
+   "cash_reward": 87,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     8
+    ]
+   ],
+   "next_quest_id": 2130004
+  },
+  {
+   "quest_id": 2130004,
+   "stable_id": 55105,
+   "_title": "Back to Base",
+   "chain": "stimato_main",
+   "chain_step": 4,
+   "hub": "Stimato",
+   "giver": 62300002,
+   "turn_in": 62300001,
+   "skill_required": 1,
+   "cash_reward": 29,
+   "skill_points_reward": 10,
+   "reputation_rewards": [
+    [
+     979,
+     4
+    ]
+   ],
+   "next_quest_id": 2130005
+  },
+  {
+   "quest_id": 2130005,
+   "stable_id": 25828,
+   "_title": "Livia 'Mama' DeAngelis",
+   "chain": "stimato_main",
+   "chain_step": 5,
+   "hub": "Stimato",
+   "giver": 62300001,
+   "turn_in": 62300004,
+   "skill_required": 1,
+   "cash_reward": 29,
+   "skill_points_reward": 10,
+   "reputation_rewards": [
+    [
+     979,
+     4
+    ]
+   ],
+   "next_quest_id": 2130006
+  },
+  {
+   "quest_id": 2130006,
+   "stable_id": 25827,
+   "_title": "Vinnie's Chowder",
+   "chain": "stimato_main",
+   "chain_step": 6,
+   "hub": "Stimato",
+   "giver": 62300004,
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2306.0,
+       "y": -551.9,
+       "radius": 8.0,
+       "hint": "outside the door of Captain Fishy's",
+       "give": {
+        "stable_id": 23106,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 23106,
+       "npc": 62300004
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130007
+  },
+  {
+   "quest_id": 2130007,
+   "stable_id": 55106,
+   "_title": "More Kisses",
+   "chain": "stimato_main",
+   "chain_step": 7,
+   "hub": "Stimato",
+   "giver": 62300004,
+   "turn_in": 62300001,
+   "skill_required": 2,
+   "cash_reward": 66,
+   "skill_points_reward": 20,
+   "reputation_rewards": [
+    [
+     979,
+     5
+    ]
+   ],
+   "next_quest_id": 2130008
+  },
+  {
+   "quest_id": 2130008,
+   "stable_id": 25829,
+   "_title": "Nosey Ferella",
+   "chain": "stimato_main",
+   "chain_step": 8,
+   "hub": "Stimato",
+   "giver": 62300001,
+   "turn_in": 62300005,
+   "skill_required": 2,
+   "cash_reward": 66,
+   "skill_points_reward": 20,
+   "reputation_rewards": [
+    [
+     979,
+     5
+    ]
+   ],
+   "next_quest_id": 2130009
+  },
+  {
+   "quest_id": 2130009,
+   "stable_id": 25830,
+   "_title": "The Smuggler",
+   "chain": "stimato_main",
+   "chain_step": 9,
+   "hub": "Stimato",
+   "giver": 62300005,
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2395.4,
+       "y": -648.6,
+       "radius": 8.0,
+       "hint": "outside the door of Paulie Shark",
+       "give": {
+        "stable_id": 23104,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 23104,
+       "npc": 62300005
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130010
+  },
+  {
+   "quest_id": 2130010,
+   "stable_id": 25832,
+   "_title": "A Message For Paulie",
+   "chain": "stimato_main",
+   "chain_step": 10,
+   "hub": "Stimato",
+   "giver": 62300005,
+   "turn_in": 62300006,
+   "skill_required": 2,
+   "accept_items": [
+    {
+     "stable_id": 26121,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26121,
+       "npc": 62300006
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ],
+   "next_quest_id": 2130011
+  },
+  {
+   "quest_id": 2130011,
+   "stable_id": 25833,
+   "_title": "Penny Pinching",
+   "chain": "stimato_main",
+   "chain_step": 11,
+   "hub": "Stimato",
+   "giver": 62300006,
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2200.1,
+       "y": -148.6,
+       "radius": 8.0,
+       "hint": "outside the door of Paradise Amusements"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ],
+   "next_quest_id": 2130012
+  },
+  {
+   "quest_id": 2130012,
+   "stable_id": 25849,
+   "_title": "Box Office Hit",
+   "chain": "stimato_main",
+   "chain_step": 12,
+   "hub": "Stimato",
+   "giver": 62300007,
+   "skill_required": 3,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1950.0,
+       "y": -154.1,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Theatre"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ],
+   "next_quest_id": 2130013
+  },
+  {
+   "quest_id": 2130013,
+   "stable_id": 25852,
+   "_title": "The Fence",
+   "chain": "stimato_main",
+   "chain_step": 13,
+   "hub": "Stimato",
+   "giver": 62300008,
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2019.4,
+       "y": -97.5,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Pizzas",
+       "give": [
+        {
+         "stable_id": 23124,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23125,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23126,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23124,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23125,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23126,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ],
+   "next_quest_id": 2130014
+  },
+  {
+   "quest_id": 2130014,
+   "stable_id": 27952,
+   "_title": "Requesting An Audience With Sal Pacini",
+   "chain": "stimato_main",
+   "chain_step": 14,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300008,
+   "turn_in": 60027302,
+   "skill_required": 3,
+   "cash_reward": 112,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     7
+    ]
+   ],
+   "next_quest_id": 2130015
+  },
+  {
+   "quest_id": 2130015,
+   "stable_id": 25856,
+   "_title": "Pay Your Respects To Pacini",
+   "chain": "stimato_main",
+   "chain_step": 15,
+   "hub": "Stimato",
+   "giver": 60027302,
+   "turn_in": 62300029,
+   "skill_required": 3,
+   "cash_reward": 112,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     7
+    ]
+   ],
+   "next_quest_id": 2130016
+  }
+ ]
+}

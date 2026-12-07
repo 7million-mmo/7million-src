@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Sign <wos> 'wo_sign_067' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 1567.000000 103.000000 0.000000 0.000000 {'objectID': 70104067, 'textId': 1257}

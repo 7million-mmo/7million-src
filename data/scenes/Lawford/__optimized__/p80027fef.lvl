@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_fusebox_024' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' 186.400000 -1307.000000 0.000000 270.000000 {'objectID': 70101024, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}

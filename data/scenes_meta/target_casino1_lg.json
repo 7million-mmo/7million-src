@@ -18,7 +18,7 @@
       ],
       "x": 0.0,
       "y": 21.5,
-      "h": 180.0,
+      "h": 0.0,
       "appearance": {
         "body_type": 0,
         "face": 956,
@@ -37,9 +37,9 @@
       "title_stable_id": 7,
       "gender": "M",
       "quest_ids": [],
-      "x": 21.0,
-      "y": 17.7,
-      "h": 180.0,
+      "x": 20.74,
+      "y": 16.73,
+      "h": 303.5,
       "appearance": {
         "body_type": 0,
         "face": 1025,

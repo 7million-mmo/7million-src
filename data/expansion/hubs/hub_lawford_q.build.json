@@ -1,0 +1,41 @@
+{
+ "scene": "hub_lawford_q",
+ "sector_id": 100093,
+ "style": "green",
+ "chunks": 122,
+ "tris_total": 718188,
+ "tris_per_chunk_avg": 5887,
+ "tris_per_chunk_max": 11883,
+ "max_chunk": "7ff97ff1",
+ "collision_polys": 9394,
+ "buildings": 49,
+ "building_fails": 0,
+ "doors": 2,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 2.3,
+ "props_baked": 2609,
+ "lights": 44,
+ "gates": [
+  {
+   "name": "gate_Lawford_1",
+   "to_scene": "Lawford",
+   "oid": 92093011,
+   "x": -233.0,
+   "y": -1510.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 8,
+ "spawn": {
+  "pos": [
+   -747.0,
+   -1545.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 9,
+ "stalls": 4,
+ "build_seconds": 24.4
+}

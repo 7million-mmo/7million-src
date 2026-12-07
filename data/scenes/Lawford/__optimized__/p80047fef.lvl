@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_cheaphotel_lg' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_motel/door_leaf_double_4x5.ini' 322.880000 -1348.240000 0.000000 0.000000 {'objectID': 1040981, 'textId': 11064, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'sign_target_cheaphotel_lg' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/sign_neon_4x1.ini' 322.880000 -1348.340000 5.600000 0.000000 {}
+Entity <env> 'dress_target_cheaphotel_lg_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 326.680000 -1349.440000 0.000000 0.000000 {}
+Entity <env> 'dress_target_cheaphotel_lg_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 326.680000 -1346.540000 0.000000 0.000000 {}

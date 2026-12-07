@@ -1,0 +1,393 @@
+{
+ "scene": "hub_curam_stimato_hk",
+ "sector_id": 100273,
+ "style": "green",
+ "chunks": 139,
+ "tris_total": 531545,
+ "tris_per_chunk_avg": 3824,
+ "tris_per_chunk_max": 11664,
+ "max_chunk": "80118002",
+ "collision_polys": 5849,
+ "buildings": 121,
+ "building_fails": 0,
+ "doors": 10,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 2.17,
+ "props_baked": 1022,
+ "lights": 256,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_1",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92273011,
+   "x": 1172.0,
+   "y": -75.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_2",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92273012,
+   "x": 904.0,
+   "y": -25.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_3",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92273013,
+   "x": 937.0,
+   "y": -25.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_4",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92273014,
+   "x": 1021.0,
+   "y": -25.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_5",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92273015,
+   "x": 1099.0,
+   "y": -25.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_curam_p_6",
+   "to_scene": "hub_curam_p",
+   "oid": 92273016,
+   "x": 600.0,
+   "y": 677.0,
+   "h": 0.0
+  }
+ ],
+ "barriers": 26,
+ "spawn": {
+  "pos": [
+   855.0,
+   613.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 41,
+ "stalls": 132,
+ "build_seconds": 22.9,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Ironbride Tinning Plant",
+   "text_id": 20006,
+   "kind": "portal",
+   "x": 486.93,
+   "y": 222.46,
+   "heading": 1.6057834238320652,
+   "facing": [
+    -0.028022539014155683,
+    0.9996072915436343
+   ],
+   "building_id": 63,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_tinningplant_ck",
+   "target_sector": 100271,
+   "inbound": 2263800,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    486.93,
+    222.46
+   ],
+   "style": "factory",
+   "door_pos": [
+    486.923,
+    222.71,
+    181.61
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Saint Peter's Chapel",
+   "text_id": 20036,
+   "kind": "portal",
+   "x": 1431.091921282189,
+   "y": -15.589100884871353,
+   "heading": 163.56715100694362,
+   "facing": [
+    -0.2828914072571929,
+    -0.9591519440109815
+   ],
+   "building_id": 112,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_chapel_sh",
+   "target_sector": 100275,
+   "inbound": 2263807,
+   "plan": null,
+   "shift": 1.13,
+   "blueprint_xy": [
+    1430.01,
+    -15.27
+   ],
+   "style": "church",
+   "door_pos": [
+    1431.021,
+    -15.829,
+    343.57
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Smokey's Whiskey Distillery",
+   "text_id": 11172,
+   "kind": "portal",
+   "x": 698.4,
+   "y": 238.23,
+   "heading": 359.55620358733256,
+   "facing": [
+    0.007745631157893898,
+    0.9999700021490474
+   ],
+   "building_id": 58,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_distillery_ck",
+   "target_sector": 100270,
+   "inbound": 2263802,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    698.4,
+    238.23
+   ],
+   "style": "factory",
+   "door_pos": [
+    698.402,
+    238.48,
+    179.56
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Brazza Fish Market",
+   "text_id": 20024,
+   "kind": "portal",
+   "x": 1101.83,
+   "y": 242.74,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 52,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_fishmongers_sh",
+   "target_sector": 100276,
+   "inbound": 2263806,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1101.83,
+    242.74
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    1102.08,
+    242.74,
+    90.0
+   ]
+  },
+  {
+   "id": 4,
+   "name": "The Daily Post",
+   "text_id": 20008,
+   "kind": "portal",
+   "x": 659.0850231785829,
+   "y": 482.0697058265217,
+   "heading": 267.7559270866525,
+   "facing": [
+    0.9992330922112969,
+    -0.039156448126074765
+   ],
+   "building_id": 10,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_printworks_ch",
+   "target_sector": 100278,
+   "inbound": 2263798,
+   "plan": null,
+   "shift": 2.17,
+   "blueprint_xy": [
+    659.0,
+    479.9
+   ],
+   "style": "factory",
+   "door_pos": [
+    659.335,
+    482.06,
+    87.76
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Ironbride Works - Unit 1",
+   "text_id": 20002,
+   "kind": "portal",
+   "x": 456.72,
+   "y": 514.05,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 12,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_machinefactory1_ch",
+   "target_sector": 100067,
+   "inbound": 2263796,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    456.72,
+    514.05
+   ],
+   "style": "warehouse",
+   "door_pos": [
+    456.97,
+    514.05,
+    90.0
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Bolce & Gabanna Garment Factory",
+   "text_id": 20026,
+   "kind": "portal",
+   "x": 1026.74,
+   "y": 81.0,
+   "heading": 359.80042863048834,
+   "facing": [
+    0.0034831704474070934,
+    0.9999939337434174
+   ],
+   "building_id": 90,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_garmentfactory1_sk",
+   "target_sector": 100272,
+   "inbound": 2263805,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1026.74,
+    81.0
+   ],
+   "style": "factory",
+   "door_pos": [
+    1026.741,
+    81.25,
+    179.8
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Versacci Garment Factory",
+   "text_id": 20028,
+   "kind": "portal",
+   "x": 928.7995332390783,
+   "y": 107.02940262124326,
+   "heading": 91.89368332127549,
+   "facing": [
+    -0.9994538651216057,
+    -0.03304499195768195
+   ],
+   "building_id": 83,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_garmentfactory2_sk",
+   "target_sector": 100277,
+   "inbound": 2263804,
+   "plan": null,
+   "shift": 1.8,
+   "blueprint_xy": [
+    928.74,
+    108.83
+   ],
+   "style": "factory",
+   "door_pos": [
+    928.55,
+    107.021,
+    271.89
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Brazza Taverna",
+   "text_id": 20000,
+   "kind": "pub",
+   "x": 1253.91,
+   "y": 71.5,
+   "heading": 1.2801113669754045,
+   "facing": [
+    -0.02234029942890945,
+    0.999750424366715
+   ],
+   "building_id": 94,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sk",
+   "target_sector": 100283,
+   "inbound": 2263808,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1253.91,
+    71.5
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    1253.904,
+    71.75,
+    181.28
+   ]
+  },
+  {
+   "id": 9,
+   "name": "The Anvil Pub",
+   "text_id": 11198,
+   "kind": "pub",
+   "x": 598.73,
+   "y": 239.93,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 57,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_ck",
+   "target_sector": 100282,
+   "inbound": 2263803,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    598.73,
+    239.93
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    598.73,
+    240.18,
+    180.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+  "_comment": "Club 7 Penthouse (canonical stub target_penthouse_le / 100207): lounge bar with piano, billiards room, office and bar store. Laid out inside one streaming cell (0..80). Built by tools/expansion/interior_builder.py (Package D).",
+  "sector_id": 100207,
+  "scene_name": "target_penthouse_le",
+  "display_name": "Club 7 Penthouse",
+  "kit": "kit_lawford_lounge",
+  "wall_thickness": 0.4,
+  "map_door": {
+    "layout": "data/config/dialogs/hubs/LawfordExplored_Layout.ini",
+    "text_id": 11098,
+    "map_pos": [
+      329,
+      395
+    ],
+    "_note": "canonical city-map door icon; outer block below is the temporary cc_scene_lawford2 hookup"
+  },
+  "outer": {
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 21 'Club 7 Penthouse', building 31), placed by tools/expansion/hub_builder.py",
+    "door": {
+      "x": -88.35,
+      "y": -1624.433,
+      "z": 0.0,
+      "h": 89.26,
+      "piece": "door_leaf_double_4x5",
+      "frame": false
+    },
+    "sign": {
+      "x": -88.25,
+      "y": -1624.435,
+      "z": 5.6,
+      "h": 89.26,
+      "piece": "sign_neon_4x1"
+    },
+    "dressing": [
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": -87.199,
+        "y": -1628.248,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": -87.101,
+        "y": -1620.649,
+        "z": 0.0,
+        "h": 0.0
+      }
+    ],
+    "exit_spawn": {
+      "pos": [
+        -84.1,
+        -1624.49,
+        0.0
+      ],
+      "h": 269.3
+    }
+  },
+  "entry_spawn": {
+    "pos": [
+      40.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 1331057,
+    "exit": 90100207
+  },
+  "text_ids": {
+    "enter": 11098,
+    "exit": 11099
+  },
+  "lighting": {
+    "ambient": [
+      0.22,
+      0.19,
+      0.17
+    ],
+    "lamp_color": [
+      1.0,
+      0.86,
+      0.66
+    ],
+    "auto_room_light": true,
+    "extra": [
+      {
+        "pos": [
+          40.0,
+          38.4,
+          4.0
+        ],
+        "color": [
+          1.0,
+          0.78,
+          0.5
+        ],
+        "intensity": 0.6,
+        "radius": 10,
+        "_note": "back-bar glow"
+      },
+      {
+        "pos": [
+          51.5,
+          36.0,
+          4.5
+        ],
+        "color": [
+          1.0,
+          0.85,
+          0.65
+        ],
+        "intensity": 0.4,
+        "radius": 7,
+        "_note": "piano lamp"
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "foyer",
+      "x0": 34.0,
+      "y0": 10.0,
+      "x1": 46.0,
+      "y1": 18.0,
+      "height": 6.5,
+      "wall": "wall_cream",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_checker",
+      "ceiling": "wall_light",
+      "light_intensity": 0.75,
+      "shell": {
+        "floor_border": "wall_brick_dark",
+        "floor_border_inset": 0.5,
+        "ceiling_style": "none"
+      }
+    },
+    {
+      "id": "lounge",
+      "x0": 26.0,
+      "y0": 18.4,
+      "x1": 54.0,
+      "y1": 40.0,
+      "height": 8.0,
+      "wall": "wall_plaster_c",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_light",
+      "light_intensity": 0.85
+    },
+    {
+      "id": "billiards",
+      "x0": 54.4,
+      "y0": 22.0,
+      "x1": 66.0,
+      "y1": 36.0,
+      "height": 7.0,
+      "wall": "wall_blue",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet",
+      "ceiling": "wall_light",
+      "light_intensity": 0.8,
+      "shell": {
+        "wainscot": "wall_blue_panel",
+        "ceiling_style": "beams",
+        "floor_border": null
+      }
+    },
+    {
+      "id": "office",
+      "x0": 14.0,
+      "y0": 26.0,
+      "x1": 25.6,
+      "y1": 38.0,
+      "height": 6.5,
+      "wall": "wall_lightpanel",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_green",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7,
+      "role": "private",
+      "shell": {
+        "wainscot": "wood",
+        "fixture": "dome"
+      }
+    },
+    {
+      "id": "bar_storage",
+      "x0": 36.0,
+      "y0": 40.4,
+      "x1": 48.0,
+      "y1": 46.0,
+      "height": 6.0,
+      "wall": "wall_old_white_worn",
+      "skirting": "wall_trim",
+      "cornice": null,
+      "floor": "floor_concrete_worn",
+      "ceiling": "wall_light",
+      "light_intensity": 0.6
+    }
+  ],
+  "openings": [
+    {
+      "rooms": [
+        "foyer",
+        "lounge"
+      ],
+      "at": 40.0,
+      "width": 4.0,
+      "height": 5.5
+    },
+    {
+      "rooms": [
+        "lounge",
+        "billiards"
+      ],
+      "at": 29.0,
+      "width": 4.0,
+      "height": 5.5
+    },
+    {
+      "rooms": [
+        "lounge",
+        "office"
+      ],
+      "at": 32.0,
+      "width": 2.4,
+      "height": 5.0
+    },
+    {
+      "rooms": [
+        "lounge",
+        "bar_storage"
+      ],
+      "at": 46.0,
+      "width": 2.4,
+      "height": 5.0
+    }
+  ],
+  "windows": [
+    {
+      "room": "lounge",
+      "side": "N",
+      "at": 30.0,
+      "width": 3.2,
+      "height": 3.2,
+      "sill": 2.2
+    },
+    {
+      "room": "lounge",
+      "side": "W",
+      "at": 22.2,
+      "width": 3.0,
+      "height": 3.2,
+      "sill": 2.2
+    },
+    {
+      "room": "billiards",
+      "side": "E",
+      "at": 25.5,
+      "width": 2.6,
+      "height": 2.8,
+      "sill": 2.2
+    },
+    {
+      "room": "billiards",
+      "side": "E",
+      "at": 30.5,
+      "width": 2.6,
+      "height": 2.8,
+      "sill": 2.2
+    },
+    {
+      "room": "office",
+      "side": "W",
+      "at": 34.0,
+      "width": 2.6,
+      "height": 2.6,
+      "sill": 2.2
+    }
+  ],
+  "portals": [
+    {
+      "name": "exit_lawford",
+      "room": "foyer",
+      "side": "S",
+      "at": 40.0,
+      "width": 4.0,
+      "height": 5.0,
+      "piece": "door_leaf_double_4x5",
+      "oid_key": "exit",
+      "text_key": "exit"
+    }
+  ],
+  "props": [
+    {
+      "piece": "potted_plant",
+      "x": 35.4,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "potted_plant",
+      "x": 44.6,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 35.0,
+      "y": 16.8,
+      "h": 0
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 45.0,
+      "y": 16.8,
+      "h": 0
+    },
+    {
+      "piece": "wall_art_city",
+      "x": 34.0,
+      "y": 14.6,
+      "h": 90
+    },
+    {
+      "piece": "wall_art_palms",
+      "x": 46.0,
+      "y": 14.6,
+      "h": 270
+    },
+    {
+      "piece": "bar_counter_8x1p2",
+      "x": 40.0,
+      "y": 36.0,
+      "h": 0
+    },
+    {
+      "piece": "bar_back_shelf",
+      "x": 40.0,
+      "y": 39.55,
+      "h": 0
+    },
+    {
+      "piece": "bar_stool_round",
+      "x": 37.0,
+      "y": 34.4,
+      "h": 0
+    },
+    {
+      "piece": "bar_stool_round",
+      "x": 39.0,
+      "y": 34.4,
+      "h": 0
+    },
+    {
+      "piece": "bar_stool_round",
+      "x": 41.0,
+      "y": 34.4,
+      "h": 0
+    },
+    {
+      "piece": "bar_stool_round",
+      "x": 43.0,
+      "y": 34.4,
+      "h": 0
+    },
+    {
+      "piece": "cash_register",
+      "x": 43.2,
+      "y": 36.0,
+      "z": 2.4,
+      "h": 180
+    },
+    {
+      "piece": "rug_4x6",
+      "x": 32.0,
+      "y": 27.2,
+      "h": 0
+    },
+    {
+      "piece": "coffee_table",
+      "x": 32.0,
+      "y": 27.2,
+      "h": 0
+    },
+    {
+      "piece": "sofa_3seat",
+      "x": 32.0,
+      "y": 30.6,
+      "h": 0
+    },
+    {
+      "piece": "sofa_red_3seat",
+      "x": 32.0,
+      "y": 23.8,
+      "h": 180
+    },
+    {
+      "piece": "armchair",
+      "x": 28.4,
+      "y": 27.2,
+      "h": 90
+    },
+    {
+      "piece": "rug_4x6",
+      "x": 46.5,
+      "y": 25.5,
+      "h": 90
+    },
+    {
+      "piece": "coffee_table",
+      "x": 46.5,
+      "y": 25.5,
+      "h": 90
+    },
+    {
+      "piece": "sofa_3seat",
+      "x": 49.6,
+      "y": 25.5,
+      "h": 270
+    },
+    {
+      "piece": "armchair",
+      "x": 43.6,
+      "y": 23.5,
+      "h": 90
+    },
+    {
+      "piece": "armchair",
+      "x": 43.6,
+      "y": 27.5,
+      "h": 90
+    },
+    {
+      "piece": "upright_piano",
+      "x": 51.2,
+      "y": 39.0,
+      "h": 0
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 53.0,
+      "y": 35.0,
+      "h": 0
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 27.2,
+      "y": 33.6,
+      "h": 0
+    },
+    {
+      "piece": "potted_plant",
+      "x": 27.4,
+      "y": 19.8,
+      "h": 0
+    },
+    {
+      "piece": "potted_plant",
+      "x": 52.6,
+      "y": 19.8,
+      "h": 0
+    },
+    {
+      "piece": "wall_art_palms",
+      "x": 26.0,
+      "y": 37.0,
+      "z": 0.4,
+      "h": 90
+    },
+    {
+      "piece": "pool_table",
+      "x": 60.2,
+      "y": 29.0,
+      "h": 90
+    },
+    {
+      "piece": "cue_rack",
+      "x": 66.0,
+      "y": 34.5,
+      "h": 270
+    },
+    {
+      "piece": "table_2x2",
+      "x": 56.2,
+      "y": 23.6,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 58.0,
+      "y": 23.4,
+      "h": 270
+    },
+    {
+      "piece": "wall_art_city",
+      "x": 60.2,
+      "y": 36.0,
+      "h": 0
+    },
+    {
+      "piece": "office_desk",
+      "x": 18.4,
+      "y": 32.0,
+      "h": 270
+    },
+    {
+      "piece": "office_chair",
+      "x": 16.4,
+      "y": 32.0,
+      "h": 90
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 21.0,
+      "y": 31.0,
+      "h": 270
+    },
+    {
+      "piece": "bookshelf_books",
+      "x": 14.5,
+      "y": 28.0,
+      "h": 90
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 16.0,
+      "y": 37.2,
+      "h": 0
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 17.2,
+      "y": 37.2,
+      "h": 0
+    },
+    {
+      "piece": "wall_art_city",
+      "x": 21.0,
+      "y": 38.0,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 38.0,
+      "y": 45.4,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 41.5,
+      "y": 45.4,
+      "h": 0
+    },
+    {
+      "piece": "fridge_2x1x5",
+      "x": 36.7,
+      "y": 42.0,
+      "h": 90
+    },
+    {
+      "piece": "strongbox_1x1",
+      "x": 46.8,
+      "y": 45.2,
+      "h": 0
+    }
+  ],
+  "npcs": [
+    {
+      "oid": 60020700,
+      "name": "Donna Generosa SM",
+      "role": "vendor",
+      "x": 40.0,
+      "y": 37.9,
+      "h": 180.0,
+      "_where": "behind the lounge bar"
+    },
+    {
+      "oid": 60020701,
+      "name": "Donna Generosa SN",
+      "role": "quest_giver",
+      "x": 47.5,
+      "y": 35.2,
+      "h": 200.0,
+      "_where": "by the piano"
+    }
+  ],
+  "_previous_outer": {
+    "sector_id": 100124,
+    "scene_name": "cc_scene_lawford2",
+    "door": {
+      "x": -183.25,
+      "y": 54.0,
+      "z": 0.0,
+      "h": 270.0,
+      "piece": "door_leaf_double_4x5",
+      "frame": false
+    }
+  }
+}

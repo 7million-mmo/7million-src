@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_trash_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' -38.038000 -1937.450000 0.000000 89.270000 {'objectID': 70101003, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

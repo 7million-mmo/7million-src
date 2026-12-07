@@ -920,3 +920,5 @@
 100100;;01-10
 100101;;11-20
 100102;;21-30
+43100;titleGangInvitation;Gang Invitation
+43101;textGangInvitation;$sourceName has invited you to join a gang.\nDo you want to accept the invitation?

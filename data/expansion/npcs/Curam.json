@@ -1,0 +1,1886 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "Curam",
+ "sector_id": 100132,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60013200,
+   "name": "Megan Foxx",
+   "stable_id": 34619,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 114.85,
+   "y": 409.05,
+   "h": 179.5,
+   "canonical": true,
+   "near_door": "'Fine Tuned' Music Workshop",
+   "behavior": {
+    "type": "stationary",
+    "seed": 60013200,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 61020000,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -569.47,
+   "y": 649.12,
+   "h": 57.4,
+   "appearance": {
+    "body_type": 5,
+    "face": 937,
+    "skin": 760,
+    "hair": 1422,
+    "beard": 0,
+    "shirt_id": 2067,
+    "legs_id": 1752,
+    "shoes_id": 1772
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -568.5,
+     648.5
+    ],
+    "poi": 322,
+    "seed": 61020000,
+    "barks": [
+     "Curam folk don't haggle - we negotiate.",
+     "Have you tried the stall by the pub? Lovely stuff.",
+     "Paradise City, eh?",
+     "Fresh bread at the Covered Market!"
+    ]
+   }
+  },
+  {
+   "oid": 61020001,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -568.19,
+   "y": 647.39,
+   "h": 195.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 773,
+    "skin": 751,
+    "hair": 1130,
+    "beard": 0,
+    "shirt_id": 581,
+    "legs_id": 593,
+    "shoes_id": 1846
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -568.5,
+     648.5
+    ],
+    "poi": 322,
+    "seed": 61020001,
+    "barks": [
+     "Nice weather.",
+     "Best prices this side of the canal!",
+     "Fresh bread at the Covered Market!",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020002,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -567.5,
+   "y": 649.07,
+   "h": 299.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 934,
+    "skin": 757,
+    "hair": 1426,
+    "beard": 0,
+    "shirt_id": 1916,
+    "legs_id": 1228,
+    "shoes_id": 1343
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     -568.5,
+     648.5
+    ],
+    "poi": 322,
+    "seed": 61020002
+   }
+  },
+  {
+   "oid": 61020003,
+   "name": "Pub Guest",
+   "stable_id": 18661,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -664.09,
+   "y": 697.79,
+   "h": 342.5,
+   "appearance": {
+    "body_type": 2,
+    "face": 1027,
+    "skin": 807,
+    "hair": 479,
+    "beard": 0,
+    "shirt_id": 1978,
+    "legs_id": 2152,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -664.5,
+     696.5
+    ],
+    "poi": 265,
+    "seed": 61020003,
+    "barks": [
+     "Nice weather.",
+     "Curam folk don't haggle - we negotiate.",
+     "Paradise City, eh?",
+     "Best prices this side of the canal!"
+    ]
+   }
+  },
+  {
+   "oid": 61020004,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -665.81,
+   "y": 696.81,
+   "h": 76.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 1005,
+    "skin": 811,
+    "hair": 496,
+    "beard": 0,
+    "shirt_id": 544,
+    "legs_id": 2194,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -664.5,
+     696.5
+    ],
+    "poi": 265,
+    "seed": 61020004
+   }
+  },
+  {
+   "oid": 61020005,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -665.2,
+   "y": 695.35,
+   "h": 148.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 999,
+    "skin": 809,
+    "hair": 434,
+    "beard": 0,
+    "shirt_id": 2218,
+    "legs_id": 1632,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -664.5,
+     696.5
+    ],
+    "poi": 265,
+    "seed": 61020005,
+    "barks": [
+     "Fresh bread at the Covered Market!",
+     "Best prices this side of the canal!",
+     "Mind your pockets in the crowd.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61020006,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -663.15,
+   "y": 696.41,
+   "h": 266.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1039,
+    "skin": 807,
+    "hair": 527,
+    "beard": 481,
+    "shirt_id": 1104,
+    "legs_id": 1233,
+    "shoes_id": 1917
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     -664.5,
+     696.5
+    ],
+    "poi": 265,
+    "seed": 61020006
+   }
+  },
+  {
+   "oid": 61020007,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -300.17,
+   "y": 384.74,
+   "h": 280.1,
+   "appearance": {
+    "body_type": 4,
+    "face": 954,
+    "skin": 759,
+    "hair": 1409,
+    "beard": 0,
+    "shirt_id": 2072,
+    "legs_id": 735,
+    "shoes_id": 799
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     -301.5,
+     384.5
+    ],
+    "poi": 400,
+    "seed": 61020007,
+    "barks": [
+     "Mind your pockets in the crowd.",
+     "Paradise City, eh?",
+     "Have you tried the stall by the pub? Lovely stuff.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61020008,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -301.96,
+   "y": 385.77,
+   "h": 19.8,
+   "appearance": {
+    "body_type": 1,
+    "face": 974,
+    "skin": 808,
+    "hair": 1449,
+    "beard": 0,
+    "shirt_id": 1648,
+    "legs_id": 730,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     -301.5,
+     384.5
+    ],
+    "poi": 400,
+    "seed": 61020008,
+    "barks": [
+     "Curam folk don't haggle - we negotiate.",
+     "Mind your pockets in the crowd.",
+     "Nice weather.",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020009,
+   "name": "Resident",
+   "stable_id": 8607,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -302.84,
+   "y": 384.32,
+   "h": 97.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 1069,
+    "skin": 817,
+    "hair": 1406,
+    "beard": 0,
+    "shirt_id": 2055,
+    "legs_id": 1230,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     -301.5,
+     384.5
+    ],
+    "poi": 400,
+    "seed": 61020009
+   }
+  },
+  {
+   "oid": 61020010,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -301.49,
+   "y": 383.15,
+   "h": 180.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 939,
+    "skin": 751,
+    "hair": 1326,
+    "beard": 0,
+    "shirt_id": 1738,
+    "legs_id": 2190,
+    "shoes_id": 1092
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     -301.5,
+     384.5
+    ],
+    "poi": 400,
+    "seed": 61020010
+   }
+  },
+  {
+   "oid": 61020011,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 45.56,
+   "y": 383.06,
+   "h": 247.3,
+   "appearance": {
+    "body_type": 1,
+    "face": 980,
+    "skin": 808,
+    "hair": 527,
+    "beard": 0,
+    "shirt_id": 1644,
+    "legs_id": 2146,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     44.5,
+     383.5
+    ],
+    "poi": 323,
+    "seed": 61020011,
+    "barks": [
+     "Mind your pockets in the crowd.",
+     "Curam folk don't haggle - we negotiate.",
+     "Have you tried the stall by the pub? Lovely stuff.",
+     "Busy day at the market, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61020012,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 44.19,
+   "y": 384.61,
+   "h": 15.6,
+   "appearance": {
+    "body_type": 4,
+    "face": 914,
+    "skin": 753,
+    "hair": 1317,
+    "beard": 0,
+    "shirt_id": 2073,
+    "legs_id": 1355,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     44.5,
+     383.5
+    ],
+    "poi": 323,
+    "seed": 61020012
+   }
+  },
+  {
+   "oid": 61020013,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 43.71,
+   "y": 382.66,
+   "h": 136.8,
+   "appearance": {
+    "body_type": 5,
+    "face": 949,
+    "skin": 760,
+    "hair": 1324,
+    "beard": 0,
+    "shirt_id": 731,
+    "legs_id": 1613,
+    "shoes_id": 799
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     44.5,
+     383.5
+    ],
+    "poi": 323,
+    "seed": 61020013,
+    "barks": [
+     "Mind your pockets in the crowd.",
+     "Curam folk don't haggle - we negotiate.",
+     "Fresh bread at the Covered Market!",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020014,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -177.35,
+   "y": 125.45,
+   "h": 177.6,
+   "appearance": {
+    "body_type": 5,
+    "face": 907,
+    "skin": 756,
+    "hair": 1131,
+    "beard": 0,
+    "shirt_id": 2073,
+    "legs_id": 1348,
+    "shoes_id": 1891
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 115,
+    "home": [
+     -177.35,
+     125.45
+    ],
+    "roam": 0.21,
+    "seed": 61020014
+   }
+  },
+  {
+   "oid": 61020015,
+   "name": "Pub Guest",
+   "stable_id": 18665,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -80.39,
+   "y": 562.09,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 5,
+    "face": 888,
+    "skin": 760,
+    "hair": 1148,
+    "beard": 0,
+    "shirt_id": 2059,
+    "legs_id": 2129,
+    "shoes_id": 1847
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 50,
+    "home": [
+     -80.39,
+     562.09
+    ],
+    "roam": 0.5,
+    "seed": 61020015
+   }
+  },
+  {
+   "oid": 61020016,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 32.1,
+   "y": 404.67,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1018,
+    "skin": 808,
+    "hair": 1315,
+    "beard": 0,
+    "shirt_id": 1853,
+    "legs_id": 2138,
+    "shoes_id": 1917
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 77,
+    "home": [
+     32.1,
+     404.67
+    ],
+    "roam": 0.32,
+    "seed": 61020016,
+    "barks": [
+     "Nice weather.",
+     "Fresh bread at the Covered Market!",
+     "Best prices this side of the canal!",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020017,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 82.55,
+   "y": 373.96,
+   "h": 323.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 963,
+    "skin": 814,
+    "hair": 1314,
+    "beard": 0,
+    "shirt_id": 1763,
+    "legs_id": 791,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 97,
+    "home": [
+     82.55,
+     373.96
+    ],
+    "roam": 0.46,
+    "seed": 61020017
+   }
+  },
+  {
+   "oid": 61020018,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -149.6,
+   "y": 155.44,
+   "h": 26.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 966,
+    "skin": 807,
+    "hair": 1375,
+    "beard": 0,
+    "shirt_id": 552,
+    "legs_id": 584,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 105,
+    "home": [
+     -149.6,
+     155.44
+    ],
+    "roam": 0.31,
+    "seed": 61020018
+   }
+  },
+  {
+   "oid": 61020019,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -183.24,
+   "y": 155.23,
+   "h": 197.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 966,
+    "skin": 811,
+    "hair": 521,
+    "beard": 0,
+    "shirt_id": 1276,
+    "legs_id": 2292,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 4,
+    "home": [
+     -183.24,
+     155.23
+    ],
+    "roam": 0.2,
+    "seed": 61020019
+   }
+  },
+  {
+   "oid": 61020020,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -175.98,
+   "y": 165.95,
+   "h": 287.2,
+   "appearance": {
+    "body_type": 2,
+    "face": 973,
+    "skin": 816,
+    "hair": 457,
+    "beard": 0,
+    "shirt_id": 2011,
+    "legs_id": 1986,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 3,
+    "home": [
+     -175.98,
+     165.95
+    ],
+    "roam": 0.34,
+    "seed": 61020020
+   }
+  },
+  {
+   "oid": 61020021,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -116.19,
+   "y": 494.1,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1002,
+    "skin": 816,
+    "hair": 1140,
+    "beard": 535,
+    "shirt_id": 1737,
+    "legs_id": 1251,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 65,
+    "home": [
+     -116.19,
+     494.1
+    ],
+    "roam": 0.44,
+    "seed": 61020021,
+    "barks": [
+     "Paradise City, eh?",
+     "Nice weather.",
+     "Best prices this side of the canal!",
+     "Curam folk don't haggle - we negotiate."
+    ]
+   }
+  },
+  {
+   "oid": 61020022,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -106.28,
+   "y": 461.59,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1006,
+    "skin": 812,
+    "hair": 1330,
+    "beard": 1188,
+    "shirt_id": 2009,
+    "legs_id": 1637,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 14,
+    "home": [
+     -106.28,
+     461.59
+    ],
+    "roam": 0.37,
+    "seed": 61020022
+   }
+  },
+  {
+   "oid": 61020023,
+   "name": "Pub Guest",
+   "stable_id": 18664,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -288.5,
+   "y": 152.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 894,
+    "skin": 754,
+    "hair": 1410,
+    "beard": 0,
+    "shirt_id": 831,
+    "legs_id": 1152,
+    "shoes_id": 796
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 180,
+    "home": [
+     -288.5,
+     152.5
+    ],
+    "roam": 0.44,
+    "seed": 61020023
+   }
+  },
+  {
+   "oid": 61020024,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -110.07,
+   "y": 547.86,
+   "h": 352.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 984,
+    "skin": 816,
+    "hair": 524,
+    "beard": 0,
+    "shirt_id": 1804,
+    "legs_id": 1284,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 61,
+    "home": [
+     -110.07,
+     547.86
+    ],
+    "roam": 0.6,
+    "seed": 61020024,
+    "barks": [
+     "Nice weather.",
+     "Mind your pockets in the crowd.",
+     "Best prices this side of the canal!",
+     "Fresh bread at the Covered Market!"
+    ]
+   }
+  },
+  {
+   "oid": 61020025,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -303.5,
+   "y": 526.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1061,
+    "skin": 808,
+    "hair": 491,
+    "beard": 0,
+    "shirt_id": 1737,
+    "legs_id": 2259,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 165,
+    "home": [
+     -303.5,
+     526.5
+    ],
+    "roam": 0.26,
+    "seed": 61020025,
+    "barks": [
+     "Mind your pockets in the crowd.",
+     "Fresh bread at the Covered Market!",
+     "Nice weather.",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020026,
+   "name": "Pub Guest",
+   "stable_id": 18660,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -94.1,
+   "y": 397.78,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 975,
+    "skin": 815,
+    "hair": 453,
+    "beard": 0,
+    "shirt_id": 2276,
+    "legs_id": 1934,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 6,
+    "home": [
+     -94.1,
+     397.78
+    ],
+    "roam": 0.21,
+    "seed": 61020026,
+    "barks": [
+     "Best prices this side of the canal!",
+     "Curam folk don't haggle - we negotiate.",
+     "Fresh bread at the Covered Market!",
+     "Have you tried the stall by the pub? Lovely stuff."
+    ]
+   }
+  },
+  {
+   "oid": 61020027,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -357.48,
+   "y": 152.23,
+   "h": 107.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1050,
+    "skin": 814,
+    "hair": 1417,
+    "beard": 0,
+    "shirt_id": 2224,
+    "legs_id": 1679,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 22,
+    "home": [
+     -357.48,
+     152.23
+    ],
+    "roam": 0.36,
+    "seed": 61020027
+   }
+  },
+  {
+   "oid": 61020028,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -189.24,
+   "y": 84.82,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 985,
+    "skin": 813,
+    "hair": 1448,
+    "beard": 0,
+    "shirt_id": 2225,
+    "legs_id": 2134,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 1,
+    "home": [
+     -189.24,
+     84.82
+    ],
+    "roam": 0.31,
+    "seed": 61020028
+   }
+  },
+  {
+   "oid": 61020029,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -114.9,
+   "y": 488.6,
+   "h": 14.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1053,
+    "skin": 817,
+    "hair": 525,
+    "beard": 0,
+    "shirt_id": 555,
+    "legs_id": 1583,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 117,
+    "home": [
+     -114.9,
+     488.6
+    ],
+    "roam": 0.58,
+    "seed": 61020029
+   }
+  },
+  {
+   "oid": 61020030,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 232.61,
+   "y": 562.94,
+   "h": 355.9,
+   "appearance": {
+    "body_type": 5,
+    "face": 900,
+    "skin": 759,
+    "hair": 1422,
+    "beard": 0,
+    "shirt_id": 2229,
+    "legs_id": 597,
+    "shoes_id": 1771
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 47,
+    "home": [
+     232.61,
+     562.94
+    ],
+    "roam": 0.29,
+    "seed": 61020030
+   }
+  },
+  {
+   "oid": 61020031,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -363.5,
+   "y": 212.5,
+   "h": 208.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1057,
+    "skin": 807,
+    "hair": 459,
+    "beard": 481,
+    "shirt_id": 544,
+    "legs_id": 776,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -363.5,
+     212.5
+    ],
+    "leash": 64.3,
+    "speed": 4.38,
+    "node": 488,
+    "seed": 61020031
+   }
+  },
+  {
+   "oid": 61020032,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -135.5,
+   "y": 458.5,
+   "h": 47.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 910,
+    "skin": 754,
+    "hair": 1415,
+    "beard": 0,
+    "shirt_id": 1816,
+    "legs_id": 1634,
+    "shoes_id": 1094
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -135.5,
+     458.5
+    ],
+    "leash": 93.1,
+    "speed": 3.65,
+    "node": 1438,
+    "seed": 61020032
+   }
+  },
+  {
+   "oid": 61020033,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -213.5,
+   "y": 464.5,
+   "h": 240.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 860,
+    "skin": 754,
+    "hair": 500,
+    "beard": 0,
+    "shirt_id": 1105,
+    "legs_id": 1354,
+    "shoes_id": 1983
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -213.5,
+     464.5
+    ],
+    "leash": 78.6,
+    "speed": 3.81,
+    "node": 1458,
+    "seed": 61020033
+   }
+  },
+  {
+   "oid": 61020034,
+   "name": "Worker",
+   "stable_id": 44708,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -69.5,
+   "y": 386.5,
+   "h": 223.3,
+   "appearance": {
+    "body_type": 2,
+    "face": 1073,
+    "skin": 813,
+    "hair": 1312,
+    "beard": 1188,
+    "shirt_id": 562,
+    "legs_id": 2206,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -69.5,
+     386.5
+    ],
+    "leash": 85.5,
+    "speed": 3.67,
+    "node": 976,
+    "seed": 61020034
+   }
+  },
+  {
+   "oid": 61020035,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -147.5,
+   "y": 499.5,
+   "h": 72.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 1063,
+    "skin": 807,
+    "hair": 496,
+    "beard": 0,
+    "shirt_id": 1821,
+    "legs_id": 2159,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -147.5,
+     499.5
+    ],
+    "leash": 109.4,
+    "speed": 3.6,
+    "node": 1631,
+    "seed": 61020035
+   }
+  },
+  {
+   "oid": 61020036,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -225.5,
+   "y": 548.5,
+   "h": 115.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 893,
+    "skin": 753,
+    "hair": 468,
+    "beard": 0,
+    "shirt_id": 2229,
+    "legs_id": 1622,
+    "shoes_id": 1846
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -225.5,
+     548.5
+    ],
+    "leash": 95.1,
+    "speed": 3.59,
+    "node": 1793,
+    "seed": 61020036
+   }
+  },
+  {
+   "oid": 61020037,
+   "name": "Pub Guest",
+   "stable_id": 18659,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -115.5,
+   "y": 498.5,
+   "h": 6.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 962,
+    "skin": 816,
+    "hair": 1139,
+    "beard": 530,
+    "shirt_id": 1872,
+    "legs_id": 2198,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -115.5,
+     498.5
+    ],
+    "leash": 109.0,
+    "speed": 3.87,
+    "node": 1636,
+    "seed": 61020037
+   }
+  },
+  {
+   "oid": 61020038,
+   "name": "Pub Guest",
+   "stable_id": 18660,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -147.5,
+   "y": 494.5,
+   "h": 184.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 816,
+    "hair": 1139,
+    "beard": 2415,
+    "shirt_id": 1803,
+    "legs_id": 2144,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -147.5,
+     494.5
+    ],
+    "leash": 69.9,
+    "speed": 4.31,
+    "node": 1607,
+    "seed": 61020038
+   }
+  },
+  {
+   "oid": 61020039,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -221.5,
+   "y": 491.5,
+   "h": 106.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1058,
+    "skin": 813,
+    "hair": 457,
+    "beard": 0,
+    "shirt_id": 1735,
+    "legs_id": 587,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -221.5,
+     491.5
+    ],
+    "leash": 56.3,
+    "speed": 3.58,
+    "node": 1565,
+    "seed": 61020039,
+    "barks": [
+     "Fresh bread at the Covered Market!",
+     "Best prices this side of the canal!",
+     "Paradise City, eh?",
+     "Mind your pockets in the crowd."
+    ]
+   }
+  },
+  {
+   "oid": 61020040,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -104.5,
+   "y": 500.5,
+   "h": 63.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 971,
+    "skin": 815,
+    "hair": 1418,
+    "beard": 0,
+    "shirt_id": 565,
+    "legs_id": 1238,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -104.5,
+     500.5
+    ],
+    "leash": 63.0,
+    "speed": 4.35,
+    "node": 1638,
+    "seed": 61020040
+   }
+  },
+  {
+   "oid": 61020041,
+   "name": "Worker",
+   "stable_id": 44714,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -106.5,
+   "y": 467.5,
+   "h": 39.8,
+   "appearance": {
+    "body_type": 2,
+    "face": 1050,
+    "skin": 808,
+    "hair": 1315,
+    "beard": 1185,
+    "shirt_id": 1615,
+    "legs_id": 2257,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -106.5,
+     467.5
+    ],
+    "leash": 68.0,
+    "speed": 3.68,
+    "node": 1466,
+    "seed": 61020041
+   }
+  },
+  {
+   "oid": 61020042,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -569.5,
+   "y": 611.5,
+   "h": 301.8,
+   "appearance": {
+    "body_type": 5,
+    "face": 872,
+    "skin": 758,
+    "hair": 1324,
+    "beard": 0,
+    "shirt_id": 1107,
+    "legs_id": 595,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -569.5,
+     611.5
+    ],
+    "leash": 71.8,
+    "speed": 3.45,
+    "node": 2141,
+    "seed": 61020042
+   }
+  },
+  {
+   "oid": 61020043,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -154.5,
+   "y": 154.5,
+   "h": 32.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 979,
+    "skin": 813,
+    "hair": 1429,
+    "beard": 0,
+    "shirt_id": 424,
+    "legs_id": 2141,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -154.5,
+     154.5
+    ],
+    "leash": 96.9,
+    "speed": 3.51,
+    "node": 391,
+    "seed": 61020043
+   }
+  },
+  {
+   "oid": 61020044,
+   "name": "Market Visitor",
+   "stable_id": 51150,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -135.5,
+   "y": 489.5,
+   "h": 331.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 971,
+    "skin": 811,
+    "hair": 521,
+    "beard": 0,
+    "shirt_id": 2055,
+    "legs_id": 1882,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -135.5,
+     489.5
+    ],
+    "leash": 57.8,
+    "speed": 3.22,
+    "node": 1570,
+    "seed": 61020044
+   }
+  },
+  {
+   "oid": 61020045,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -111.5,
+   "y": 464.5,
+   "h": 207.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 1055,
+    "skin": 812,
+    "hair": 1418,
+    "beard": 0,
+    "shirt_id": 2011,
+    "legs_id": 1660,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -111.5,
+     464.5
+    ],
+    "leash": 70.1,
+    "speed": 3.69,
+    "node": 1465,
+    "seed": 61020045
+   }
+  },
+  {
+   "oid": 61020046,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -127.5,
+   "y": 482.5,
+   "h": 296.9,
+   "appearance": {
+    "body_type": 2,
+    "face": 999,
+    "skin": 813,
+    "hair": 1312,
+    "beard": 0,
+    "shirt_id": 1274,
+    "legs_id": 2213,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -127.5,
+     482.5
+    ],
+    "leash": 81.5,
+    "speed": 3.72,
+    "node": 1526,
+    "seed": 61020046,
+    "barks": [
+     "Curam folk don't haggle - we negotiate.",
+     "Busy day at the market, eh?",
+     "Best prices this side of the canal!",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61020047,
+   "name": "Pub Guest",
+   "stable_id": 18662,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -225.5,
+   "y": 86.5,
+   "h": 80.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 891,
+    "skin": 751,
+    "hair": 1425,
+    "beard": 0,
+    "shirt_id": 564,
+    "legs_id": 1355,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -225.5,
+     86.5
+    ],
+    "leash": 105.6,
+    "speed": 4.2,
+    "node": 199,
+    "seed": 61020047
+   }
+  },
+  {
+   "oid": 61020048,
+   "name": "Pub Guest",
+   "stable_id": 18664,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -179.5,
+   "y": 108.5,
+   "h": 22.0,
+   "appearance": {
+    "body_type": 5,
+    "face": 896,
+    "skin": 755,
+    "hair": 1321,
+    "beard": 0,
+    "shirt_id": 731,
+    "legs_id": 2128,
+    "shoes_id": 1344
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -179.5,
+     108.5
+    ],
+    "leash": 88.9,
+    "speed": 3.98,
+    "node": 274,
+    "seed": 61020048
+   }
+  },
+  {
+   "oid": 61020049,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -153.5,
+   "y": 564.5,
+   "h": 339.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 853,
+    "skin": 758,
+    "hair": 468,
+    "beard": 0,
+    "shirt_id": 1766,
+    "legs_id": 2112,
+    "shoes_id": 1983
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -153.5,
+     564.5
+    ],
+    "leash": 71.6,
+    "speed": 4.1,
+    "node": 1984,
+    "seed": 61020049
+   }
+  },
+  {
+   "oid": 61020050,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -219.5,
+   "y": 458.5,
+   "h": 356.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 1000,
+    "skin": 813,
+    "hair": 519,
+    "beard": 0,
+    "shirt_id": 1378,
+    "legs_id": 2180,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -219.5,
+     458.5
+    ],
+    "leash": 73.5,
+    "speed": 4.33,
+    "node": 1434,
+    "seed": 61020050
+   }
+  },
+  {
+   "oid": 61020051,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -75.5,
+   "y": 441.5,
+   "h": 181.3,
+   "appearance": {
+    "body_type": 2,
+    "face": 1014,
+    "skin": 815,
+    "hair": 527,
+    "beard": 528,
+    "shirt_id": 2078,
+    "legs_id": 1881,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -75.5,
+     441.5
+    ],
+    "leash": 100.3,
+    "speed": 4.37,
+    "node": 1366,
+    "seed": 61020051
+   }
+  },
+  {
+   "oid": 61020052,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -81.5,
+   "y": 446.5,
+   "h": 209.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 1062,
+    "skin": 811,
+    "hair": 498,
+    "beard": 0,
+    "shirt_id": 560,
+    "legs_id": 1932,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -81.5,
+     446.5
+    ],
+    "leash": 58.0,
+    "speed": 3.82,
+    "node": 1393,
+    "seed": 61020052
+   }
+  },
+  {
+   "oid": 61020053,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -255.5,
+   "y": 274.5,
+   "h": 30.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 1050,
+    "skin": 817,
+    "hair": 524,
+    "beard": 2415,
+    "shirt_id": 1276,
+    "legs_id": 1934,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -255.5,
+     274.5
+    ],
+    "leash": 67.0,
+    "speed": 3.52,
+    "node": 588,
+    "seed": 61020053,
+    "barks": [
+     "Nice weather.",
+     "Curam folk don't haggle - we negotiate.",
+     "Have you tried the stall by the pub? Lovely stuff.",
+     "Best prices this side of the canal!"
+    ]
+   }
+  },
+  {
+   "oid": 61020054,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": -569.5,
+   "y": 492.5,
+   "h": 253.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 938,
+    "skin": 753,
+    "hair": 1388,
+    "beard": 0,
+    "shirt_id": 573,
+    "legs_id": 1264,
+    "shoes_id": 1846
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -569.5,
+     492.5
+    ],
+    "leash": 75.0,
+    "speed": 3.7,
+    "node": 1583,
+    "seed": 61020054
+   }
+  },
+  {
+   "oid": 61020055,
+   "name": "Worker",
+   "stable_id": 44709,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -358.5,
+   "y": 63.5,
+   "h": 248.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 998,
+    "skin": 811,
+    "hair": 495,
+    "beard": 0,
+    "shirt_id": 1074,
+    "legs_id": 2148,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     -358.5,
+     63.5
+    ],
+    "leash": 75.7,
+    "speed": 3.3,
+    "node": 96,
+    "seed": 61020055
+   }
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "schema": "7m.citymap.blueprint",
+ "version": 1,
+ "generated_by": "tools/expansion/citymap.py",
+ "hub": {
+  "key": "hubTheBluff",
+  "scene": "hub_curam_p",
+  "sector_id": 100107,
+  "hub_name_key": "hubNameTheBluff",
+  "display_name": "The Bluff",
+  "world_bounds": {
+   "left": 45.0,
+   "top": 1489.4,
+   "right": 1258.8,
+   "bottom": 635.6
+  },
+  "image_size": [
+   994,
+   700
+  ],
+  "units_per_px": [
+   1.221127,
+   1.219714
+  ],
+  "explored_png": "data/textures/gui/CityMap/hub_curam_p_Explored.png",
+  "unknown_png": "data/textures/gui/CityMap/hub_curam_p_Unknown.png",
+  "explored_layout": "data/config/dialogs/hubs/hub_curam_pExplored_Layout.ini",
+  "overview_click_rects_px": [
+   [
+    452,
+    3,
+    38,
+    149
+   ],
+   [
+    490,
+    86,
+    61,
+    66
+   ]
+  ]
+ },
+ "pixel_convention": {
+  "origin": "top-left corner of the 994x700 hub image; +x right, +y down; pixel i spans [i,i+1)",
+  "px_to_world": "x = left + px*units_per_px[0]; y = top - py*units_per_px[1]",
+  "door_icon": "layout pos Vec(px,0,py) is the CENTRE of a 10x10 px icon in the same space",
+  "world": "Z-up, x east, y north, 1 unit ~ 0.45 m, chunks 80x80 (sm_common.encode_coords)",
+  "polygons": "world coords, counter-clockwise (y up), not closed (first != last)",
+  "heading": "Panda3D H in degrees: 0 faces +Y (north), 90 faces -X (west); facing = (-sin H, cos H)"
+ },
+ "classes": {
+  "png": "hub_curam_p.classes.png",
+  "palette": [
+   {
+    "id": 0,
+    "name": "outside",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "desc": "not owned by this hub (neighbour / off-map)"
+   },
+   {
+    "id": 1,
+    "name": "void",
+    "rgb": [
+     40,
+     0,
+     40
+    ],
+    "desc": "owned but black fog: beyond the world edge, no geometry"
+   },
+   {
+    "id": 2,
+    "name": "road",
+    "rgb": [
+     90,
+     90,
+     96
+    ],
+    "desc": "asphalt carriageway (markings folded in)"
+   },
+   {
+    "id": 3,
+    "name": "sidewalk",
+    "rgb": [
+     190,
+     186,
+     170
+    ],
+    "desc": "paved pedestrian strip / kerb next to roads"
+   },
+   {
+    "id": 4,
+    "name": "plaza",
+    "rgb": [
+     226,
+     196,
+     140
+    ],
+    "desc": "larger paved pedestrian area, courtyard, tiled square"
+   },
+   {
+    "id": 5,
+    "name": "parking",
+    "rgb": [
+     130,
+     130,
+     160
+    ],
+    "desc": "parking lot / paved yard (grey, striped)"
+   },
+   {
+    "id": 6,
+    "name": "building",
+    "rgb": [
+     200,
+     40,
+     40
+    ],
+    "desc": "roof = building footprint (see buildings[] for roof colour)"
+   },
+   {
+    "id": 7,
+    "name": "grass",
+    "rgb": [
+     90,
+     200,
+     60
+    ],
+    "desc": "lawn / park grass"
+   },
+   {
+    "id": 8,
+    "name": "trees",
+    "rgb": [
+     20,
+     110,
+     30
+    ],
+    "desc": "dense vegetation, tree canopy, hedges, jungle"
+   },
+   {
+    "id": 9,
+    "name": "sand",
+    "rgb": [
+     230,
+     170,
+     90
+    ],
+    "desc": "desert sand / dirt"
+   },
+   {
+    "id": 10,
+    "name": "rock",
+    "rgb": [
+     140,
+     80,
+     50
+    ],
+    "desc": "rock, cliff, rough desert scrub"
+   },
+   {
+    "id": 11,
+    "name": "water",
+    "rgb": [
+     20,
+     50,
+     160
+    ],
+    "desc": "deep water (river, sea, canal)"
+   },
+   {
+    "id": 12,
+    "name": "shallow_water",
+    "rgb": [
+     60,
+     170,
+     200
+    ],
+    "desc": "shallow / coastal water"
+   },
+   {
+    "id": 13,
+    "name": "beach",
+    "rgb": [
+     250,
+     230,
+     160
+    ],
+    "desc": "beach sand next to water"
+   },
+   {
+    "id": 14,
+    "name": "pool",
+    "rgb": [
+     0,
+     230,
+     255
+    ],
+    "desc": "swimming pool / fountain basin"
+   },
+   {
+    "id": 15,
+    "name": "sports",
+    "rgb": [
+     240,
+     120,
+     200
+    ],
+    "desc": "sports field / track / court"
+   },
+   {
+    "id": 16,
+    "name": "bridge",
+    "rgb": [
+     255,
+     255,
+     0
+    ],
+    "desc": "bridge / pier / boardwalk over water"
+   },
+   {
+    "id": 17,
+    "name": "unknown",
+    "rgb": [
+     255,
+     0,
+     255
+    ],
+    "desc": "unclassified"
+   },
+   {
+    "id": 18,
+    "name": "rail",
+    "rgb": [
+     255,
+     90,
+     0
+    ],
+    "desc": "elevated rail / viaduct (long straight dark strip)"
+   }
+  ],
+  "pixel_counts": {
+   "outside": 507633,
+   "void": 2943,
+   "road": 1442,
+   "sidewalk": 527,
+   "plaza": 5601,
+   "parking": 0,
+   "building": 1831,
+   "grass": 20363,
+   "trees": 91016,
+   "sand": 0,
+   "rock": 691,
+   "water": 63723,
+   "shallow_water": 0,
+   "beach": 0,
+   "pool": 0,
+   "sports": 0,
+   "bridge": 30,
+   "unknown": 0,
+   "rail": 0
+  },
+  "area_world": {
+   "void": 4383.4,
+   "road": 2147.8,
+   "sidewalk": 784.9,
+   "plaza": 8342.3,
+   "parking": 0.0,
+   "building": 2727.1,
+   "grass": 30329.2,
+   "trees": 135561.6,
+   "sand": 0.0,
+   "rock": 1029.2,
+   "water": 94910.7,
+   "shallow_water": 0.0,
+   "beach": 0.0,
+   "pool": 0.0,
+   "sports": 0.0,
+   "bridge": 44.7,
+   "unknown": 0.0,
+   "rail": 0.0
+  }
+ },
+ "ownership": {
+  "owned_px": 188233,
+  "geometry_px": 185290,
+  "owned_area": 280359.1,
+  "bbox_px": [
+   283,
+   18,
+   729,
+   669
+  ],
+  "bbox_world": [
+   390.58,
+   673.41,
+   935.2,
+   1467.45
+  ],
+  "chunks": [
+   {
+    "cx": 5,
+    "cy": 8,
+    "code": "80058008",
+    "fraction": 0.222
+   },
+   {
+    "cx": 6,
+    "cy": 8,
+    "code": "80068008",
+    "fraction": 0.579
+   },
+   {
+    "cx": 7,
+    "cy": 8,
+    "code": "80078008",
+    "fraction": 0.572
+   },
+   {
+    "cx": 8,
+    "cy": 8,
+    "code": "80088008",
+    "fraction": 0.583
+   },
+   {
+    "cx": 9,
+    "cy": 8,
+    "code": "80098008",
+    "fraction": 0.573
+   },
+   {
+    "cx": 10,
+    "cy": 8,
+    "code": "800a8008",
+    "fraction": 0.575
+   },
+   {
+    "cx": 11,
+    "cy": 8,
+    "code": "800b8008",
+    "fraction": 0.382
+   },
+   {
+    "cx": 5,
+    "cy": 9,
+    "code": "80058009",
+    "fraction": 0.625
+   },
+   {
+    "cx": 6,
+    "cy": 9,
+    "code": "80068009",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 9,
+    "code": "80078009",
+    "fraction": 0.998
+   },
+   {
+    "cx": 8,
+    "cy": 9,
+    "code": "80088009",
+    "fraction": 1.014
+   },
+   {
+    "cx": 9,
+    "cy": 9,
+    "code": "80098009",
+    "fraction": 0.998
+   },
+   {
+    "cx": 10,
+    "cy": 9,
+    "code": "800a8009",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": 9,
+    "code": "800b8009",
+    "fraction": 0.691
+   },
+   {
+    "cx": 5,
+    "cy": 10,
+    "code": "8005800a",
+    "fraction": 0.912
+   },
+   {
+    "cx": 6,
+    "cy": 10,
+    "code": "8006800a",
+    "fraction": 0.998
+   },
+   {
+    "cx": 7,
+    "cy": 10,
+    "code": "8007800a",
+    "fraction": 0.983
+   },
+   {
+    "cx": 8,
+    "cy": 10,
+    "code": "8008800a",
+    "fraction": 0.998
+   },
+   {
+    "cx": 9,
+    "cy": 10,
+    "code": "8009800a",
+    "fraction": 0.983
+   },
+   {
+    "cx": 10,
+    "cy": 10,
+    "code": "800a800a",
+    "fraction": 0.998
+   },
+   {
+    "cx": 11,
+    "cy": 10,
+    "code": "800b800a",
+    "fraction": 0.681
+   },
+   {
+    "cx": 4,
+    "cy": 11,
+    "code": "8004800b",
+    "fraction": 0.004
+   },
+   {
+    "cx": 5,
+    "cy": 11,
+    "code": "8005800b",
+    "fraction": 0.827
+   },
+   {
+    "cx": 6,
+    "cy": 11,
+    "code": "8006800b",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 11,
+    "code": "8007800b",
+    "fraction": 0.998
+   },
+   {
+    "cx": 8,
+    "cy": 11,
+    "code": "8008800b",
+    "fraction": 1.014
+   },
+   {
+    "cx": 9,
+    "cy": 11,
+    "code": "8009800b",
+    "fraction": 0.998
+   },
+   {
+    "cx": 10,
+    "cy": 11,
+    "code": "800a800b",
+    "fraction": 1.014
+   },
+   {
+    "cx": 11,
+    "cy": 11,
+    "code": "800b800b",
+    "fraction": 0.691
+   },
+   {
+    "cx": 5,
+    "cy": 12,
+    "code": "8005800c",
+    "fraction": 0.935
+   },
+   {
+    "cx": 6,
+    "cy": 12,
+    "code": "8006800c",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 12,
+    "code": "8007800c",
+    "fraction": 0.969
+   },
+   {
+    "cx": 8,
+    "cy": 12,
+    "code": "8008800c",
+    "fraction": 0.906
+   },
+   {
+    "cx": 9,
+    "cy": 12,
+    "code": "8009800c",
+    "fraction": 0.892
+   },
+   {
+    "cx": 10,
+    "cy": 12,
+    "code": "800a800c",
+    "fraction": 0.899
+   },
+   {
+    "cx": 11,
+    "cy": 12,
+    "code": "800b800c",
+    "fraction": 0.6
+   },
+   {
+    "cx": 5,
+    "cy": 13,
+    "code": "8005800d",
+    "fraction": 0.921
+   },
+   {
+    "cx": 6,
+    "cy": 13,
+    "code": "8006800d",
+    "fraction": 0.998
+   },
+   {
+    "cx": 7,
+    "cy": 13,
+    "code": "8007800d",
+    "fraction": 0.681
+   },
+   {
+    "cx": 5,
+    "cy": 14,
+    "code": "8005800e",
+    "fraction": 0.935
+   },
+   {
+    "cx": 6,
+    "cy": 14,
+    "code": "8006800e",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 14,
+    "code": "8007800e",
+    "fraction": 0.691
+   },
+   {
+    "cx": 5,
+    "cy": 15,
+    "code": "8005800f",
+    "fraction": 0.913
+   },
+   {
+    "cx": 6,
+    "cy": 15,
+    "code": "8006800f",
+    "fraction": 0.998
+   },
+   {
+    "cx": 7,
+    "cy": 15,
+    "code": "8007800f",
+    "fraction": 0.681
+   },
+   {
+    "cx": 5,
+    "cy": 16,
+    "code": "80058010",
+    "fraction": 0.936
+   },
+   {
+    "cx": 6,
+    "cy": 16,
+    "code": "80068010",
+    "fraction": 1.014
+   },
+   {
+    "cx": 7,
+    "cy": 16,
+    "code": "80078010",
+    "fraction": 0.691
+   },
+   {
+    "cx": 5,
+    "cy": 17,
+    "code": "80058011",
+    "fraction": 0.92
+   },
+   {
+    "cx": 6,
+    "cy": 17,
+    "code": "80068011",
+    "fraction": 0.998
+   },
+   {
+    "cx": 7,
+    "cy": 17,
+    "code": "80078011",
+    "fraction": 0.681
+   },
+   {
+    "cx": 5,
+    "cy": 18,
+    "code": "80058012",
+    "fraction": 0.315
+   },
+   {
+    "cx": 6,
+    "cy": 18,
+    "code": "80068012",
+    "fraction": 0.341
+   },
+   {
+    "cx": 7,
+    "cy": 18,
+    "code": "80078012",
+    "fraction": 0.224
+   }
+  ]
+ },
+ "buildings": {
+  "file": "hub_curam_p.buildings.json",
+  "count": 16,
+  "by_roof_class": {
+   "brown": 8,
+   "dark_grey": 6,
+   "grey": 2
+  },
+  "total_footprint": 2727.3
+ },
+ "roads": {
+  "nodes": [
+   {
+    "id": 0,
+    "x": 598.78,
+    "y": 775.26,
+    "px": [
+     453.5,
+     585.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 1,
+    "x": 886.97,
+    "y": 716.71,
+    "px": [
+     689.5,
+     633.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 2,
+    "x": 882.08,
+    "y": 706.95,
+    "px": [
+     685.5,
+     641.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 3,
+    "x": 598.78,
+    "y": 685.0,
+    "px": [
+     453.5,
+     659.5
+    ],
+    "degree": 1
+   }
+  ],
+  "edges": [
+   {
+    "id": 0,
+    "a": 0,
+    "b": 3,
+    "length": 90.26,
+    "width_median": 19.53,
+    "width_min": 19.53,
+    "width_max": 19.53,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      598.78,
+      775.26,
+      19.53
+     ],
+     [
+      598.78,
+      685.0,
+      19.53
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "a": 1,
+    "b": 2,
+    "length": 11.4,
+    "width_median": 7.32,
+    "width_min": 4.88,
+    "width_max": 9.76,
+    "bridge": true,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      886.97,
+      716.71,
+      4.88
+     ],
+     [
+      885.75,
+      710.61,
+      7.32
+     ],
+     [
+      882.08,
+      706.95,
+      9.76
+     ]
+    ]
+   }
+  ],
+  "total_length": 101.7,
+  "note": "centrelines of the road raster (classes 'road' + 'parking' + road bridges; parking_fraction>0.5 means the edge crosses a square/lot); points are [x, y, width] in world units; sidewalks are class 'sidewalk' in the raster"
+ },
+ "doors": [
+  {
+   "id": 0,
+   "text_id": 20108,
+   "name": "McKensie's Headquarters",
+   "leave_text_id": 20109,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    546.0,
+    436.0
+   ],
+   "icon_world": [
+    711.74,
+    957.6
+   ],
+   "pixel_class": "trees",
+   "inside_owned_area": true,
+   "building_id": 0,
+   "building_distance_px": 2.0,
+   "door_world": [
+    711.74,
+    958.82
+   ],
+   "door_px": [
+    546.0,
+    435.0
+   ],
+   "facade_side": "S",
+   "facing": [
+    0.0,
+    -1.0
+   ],
+   "heading_deg": 180.0,
+   "facade_edge_index": 2,
+   "facade_length": 15.87,
+   "faces_pavement": false,
+   "snap_distance_px": 1.0,
+   "target": {
+    "text_key": "HQ_curam",
+    "scene": "HQ_curam",
+    "sector_id": 100315,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     2714780
+    ],
+    "target_inbound_portals": [
+     2714780
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "synthesized"
+  }
+ ],
+ "stats": {
+  "building_count": 16,
+  "door_count": 1,
+  "doors_with_building": 1,
+  "doors_resolved": 1,
+  "road_nodes": 4,
+  "road_edges": 2,
+  "chunk_count": 54
+ }
+}

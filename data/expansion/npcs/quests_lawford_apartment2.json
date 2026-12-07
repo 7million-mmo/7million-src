@@ -1,0 +1,28 @@
+{
+ "_comment": "Lawford storyline quest NPCs (generated; positions validated against the citymap class raster / interior rooms).",
+ "sector_id": 100161,
+ "npcs": [
+  {
+   "oid": 62200016,
+   "name": "Hooker Harris",
+   "stable_id": 5996,
+   "role": "quest_giver",
+   "title_stable_id": 0,
+   "gender": "M",
+   "quest_ids": [],
+   "x": 46.0,
+   "y": 28.0,
+   "h": 200.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 990,
+    "skin": 814,
+    "hair": 491,
+    "shirt_id": 2488,
+    "legs_id": 2468,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  }
+ ]
+}

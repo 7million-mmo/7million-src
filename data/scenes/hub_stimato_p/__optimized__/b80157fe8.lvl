@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80157fe8' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/collision_80157fe8.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80157fe8_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80157fe8_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'gate_hub_lawford_hk_stimato_ij_1' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/outdoor/hub_gates/gate_road_40.ini' 1681.000000 -1850.000000 0.000000 90.000000 {'objectID': 92259011, 'textId': 40320, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

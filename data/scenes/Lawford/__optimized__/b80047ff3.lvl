@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80047ff3' '' StaticModel 'data/scenes/Lawford/__optimized__/collision_80047ff3.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80047ff3_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'gate_hub_curam_lawford_stimato_lmn_1' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/outdoor/hub_gates/gate_road_40.ini' 386.000000 -1017.000000 0.000000 0.000000 {'objectID': 92131011, 'textId': 40321, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

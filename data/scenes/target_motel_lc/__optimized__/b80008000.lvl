@@ -4,4 +4,5 @@ Layer <collision> False
 Layer <wos> False
 Entity <collision> 'collision_80008000' '' StaticModel 'data/scenes/target_motel_lc/__optimized__/collision_80008000.ini' 0.000000 0.000000 0.000000 0.000000 {}
 Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/target_motel_lc/__optimized__/static_80008000_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/target_motel_lc/__optimized__/static_80008000_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
 Entity <env> 'static_Mask' '' StaticModel 'data/scenes/target_motel_lc/__optimized__/static_80008000_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}

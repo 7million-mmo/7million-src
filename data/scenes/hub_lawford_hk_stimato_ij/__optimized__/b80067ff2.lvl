@@ -1,0 +1,10 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80067ff2' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/collision_80067ff2.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/static_80067ff2_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/static_80067ff2_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/static_80067ff2_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/hub_lawford_hk_stimato_ij/__optimized__/static_80067ff2_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'gate_hub_curam_lawford_stimato_lmn_1' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/outdoor/hub_gates/gate_road_36.ini' 486.000000 -1073.000000 0.000000 0.000000 {'objectID': 92274011, 'textId': 40321, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

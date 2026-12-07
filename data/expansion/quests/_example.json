@@ -1,0 +1,44 @@
+{
+  "_comment": "Documentation example for docs/expansion/07_quests.md. NOT loaded by the server (files named _example.json are skipped); checked by `python3 -m server.quests validate`.",
+  "faction": "lawford",
+  "hub": "hub_lawford_palmview",
+  "quests": [
+    {
+      "quest_id": 2100900, "stable_id": 41900, "_title": "Example: A Parcel For Tyler",
+      "chain": "example_palmview", "chain_step": 1,
+      "giver": 60040000, "turn_in": 60040001,
+      "skill_required": 1,
+      "accept_items": [{"stable_id": 26120, "item_type": 5, "rarity": 2, "quest_relevant": true}],
+      "objectives": [
+        {"flag": 41901, "ordered": true, "steps": [
+          {"type": "enter_sector", "sector": 100400},
+          {"type": "visit", "sector": 100400, "x": -24.0, "y": -2.0, "radius": 6.0},
+          {"type": "solve", "object": 70040001},
+          {"type": "loot", "object": 70040011},
+          {"type": "deliver", "item": 26120, "npc": 60040001, "say": "About time. Danny never was quick."}
+        ]},
+        {"flag": 41902, "ordered": false, "steps": [
+          {"type": "win_minigame", "minigame": "securityhacker", "count": 2},
+          {"type": "use", "object": 70040002},
+          {"type": "talk", "npc": 60040002},
+          {"type": "loot_any", "count": 1, "sector": 100400},
+          {"type": "escort", "npc": 60040002, "sector": 100400, "x": -34.0, "y": 30.0, "radius": 8.0},
+          {"type": "event", "event": "duel_won", "count": 1}
+        ]}
+      ],
+      "collect": [{"item": 33774, "count": 1, "objects": [70040011], "take": false}],
+      "cash_reward": 3000,
+      "reward_items": [{"stable_id": 33774, "item_type": 5, "price": 60, "rarity": 3}],
+      "reputation_rewards": [[978, 25]],
+      "skill_points_reward": 50,
+      "say": {"accept": "Take this to Tyler. Don't open it.", "progress": "Still here? Tyler's waiting.", "complete": "Nice work, kid."},
+      "next_quest_id": 2100901
+    },
+    {
+      "quest_id": 2100901, "stable_id": 41903, "_title": "Example: Palmview Daily",
+      "giver": 60040001, "is_daily": true, "prerequisites": [2100900],
+      "objectives": [{"flag": 41904, "steps": [{"type": "win_minigame", "count": 3, "sector": 100400}]}],
+      "cash_reward": 1500, "reputation_rewards": [[978, 10]]
+    }
+  ]
+}

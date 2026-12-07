@@ -1,0 +1,10 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_apartment2_ld' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_lounge/door_leaf_2p4x5.ini' 141.860000 -1750.734000 0.000000 268.560000 {'objectID': 1040977, 'textId': 11022, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'frame_target_apartment2_ld' '' StaticModel 'data/models/world/indoor/kit_lawford_lounge/doorframe_2p4x5.ini' 141.860000 -1750.734000 0.000000 268.560000 {}
+Entity <env> 'sign_target_apartment2_ld' '' StaticModel 'data/models/world/indoor/kit_lawford_lounge/sign_neon_4x1.ini' 141.760000 -1750.731000 5.600000 268.560000 {}
+Entity <env> 'dress_target_apartment2_ld_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 140.736000 -1747.705000 0.000000 0.000000 {}
+Entity <env> 'dress_target_apartment2_ld_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 140.585000 -1753.703000 0.000000 0.000000 {}
+MiniGameTrigger <wos> 'wo_phone_002' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_phone_booth.ini' 117.806000 -1737.638000 0.000000 261.870000 {'objectID': 70101002, 'textId': 1038, 'miniGameType': 4, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}

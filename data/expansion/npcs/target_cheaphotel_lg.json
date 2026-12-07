@@ -1,0 +1,108 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_cheaphotel_lg",
+ "sector_id": 100174,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60017400,
+   "name": "Trainer LE",
+   "stable_id": 46812,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": -4.0,
+   "y": 8.0,
+   "h": 36.0,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60017400,
+    "greet": [
+     "Step right up!",
+     "Best prices in town, friend!"
+    ]
+   }
+  },
+  {
+   "oid": 60017401,
+   "name": "Trainer LF",
+   "stable_id": 46813,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 4.0,
+   "y": 10.8,
+   "h": 334.3,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60017401,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 61180000,
+   "name": "Guest",
+   "stable_id": 18063,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 10.55,
+   "y": 18.9,
+   "h": 286.6,
+   "appearance": {
+    "body_type": 5,
+    "face": 768,
+    "skin": 752,
+    "hair": 1128,
+    "beard": 0,
+    "shirt_id": 775,
+    "legs_id": 1347,
+    "shoes_id": 2037
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     10.55,
+     18.9
+    ],
+    "roam": 0.0,
+    "seed": 61180000
+   }
+  },
+  {
+   "oid": 61180001,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 7.22,
+   "y": 48.08,
+   "h": 304.5,
+   "appearance": {
+    "body_type": 2,
+    "face": 1054,
+    "skin": 815,
+    "hair": 480,
+    "beard": 0,
+    "shirt_id": 2012,
+    "legs_id": 1662,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     7.22,
+     48.08
+    ],
+    "roam": 0.0,
+    "seed": 61180001
+   }
+  }
+ ]
+}

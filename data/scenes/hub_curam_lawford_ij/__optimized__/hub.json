@@ -1,0 +1,409 @@
+{
+ "scene": "hub_curam_lawford_ij",
+ "sector_id": 100208,
+ "style": "green",
+ "chunks": 147,
+ "tris_total": 677630,
+ "tris_per_chunk_avg": 4610,
+ "tris_per_chunk_max": 13833,
+ "max_chunk": "7ffb7ff8",
+ "collision_polys": 9139,
+ "buildings": 72,
+ "building_fails": 0,
+ "doors": 10,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 2.99,
+ "props_baked": 1858,
+ "lights": 179,
+ "gates": [
+  {
+   "name": "gate_Lawford_1",
+   "to_scene": "Lawford",
+   "oid": 92208011,
+   "x": 65.0,
+   "y": -939.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Lawford_2",
+   "to_scene": "Lawford",
+   "oid": 92208012,
+   "x": -24.0,
+   "y": -937.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Curam_3",
+   "to_scene": "Curam",
+   "oid": 92208013,
+   "x": -100.0,
+   "y": 37.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_4",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208014,
+   "x": 329.0,
+   "y": -704.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_5",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208015,
+   "x": 329.0,
+   "y": -670.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_6",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208016,
+   "x": 329.0,
+   "y": -338.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_7",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208017,
+   "x": 329.0,
+   "y": -283.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_8",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208018,
+   "x": 331.0,
+   "y": -501.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 62,
+ "spawn": {
+  "pos": [
+   1.0,
+   -681.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 37,
+ "stalls": 64,
+ "build_seconds": 37.4,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Gardners' Residence",
+   "text_id": 11180,
+   "kind": "portal",
+   "x": 256.47,
+   "y": -614.31,
+   "heading": 85.92955050069281,
+   "facing": [
+    -0.9974775253283307,
+    0.0709830012388136
+   ],
+   "building_id": 58,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_condo1_li",
+   "target_sector": 100216,
+   "inbound": 1998382,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    256.47,
+    -614.31
+   ],
+   "style": "suburb_shop_row",
+   "door_pos": [
+    256.221,
+    -614.292,
+    265.93
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Palmview Pictures",
+   "text_id": 11182,
+   "kind": "portal",
+   "x": 10.959999999999999,
+   "y": -675.66,
+   "heading": 270.73041889650773,
+   "facing": [
+    0.9999187426119394,
+    0.01274786936543054
+   ],
+   "building_id": 61,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_multiplex_li",
+   "target_sector": 100217,
+   "inbound": 1997538,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    10.96,
+    -675.66
+   ],
+   "style": "strip_entertainment",
+   "door_pos": [
+    11.21,
+    -675.657,
+    90.73
+   ]
+  },
+  {
+   "id": 2,
+   "name": "'The March Hares' Club",
+   "text_id": 11170,
+   "kind": "portal",
+   "x": -81.76185530879496,
+   "y": -44.622564145089584,
+   "heading": 277.52248859070994,
+   "facing": [
+    0.9913935534818229,
+    0.1309153242163958
+   ],
+   "building_id": 10,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_boxingclub_ci",
+   "target_sector": 100108,
+   "inbound": 1998550,
+   "plan": null,
+   "shift": 2.99,
+   "blueprint_xy": [
+    -81.37,
+    -47.59
+   ],
+   "style": "suburban_house",
+   "door_pos": [
+    -81.514,
+    -44.59,
+    97.52
+   ]
+  },
+  {
+   "id": 3,
+   "name": "The Dogs' Stadium",
+   "text_id": 11174,
+   "kind": "portal",
+   "x": 106.31030581748067,
+   "y": -162.62514165070826,
+   "heading": 181.1570514546383,
+   "facing": [
+    0.02019298494261063,
+    -0.9997961008921307
+   ],
+   "building_id": 12,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_grandstand_ci",
+   "target_sector": 100022,
+   "inbound": 1998553,
+   "plan": null,
+   "shift": 0.02,
+   "blueprint_xy": [
+    106.31,
+    -162.61
+   ],
+   "style": "stadium",
+   "door_pos": [
+    106.315,
+    -162.875,
+    1.16
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Hare Green Bank",
+   "text_id": 11168,
+   "kind": "portal",
+   "x": 292.46,
+   "y": -147.47,
+   "heading": 86.99257810577177,
+   "facing": [
+    -0.9986227469601139,
+    0.05246531476924957
+   ],
+   "building_id": 22,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_bank_cj",
+   "target_sector": 100065,
+   "inbound": 1999900,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    292.46,
+    -147.47
+   ],
+   "style": "civic",
+   "door_pos": [
+    292.21,
+    -147.457,
+    266.99
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Cool Chemicals",
+   "text_id": 20120,
+   "kind": "portal",
+   "x": -61.69,
+   "y": -831.54,
+   "heading": 269.9246652533658,
+   "facing": [
+    0.9999991355988401,
+    -0.0013148389910733187
+   ],
+   "building_id": 66,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": null,
+   "target_sector": null,
+   "inbound": null,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -61.69,
+    -831.54
+   ],
+   "style": "factory",
+   "door_pos": [
+    -61.44,
+    -831.54,
+    89.92
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Elysium Fields Retirement Home",
+   "text_id": 11186,
+   "kind": "portal",
+   "x": 148.68,
+   "y": -596.96,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 59,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_vipretirement_lj",
+   "target_sector": 100127,
+   "inbound": 1998381,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    148.68,
+    -596.96
+   ],
+   "style": "civic",
+   "door_pos": [
+    148.68,
+    -596.71,
+    180.0
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Hare Green Labyrinth",
+   "text_id": 11176,
+   "kind": "portal",
+   "x": -131.3,
+   "y": -368.43,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 48,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_labyrinth_ci",
+   "target_sector": 100212,
+   "inbound": 1998552,
+   "plan": null,
+   "shift": 1.5,
+   "blueprint_xy": [
+    -129.8,
+    -368.43
+   ],
+   "style": "shed",
+   "door_pos": [
+    -131.3,
+    -368.18,
+    180.0
+   ]
+  },
+  {
+   "id": 8,
+   "name": "The Dog & Hare Pub",
+   "text_id": 11178,
+   "kind": "pub",
+   "x": -40.5,
+   "y": -102.07,
+   "heading": 267.844539557859,
+   "facing": [
+    0.9992924557059893,
+    -0.037611008615741424
+   ],
+   "building_id": 16,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cj",
+   "target_sector": 100263,
+   "inbound": 1999901,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -40.5,
+    -102.07
+   ],
+   "style": "suburban_house",
+   "door_pos": [
+    -40.25,
+    -102.079,
+    87.84
+   ]
+  },
+  {
+   "id": 9,
+   "name": "The Silver Palms' Bar",
+   "text_id": 11188,
+   "kind": "pub",
+   "x": 177.44,
+   "y": -746.79,
+   "heading": 0.23420224718074678,
+   "facing": [
+    -0.0040875889459541775,
+    0.9999916457734079
+   ],
+   "building_id": 67,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_lj",
+   "target_sector": 100264,
+   "inbound": 1998383,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    177.44,
+    -746.79
+   ],
+   "style": "stadium",
+   "door_pos": [
+    177.439,
+    -746.54,
+    180.23
+   ]
+  }
+ ]
+}

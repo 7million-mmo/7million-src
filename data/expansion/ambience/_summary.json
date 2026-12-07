@@ -1,0 +1,50 @@
+{
+ "hub_lawford_q": {
+  "road_lanes": 27,
+  "connectors": 40,
+  "lane_length": 4202,
+  "junctions": 5,
+  "signals": 3,
+  "masts": 5,
+  "fountains": 0,
+  "plazas": 4,
+  "signs": 2,
+  "searchlights": 3,
+  "manholes": 4,
+  "water_points": 4,
+  "audio_emitters": 53,
+  "build_seconds": 0.1
+ },
+ "Lawford": {
+  "road_lanes": 208,
+  "connectors": 302,
+  "lane_length": 21998,
+  "junctions": 33,
+  "signals": 32,
+  "masts": 61,
+  "fountains": 20,
+  "plazas": 26,
+  "signs": 29,
+  "searchlights": 12,
+  "manholes": 12,
+  "water_points": 0,
+  "audio_emitters": 236,
+  "build_seconds": 0.3
+ },
+ "hub_stimato_p": {
+  "road_lanes": 31,
+  "connectors": 34,
+  "lane_length": 7632,
+  "junctions": 4,
+  "signals": 2,
+  "masts": 5,
+  "fountains": 5,
+  "plazas": 9,
+  "signs": 2,
+  "searchlights": 0,
+  "manholes": 7,
+  "water_points": 24,
+  "audio_emitters": 116,
+  "build_seconds": 0.1
+ }
+}

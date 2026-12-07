@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_crates_055' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 547.200000 -1455.000000 0.000000 90.000000 {'objectID': 70111055, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Advertisment <wos> 'wo_poster_077' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 483.000000 -1481.000000 0.000000 278.870000 {'objectID': 70111077}

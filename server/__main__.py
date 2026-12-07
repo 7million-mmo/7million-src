@@ -80,7 +80,8 @@ def _acquire_single_instance_lock() -> object | None:
         # Best-effort on non-POSIX platforms; continue with normal startup.
         return object()
 
-    lock_path = os.path.join(tempfile.gettempdir(), "7million-local-server.lock")
+    # SVR_LOCK_FILE lets a test server on other ports run beside the main one.
+    lock_path = os.environ.get("SVR_LOCK_FILE") or os.path.join(tempfile.gettempdir(), "7million-local-server.lock")
     fh = open(lock_path, "a+", encoding="utf-8")
     try:
         fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)

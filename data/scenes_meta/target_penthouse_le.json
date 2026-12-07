@@ -13,9 +13,9 @@
       "title_stable_id": 7,
       "gender": "F",
       "quest_ids": [],
-      "x": 0.0,
-      "y": 8.0,
-      "h": 0.1,
+      "x": 40.0,
+      "y": 37.9,
+      "h": 0.0,
       "appearance": {
         "body_type": 3,
         "face": 871,
@@ -36,9 +36,9 @@
       "quest_ids": [
         2020701
       ],
-      "x": 8.0,
-      "y": -4.0,
-      "h": 269.8,
+      "x": 47.5,
+      "y": 35.2,
+      "h": 341.6,
       "appearance": {
         "body_type": 3,
         "face": 919,
@@ -70,5 +70,9 @@
   ],
   "inbound_portals": [
     1331057
-  ]
+  ],
+  "interior": {
+    "built_by": "tools/expansion/interior_builder.py",
+    "plan": "data/expansion/interiors/target_penthouse_le.json"
+  }
 }

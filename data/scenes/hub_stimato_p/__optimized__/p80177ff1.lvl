@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Mailbox <wos> 'wo_mailbox_001' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_mailbox_blue.ini' 1917.178000 -1151.231000 0.000000 269.590000 {'objectID': 70109001, 'textId': 42003}
+Sign <wos> 'wo_sign_053' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 1915.000000 -1135.000000 0.000000 270.000000 {'objectID': 70109053, 'textId': 1269}

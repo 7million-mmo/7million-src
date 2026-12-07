@@ -1,0 +1,115 @@
+{
+ "sector_id": 100259,
+ "npcs": [
+  {
+   "oid": 62300050,
+   "name": "Enrica Baritone",
+   "stable_id": 51849,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2130054,
+    2130058,
+    2130059
+   ],
+   "x": 2046.8,
+   "y": -1033.4,
+   "h": 217.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 852,
+    "hair": 1407,
+    "legs_id": 2447,
+    "shirt_id": 2446,
+    "shoes_id": 2465,
+    "skin": 757
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300051,
+   "name": "Boss Don Antonio 'Tony' Baritone",
+   "stable_id": 48685,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130059,
+    2130060
+   ],
+   "x": 2057.4,
+   "y": -1031.8,
+   "h": 147.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1015,
+    "hair": 1551,
+    "legs_id": 2496,
+    "shirt_id": 2475,
+    "shoes_id": 2479,
+    "skin": 816
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300052,
+   "name": "Sly 'Knuckles' Bilboa",
+   "stable_id": 52987,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130055,
+    2130056
+   ],
+   "x": 2062.0,
+   "y": -1028.8,
+   "h": 139.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1008,
+    "hair": 1537,
+    "legs_id": 2476,
+    "shirt_id": 2488,
+    "shoes_id": 2489,
+    "skin": 817
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300053,
+   "name": "Ex-Communiated Monk",
+   "stable_id": 48691,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130057
+   ],
+   "x": 2273.8,
+   "y": -1047.1,
+   "h": 219.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1068,
+    "hair": 1315,
+    "legs_id": 2468,
+    "shirt_id": 2475,
+    "shoes_id": 2388,
+    "skin": 807
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 60025901,
+   "quest_ids": [
+    2130040
+   ],
+   "_name": "master (canonical scenes_meta NPC)"
+  },
+  {
+   "oid": 60025902,
+   "quest_ids": [
+    2130041
+   ],
+   "_name": "referee_s (canonical scenes_meta NPC)"
+  }
+ ]
+}

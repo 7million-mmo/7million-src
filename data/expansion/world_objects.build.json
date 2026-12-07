@@ -1,0 +1,334 @@
+[
+ {
+  "scene": "Lawford",
+  "sector_id": 100131,
+  "objects": 72,
+  "counts": {
+   "phone": 2,
+   "trash": 2,
+   "news": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 5,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_curam_lawford_ij",
+  "sector_id": 100208,
+  "objects": 77,
+  "counts": {
+   "news": 3,
+   "trash": 3,
+   "mailbox": 3,
+   "phone": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 10,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "Curam",
+  "sector_id": 100132,
+  "objects": 72,
+  "counts": {
+   "phone": 2,
+   "trash": 2,
+   "news": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 5,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "Stimato",
+  "sector_id": 100133,
+  "objects": 72,
+  "counts": {
+   "trash": 4,
+   "mailbox": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 5,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_curam_p",
+  "sector_id": 100107,
+  "objects": 19,
+  "counts": {
+   "atm": 2,
+   "cctv": 2,
+   "fusebox": 2,
+   "terminal": 2,
+   "transformer": 1,
+   "dumpster": 3,
+   "crates": 2,
+   "barrels": 2,
+   "sign": 1,
+   "poster": 2
+  },
+  "overlays_verified": 0,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_curam_q",
+  "sector_id": 100304,
+  "objects": 16,
+  "counts": {
+   "atm": 2,
+   "fusebox": 2,
+   "terminal": 2,
+   "transformer": 1,
+   "dumpster": 3,
+   "crates": 2,
+   "barrels": 2,
+   "poster": 2
+  },
+  "overlays_verified": 0,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_dockside",
+  "sector_id": 100322,
+  "objects": 43,
+  "counts": {
+   "trash": 1,
+   "atm": 5,
+   "cctv": 5,
+   "fusebox": 5,
+   "terminal": 3,
+   "transformer": 2,
+   "dumpster": 7,
+   "crates": 5,
+   "barrels": 3,
+   "sign": 4,
+   "poster": 3
+  },
+  "overlays_verified": 1,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_lawford_q",
+  "sector_id": 100093,
+  "objects": 26,
+  "counts": {
+   "atm": 3,
+   "cctv": 3,
+   "fusebox": 3,
+   "terminal": 2,
+   "transformer": 1,
+   "dumpster": 4,
+   "crates": 3,
+   "barrels": 2,
+   "sign": 3,
+   "poster": 2
+  },
+  "overlays_verified": 0,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_stimato_p",
+  "sector_id": 100259,
+  "objects": 65,
+  "counts": {
+   "mailbox": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 3,
+   "dumpster": 10,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 8,
+   "poster": 5
+  },
+  "overlays_verified": 1,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_curam_stimato_hk",
+  "sector_id": 100273,
+  "objects": 73,
+  "counts": {
+   "phone": 1,
+   "trash": 3,
+   "mailbox": 1,
+   "news": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 6,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_lawford_hk_stimato_ij",
+  "sector_id": 100274,
+  "objects": 80,
+  "counts": {
+   "trash": 6,
+   "phone": 4,
+   "mailbox": 2,
+   "news": 1,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 13,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "hub_curam_lawford_stimato_lmn",
+  "sector_id": 100287,
+  "objects": 85,
+  "counts": {
+   "mailbox": 6,
+   "phone": 2,
+   "trash": 8,
+   "news": 2,
+   "atm": 7,
+   "cctv": 7,
+   "fusebox": 7,
+   "terminal": 5,
+   "transformer": 4,
+   "dumpster": 11,
+   "crates": 7,
+   "barrels": 5,
+   "sign": 9,
+   "poster": 5
+  },
+  "overlays_verified": 18,
+  "overlays_rejected": 0
+ },
+ {
+  "scene": "target_apartment2_ld",
+  "sector_id": 100161,
+  "objects": 5,
+  "counts": {
+   "bookshelf": 1,
+   "office": 1,
+   "fridge": 1,
+   "wardrobe": 1,
+   "filing": 1
+  }
+ },
+ {
+  "scene": "target_casino1_lg",
+  "sector_id": 100066,
+  "objects": 20,
+  "counts": {
+   "slot": 15,
+   "card": 3,
+   "roulette": 1,
+   "strongbox": 1
+  }
+ },
+ {
+  "scene": "target_cheaphotel_lg",
+  "sector_id": 100174,
+  "objects": 6,
+  "counts": {
+   "vending": 1,
+   "wardrobe": 3,
+   "luggage": 2
+  }
+ },
+ {
+  "scene": "target_diner_lc",
+  "sector_id": 100051,
+  "objects": 2,
+  "counts": {
+   "jukebox": 1,
+   "fridge": 1
+  }
+ },
+ {
+  "scene": "target_junkshop_ld",
+  "sector_id": 100221,
+  "objects": 10,
+  "counts": {
+   "display": 2,
+   "cash": 1,
+   "bookshelf": 1,
+   "filing": 2,
+   "strongbox": 2,
+   "luggage": 1,
+   "office": 1
+  }
+ },
+ {
+  "scene": "target_motel_lc",
+  "sector_id": 100080,
+  "objects": 7,
+  "counts": {
+   "vending": 1,
+   "wardrobe": 3,
+   "luggage": 2,
+   "ice": 1
+  }
+ },
+ {
+  "scene": "target_penthouse_le",
+  "sector_id": 100207,
+  "objects": 7,
+  "counts": {
+   "cash": 1,
+   "office": 1,
+   "bookshelf": 1,
+   "filing": 2,
+   "fridge": 1,
+   "strongbox": 1
+  }
+ }
+]

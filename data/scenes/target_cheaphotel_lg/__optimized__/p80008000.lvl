@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_wardrobe_002' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' 4.500000 22.500000 0.000000 0.000000 {'objectID': 70203002, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_luggage_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_luggage_rack_1x2.ini' 4.000000 15.500000 0.000000 0.000000 {'objectID': 70203003, 'textId': 1173, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_wardrobe_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' 4.500000 33.500000 0.000000 0.000000 {'objectID': 70203004, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

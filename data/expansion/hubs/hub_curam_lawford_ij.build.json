@@ -1,0 +1,97 @@
+{
+ "scene": "hub_curam_lawford_ij",
+ "sector_id": 100208,
+ "style": "green",
+ "chunks": 147,
+ "tris_total": 677630,
+ "tris_per_chunk_avg": 4610,
+ "tris_per_chunk_max": 13833,
+ "max_chunk": "7ffb7ff8",
+ "collision_polys": 9139,
+ "buildings": 72,
+ "building_fails": 0,
+ "doors": 10,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 2.99,
+ "props_baked": 1858,
+ "lights": 179,
+ "gates": [
+  {
+   "name": "gate_Lawford_1",
+   "to_scene": "Lawford",
+   "oid": 92208011,
+   "x": 65.0,
+   "y": -939.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Lawford_2",
+   "to_scene": "Lawford",
+   "oid": 92208012,
+   "x": -24.0,
+   "y": -937.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_Curam_3",
+   "to_scene": "Curam",
+   "oid": 92208013,
+   "x": -100.0,
+   "y": 37.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_4",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208014,
+   "x": 329.0,
+   "y": -704.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_5",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208015,
+   "x": 329.0,
+   "y": -670.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_6",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208016,
+   "x": 329.0,
+   "y": -338.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_7",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208017,
+   "x": 329.0,
+   "y": -283.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_8",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92208018,
+   "x": 331.0,
+   "y": -501.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 62,
+ "spawn": {
+  "pos": [
+   1.0,
+   -681.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 37,
+ "stalls": 64,
+ "build_seconds": 37.4
+}

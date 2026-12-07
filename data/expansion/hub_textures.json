@@ -1,0 +1,138 @@
+{
+  "asphalt01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        8,
+        8,
+        256,
+        256
+      ],
+      "seamless": true
+    },
+    "size": [
+      256,
+      256
+    ],
+    "file": "data/textures/world/derived/asphalt01.txo"
+  },
+  "asphalt02": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        250,
+        300,
+        256,
+        256
+      ],
+      "seamless": true,
+      "val": 0.88
+    },
+    "size": [
+      256,
+      256
+    ],
+    "file": "data/textures/world/derived/asphalt02.txo"
+  },
+  "asphalt03": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        600,
+        10,
+        256,
+        256
+      ],
+      "seamless": true,
+      "val": 1.06,
+      "sat": 0.8
+    },
+    "size": [
+      256,
+      256
+    ],
+    "file": "data/textures/world/derived/asphalt03.txo"
+  },
+  "grass_dry01": {
+    "source": "floor_grass02",
+    "recipe": {
+      "hue": -28,
+      "sat": 0.75,
+      "val": 0.92
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/grass_dry01.txo"
+  },
+  "rock_desert01": {
+    "source": "textures_cc_scene_lawford2_palette_3cmlc_1",
+    "recipe": {
+      "crop": [
+        10,
+        572,
+        200,
+        200
+      ],
+      "seamless": true,
+      "size": 128
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/rock_desert01.txo"
+  },
+  "rock_desert02": {
+    "source": "rock_desert01",
+    "recipe": {
+      "hue": -8,
+      "val": 0.82,
+      "sat": 1.1
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/rock_desert02.txo"
+  },
+  "sand_beach01": {
+    "source": "floor_sand01",
+    "recipe": {
+      "val": 1.14,
+      "sat": 0.7
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/sand_beach01.txo"
+  },
+  "sand_dune01": {
+    "source": "floor_sand01",
+    "recipe": {
+      "val": 0.95,
+      "hue": -3,
+      "sat": 1.04
+    },
+    "size": [
+      64,
+      64
+    ],
+    "file": "data/textures/world/derived/sand_dune01.txo"
+  },
+  "water_sea01": {
+    "source": "water_pool01",
+    "recipe": {
+      "val": 0.72,
+      "sat": 1.15,
+      "hue": 8
+    },
+    "size": [
+      128,
+      128
+    ],
+    "file": "data/textures/world/derived/water_sea01.txo"
+  }
+}

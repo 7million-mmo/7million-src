@@ -296,6 +296,408 @@
       "tile": 2.0,
       "source": "derived<window_04_bright",
       "note": "cool backlit pane"
+    },
+    "terracotta": {
+      "texture": "wall_stimato17",
+      "tile": 2.0,
+      "source": "stimato",
+      "note": "orange mottled plaster = terracotta pot"
+    },
+    "soil": {
+      "texture": "floor_soil_02",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "potting soil"
+    },
+    "glass_tint": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "smoked glass (oven window, lens, jars)"
+    },
+    "paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "cream enamel (fridge, camera)"
+    },
+    "paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "red enamel (chips, pockets, books)"
+    },
+    "paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "lens_bright": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "round lit lens, map once"
+    },
+    "lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "red lit button"
+    },
+    "lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "green lit button"
+    },
+    "frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "palm frond, dual alpha"
+    },
+    "st_bark": {
+      "texture": "palmbark01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "canonical palm trunk bark (shards' palms)"
+    },
+    "st_concrete": {
+      "texture": "floor_concrete01",
+      "tile": 2.0,
+      "source": "lawford2/stimato",
+      "note": ""
+    },
+    "st_stone": {
+      "texture": "wall_stone14_01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "white stone"
+    },
+    "st_sandstone": {
+      "texture": "floor_sidewalk03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "beige slabs"
+    },
+    "st_metal": {
+      "texture": "metal_black_02",
+      "tile": 40.0,
+      "source": "curam",
+      "note": "flat black metal"
+    },
+    "st_steel": {
+      "texture": "ship_metal_hull01",
+      "tile": 4.0,
+      "source": "stimato",
+      "note": "grey painted metal"
+    },
+    "st_chrome": {
+      "texture": "cornice_chrome01",
+      "tile": 2.0,
+      "source": "derived<cornice_grey01",
+      "note": "chrome"
+    },
+    "st_wood": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark aged wood"
+    },
+    "st_window": {
+      "texture": "panel_window01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "white gradient panel"
+    },
+    "st_glow": {
+      "texture": "window_04_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm backlit pane"
+    },
+    "st_screen": {
+      "texture": "window_04_cool_bright",
+      "tile": 2.0,
+      "source": "derived<window_04_bright",
+      "note": "cool lit screen"
+    },
+    "st_neon_cyan": {
+      "texture": "lightsnake_01_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "cyan neon"
+    },
+    "st_neon_red": {
+      "texture": "lightsnake_01_1_red_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_pink": {
+      "texture": "lightsnake_01_1_pink_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_gold": {
+      "texture": "wall_casino_tower07_bright",
+      "tile": 6.0,
+      "source": "lawford2",
+      "note": "gold casino neon"
+    },
+    "st_garden": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "tropical leaves"
+    },
+    "st_soil": {
+      "texture": "floor_soil_02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "st_terracotta": {
+      "texture": "wall04",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pink plaster (planter pots)"
+    },
+    "st_vinyl_red": {
+      "texture": "wall_panel_red02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": ""
+    },
+    "st_frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 frond tile",
+      "note": "dual alpha frond"
+    },
+    "st_bark_smooth": {
+      "texture": "palm_bark02",
+      "tile": 2.0,
+      "source": "derived<lawford2 palette 3cmlc_1 trunk tile",
+      "note": ""
+    },
+    "st_lens": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette traffic lamp",
+      "note": "unlit"
+    },
+    "st_lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_sign_p": {
+      "texture": "sign_parking01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 'P' sign",
+      "note": ""
+    },
+    "st_sign_poker": {
+      "texture": "sign_poker01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette POKER sign",
+      "note": ""
+    },
+    "st_sign_nevada": {
+      "texture": "sign_nevada01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette Nevada Hotel sign",
+      "note": ""
+    },
+    "st_billboard": {
+      "texture": "billboard_palmview01",
+      "tile": 1.0,
+      "source": "derived<lawford2 alpha palette 'Palmview Pictures'",
+      "note": ""
+    },
+    "st_paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_awning_red": {
+      "texture": "awning_stripe_red01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": "striped fabric"
+    },
+    "st_awning_green": {
+      "texture": "awning_stripe_green01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_awning_blue": {
+      "texture": "awning_stripe_blue01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_glass": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "dark tinted glass"
+    },
+    "st_water": {
+      "texture": "water_pool01",
+      "tile": 4.0,
+      "source": "derived<lawford2 palette 3cmlc_2 pool water",
+      "note": ""
+    },
+    "car_wagon_tan": {
+      "texture": "car_wagon_tan01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 wagon sheet",
+      "note": ""
+    },
+    "car_wagon_teal": {
+      "texture": "car_wagon_teal01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_wagon_red": {
+      "texture": "car_wagon_red01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_suv_silver": {
+      "texture": "car_suv_silver01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 SUV sheet",
+      "note": ""
+    },
+    "car_suv_black": {
+      "texture": "car_suv_black01",
+      "tile": 1.0,
+      "source": "derived<car_suv_silver01",
+      "note": ""
+    },
+    "car_truck_red": {
+      "texture": "car_truck_red01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_2 truck sheet",
+      "note": ""
+    },
+    "car_truck_blue": {
+      "texture": "car_truck_blue01",
+      "tile": 1.0,
+      "source": "derived<car_truck_red01",
+      "note": ""
+    },
+    "fabric_blue": {
+      "texture": "floor_carpetblue01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "blue velvet upholstery"
+    },
+    "fabric_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "green upholstery"
+    },
+    "fabric_red": {
+      "texture": "floor_carpetred01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "red velvet upholstery / rug field"
+    },
+    "felt_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 2.0,
+      "source": "derived<floor_carpetred01",
+      "note": "pool-table cloth"
+    },
+    "paper_white": {
+      "texture": "wall_old_white01",
+      "tile": 1.0,
+      "source": "stimato",
+      "note": "paper, lamp shades, piano keys"
+    },
+    "brass": {
+      "texture": "cornice_brown03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm brown metal trim"
+    },
+    "art_city": {
+      "texture": "textures_cc_scene_lawford2_palette_4amlc_1",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "sector palette atlas used whole as an abstract city collage"
+    },
+    "art_palms": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "foliage texture used as a jungle painting"
+    },
+    "art_old": {
+      "texture": "window_old02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "old window texture used as a print"
+    },
+    "wood_light": {
+      "texture": "wall_warehouse03",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "pale planked wood"
     }
   },
   "pieces": [
@@ -326,8 +728,8 @@
       ],
       "portal_capable": false,
       "geoms": 4,
-      "verts": 48,
-      "tris": 24,
+      "verts": 382,
+      "tris": 198,
       "collision_solids": 4
     },
     {
@@ -357,8 +759,8 @@
       ],
       "portal_capable": false,
       "geoms": 4,
-      "verts": 144,
-      "tris": 76,
+      "verts": 352,
+      "tris": 234,
       "collision_solids": 4
     },
     {
@@ -385,8 +787,8 @@
       ],
       "portal_capable": false,
       "geoms": 3,
-      "verts": 84,
-      "tris": 42,
+      "verts": 253,
+      "tris": 190,
       "collision_solids": 4
     },
     {
@@ -404,18 +806,22 @@
       ],
       "materials": [
         "cornice_chrome01",
+        "glass_tint01",
         "lightsnake_01_1_red_bright",
-        "metal_black_02"
+        "metal_black_02",
+        "paint_cream01"
       ],
       "derived_from": [
         "cornice_chrome01.txo (derived<cornice_grey01)",
+        "glass_tint01.txo (derived<panel_window01)",
         "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
-        "metal_black_02.txo (curam)"
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 56,
-      "tris": 28,
+      "geoms": 5,
+      "verts": 253,
+      "tris": 164,
       "collision_solids": 0
     },
     {
@@ -431,19 +837,17 @@
         "ceiling"
       ],
       "materials": [
-        "metal_black_02",
-        "wall_lightpanel05",
-        "window_04_bright"
+        "lamp_lens01_bright",
+        "metal_black_02"
       ],
       "derived_from": [
-        "metal_black_02.txo (curam)",
-        "wall_lightpanel05.txo (lawford2)",
-        "window_04_bright.txo (lawford2)"
+        "lamp_lens01_bright.txo (derived<lawford2 palette)",
+        "metal_black_02.txo (curam)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 32,
-      "tris": 18,
+      "geoms": 2,
+      "verts": 182,
+      "tris": 176,
       "collision_solids": 0
     },
     {
@@ -459,17 +863,15 @@
         "seat"
       ],
       "materials": [
-        "metal_black_02",
         "wall_wood_old"
       ],
       "derived_from": [
-        "metal_black_02.txo (curam)",
         "wall_wood_old.txo (curam)"
       ],
       "portal_capable": false,
-      "geoms": 2,
-      "verts": 104,
-      "tris": 54,
+      "geoms": 1,
+      "verts": 378,
+      "tris": 234,
       "collision_solids": 4
     },
     {
@@ -485,17 +887,18 @@
         "portal"
       ],
       "materials": [
-        "metal_black_02",
+        "cornice_chrome01",
         "wall_wood_old"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
         "metal_black_02.txo (curam)",
         "wall_wood_old.txo (curam)"
       ],
       "portal_capable": true,
       "geoms": 2,
-      "verts": 72,
-      "tris": 36,
+      "verts": 636,
+      "tris": 386,
       "collision_solids": 1
     },
     {
@@ -511,17 +914,19 @@
         "portal"
       ],
       "materials": [
+        "cornice_chrome01",
         "metal_black_02",
         "window_04_bright"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
         "metal_black_02.txo (curam)",
         "window_04_bright.txo (lawford2)"
       ],
       "portal_capable": true,
-      "geoms": 2,
-      "verts": 32,
-      "tris": 16,
+      "geoms": 3,
+      "verts": 496,
+      "tris": 276,
       "collision_solids": 1
     },
     {
@@ -543,8 +948,8 @@
       ],
       "portal_capable": false,
       "geoms": 1,
-      "verts": 40,
-      "tris": 22,
+      "verts": 360,
+      "tris": 176,
       "collision_solids": 0
     },
     {
@@ -561,16 +966,18 @@
       ],
       "materials": [
         "cornice_chrome01",
-        "metal_black_02"
+        "metal_black_02",
+        "paint_cream01"
       ],
       "derived_from": [
         "cornice_chrome01.txo (derived<cornice_grey01)",
-        "metal_black_02.txo (curam)"
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)"
       ],
       "portal_capable": false,
-      "geoms": 2,
-      "verts": 48,
-      "tris": 24,
+      "geoms": 3,
+      "verts": 352,
+      "tris": 238,
       "collision_solids": 4
     },
     {
@@ -588,20 +995,28 @@
       ],
       "materials": [
         "cornice_chrome01",
+        "lamp_lens01_red_bright",
         "lightsnake_01_1_pink_bright",
-        "wall_panel_blue02",
+        "lightsnake_01_1_red_bright",
+        "metal_black_02",
+        "paint_cream01",
+        "wall_wood_old",
         "window_04_cool_bright"
       ],
       "derived_from": [
         "cornice_chrome01.txo (derived<cornice_grey01)",
+        "lamp_lens01_red_bright.txo (derived<lamp_lens01_bright)",
         "lightsnake_01_1_pink_bright.txo (derived<lightsnake_01_1_bright)",
-        "wall_panel_blue02.txo (lawford2)",
+        "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "wall_wood_old.txo (curam)",
         "window_04_cool_bright.txo (derived<window_04_bright)"
       ],
       "portal_capable": false,
-      "geoms": 4,
-      "verts": 36,
-      "tris": 18,
+      "geoms": 8,
+      "verts": 549,
+      "tris": 383,
       "collision_solids": 4
     },
     {
@@ -618,18 +1033,22 @@
       ],
       "materials": [
         "cornice_chrome01",
+        "glass_tint01",
         "metal_black_02",
+        "wall_brick03",
         "wall_old_white01_worn"
       ],
       "derived_from": [
         "cornice_chrome01.txo (derived<cornice_grey01)",
+        "glass_tint01.txo (derived<panel_window01)",
         "metal_black_02.txo (curam)",
+        "wall_brick03.txo (lawford2)",
         "wall_old_white01_worn.txo (derived<wall_old_white01)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 136,
-      "tris": 68,
+      "geoms": 5,
+      "verts": 958,
+      "tris": 600,
       "collision_solids": 4
     },
     {
@@ -646,19 +1065,25 @@
         "light"
       ],
       "materials": [
+        "cornice_chrome01",
+        "glass_tint01",
+        "lamp_lens01_bright",
         "lightsnake_01_1_red_bright",
         "metal_black_02",
-        "window_04_bright"
+        "paint_cream01"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "glass_tint01.txo (derived<panel_window01)",
+        "lamp_lens01_bright.txo (derived<lawford2 palette)",
         "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
         "metal_black_02.txo (curam)",
-        "window_04_bright.txo (lawford2)"
+        "paint_cream01.txo (derived<ship_metal_hull01)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 108,
-      "tris": 54,
+      "geoms": 6,
+      "verts": 656,
+      "tris": 560,
       "collision_solids": 4
     },
     {
@@ -675,19 +1100,21 @@
         "light"
       ],
       "materials": [
+        "cornice_chrome01",
         "lightsnake_01_1_red_bright",
         "metal_black_02",
         "window_04_bright"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
         "lightsnake_01_1_red_bright.txo (derived<lightsnake_01_1_bright)",
         "metal_black_02.txo (curam)",
         "window_04_bright.txo (lawford2)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 28,
-      "tris": 14,
+      "geoms": 4,
+      "verts": 222,
+      "tris": 120,
       "collision_solids": 0
     },
     {
@@ -703,16 +1130,18 @@
       ],
       "materials": [
         "cornice_white02",
-        "wall02"
+        "wall02",
+        "wall_wood_old"
       ],
       "derived_from": [
         "cornice_white02.txo (lawford2)",
-        "wall02.txo (lawford2/curam)"
+        "wall02.txo (lawford2/curam)",
+        "wall_wood_old.txo (curam)"
       ],
       "portal_capable": false,
-      "geoms": 2,
-      "verts": 36,
-      "tris": 18,
+      "geoms": 3,
+      "verts": 228,
+      "tris": 114,
       "collision_solids": 4
     },
     {
@@ -728,17 +1157,21 @@
         "plant"
       ],
       "materials": [
+        "floor_soil_02",
+        "palm_frond01_plant",
         "tropic_garden02",
-        "wall_brick10"
+        "wall_stimato17"
       ],
       "derived_from": [
+        "floor_soil_02.txo (lawford2)",
+        "palm_frond01_plant.txo (derived<lawford2 palette)",
         "tropic_garden02.txo (lawford2)",
-        "wall_brick10.txo (curam)"
+        "wall_stimato17.txo (stimato)"
       ],
       "portal_capable": false,
-      "geoms": 2,
-      "verts": 36,
-      "tris": 18,
+      "geoms": 4,
+      "verts": 320,
+      "tris": 234,
       "collision_solids": 4
     },
     {
@@ -754,15 +1187,31 @@
         "storage"
       ],
       "materials": [
+        "cornice_chrome01",
+        "glass_tint01",
+        "paint_blue01",
+        "paint_cream01",
+        "paint_green01",
+        "paint_red01",
+        "panel_shop01",
+        "wall_old_white01",
         "wall_wood_old"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "glass_tint01.txo (derived<panel_window01)",
+        "paint_blue01.txo (derived<ship_metal_hull01)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "paint_green01.txo (derived<ship_metal_hull01)",
+        "paint_red01.txo (derived<ship_metal_hull01)",
+        "panel_shop01.txo (lawford2)",
+        "wall_old_white01.txo (stimato)",
         "wall_wood_old.txo (curam)"
       ],
       "portal_capable": false,
-      "geoms": 1,
-      "verts": 56,
-      "tris": 28,
+      "geoms": 9,
+      "verts": 828,
+      "tris": 464,
       "collision_solids": 4
     },
     {
@@ -778,17 +1227,19 @@
         "bright"
       ],
       "materials": [
+        "cornice_chrome01",
         "metal_black_02",
         "wall_casino_tower07_bright"
       ],
       "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
         "metal_black_02.txo (curam)",
         "wall_casino_tower07_bright.txo (lawford2)"
       ],
       "portal_capable": false,
-      "geoms": 2,
-      "verts": 20,
-      "tris": 10,
+      "geoms": 3,
+      "verts": 132,
+      "tris": 70,
       "collision_solids": 0
     },
     {
@@ -806,18 +1257,16 @@
       ],
       "materials": [
         "cornice_chrome01",
-        "metal_black_02",
         "wall_panel_red02"
       ],
       "derived_from": [
         "cornice_chrome01.txo (derived<cornice_grey01)",
-        "metal_black_02.txo (curam)",
         "wall_panel_red02.txo (derived<wall_panel_blue02)"
       ],
       "portal_capable": false,
-      "geoms": 3,
-      "verts": 56,
-      "tris": 28,
+      "geoms": 2,
+      "verts": 260,
+      "tris": 254,
       "collision_solids": 4
     },
     {
@@ -842,8 +1291,8 @@
       ],
       "portal_capable": false,
       "geoms": 2,
-      "verts": 44,
-      "tris": 22,
+      "verts": 310,
+      "tris": 206,
       "collision_solids": 4
     },
     {
@@ -867,26 +1316,37 @@
       ],
       "portal_capable": false,
       "geoms": 2,
-      "verts": 60,
-      "tris": 30,
+      "verts": 284,
+      "tris": 190,
       "collision_solids": 4
     }
   ],
   "textures_copied": [
     "cornice_chrome01",
     "cornice_white02",
+    "floor_soil_02",
+    "glass_tint01",
+    "lamp_lens01_bright",
+    "lamp_lens01_red_bright",
     "lightsnake_01_1_pink_bright",
     "lightsnake_01_1_red_bright",
     "metal_black_02",
+    "paint_blue01",
+    "paint_cream01",
+    "paint_green01",
+    "paint_red01",
+    "palm_frond01_plant",
+    "panel_shop01",
     "panel_shop01_worn",
     "tropic_garden02",
     "wall02",
+    "wall_brick03",
     "wall_brick10",
     "wall_casino_tower07_bright",
-    "wall_lightpanel05",
+    "wall_old_white01",
     "wall_old_white01_worn",
-    "wall_panel_blue02",
     "wall_panel_red02",
+    "wall_stimato17",
     "wall_wood_old",
     "window_04_bright",
     "window_04_cool_bright"

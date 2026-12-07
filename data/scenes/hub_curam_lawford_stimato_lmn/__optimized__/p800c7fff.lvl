@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_trash_007' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 989.684000 -61.874000 0.000000 350.540000 {'objectID': 70112007, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_079' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 981.000000 -59.000000 0.000000 120.000000 {'objectID': 70112079, 'textId': 1283}

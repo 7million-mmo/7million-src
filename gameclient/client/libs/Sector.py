@@ -18,6 +18,12 @@ from proto.framework.Configurable import Configurable
 from client.libs.PlayerCharacterFactory import PlayerCharacterFactory
 from client.libs.gameobjects import manipulators
 from client.libs.gui.gamegui.LoadingScreenLogic import LoadingScreenProgress
+try:
+    # expansion: client-side cosmetic ambience (traffic, fountains, neon, audio)
+    from client.libs.WorldAmbience import WorldAmbience
+except Exception:
+    logging.exception('Sector: WorldAmbience unavailable')
+    WorldAmbience = None
 
 class Sector:
 
@@ -66,6 +72,8 @@ class Sector:
             self.scene.hide()
         if self.world:
             self.world.stash()
+        if WorldAmbience is not None:
+            WorldAmbience.onSectorHide(self, True)
         return
 
     def show(self):
@@ -73,6 +81,8 @@ class Sector:
             self.scene.show()
         if self.world:
             self.world.unstash()
+        if WorldAmbience is not None:
+            WorldAmbience.onSectorHide(self, False)
         return
 
     def __createWorld(self, streaming):
@@ -166,6 +176,8 @@ class Sector:
             self.__cacheObjects()
             self.inInstance = inInstance
             messenger.send('showAlarmLevelIndicators', [self.inInstance])
+            if WorldAmbience is not None:
+                WorldAmbience.onSectorEnter(self)      # no-op without data/expansion/ambience/<scene>.json
         return
 
     def leave(self):
@@ -173,6 +185,8 @@ class Sector:
         return
 
     def remove(self):
+        if WorldAmbience is not None:
+            WorldAmbience.onSectorLeave(self)
         self.__unmountMultifiles()
         if self.lightSet:
             self.lightSet.deactivate(self.__getCharacterNode())

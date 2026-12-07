@@ -731,3 +731,20 @@
 40003;hub_lawford_palmview;Surveillance Camera
 40004;hub_lawford_palmview;Abandoned Briefcase
 40005;target_casino1_lg;Progressive Slot Machine
+40300;cc_scene_lawford2;Lawford Downtown
+40301;Lawford;The Sprawl & The Strip
+40311;hub_curam_lawford_ij;Hare Green & Palm View
+40310;Lawford;The Sprawl & The Strip
+40321;hub_curam_lawford_stimato_lmn;Central
+40317;hub_lawford_q;Casino Royale
+40312;Curam;Outskirts & Market
+40316;hub_dockside;Dockside
+40319;hub_curam_stimato_hk;Eastside
+40320;hub_lawford_hk_stimato_ij;Westside
+40314;hub_curam_p;The Bluff
+40318;hub_stimato_p;Haven
+42001;world_objects;Cash Machine
+42002;world_objects;Newspaper Boxes
+42003;world_objects;Mailbox
+42004;world_objects;Vending Machine
+42005;world_objects;Utility Cabinet

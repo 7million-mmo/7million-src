@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_fusebox_024' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' 743.000000 239.000000 0.000000 180.000000 {'objectID': 70110024, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_crates_049' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 729.196000 197.041000 0.000000 101.700000 {'objectID': 70110049, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_barrels_057' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 721.000000 199.000000 0.000000 258.300000 {'objectID': 70110057, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

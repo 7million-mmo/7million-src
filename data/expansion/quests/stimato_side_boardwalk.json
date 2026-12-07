@@ -1,0 +1,1101 @@
+{
+ "_comment": "Stimato side quests on the Boardwalk / Funwalk / Fun Pier (canonical 258xx). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2131001,
+   "stable_id": 25826,
+   "_title": "The Duellist",
+   "hub": "Stimato",
+   "giver": 62300009,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 26310,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300010
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131002,
+   "stable_id": 25831,
+   "_title": "La Postina",
+   "hub": "Stimato",
+   "giver": 62300011,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2269.5,
+       "y": -533.7,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 26119,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 26119,
+       "npc": 62300011
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131003,
+   "stable_id": 25835,
+   "_title": "Cross The Water",
+   "hub": "Stimato",
+   "giver": 62300011,
+   "turn_in": 62300012,
+   "prerequisites": [
+    2131002
+   ],
+   "skill_required": 2,
+   "accept_items": [
+    {
+     "stable_id": 26120,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26120,
+       "npc": 62300012
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131005,
+   "stable_id": 25834,
+   "_title": "Boardwalk Bullies",
+   "hub": "Stimato",
+   "giver": 62300013,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 26311,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300014
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 26312,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300015
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 26313,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300016
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131006,
+   "stable_id": 25836,
+   "_title": "The Fortune-Telling Machine",
+   "hub": "Stimato",
+   "giver": 62300017,
+   "prerequisites": [
+    2130011
+   ],
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 25943,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2200.1,
+       "y": -148.6,
+       "radius": 8.0,
+       "hint": "outside the door of Paradise Amusements"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131007,
+   "stable_id": 25899,
+   "_title": "The Widowmaker",
+   "hub": "Stimato",
+   "giver": 62300045,
+   "prerequisites": [
+    2131006
+   ],
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1506.5,
+       "y": -582.9,
+       "radius": 8.0,
+       "hint": "outside the door of Tycoon's Penthouse"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131008,
+   "stable_id": 25837,
+   "_title": "Fine Wines",
+   "hub": "Stimato",
+   "giver": 62300018,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2320.6,
+       "y": -550.1,
+       "radius": 8.0,
+       "hint": "outside the door of Mermaid Taverna",
+       "give": {
+        "stable_id": 26323,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2015.7,
+       "y": -186.9,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Bar",
+       "give": {
+        "stable_id": 26324,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1732.8,
+       "y": -314.7,
+       "radius": 8.0,
+       "hint": "outside the door of Saints & Sinners",
+       "give": {
+        "stable_id": 26325,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 26323,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 26324,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 26325,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131009,
+   "stable_id": 25838,
+   "_title": "Summoning 'Lil Angelo",
+   "chain": "stimato_angelo",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300019,
+   "turn_in": 62300020,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 3,
+   "cash_reward": 112,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     7
+    ]
+   ],
+   "next_quest_id": 2131010
+  },
+  {
+   "quest_id": 2131010,
+   "stable_id": 25840,
+   "_title": "Forgotten 'Lil Angelo",
+   "chain": "stimato_angelo",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300020,
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 25914,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2132.5,
+       "y": -179.6,
+       "radius": 8.0,
+       "hint": "outside the door of Paradise Pizzas"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ],
+   "next_quest_id": 2131011
+  },
+  {
+   "quest_id": 2131011,
+   "stable_id": 25841,
+   "_title": "The King Of Comedy",
+   "chain": "stimato_angelo",
+   "chain_step": 3,
+   "hub": "Stimato",
+   "giver": 62300020,
+   "turn_in": 62300022,
+   "skill_required": 3,
+   "cash_reward": 112,
+   "skill_points_reward": 30,
+   "reputation_rewards": [
+    [
+     979,
+     7
+    ]
+   ],
+   "next_quest_id": 2131012
+  },
+  {
+   "quest_id": 2131012,
+   "stable_id": 25842,
+   "_title": "Back To Joey",
+   "chain": "stimato_angelo",
+   "chain_step": 4,
+   "hub": "Stimato",
+   "giver": 62300022,
+   "turn_in": 62300020,
+   "skill_required": 4,
+   "accept_items": [
+    {
+     "stable_id": 26122,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26122,
+       "npc": 62300020
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2131013
+  },
+  {
+   "quest_id": 2131013,
+   "stable_id": 25843,
+   "_title": "Seeking 'Lil Angelo",
+   "chain": "stimato_angelo",
+   "chain_step": 5,
+   "hub": "Stimato",
+   "giver": 62300020,
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 25941,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2065.0,
+       "y": -205.2,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Spooky Mansion"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ],
+   "next_quest_id": 2131014
+  },
+  {
+   "quest_id": 2131014,
+   "stable_id": 25846,
+   "_title": "Rescuing 'Lil Angelo",
+   "chain": "stimato_angelo",
+   "chain_step": 6,
+   "hub": "Stimato",
+   "giver": 62300020,
+   "skill_required": 5,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 25942,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300021
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131015,
+   "stable_id": 25844,
+   "_title": "No Joking Matter",
+   "hub": "Stimato",
+   "giver": 62300022,
+   "prerequisites": [
+    2131011
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 26115,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1950.0,
+       "y": -154.1,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Theatre"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131016,
+   "stable_id": 25839,
+   "_title": "The Exorcist",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 60028701,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 25939,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2065.0,
+       "y": -205.2,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Spooky Mansion",
+       "give": [
+        {
+         "stable_id": 23142,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23143,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23142,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23143,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131017,
+   "stable_id": 25845,
+   "_title": "Repair The Bike",
+   "hub": "Stimato",
+   "giver": 62300024,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 26314,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity",
+       "hint": "duel = win a minigame (any trigger in the world, or /minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131018,
+   "stable_id": 25847,
+   "_title": "Ice Cream Wars - Part I",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 60028702,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 3,
+   "objectives": [
+    {
+     "flag": 25951,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2099.7,
+       "y": -312.8,
+       "radius": 8.0,
+       "hint": "outside the door of Cones Corlione's Ice Cream Parlour"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 337,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     14
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131019,
+   "stable_id": 25851,
+   "_title": "Ice Cream Wars - Part II",
+   "hub": "Stimato",
+   "giver": 62300025,
+   "prerequisites": [
+    2131018
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2061.4,
+       "y": -71.9,
+       "radius": 8.0,
+       "hint": "outside the door of Scoops Sarpico's Ice Cream Parlour"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131020,
+   "stable_id": 25848,
+   "_title": "The Balloonist",
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 60028700,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 25945,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2077.8,
+       "y": -137.6,
+       "radius": 8.0,
+       "hint": "outside the door of Off-License"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131021,
+   "stable_id": 25855,
+   "_title": "The Escaplogist's Contraption",
+   "hub": "Stimato",
+   "giver": 62300023,
+   "prerequisites": [
+    2131020
+   ],
+   "skill_required": 5,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1950.0,
+       "y": -154.1,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Theatre"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131022,
+   "stable_id": 25850,
+   "_title": "Have You Learned Your Lessons?",
+   "hub": "Stimato",
+   "giver": 62300026,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 2,
+   "objectives": [
+    {
+     "flag": 26316,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2090.6,
+       "y": -99.3,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26317,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2169.1,
+       "y": -139.5,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26318,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2041.3,
+       "y": -163.2,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26319,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2006.6,
+       "y": -112.1,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26320,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2099.7,
+       "y": -259.9,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "skill_points_reward": 60,
+   "reputation_rewards": [
+    [
+     979,
+     11
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131023,
+   "stable_id": 25854,
+   "_title": "The Beachcomber",
+   "hub": "Stimato",
+   "giver": 62300027,
+   "prerequisites": [
+    2130001
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 25960,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2096.0,
+       "y": -70.1,
+       "radius": 8.0,
+       "hint": "outside the door of Donny Dampo's Apartment",
+       "give": {
+        "stable_id": 23111,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23111,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131024,
+   "stable_id": 25853,
+   "_title": "We're Jamming!",
+   "hub": "Stimato",
+   "giver": 62300027,
+   "prerequisites": [
+    2131023
+   ],
+   "skill_required": 4,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 2128.9,
+       "y": -119.4,
+       "radius": 8.0,
+       "hint": "outside the door of Funwalk Penny Arcade",
+       "give": [
+        {
+         "stable_id": 23000,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23001,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23002,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 23003,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23000,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23001,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23002,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 23003,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "skill_points_reward": 120,
+   "reputation_rewards": [
+    [
+     979,
+     17
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131025,
+   "stable_id": 25885,
+   "_title": "Vinnie's Sundae",
+   "hub": "Stimato",
+   "giver": 62300043,
+   "prerequisites": [
+    2130006
+   ],
+   "skill_required": 5,
+   "objectives": [
+    {
+     "flag": 26106,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1701.8,
+       "y": -535.5,
+       "radius": 8.0,
+       "hint": "outside the door of Cones' Parlour",
+       "give": {
+        "stable_id": 23120,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23120,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  }
+ ]
+}

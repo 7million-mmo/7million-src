@@ -1,0 +1,423 @@
+{
+  "_comment": "Desert Garden Apartment No. 2 (canonical stub target_apartment2_ld / 100161): living room, kitchen and bedroom. Laid out inside one streaming cell (0..80). Built by tools/expansion/interior_builder.py (Package D).",
+  "sector_id": 100161,
+  "scene_name": "target_apartment2_ld",
+  "display_name": "Desert Garden Apartment No. 2",
+  "kit": "kit_lawford_lounge",
+  "wall_thickness": 0.4,
+  "map_door": {
+    "layout": "data/config/dialogs/hubs/LawfordExplored_Layout.ini",
+    "text_id": 11022,
+    "map_pos": [
+      449,
+      465
+    ],
+    "_note": "canonical city-map door icon (gameobjectName 11022 'Desert Gardens Apartment No. 2'); outer block below is the temporary cc_scene_lawford2 hookup"
+  },
+  "outer": {
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 6 'Desert Gardens Apartment No. 2', building 35), placed by tools/expansion/hub_builder.py",
+    "door": {
+      "x": 141.86,
+      "y": -1750.734,
+      "z": 0.0,
+      "h": 268.56,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    },
+    "sign": {
+      "x": 141.76,
+      "y": -1750.731,
+      "z": 5.6,
+      "h": 268.56,
+      "piece": "sign_neon_4x1"
+    },
+    "dressing": [
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 140.736,
+        "y": -1747.705,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 140.585,
+        "y": -1753.703,
+        "z": 0.0,
+        "h": 0.0
+      }
+    ],
+    "exit_spawn": {
+      "pos": [
+        137.61,
+        -1750.63,
+        0.0
+      ],
+      "h": 88.6
+    }
+  },
+  "entry_spawn": {
+    "pos": [
+      34.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 1040977,
+    "exit": 90100161
+  },
+  "text_ids": {
+    "enter": 11022,
+    "exit": 11023
+  },
+  "lighting": {
+    "ambient": [
+      0.24,
+      0.21,
+      0.18
+    ],
+    "lamp_color": [
+      1.0,
+      0.9,
+      0.74
+    ],
+    "auto_room_light": true,
+    "extra": [
+      {
+        "pos": [
+          43.0,
+          12.0,
+          3.0
+        ],
+        "color": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "intensity": 0.35,
+        "radius": 6,
+        "_note": "TV glow"
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "x0": 30.0,
+      "y0": 10.0,
+      "x1": 50.0,
+      "y1": 24.0,
+      "height": 6.0,
+      "wall": "wall_peach",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_green",
+      "ceiling": "wall_light",
+      "light_intensity": 0.8,
+      "shell": {
+        "wainscot": null,
+        "ceiling_style": "beams",
+        "coffer_spacing": 4.0
+      }
+    },
+    {
+      "id": "kitchen",
+      "x0": 30.0,
+      "y0": 24.4,
+      "x1": 39.6,
+      "y1": 32.0,
+      "height": 6.0,
+      "wall": "wall_old_white",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_checker",
+      "ceiling": "wall_light",
+      "light_intensity": 0.75,
+      "role": "utility",
+      "shell": {
+        "crown": "stepped",
+        "fixture": "dome"
+      }
+    },
+    {
+      "id": "bedroom",
+      "x0": 40.0,
+      "y0": 24.4,
+      "x1": 50.0,
+      "y1": 34.0,
+      "height": 6.0,
+      "wall": "wall_blue",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_carpet_blue",
+      "ceiling": "wall_light",
+      "light_intensity": 0.7
+    }
+  ],
+  "openings": [
+    {
+      "rooms": [
+        "living",
+        "kitchen"
+      ],
+      "at": 35.0,
+      "width": 2.4,
+      "height": 5.0
+    },
+    {
+      "rooms": [
+        "living",
+        "bedroom"
+      ],
+      "at": 45.0,
+      "width": 2.4,
+      "height": 5.0
+    }
+  ],
+  "windows": [
+    {
+      "room": "living",
+      "side": "W",
+      "at": 13.6,
+      "width": 3.0,
+      "height": 2.6,
+      "sill": 1.9
+    },
+    {
+      "room": "living",
+      "side": "S",
+      "at": 47.9,
+      "width": 2.6,
+      "height": 2.6,
+      "sill": 1.9
+    },
+    {
+      "room": "kitchen",
+      "side": "W",
+      "at": 30.2,
+      "width": 2.4,
+      "height": 2.2,
+      "sill": 2.4
+    },
+    {
+      "room": "bedroom",
+      "side": "E",
+      "at": 28.6,
+      "width": 2.8,
+      "height": 2.6,
+      "sill": 1.9
+    },
+    {
+      "room": "bedroom",
+      "side": "N",
+      "at": 45.0,
+      "width": 2.4,
+      "height": 1.6,
+      "sill": 3.0
+    }
+  ],
+  "portals": [
+    {
+      "name": "exit_lawford",
+      "room": "living",
+      "side": "S",
+      "at": 34.0,
+      "width": 2.4,
+      "height": 5.0,
+      "piece": "door_leaf_2p4x5",
+      "oid_key": "exit",
+      "text_key": "exit"
+    }
+  ],
+  "props": [
+    {
+      "piece": "tv_on_stand",
+      "x": 43.0,
+      "y": 10.8,
+      "h": 180
+    },
+    {
+      "piece": "rug_4x6",
+      "x": 43.0,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "coffee_table",
+      "x": 43.0,
+      "y": 15.2,
+      "h": 0
+    },
+    {
+      "piece": "sofa_3seat",
+      "x": 43.0,
+      "y": 18.6,
+      "h": 0
+    },
+    {
+      "piece": "armchair",
+      "x": 38.6,
+      "y": 15.2,
+      "h": 90
+    },
+    {
+      "piece": "table_lamp",
+      "x": 43.6,
+      "y": 15.3,
+      "z": 1.16,
+      "h": 0
+    },
+    {
+      "piece": "bookshelf_books",
+      "x": 49.45,
+      "y": 15.6,
+      "h": 270
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 48.9,
+      "y": 21.6,
+      "h": 0
+    },
+    {
+      "piece": "potted_plant",
+      "x": 31.3,
+      "y": 22.6,
+      "h": 0
+    },
+    {
+      "piece": "wall_art_city",
+      "x": 30.0,
+      "y": 19.0,
+      "h": 90
+    },
+    {
+      "piece": "wall_art_palms",
+      "x": 40.0,
+      "y": 24.0,
+      "h": 0
+    },
+    {
+      "piece": "office_desk",
+      "x": 32.4,
+      "y": 16.8,
+      "h": 90
+    },
+    {
+      "piece": "office_chair",
+      "x": 34.4,
+      "y": 16.8,
+      "h": 270
+    },
+    {
+      "piece": "kitchen_range_4x1x3",
+      "x": 34.4,
+      "y": 31.4,
+      "h": 0
+    },
+    {
+      "piece": "fridge_2x1x5",
+      "x": 38.5,
+      "y": 31.4,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": 36.6,
+      "y": 27.4,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 38.1,
+      "y": 27.4,
+      "h": 270
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 36.6,
+      "y": 25.9,
+      "h": 180
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 30.5,
+      "y": 26.6,
+      "h": 90
+    },
+    {
+      "piece": "bed_single_2x4p4",
+      "x": 45.0,
+      "y": 31.6,
+      "h": 0
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": 47.0,
+      "y": 33.4,
+      "h": 0
+    },
+    {
+      "piece": "nightstand_1x1",
+      "x": 43.0,
+      "y": 33.4,
+      "h": 0
+    },
+    {
+      "piece": "wardrobe_2x1x5",
+      "x": 41.2,
+      "y": 30.0,
+      "h": 90
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 49.2,
+      "y": 25.4,
+      "h": 270
+    },
+    {
+      "piece": "potted_plant",
+      "x": 48.8,
+      "y": 33.0,
+      "h": 0
+    }
+  ],
+  "npcs": [
+    {
+      "oid": 60016100,
+      "name": "Sammy 'Ninja'",
+      "role": "quest_giver",
+      "x": 36.4,
+      "y": 20.6,
+      "h": 160.0,
+      "_where": "living room, by the desk"
+    },
+    {
+      "oid": 60016101,
+      "name": "Sly 'Knuckles' Bilboa",
+      "role": "vendor",
+      "x": 33.8,
+      "y": 28.0,
+      "h": 90.0,
+      "_where": "kitchen, leaning by the table"
+    }
+  ],
+  "_previous_outer": {
+    "sector_id": 100124,
+    "scene_name": "cc_scene_lawford2",
+    "door": {
+      "x": -183.25,
+      "y": 70.0,
+      "z": 0.0,
+      "h": 270.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    }
+  }
+}

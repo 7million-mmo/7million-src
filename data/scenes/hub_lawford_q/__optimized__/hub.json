@@ -1,0 +1,105 @@
+{
+ "scene": "hub_lawford_q",
+ "sector_id": 100093,
+ "style": "green",
+ "chunks": 122,
+ "tris_total": 718188,
+ "tris_per_chunk_avg": 5887,
+ "tris_per_chunk_max": 11883,
+ "max_chunk": "7ff97ff1",
+ "collision_polys": 9394,
+ "buildings": 49,
+ "building_fails": 0,
+ "doors": 2,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 2.3,
+ "props_baked": 2609,
+ "lights": 44,
+ "gates": [
+  {
+   "name": "gate_Lawford_1",
+   "to_scene": "Lawford",
+   "oid": 92093011,
+   "x": -233.0,
+   "y": -1510.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 8,
+ "spawn": {
+  "pos": [
+   -747.0,
+   -1545.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 9,
+ "stalls": 4,
+ "build_seconds": 24.4,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Casino Royale",
+   "text_id": 20123,
+   "kind": "portal",
+   "x": -788.2900000000001,
+   "y": -1476.13,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 23,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_casinoroyale",
+   "target_sector": 100089,
+   "inbound": null,
+   "plan": null,
+   "shift": 2.3,
+   "blueprint_xy": [
+    -790.59,
+    -1476.13
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    -788.29,
+    -1475.88,
+    180.0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Chrissy's Headquarters",
+   "text_id": 20110,
+   "kind": "pub",
+   "x": -420.0255409979909,
+   "y": -1584.7111751448147,
+   "heading": 271.5922671612037,
+   "facing": [
+    0.9996138743383397,
+    0.027786727592396775
+   ],
+   "building_id": 36,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "HQ_lawford",
+   "target_sector": 100316,
+   "inbound": 2707494,
+   "plan": null,
+   "shift": 0.92,
+   "blueprint_xy": [
+    -420.0,
+    -1585.63
+   ],
+   "style": "villa",
+   "door_pos": [
+    -419.776,
+    -1584.704,
+    91.59
+   ]
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "sector_id": 100287,
+ "npcs": [
+  {
+   "oid": 62300062,
+   "name": "Enrica Baritone",
+   "stable_id": 33241,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2130048,
+    2130051,
+    2130052,
+    2130054
+   ],
+   "x": 1090.8,
+   "y": -581.3,
+   "h": 50.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 906,
+    "hair": 1491,
+    "legs_id": 2447,
+    "shirt_id": 2446,
+    "shoes_id": 2465,
+    "skin": 753
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300063,
+   "name": "Tiziano 'Tiny Tim' Mazzanti",
+   "stable_id": 48703,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2130049,
+    2130050,
+    2130052,
+    2130053,
+    2131057
+   ],
+   "x": 1099.8,
+   "y": -443.4,
+   "h": 54.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 996,
+    "hair": 1541,
+    "legs_id": 2496,
+    "shirt_id": 2488,
+    "shoes_id": 2479,
+    "skin": 807
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300064,
+   "name": "City Official",
+   "stable_id": 48946,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1307.5,
+   "y": -586.6,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1026,
+    "hair": 498,
+    "legs_id": 2476,
+    "shirt_id": 2488,
+    "shoes_id": 2372,
+    "skin": 816
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300065,
+   "name": "Dante Pacini",
+   "stable_id": 48689,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131051,
+    2131052
+   ],
+   "x": 1105.2,
+   "y": -92.6,
+   "h": 84.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 956,
+    "hair": 1563,
+    "legs_id": 2496,
+    "shirt_id": 2475,
+    "shoes_id": 2489,
+    "skin": 812
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300066,
+   "name": "Dante's Henchman",
+   "stable_id": 48940,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1062.2,
+   "y": -80.0,
+   "h": 244.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1072,
+    "hair": 1314,
+    "legs_id": 2476,
+    "shirt_id": 2498,
+    "shoes_id": 2372,
+    "skin": 807
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300067,
+   "name": "Jacomo 'Jazz' Palumberi",
+   "stable_id": 48695,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131039
+   ],
+   "x": 1262.7,
+   "y": -359.3,
+   "h": 296.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1043,
+    "hair": 1312,
+    "legs_id": 2496,
+    "shirt_id": 2467,
+    "shoes_id": 2489,
+    "skin": 809
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300068,
+   "name": "Livia 'Mama' DeAngelis",
+   "stable_id": 48258,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2131053,
+    2131054
+   ],
+   "x": 1101.6,
+   "y": -432.7,
+   "h": 127.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 949,
+    "hair": 472,
+    "legs_id": 2368,
+    "shirt_id": 2493,
+    "shoes_id": 2371,
+    "skin": 752
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300069,
+   "name": "'Mudraker' Papini",
+   "stable_id": 48683,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131055,
+    2131056
+   ],
+   "x": 1092.6,
+   "y": -563.4,
+   "h": 130.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 967,
+    "hair": 1575,
+    "legs_id": 2476,
+    "shirt_id": 2498,
+    "shoes_id": 2489,
+    "skin": 817
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300070,
+   "name": "Stiletto' Spillane",
+   "stable_id": 48701,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131058,
+    2131059
+   ],
+   "x": 1282.4,
+   "y": -357.5,
+   "h": 71.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 749,
+    "hair": 519,
+    "legs_id": 2468,
+    "shirt_id": 2467,
+    "shoes_id": 2489,
+    "skin": 807
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300071,
+   "name": "The Plaza Man",
+   "stable_id": 22742,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [
+    2131032
+   ],
+   "x": 1252.0,
+   "y": -590.2,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1021,
+    "hair": 499,
+    "legs_id": 2476,
+    "shirt_id": 2488,
+    "shoes_id": 2469,
+    "skin": 813
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300072,
+   "name": "Gamona Lady",
+   "stable_id": 27930,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [
+    2131062,
+    2131063,
+    2131064,
+    2131065,
+    2131066
+   ],
+   "x": 1298.5,
+   "y": -848.0,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 931,
+    "hair": 1499,
+    "legs_id": 2490,
+    "shirt_id": 2493,
+    "shoes_id": 2465,
+    "skin": 751
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300073,
+   "name": "Stimato Goodfella",
+   "stable_id": 48950,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1226.9,
+   "y": -470.3,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1066,
+    "hair": 1428,
+    "legs_id": 2387,
+    "shirt_id": 2475,
+    "shoes_id": 2479,
+    "skin": 807
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300074,
+   "name": "Stimato Goodfella",
+   "stable_id": 48951,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1275.2,
+   "y": -294.9,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 958,
+    "hair": 1527,
+    "legs_id": 2468,
+    "shirt_id": 2467,
+    "shoes_id": 2388,
+    "skin": 808
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300075,
+   "name": "Stimato Goodfella",
+   "stable_id": 48952,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1187.5,
+   "y": -282.3,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1001,
+    "hair": 1569,
+    "legs_id": 2367,
+    "shirt_id": 2498,
+    "shoes_id": 2479,
+    "skin": 816
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300076,
+   "name": "Stimato Goodfella",
+   "stable_id": 48953,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1209.0,
+   "y": -577.7,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 992,
+    "hair": 482,
+    "legs_id": 2476,
+    "shirt_id": 2475,
+    "shoes_id": 2489,
+    "skin": 816
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62300077,
+   "name": "Stimato Goodfella",
+   "stable_id": 48954,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1212.6,
+   "y": -359.3,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1015,
+    "hair": 475,
+    "legs_id": 2496,
+    "shirt_id": 2498,
+    "shoes_id": 2469,
+    "skin": 814
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 60028700,
+   "quest_ids": [
+    2131020
+   ],
+   "_name": "voudini (canonical scenes_meta NPC)"
+  },
+  {
+   "oid": 60028701,
+   "quest_ids": [
+    2131016,
+    2131042
+   ],
+   "_name": "antonio (canonical scenes_meta NPC)"
+  },
+  {
+   "oid": 60028702,
+   "quest_ids": [
+    2131018
+   ],
+   "_name": "scoops (canonical scenes_meta NPC)"
+  }
+ ]
+}

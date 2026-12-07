@@ -6,53 +6,49 @@
   "kit": "kit_lawford_motel",
   "wall_thickness": 0.4,
   "outer": {
-    "sector_id": 100400,
-    "scene_name": "hub_lawford_palmview",
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 23 'Moviewalk Hotel', building 15), placed by tools/expansion/hub_builder.py",
     "door": {
-      "x": -35.0,
-      "y": -21.55,
+      "x": 322.88,
+      "y": -1348.24,
       "z": 0.0,
-      "h": 180.0,
-      "piece": "door_leaf_2p4x5",
-      "frame": true
+      "h": 0.0,
+      "piece": "door_leaf_double_4x5",
+      "frame": false
     },
     "sign": {
-      "x": -35.0,
-      "y": -21.65,
+      "x": 322.88,
+      "y": -1348.34,
       "z": 5.6,
-      "h": 180.0,
+      "h": 0.0,
       "piece": "sign_neon_4x1"
     },
     "dressing": [
       {
         "piece": "planter_2x2",
-        "x": -39.5,
-        "y": -20.6,
+        "kit": "kit_lawford_motel",
+        "x": 319.08,
+        "y": -1349.44,
         "z": 0.0,
         "h": 0.0
       },
       {
         "piece": "planter_2x2",
-        "x": -30.5,
-        "y": -20.6,
+        "kit": "kit_lawford_motel",
+        "x": 326.68,
+        "y": -1349.44,
         "z": 0.0,
         "h": 0.0
-      },
-      {
-        "piece": "bench_3x1",
-        "x": -43.0,
-        "y": -20.9,
-        "z": 0.0,
-        "h": 180.0
       }
     ],
     "exit_spawn": {
       "pos": [
-        -35.0,
-        -18.0,
+        322.88,
+        -1352.49,
         0.0
       ],
-      "h": 0.0
+      "h": 180.0
     }
   },
   "entry_spawn": {
@@ -273,7 +269,7 @@
       "piece": "door_leaf_2p4x5",
       "oid_key": "exit",
       "text_key": "exit",
-      "dest_sector_id": 100400
+      "dest_sector_id": 100131
     }
   ],
   "props": [
@@ -572,5 +568,17 @@
       "h": 90.0,
       "_where": "lobby, by the vending machine"
     }
-  ]
+  ],
+  "_previous_outer": {
+    "sector_id": 100400,
+    "scene_name": "hub_lawford_palmview",
+    "door": {
+      "x": -35.0,
+      "y": -21.55,
+      "z": 0.0,
+      "h": 180.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    }
+  }
 }

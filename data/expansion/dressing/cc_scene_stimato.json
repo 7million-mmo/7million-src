@@ -1,0 +1,19 @@
+{
+ "sector": "cc_scene_stimato",
+ "note": "Canonical-prop dressing (tools/expansion/dress_sectors.py). Harbour quay, west piazza and east pier of Stimato; Mediterranean props only.",
+ "props": [
+  {"name": "quay_crates_mixed", "model": "kit_canonical/crate_stack_mixed", "x": 2291.0, "y": -599.0, "h": 0},
+  {"name": "quay_crate_wood", "model": "kit_canonical/crate_wood", "x": 2305.0, "y": -598.0, "h": 12},
+  {"name": "quay_crates_red", "model": "kit_canonical/crate_pair_red", "x": 2302.0, "y": -597.5, "h": 80},
+  {"name": "pier_lamp_n", "model": "kit_canonical/lamppost_lantern", "x": 2270.0, "y": -640.0, "h": 0},
+  {"name": "pier_lamp_s", "model": "kit_canonical/lamppost_lantern", "x": 2270.0, "y": -668.0, "h": 0},
+  {"name": "piazza_table_a", "model": "kit_canonical/cafe_table", "x": 2235.0, "y": -600.0, "h": 0},
+  {"name": "piazza_chair_a1", "model": "kit_canonical/cafe_chair", "x": 2233.4, "y": -600.0, "h": 90},
+  {"name": "piazza_chair_a2", "model": "kit_canonical/cafe_chair", "x": 2236.6, "y": -600.0, "h": 270},
+  {"name": "piazza_table_b", "model": "kit_canonical/cafe_table", "x": 2228.0, "y": -606.0, "h": 0},
+  {"name": "piazza_chair_b1", "model": "kit_canonical/cafe_chair", "x": 2228.0, "y": -604.4, "h": 0},
+  {"name": "plaza_cypress", "model": "kit_canonical/cypress", "x": 2283.0, "y": -578.0, "h": 0},
+  {"name": "plaza_shrub_pot", "model": "kit_canonical/potted_shrub_flowers", "x": 2277.0, "y": -575.0, "h": 0},
+  {"name": "lane_scooter", "model": "kit_canonical/scooter_red", "x": 2258.0, "y": -612.0, "h": 75}
+ ]
+}

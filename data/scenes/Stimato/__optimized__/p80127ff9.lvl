@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_atm_012' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_lawford_street/atm_kiosk.ini' 1448.700000 -551.000000 0.000000 270.000000 {'objectID': 70104012, 'textId': 42001, 'miniGameType': 1, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_dumpster_043' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' 1448.400000 -493.000000 0.000000 270.000000 {'objectID': 70104043, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}

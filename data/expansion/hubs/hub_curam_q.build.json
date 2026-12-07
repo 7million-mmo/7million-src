@@ -1,0 +1,32 @@
+{
+ "scene": "hub_curam_q",
+ "sector_id": 100304,
+ "style": "green",
+ "chunks": 99,
+ "tris_total": 187771,
+ "tris_per_chunk_avg": 1897,
+ "tris_per_chunk_max": 11040,
+ "max_chunk": "800e800e",
+ "collision_polys": 2717,
+ "buildings": 1,
+ "building_fails": 0,
+ "doors": 1,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.03,
+ "props_baked": 534,
+ "lights": 4,
+ "gates": [],
+ "barriers": 0,
+ "spawn": {
+  "pos": [
+   737.0,
+   1189.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 0,
+ "stalls": 0,
+ "build_seconds": 8.2
+}

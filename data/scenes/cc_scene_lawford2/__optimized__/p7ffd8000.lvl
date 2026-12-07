@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <env> 'dress_canon_west_lamp_s' '' StaticModel 'data/models/world/outdoor/kit_canonical/lamppost_globe.ini' -213.000000 50.000000 0.000000 0.000000 {}

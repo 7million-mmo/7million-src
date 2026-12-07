@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_atm_014' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_lawford_street/atm_kiosk.ini' 1609.000000 -1367.300000 0.000000 0.000000 {'objectID': 70111014, 'textId': 42001, 'miniGameType': 1, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_fusebox_029' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' 1671.000000 -1365.000000 0.000000 0.000000 {'objectID': 70111029, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Advertisment <wos> 'wo_poster_079' 'data/gameobjects/Advertisment.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/poster_board.ini' 1647.000000 -1429.000000 0.000000 85.150000 {'objectID': 70111079}

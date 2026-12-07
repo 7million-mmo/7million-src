@@ -1,0 +1,48 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_apartment2_ld",
+ "sector_id": 100161,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60016100,
+   "name": "Sammy 'Ninja'",
+   "stable_id": 52986,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 36.4,
+   "y": 20.6,
+   "h": 343.3,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60016100,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 60016101,
+   "name": "Sly 'Knuckles' Bilboa",
+   "stable_id": 52987,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 33.8,
+   "y": 28.0,
+   "h": 0.7,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60016101,
+    "greet": [
+     "Take a look at my wares!",
+     "Step right up!"
+    ]
+   }
+  }
+ ]
+}

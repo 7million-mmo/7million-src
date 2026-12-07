@@ -1,0 +1,274 @@
+{
+  "_comment": "The Grand Tournament - cross-faction finale in Haven (hub_stimato_p), canonical texts 33114-33117 + 33119. Entry per faction: Curam story 2110123 'Go To' -> 2100001 'Enter' (here, Big Sammy -> Master Of The Tournament); Lawford story 2120052 'Enter' (+ its own Lawford Contest 2120053); Stimato story 2130040 'Enter' (+ its own Stimato Contest 2130041). The shared contests 2100010 (Curam), 2100011 (Stimato), 2100012 (Lawford) are offered by the Master to any entrant; the faction-chain variants hide the shared duplicate (exclude_if_done) and the final 2100020 accepts either variant. Visit points sampled from data/expansion/citymap/hub_stimato_p (plaza / park / parking classes).",
+  "faction": "shared",
+  "hub": "hub_stimato_p",
+  "quests": [
+    {
+      "quest_id": 2100001,
+      "stable_id": 33119,
+      "_title": "Enter The Tournament - Curam Challenger!",
+      "faction": "curam",
+      "chain": "grand_tournament",
+      "chain_step": 1,
+      "giver": 60031500,
+      "turn_in": 60025901,
+      "skill_required": 1,
+      "objectives": [
+        {
+          "flag": 41910,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "enter_sector",
+              "sector": 100259,
+              "hint": "Haven, via the hub gates"
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1744.9,
+              "y": -1537.0,
+              "radius": 10.0
+            },
+            {
+              "type": "talk",
+              "npc": 60025901
+            }
+          ]
+        }
+      ],
+      "cash_reward": 750,
+      "skill_points_reward": 40,
+      "reputation_rewards": [
+        [
+          977,
+          25
+        ]
+      ],
+      "say": {
+        "offer": "The Grand Tournament, kid. Cúram's reputation rides on you.",
+        "accept": "Haven. The park by the water. Don't keep the Master waiting."
+      }
+    },
+    {
+      "quest_id": 2100010,
+      "stable_id": 33114,
+      "_title": "The Curam Contest",
+      "chain": "grand_tournament",
+      "chain_step": 2,
+      "giver": 60025901,
+      "turn_in": 60025901,
+      "faction_only": false,
+      "prerequisites_any": [
+        2100001,
+        2120052,
+        2130040
+      ],
+      "objectives": [
+        {
+          "flag": 41911,
+          "ordered": false,
+          "steps": [
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1763.0,
+              "y": -1511.4,
+              "radius": 8.0,
+              "give": {
+                "stable_id": 33884,
+                "rarity": 2
+              }
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1694.1,
+              "y": -1563.8,
+              "radius": 8.0,
+              "give": {
+                "stable_id": 33884,
+                "rarity": 2
+              }
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1803.1,
+              "y": -1567.9,
+              "radius": 8.0,
+              "give": {
+                "stable_id": 33884,
+                "rarity": 2
+              }
+            }
+          ]
+        }
+      ],
+      "collect": [
+        {
+          "item": 33884,
+          "count": 3,
+          "take": true
+        }
+      ],
+      "cash_reward": 1000,
+      "skill_points_reward": 80,
+      "say": {
+        "progress": "Three tickets. The hares won't catch themselves.",
+        "complete": "Luck and tenacity - well done!"
+      }
+    },
+    {
+      "quest_id": 2100011,
+      "stable_id": 33115,
+      "_title": "The Stimato Contest",
+      "chain": "grand_tournament",
+      "chain_step": 2,
+      "giver": 60025901,
+      "turn_in": 60025902,
+      "faction_only": false,
+      "prerequisites_any": [
+        2100001,
+        2120052,
+        2130040
+      ],
+      "objectives": [
+        {
+          "flag": 41912,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1719.0,
+              "y": -1410.1,
+              "radius": 10.0,
+              "give": {
+                "stable_id": 33774,
+                "rarity": 3
+              }
+            },
+            {
+              "type": "deliver",
+              "item": 33774,
+              "npc": 60025902,
+              "say": "Intact. Nobody touched the goods? Good."
+            }
+          ]
+        }
+      ],
+      "cash_reward": 1000,
+      "skill_points_reward": 80,
+      "exclude_if_done": [
+        2130041
+      ]
+    },
+    {
+      "quest_id": 2100012,
+      "stable_id": 33116,
+      "_title": "The Lawford Contest",
+      "chain": "grand_tournament",
+      "chain_step": 2,
+      "giver": 60025901,
+      "turn_in": 60025900,
+      "faction_only": false,
+      "prerequisites_any": [
+        2100001,
+        2120052,
+        2130040
+      ],
+      "objectives": [
+        {
+          "flag": 33946,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1748.2,
+              "y": -1516.5,
+              "radius": 6.0
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1707.3,
+              "y": -1533.0,
+              "radius": 6.0
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1707.3,
+              "y": -1559.0,
+              "radius": 6.0
+            },
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1737.8,
+              "y": -1575.5,
+              "radius": 6.0
+            }
+          ]
+        }
+      ],
+      "cash_reward": 1000,
+      "skill_points_reward": 80,
+      "exclude_if_done": [
+        2120053
+      ]
+    },
+    {
+      "quest_id": 2100020,
+      "stable_id": 33117,
+      "_title": "The Tournament Final",
+      "chain": "grand_tournament",
+      "chain_step": 3,
+      "giver": 60025901,
+      "turn_in": 60025901,
+      "faction_only": false,
+      "prerequisites": [
+        2100010,
+        [
+          2100012,
+          2120053
+        ],
+        [
+          2100011,
+          2130041
+        ]
+      ],
+      "objectives": [
+        {
+          "flag": 33945,
+          "ordered": true,
+          "steps": [
+            {
+              "type": "visit",
+              "sector": 100259,
+              "x": 1841.1,
+              "y": -1463.7,
+              "radius": 8.0,
+              "hint": "the treasure chest among the trees"
+            }
+          ]
+        }
+      ],
+      "cash_reward": 5000,
+      "skill_points_reward": 250,
+      "reward_items": [
+        {
+          "stable_id": 51078,
+          "rarity": 5,
+          "price": 2500
+        }
+      ],
+      "say": {
+        "offer": "All three contests! Now - find the tournament treasure chest.",
+        "complete": "The true treasure was supremacy. Congratulations, champion!"
+      }
+    }
+  ]
+}

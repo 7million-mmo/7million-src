@@ -5378,3 +5378,27 @@ Ye also receive some Pirate Reputation - yer currency for dealing with our Pirat
 ;40102.description;Tiny Tim, pit boss, at your service. See that progressive at the end of the west bank? It's been eating Chrissy's regulars alive all week and I want to know why. Crack its code panel, and when you've got the readout, go tell the lady behind the bar what you found. She pours for the house - she'll know what it means.
 ;40102.objective;Crack the progressive slot machine in the west slot bank, then speak with Chrissy's Henchwoman at the bar.
 ;40102.completion;Rigged from the inside, huh? Somebody on my floor is skimming. You did good, kid - here's a stack of the house chips they were feeding it. Don't spend them all in one machine.
+;41900.title;A Parcel For Tyler
+;41900.description;Danny Boy needs a parcel of letters taken to Tyler Urban - discreetly. Check the camera posts on the way and keep your eyes open.
+;41900.objective;Deliver Danny Boy's parcel to Tyler Urban in Palmview.
+;41900.completion;Tyler weighs the parcel in his hand and grins. "Danny keeps his word. So do I."
+;41903.title;Palmview Hustle
+;41903.description;Palmview never sleeps and neither does its security. Show Tyler you can beat the systems around the plaza.
+;41903.objective;Win three minigames in Palmview.
+;41903.completion;"Same time tomorrow?" Tyler slips you an envelope.
+;41600.title;"Word From Sal"
+;41600.description;"The Tournament has taught the other famiglias that the Stimato are back, and Sal Pacini wants to keep the momentum. 'Go east, to Stitch Streets. Umberto Piro - they call him Stitch - sews the suits for half the capos in Brazza and hears every word spoken in his fitting room. Tell him Sal Pacini sends his regards. He will know what to do with you.'"
+;41600.objective;"Travel to Eastside and speak with Umberto 'Stitch' Piro in Stitch Streets."
+;41600.completion;"Sal Pacini's regards, eh? Then you have friends in high places, kid - and in Stitch Streets friends are measured like a good suit: carefully, and twice. Let's see what you're made of."
+;41310.title;Sweet Connections
+;41310.description;Honey, a diner cook smugglin' Damiano necklaces out as cherry pie take-out? That's exactly the kind of dirt I collect. And now ya'll went and showed the whole Tournament what a Lawford can do... Time I put you to work on somethin' sweeter. I keep a little place over in Palm View, where I can keep an eye on a certain golden couple. Meet me there - by The Silver Palms' Bar. And don't keep a lady waitin'.
+;41310.objective;Meet Natalie 'Sugar' Coleman by The Silver Palms' Bar in Hare Green & Palm View.
+;41310.completion;There you are, sugar. Welcome to Palm View: palm trees, pool parties, and Danny Boy and Angel Gardner struttin' about like they own the place. Those two turncoats are crampin' my style - and I mean to do somethin' about it.
+;41320.title;Angel's Tip-Off
+;41320.description;Jonny's happy, Danny's happy, and I'm the hostess with the mostest. You've earned yourself an insider tip, darling. A private eye called Bud 'Confidential' Ellroy has been asking all over Movieville for someone with quick hands and a closed mouth. He works for a very important lady - the kind who signs cheques with a lot of zeroes. You'll find him hanging around outside the Casino Royale.
+;41320.objective;Find Bud 'Confidential' Ellroy outside the Casino Royale.
+;41320.completion;Angel sent you? Then you come recommended - and in my line of work that's worth more than a licence. Keep your voice down. My client's name starts with a C and ends with a heist, and that's all you get for now.
+;41330.title;Tyler's Ticket
+;41330.description;You did Danny Boy a favour and Sister Diolaim's camera job without blinking - Eightball sure knows how to pick 'em. Now listen: Lawford challengers don't just stroll into the Grand Tournament, they get entered. Chrissy's people handle the paperwork. Go see Benedetta 'Black Betty' D'Alimonte at Chrissy's Headquarters in Casino Royale and tell her Tyler sent you. She'll put your name down.
+;41330.objective;Speak with Benedetta 'Black Betty' D'Alimonte at Chrissy's Headquarters in Casino Royale.
+;41330.completion;Tyler's challenger, huh? You've got the Strip on your CV and Palmview dust on your shoes. Fine - you're on the list. Don't make me cross you off again.

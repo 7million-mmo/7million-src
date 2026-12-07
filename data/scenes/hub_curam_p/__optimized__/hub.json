@@ -1,0 +1,74 @@
+{
+ "scene": "hub_curam_p",
+ "sector_id": 100107,
+ "style": "green",
+ "chunks": 67,
+ "tris_total": 321446,
+ "tris_per_chunk_avg": 4798,
+ "tris_per_chunk_max": 11966,
+ "max_chunk": "8006800a",
+ "collision_polys": 4776,
+ "buildings": 16,
+ "building_fails": 0,
+ "doors": 1,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.0,
+ "props_baked": 1141,
+ "lights": 6,
+ "gates": [
+  {
+   "name": "gate_hub_curam_stimato_hk_1",
+   "to_scene": "hub_curam_stimato_hk",
+   "oid": 92107011,
+   "x": 599.0,
+   "y": 677.0,
+   "h": 180.0
+  }
+ ],
+ "barriers": 1,
+ "spawn": {
+  "pos": [
+   599.0,
+   835.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 0,
+ "stalls": 0,
+ "build_seconds": 12.5,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "McKensie's Headquarters",
+   "text_id": 20108,
+   "kind": "pub",
+   "x": 711.74,
+   "y": 958.82,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 0,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "HQ_curam",
+   "target_sector": 100315,
+   "inbound": 2714780,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    711.74,
+    958.82
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    711.74,
+    958.57,
+    0.0
+   ]
+  }
+ ]
+}

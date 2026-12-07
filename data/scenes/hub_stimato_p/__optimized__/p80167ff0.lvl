@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cctv_009' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 1763.000000 -1245.000000 0.000000 300.000000 {'objectID': 70109009, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_fusebox_021' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' 1817.000000 -1255.000000 0.000000 90.000000 {'objectID': 70109021, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_terminal_025' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/info_terminal.ini' 1813.000000 -1217.000000 0.000000 176.500000 {'objectID': 70109025, 'textId': 31, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_barrels_050' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 1811.000000 -1253.000000 0.000000 180.000000 {'objectID': 70109050, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_057' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 1785.000000 -1245.000000 0.000000 120.000000 {'objectID': 70109057, 'textId': 1268}

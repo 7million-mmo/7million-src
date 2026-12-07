@@ -1,0 +1,1676 @@
+{
+ "_comment": "Curam chapter 2 (Market): main chain 'Bull's Polish' + Market side stories, The Invaders I-VI, dailies.",
+ "faction": "curam",
+ "hub": "Curam",
+ "quests": [
+  {
+   "quest_id": 2110101,
+   "stable_id": 8202,
+   "_title": "Travelling Salesman",
+   "chain": "curam_main",
+   "chain_step": 17,
+   "giver": 62100039,
+   "turn_in": 62100042,
+   "next_quest_id": 2110102,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -176.2,
+       "y": 384.7,
+       "radius": 6.0,
+       "hint": "door \"Market Hotel\"",
+       "give": {
+        "stable_id": 8775,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8775,
+       "npc": 62100042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110102,
+   "stable_id": 8207,
+   "_title": "Polishing The Silverware",
+   "chain": "curam_main",
+   "chain_step": 18,
+   "giver": 62100042,
+   "next_quest_id": 2110103,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -117.7,
+       "y": 485.6,
+       "radius": 6.0,
+       "hint": "door \"Covered Market\"",
+       "give": {
+        "stable_id": 8777,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8777,
+       "npc": 62100042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110103,
+   "stable_id": 14615,
+   "_title": "Chasing The Acid",
+   "chain": "curam_main",
+   "chain_step": 19,
+   "giver": 62100042,
+   "turn_in": 62100044,
+   "next_quest_id": 2110104,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100044
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110104,
+   "stable_id": 11276,
+   "_title": "Going To The Movies",
+   "chain": "curam_main",
+   "chain_step": 20,
+   "giver": 62100044,
+   "next_quest_id": 2110105,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 11.7,
+       "y": 323.2,
+       "radius": 6.0,
+       "hint": "door \"Market Cinema\"",
+       "give": {
+        "stable_id": 11060,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 11060,
+       "npc": 62100044
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110105,
+   "stable_id": 8222,
+   "_title": "Musical Meltdown",
+   "chain": "curam_main",
+   "chain_step": 21,
+   "giver": 62100042,
+   "next_quest_id": 2110106,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100042
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 118.0,
+       "y": 410.5,
+       "radius": 6.0,
+       "hint": "door \"'Fine Tuned' Music Workshop\"",
+       "give": {
+        "stable_id": 6248,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 6248,
+       "npc": 62100042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110106,
+   "stable_id": 8204,
+   "_title": "Property Crash",
+   "chain": "curam_main",
+   "chain_step": 22,
+   "giver": 62100042,
+   "turn_in": 62100045,
+   "next_quest_id": 2110107,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 8773,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -226.4,
+       "y": 182.7,
+       "radius": 6.0,
+       "hint": "door \"Mr. Rogers' Apartment\""
+      },
+      {
+       "type": "deliver",
+       "item": 8773,
+       "npc": 62100045
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110107,
+   "stable_id": 13597,
+   "_title": "Dirty Dan's Done A Runner",
+   "chain": "curam_main",
+   "chain_step": 23,
+   "giver": 62100045,
+   "turn_in": 62100042,
+   "next_quest_id": 2110108,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100042
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110130,
+   "stable_id": 8203,
+   "_title": "The Bagpipe",
+   "chain": "curam_lohan",
+   "chain_step": 1,
+   "giver": 62100043,
+   "next_quest_id": 2110131,
+   "prerequisites": [
+    2110101
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -174.2,
+       "y": 387.0,
+       "radius": 6.0,
+       "hint": "door \"Market Hotel\"",
+       "give": {
+        "stable_id": 8774,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8774,
+       "npc": 62100043
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110131,
+   "stable_id": 11349,
+   "_title": "Culloden No More",
+   "chain": "curam_lohan",
+   "chain_step": 2,
+   "giver": 62100043,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 11233,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 11.0,
+       "y": 326.1,
+       "radius": 6.0,
+       "hint": "door \"Market Cinema\"",
+       "give": {
+        "stable_id": 11059,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 11059,
+       "npc": 62100043
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110132,
+   "stable_id": 8205,
+   "_title": "The Tourists",
+   "chain": "curam_sally",
+   "chain_step": 1,
+   "giver": 62100050,
+   "next_quest_id": 2110133,
+   "prerequisites": [
+    2110101
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -177.0,
+       "y": 126.9,
+       "radius": 6.0,
+       "hint": "door \"Market Inn\"",
+       "give": [
+        {
+         "stable_id": 8781,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 8782,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 8783,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 8781,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 8782,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 8783,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110133,
+   "stable_id": 8219,
+   "_title": "Crime Wave",
+   "chain": "curam_sally",
+   "chain_step": 2,
+   "giver": 62100050,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 24128,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -150.2,
+       "y": 227.5,
+       "radius": 6.0,
+       "hint": "door \"Casey's Keys\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110134,
+   "stable_id": 11277,
+   "_title": "Lucky Charm",
+   "chain": "curam_edi",
+   "chain_step": 1,
+   "giver": 62100052,
+   "next_quest_id": 2110135,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 203.3,
+       "y": 452.8,
+       "radius": 6.0,
+       "hint": "door \"7-7 Corner Store\"",
+       "give": {
+        "stable_id": 11232,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 11232,
+       "npc": 62100052
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 45
+  },
+  {
+   "quest_id": 2110135,
+   "stable_id": 11355,
+   "_title": "Fat Cats",
+   "chain": "curam_edi",
+   "chain_step": 2,
+   "giver": 62100052,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 121.4,
+       "y": 561.6,
+       "radius": 6.0,
+       "hint": "door \"Cloverfield Apartment\"",
+       "give": [
+        {
+         "stable_id": 11235,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 11236,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 11237,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 11235,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 11236,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 11237,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110136,
+   "stable_id": 8225,
+   "_title": "Anti-Smoking",
+   "chain": "curam_vinnie",
+   "chain_step": 1,
+   "giver": 62100053,
+   "next_quest_id": 2110137,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -55.4,
+       "y": 204.7,
+       "radius": 6.0,
+       "hint": "door \"Fine Oak Pipeshop\"",
+       "give": {
+        "stable_id": 16804,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 16804,
+       "npc": 62100053
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110137,
+   "stable_id": 11350,
+   "_title": "Flavour Country",
+   "chain": "curam_vinnie",
+   "chain_step": 2,
+   "giver": 62100053,
+   "turn_in": 62100051,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 11230,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -174.0,
+       "y": 126.9,
+       "radius": 6.0,
+       "hint": "door \"Market Inn\""
+      },
+      {
+       "type": "deliver",
+       "item": 11230,
+       "npc": 62100051
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110138,
+   "stable_id": 8211,
+   "_title": "Bigmouth Strikes Again",
+   "chain": "curam_bigmouth",
+   "chain_step": 2,
+   "giver": 62100036,
+   "prerequisites": [
+    2110030
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 15279,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -30.2,
+       "y": 109.6,
+       "radius": 6.0,
+       "hint": "door \"Croft Flowers Shop\""
+      }
+     ]
+    },
+    {
+     "flag": 15280,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -27.4,
+       "y": 117.4,
+       "radius": 6.0,
+       "hint": "door \"Croft Flowers Shop\""
+      }
+     ]
+    },
+    {
+     "flag": 15281,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -28.6,
+       "y": 125.5,
+       "radius": 6.0,
+       "hint": "door \"Croft Flowers Shop\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110139,
+   "stable_id": 8221,
+   "_title": "The Guitar",
+   "chain": "curam_truck",
+   "chain_step": 1,
+   "giver": 62100054,
+   "next_quest_id": 2110140,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 115.0,
+       "y": 410.5,
+       "radius": 6.0,
+       "hint": "door \"'Fine Tuned' Music Workshop\"",
+       "give": {
+        "stable_id": 6246,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 6246,
+       "npc": 62100054
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110140,
+   "stable_id": 30309,
+   "_title": "A Man's World",
+   "chain": "curam_truck",
+   "chain_step": 2,
+   "giver": 62100054,
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2163,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110141,
+   "stable_id": 8212,
+   "_title": "The Wrong Bouquet",
+   "giver": 62100055,
+   "prerequisites": [
+    2110101
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 81.0,
+       "y": 497.7,
+       "radius": 6.0,
+       "hint": "door \"LeFleur's Flowers\"",
+       "give": {
+        "stable_id": 17186,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 71.8,
+       "y": 498.8,
+       "radius": 6.0,
+       "hint": "door \"LeFleur's Flowers\"",
+       "give": {
+        "stable_id": 17189,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 63.1,
+       "y": 495.9,
+       "radius": 6.0,
+       "hint": "door \"LeFleur's Flowers\"",
+       "give": {
+        "stable_id": 17190,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 17186,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 17189,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 17190,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110142,
+   "stable_id": 13598,
+   "_title": "Lock Prototype",
+   "giver": 62100056,
+   "prerequisites": [
+    2110101
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 189.4,
+       "y": 360.3,
+       "radius": 6.0,
+       "hint": "door \"McLaughlin's Locks\"",
+       "give": {
+        "stable_id": 12086,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 12086,
+       "npc": 62100056
+      }
+     ]
+    },
+    {
+     "flag": 15284,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 194.4,
+       "y": 361.3,
+       "radius": 6.0,
+       "hint": "door \"McLaughlin's Locks\""
+      }
+     ]
+    },
+    {
+     "flag": 15285,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 184.4,
+       "y": 361.3,
+       "radius": 6.0,
+       "hint": "door \"McLaughlin's Locks\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110143,
+   "stable_id": 30308,
+   "_title": "A Friend In Need",
+   "giver": 62100039,
+   "prerequisites": [
+    2110101
+   ],
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2194,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110144,
+   "stable_id": 30310,
+   "_title": "Nothing But A Heartbreaker",
+   "giver": 62100057,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2194,
+     "count": 10,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110145,
+   "stable_id": 22765,
+   "_title": "Three Darts For Fatty",
+   "giver": 62100049,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 26346,
+       "npc": 62100049,
+       "from_npc": 62100060
+      },
+      {
+       "type": "deliver",
+       "item": 26347,
+       "npc": 62100049,
+       "from_npc": 62100061
+      },
+      {
+       "type": "deliver",
+       "item": 26348,
+       "npc": 62100049,
+       "from_npc": 62100062
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110150,
+   "stable_id": 22766,
+   "_title": "The Invaders - Part I",
+   "chain": "curam_invaders",
+   "chain_step": 1,
+   "giver": 62100058,
+   "next_quest_id": 2110151,
+   "prerequisites": [
+    2110102
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 26986,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100067
+      },
+      {
+       "type": "deliver",
+       "item": 16703,
+       "npc": 62100067,
+       "from_npc": 62100060
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110151,
+   "stable_id": 22767,
+   "_title": "The Invaders - Part II",
+   "chain": "curam_invaders",
+   "chain_step": 2,
+   "giver": 62100058,
+   "next_quest_id": 2110152,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -85.4,
+       "y": 532.1,
+       "radius": 5.0,
+       "hint": "litterbin",
+       "give": {
+        "stable_id": 26350,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 26350,
+       "npc": 62100058
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 45
+  },
+  {
+   "quest_id": 2110152,
+   "stable_id": 22769,
+   "_title": "The Invaders - Part III",
+   "chain": "curam_invaders",
+   "chain_step": 3,
+   "giver": 62100058,
+   "next_quest_id": 2110153,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -241.0,
+       "y": 434.9,
+       "radius": 6.0,
+       "hint": "Axel's van, market car park"
+      },
+      {
+       "type": "solve",
+       "object": 70103014,
+       "hint": "van alarm = CCTV trigger by the car park"
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -241.8,
+       "y": 434.1,
+       "radius": 6.0,
+       "give": {
+        "stable_id": 26351,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       },
+       "hint": "back at the van"
+      },
+      {
+       "type": "deliver",
+       "item": 26351,
+       "npc": 62100058
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110153,
+   "stable_id": 22770,
+   "_title": "The Invaders - Part IV",
+   "chain": "curam_invaders",
+   "chain_step": 4,
+   "giver": 62100058,
+   "next_quest_id": 2110154,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 26358,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -140.5,
+       "y": 543.5,
+       "radius": 7.0,
+       "hint": "firm office 1"
+      }
+     ]
+    },
+    {
+     "flag": 26359,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -145.4,
+       "y": 439.8,
+       "radius": 7.0,
+       "hint": "firm office 2"
+      }
+     ]
+    },
+    {
+     "flag": 26360,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -62.7,
+       "y": 533.8,
+       "radius": 7.0,
+       "hint": "firm office 3"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 450,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 55
+  },
+  {
+   "quest_id": 2110154,
+   "stable_id": 22771,
+   "_title": "The Invaders - Part V",
+   "chain": "curam_invaders",
+   "chain_step": 5,
+   "giver": 62100063,
+   "turn_in": 62100058,
+   "next_quest_id": 2110155,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100063
+      },
+      {
+       "type": "talk",
+       "npc": 62100058
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110155,
+   "stable_id": 22772,
+   "_title": "The Invaders - Part VI",
+   "chain": "curam_invaders",
+   "chain_step": 6,
+   "giver": 62100058,
+   "turn_in": 62100063,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100063
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110156,
+   "stable_id": 22768,
+   "_title": "Where The Streets Have No Name",
+   "giver": 62100047,
+   "prerequisites": [
+    2110016
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 24248,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100064
+      }
+     ]
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110157,
+   "stable_id": 48725,
+   "_title": "A Bounty On Dirty Dan Rogers",
+   "giver": 62100042,
+   "prerequisites": [
+    2110107
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 50602,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100065,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Dirty Dan (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110158,
+   "stable_id": 48726,
+   "_title": "Cat's Paws",
+   "giver": 62100059,
+   "prerequisites": [
+    2110107
+   ],
+   "skill_required": 1,
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -286.4,
+       "y": 524.0,
+       "radius": 5.0,
+       "hint": "paw print 1"
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -359.4,
+       "y": 564.5,
+       "radius": 5.0,
+       "hint": "paw print 2"
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 186.9,
+       "y": 386.3,
+       "radius": 5.0,
+       "hint": "paw print 3"
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -54.6,
+       "y": 68.6,
+       "radius": 5.0,
+       "hint": "paw print 4"
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 284.2,
+       "y": 520.8,
+       "radius": 5.0,
+       "hint": "paw print 5"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110159,
+   "stable_id": 22764,
+   "_title": "Crystal Cold",
+   "giver": 62100046,
+   "prerequisites": [
+    2110109
+   ],
+   "skill_required": 1,
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -361.0,
+       "y": 224.2,
+       "radius": 5.0,
+       "hint": "crystal 1",
+       "give": {
+        "stable_id": 26918,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -286.4,
+       "y": 300.4,
+       "radius": 5.0,
+       "hint": "crystal 2",
+       "give": {
+        "stable_id": 26918,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -135.7,
+       "y": 300.4,
+       "radius": 5.0,
+       "hint": "crystal 3",
+       "give": {
+        "stable_id": 26918,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 89.7,
+       "y": 339.3,
+       "radius": 5.0,
+       "hint": "crystal 4",
+       "give": {
+        "stable_id": 26918,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 221.0,
+       "y": 423.6,
+       "radius": 5.0,
+       "hint": "crystal 5",
+       "give": {
+        "stable_id": 26918,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 26918,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  }
+ ]
+}

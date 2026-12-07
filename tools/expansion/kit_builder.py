@@ -37,7 +37,7 @@ def write_piece(kit: str, name: str, out_dir: Path) -> dict:
     p = kits.make(name)
     w = EggWriter()
     for q in p.quads:
-        cols = [bake_vertex(pt, q.normal, SHOWROOM) for pt in q.pts]
+        cols = [bake_vertex(pt, q.normal_at(i), SHOWROOM) for i, pt in enumerate(q.pts)]
         if q.shade != 1.0:
             cols = [tuple(min(1.0, c * q.shade) for c in col) for col in cols]
         w.add_quad(q, cols)
@@ -62,7 +62,7 @@ def write_piece(kit: str, name: str, out_dir: Path) -> dict:
 
 def build_kit(kit: str, only: list[str] | None = None) -> Path:
     fam = kits.KIT_FAMILIES[kit]
-    out_dir = INDOOR_MODELS_DIR / kit
+    out_dir = INDOOR_MODELS_DIR.parent / kits.model_subdir(kit) / kit
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest = {"kit": kit, "description": fam["description"], "default_room_style": fam["default_room_style"],
                 "materials": {k: {"texture": m.tex, "tile": m.tile, "source": m.source_sector, "note": m.note}

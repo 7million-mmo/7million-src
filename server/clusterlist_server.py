@@ -56,6 +56,19 @@ async def _handle(reader: asyncio.StreamReader, writer: asyncio.StreamWriter):
             if hdr in (b"\r\n", b"\n", b""):
                 break
 
+        parts = request_line.split()
+        if len(parts) >= 2 and parts[1].startswith("/newspaper/"):
+            # daily newspaper PNG (server/newspaper.py)
+            from server import newspaper
+            got = newspaper.http_get(parts[1])
+            if got is None:
+                writer.write(b"HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")
+            else:
+                data, ctype = got
+                writer.write((f"HTTP/1.1 200 OK\r\nContent-Type: {ctype}\r\nContent-Length: {len(data)}\r\n"
+                              "Connection: close\r\n\r\n").encode("latin-1") + data)
+            await writer.drain()
+            return
         body = _build_xml()
         prologue = _HTTP_PROLOGUE_TEMPLATE.format(length=len(body)).encode("latin-1")
         writer.write(prologue + body)

@@ -1,0 +1,990 @@
+{
+ "scene": "Lawford",
+ "sector_id": 100131,
+ "style": "desert",
+ "chunks": 198,
+ "tris_total": 783596,
+ "tris_per_chunk_avg": 3958,
+ "tris_per_chunk_max": 11231,
+ "max_chunk": "80037ff1",
+ "collision_polys": 10457,
+ "buildings": 54,
+ "building_fails": 0,
+ "doors": 29,
+ "doors_wired": [
+  "Just Desert Diner",
+  "Desert Gardens Apartment No. 2",
+  "The Junk Shop",
+  "Cashville Motel",
+  "Coconuts Casino",
+  "Club 7 Penthouse",
+  "Moviewalk Hotel"
+ ],
+ "door_notes": [],
+ "door_shift_max": 2.36,
+ "props_baked": 1796,
+ "lights": 319,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_1",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92131011,
+   "x": 386.0,
+   "y": -1017.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_cc_scene_lawford2_2",
+   "to_scene": "cc_scene_lawford2",
+   "oid": 92131001,
+   "x": 422.0,
+   "y": -1017.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_3",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92131013,
+   "x": -32.0,
+   "y": -939.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_ij_4",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92131014,
+   "x": 72.0,
+   "y": -937.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_lawford_q_5",
+   "to_scene": "hub_lawford_q",
+   "oid": 92131015,
+   "x": -235.0,
+   "y": -1510.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_6",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92131016,
+   "x": 465.0,
+   "y": -1071.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 18,
+ "spawn": {
+  "pos": [
+   150.0,
+   -1437.0,
+   0.0
+  ],
+  "h": 90.0
+ },
+ "crossings": 57,
+ "stalls": 27,
+ "build_seconds": 40.9,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "Desert Drive 241",
+   "text_id": 11018,
+   "kind": "portal",
+   "x": 199.79,
+   "y": -1778.73,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 38,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_cheaphouse2_lc",
+   "target_sector": 100157,
+   "inbound": 822831,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    199.79,
+    -1778.73
+   ],
+   "style": "desert_house",
+   "door_pos": [
+    199.79,
+    -1778.98,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Trailer No. 7",
+   "text_id": 11002,
+   "kind": "portal",
+   "x": 397.11,
+   "y": -2059.26,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 48,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_trailerhome_la",
+   "target_sector": 100111,
+   "inbound": 822686,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    397.11,
+    -2059.26
+   ],
+   "style": "trailer",
+   "door_pos": [
+    397.36,
+    -2059.26,
+    90.0
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Stakeout Trailer",
+   "text_id": 11008,
+   "kind": "portal",
+   "x": 186.49000000000004,
+   "y": -2019.93,
+   "heading": 282.80508229051026,
+   "facing": [
+    0.9751296985186962,
+    0.22163499513126672
+   ],
+   "building_id": 45,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": null,
+   "target_sector": null,
+   "inbound": null,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    186.49,
+    -2019.93
+   ],
+   "style": "trailer",
+   "door_pos": [
+    186.734,
+    -2019.875,
+    102.81
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Desert Drive 250",
+   "text_id": 11016,
+   "kind": "portal",
+   "x": 226.79,
+   "y": -1991.37,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 44,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_cheaphouse1_lb",
+   "target_sector": 100156,
+   "inbound": 822830,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    226.79,
+    -1991.37
+   ],
+   "style": "desert_house",
+   "door_pos": [
+    227.04,
+    -1991.37,
+    90.0
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Just Desert Diner",
+   "text_id": 11014,
+   "kind": "portal",
+   "x": 165.39,
+   "y": -1912.66,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 42,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_diner_lc",
+   "target_sector": 100051,
+   "inbound": 775783,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_diner_lc.json",
+   "shift": 0.0,
+   "blueprint_xy": [
+    165.39,
+    -1912.66
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    165.39,
+    -1912.41,
+    180.0
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Sun Fun Salon",
+   "text_id": 11006,
+   "kind": "portal",
+   "x": 313.80275760818625,
+   "y": -2075.5495898806025,
+   "heading": 89.13750834349833,
+   "facing": [
+    -0.9998867009303899,
+    0.015052750663620945
+   ],
+   "building_id": 51,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_tanningsalon_lb",
+   "target_sector": 100053,
+   "inbound": 1091411,
+   "plan": null,
+   "shift": 0.03,
+   "blueprint_xy": [
+    313.83,
+    -2075.55
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    313.553,
+    -2075.546,
+    269.14
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Desert Gardens Apartment No. 2",
+   "text_id": 11022,
+   "kind": "portal",
+   "x": 142.11,
+   "y": -1750.74,
+   "heading": 88.55820566294636,
+   "facing": [
+    -0.9996834017916274,
+    0.02516140263021321
+   ],
+   "building_id": 35,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_apartment2_ld",
+   "target_sector": 100161,
+   "inbound": 1040977,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_apartment2_ld.json",
+   "shift": 0.0,
+   "blueprint_xy": [
+    142.11,
+    -1750.74
+   ],
+   "style": "motel",
+   "door_pos": [
+    141.86,
+    -1750.734,
+    268.56
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Zeus Casino",
+   "text_id": 11060,
+   "kind": "portal",
+   "x": 95.19,
+   "y": -1510.24,
+   "heading": 359.5129891598855,
+   "facing": [
+    0.008499840301176962,
+    0.9999638757049449
+   ],
+   "building_id": 23,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_casino2_lg",
+   "target_sector": 100198,
+   "inbound": 1040980,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    95.19,
+    -1510.24
+   ],
+   "style": "strip_casino_tower",
+   "door_pos": [
+    95.192,
+    -1509.99,
+    179.51
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Staroil Gas Station",
+   "text_id": 11012,
+   "kind": "portal",
+   "x": 266.77,
+   "y": -1925.33,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 39,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_gasstation_lc",
+   "target_sector": 100103,
+   "inbound": 1091410,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    266.77,
+    -1925.33
+   ],
+   "style": "gas_station",
+   "door_pos": [
+    266.52,
+    -1925.33,
+    270.0
+   ]
+  },
+  {
+   "id": 9,
+   "name": "The Junk Shop",
+   "text_id": 11100,
+   "kind": "portal",
+   "x": 78.5,
+   "y": -1905.42,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 40,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_junkshop_ld",
+   "target_sector": 100221,
+   "inbound": 1632924,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_junkshop_ld.json",
+   "shift": 0.0,
+   "blueprint_xy": [
+    78.5,
+    -1905.42
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    78.5,
+    -1905.17,
+    180.0
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Desert Gardens Apartment No. 7",
+   "text_id": 11026,
+   "kind": "portal",
+   "x": 104.0,
+   "y": -1689.78,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 32,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_apartment3_ld",
+   "target_sector": 100163,
+   "inbound": 1040978,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    104.0,
+    -1689.78
+   ],
+   "style": "strip_hotel",
+   "door_pos": [
+    104.0,
+    -1690.03,
+    0.0
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Guitar Rockstar Music Store",
+   "text_id": 11076,
+   "kind": "portal",
+   "x": -51.82794714517465,
+   "y": -1092.3268040180244,
+   "heading": 268.54092500244235,
+   "facing": [
+    0.9996757675332136,
+    -0.02546291041652996
+   ],
+   "building_id": 6,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_musicworkshop_lf",
+   "target_sector": 100181,
+   "inbound": 1232671,
+   "plan": null,
+   "shift": 0.47,
+   "blueprint_xy": [
+    -51.84,
+    -1092.8
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    -51.578,
+    -1092.333,
+    88.54
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Ingot's Casino Penthouse",
+   "text_id": 11080,
+   "kind": "portal",
+   "x": -57.26226036065912,
+   "y": -1222.6619980606563,
+   "heading": 269.01026196234994,
+   "facing": [
+    0.9998508049333026,
+    -0.017273328406158084
+   ],
+   "building_id": 10,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_casino2_lg",
+   "target_sector": 100198,
+   "inbound": 1040980,
+   "plan": null,
+   "shift": 0.45,
+   "blueprint_xy": [
+    -57.27,
+    -1223.11
+   ],
+   "style": "strip_casino_tower",
+   "door_pos": [
+    -57.012,
+    -1222.666,
+    89.01
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Desert Gardens Apartment No. 4",
+   "text_id": 11024,
+   "kind": "portal",
+   "x": 172.63,
+   "y": -1688.24,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 32,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_apartment4_ld",
+   "target_sector": 100166,
+   "inbound": 1040979,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    172.63,
+    -1688.24
+   ],
+   "style": "strip_hotel",
+   "door_pos": [
+    172.63,
+    -1688.49,
+    0.0
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Strip Hotel",
+   "text_id": 11062,
+   "kind": "portal",
+   "x": -57.56,
+   "y": -1027.42,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 2,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cheaphotel_lf",
+   "target_sector": 100049,
+   "inbound": 1040992,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -57.56,
+    -1027.42
+   ],
+   "style": "strip_hotel",
+   "door_pos": [
+    -57.31,
+    -1027.42,
+    90.0
+   ]
+  },
+  {
+   "id": 15,
+   "name": "'Stars' Movie Multiplex",
+   "text_id": 11070,
+   "kind": "portal",
+   "x": 420.64,
+   "y": -1393.23,
+   "heading": 359.88562343336366,
+   "facing": [
+    0.0019962463490882064,
+    0.9999980074982718
+   ],
+   "building_id": 18,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_multiplex_lg",
+   "target_sector": 100026,
+   "inbound": 1632922,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    420.64,
+    -1393.23
+   ],
+   "style": "strip_entertainment",
+   "door_pos": [
+    420.64,
+    -1392.98,
+    179.89
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Cashville Motel",
+   "text_id": 11010,
+   "kind": "portal",
+   "x": 278.4140387315113,
+   "y": -1995.8990774596728,
+   "heading": 180.79814294445322,
+   "facing": [
+    0.013929771757499291,
+    -0.9999029760225658
+   ],
+   "building_id": 43,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_motel_lc",
+   "target_sector": 100080,
+   "inbound": 822828,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_motel_lc.json",
+   "shift": 0.78,
+   "blueprint_xy": [
+    277.63,
+    -1995.91
+   ],
+   "style": "motel",
+   "door_pos": [
+    278.418,
+    -1996.149,
+    0.8
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Trailer No. 3",
+   "text_id": 11000,
+   "kind": "portal",
+   "x": 451.41,
+   "y": -2050.21,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 49,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_sleazytrailer_la",
+   "target_sector": 100115,
+   "inbound": 539260,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    451.41,
+    -2050.21
+   ],
+   "style": "trailer",
+   "door_pos": [
+    451.41,
+    -2050.46,
+    0.0
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Coconuts Casino",
+   "text_id": 11078,
+   "kind": "portal",
+   "x": 112.89004844780668,
+   "y": -1331.7066396654197,
+   "heading": 180.41806407569626,
+   "facing": [
+    0.007296529859906584,
+    -0.9999733799716888
+   ],
+   "building_id": 12,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_casino1_lg",
+   "target_sector": 100066,
+   "inbound": 1229650,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_casino1_lg.json",
+   "shift": 0.01,
+   "blueprint_xy": [
+    112.89,
+    -1331.7
+   ],
+   "style": "strip_casino_tower",
+   "door_pos": [
+    112.892,
+    -1331.957,
+    0.42
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Music Palace",
+   "text_id": 11072,
+   "kind": "portal",
+   "x": -126.67,
+   "y": -1536.74,
+   "heading": 180.3680603546023,
+   "facing": [
+    0.006423820852712064,
+    -0.9999793670499668
+   ],
+   "building_id": 21,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_musicpalace_le",
+   "target_sector": 100052,
+   "inbound": 1040991,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -126.67,
+    -1536.74
+   ],
+   "style": "strip_entertainment",
+   "door_pos": [
+    -126.668,
+    -1536.99,
+    0.37
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Club 7 Penthouse",
+   "text_id": 11098,
+   "kind": "portal",
+   "x": -88.6,
+   "y": -1624.43,
+   "heading": 269.25858290382394,
+   "facing": [
+    0.9999162771754662,
+    -0.012939808327652829
+   ],
+   "building_id": 31,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_penthouse_le",
+   "target_sector": 100207,
+   "inbound": 1331057,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_penthouse_le.json",
+   "shift": 0.0,
+   "blueprint_xy": [
+    -88.6,
+    -1624.43
+   ],
+   "style": "strip_hotel",
+   "door_pos": [
+    -88.35,
+    -1624.433,
+    89.26
+   ]
+  },
+  {
+   "id": 22,
+   "name": "'Empire Of The Sun' Tanning Salon",
+   "text_id": 11068,
+   "kind": "portal",
+   "x": 290.16,
+   "y": -1500.33,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 25,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_tanningsalon_lg",
+   "target_sector": 100167,
+   "inbound": 1040984,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    290.16,
+    -1500.33
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    290.16,
+    -1500.08,
+    180.0
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Moviewalk Hotel",
+   "text_id": 11064,
+   "kind": "portal",
+   "x": 322.88,
+   "y": -1347.99,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 15,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cheaphotel_lg",
+   "target_sector": 100174,
+   "inbound": 1040981,
+   "plan": "/Users/cmarshall/Desktop/7million-src/data/expansion/interiors/target_cheaphotel_lg.json",
+   "shift": 0.0,
+   "blueprint_xy": [
+    322.88,
+    -1347.99
+   ],
+   "style": "strip_hotel",
+   "door_pos": [
+    322.88,
+    -1348.24,
+    0.0
+   ]
+  },
+  {
+   "id": 24,
+   "name": "'Big Strike' Bowling Alley",
+   "text_id": 11066,
+   "kind": "portal",
+   "x": 62.209999999999994,
+   "y": -1096.42,
+   "heading": 91.79214374695755,
+   "facing": [
+    -0.9995108579339617,
+    -0.031273708960017375
+   ],
+   "building_id": 5,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_bowlingalley_lf",
+   "target_sector": 100112,
+   "inbound": 1040993,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    62.21,
+    -1096.42
+   ],
+   "style": "strip_entertainment",
+   "door_pos": [
+    61.96,
+    -1096.428,
+    271.79
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Hopper's ",
+   "text_id": 11030,
+   "kind": "pub",
+   "x": 212.46,
+   "y": -2079.17,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 50,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_lb",
+   "target_sector": 100118,
+   "inbound": 539261,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    212.46,
+    -2079.17
+   ],
+   "style": "motel",
+   "door_pos": [
+    212.71,
+    -2079.17,
+    90.0
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Duke's Corner Bar",
+   "text_id": 11028,
+   "kind": "pub",
+   "x": 277.63289292813596,
+   "y": -1769.985662195523,
+   "heading": 270.0343125944437,
+   "facing": [
+    0.9999998206787156,
+    0.0005988677121470589
+   ],
+   "building_id": 36,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_lc",
+   "target_sector": 100186,
+   "inbound": 1091412,
+   "plan": null,
+   "shift": 2.36,
+   "blueprint_xy": [
+    275.82,
+    -1771.49
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    277.883,
+    -1769.986,
+    90.03
+   ]
+  },
+  {
+   "id": 27,
+   "name": "'The Strip' Bar",
+   "text_id": 11082,
+   "kind": "pub",
+   "x": -48.22,
+   "y": -1757.01,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 37,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_le",
+   "target_sector": 100187,
+   "inbound": 1091464,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -48.22,
+    -1757.01
+   ],
+   "style": "shop_row",
+   "door_pos": [
+    -47.97,
+    -1757.01,
+    90.0
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Paradise Bar",
+   "text_id": 11084,
+   "kind": "pub",
+   "x": 64.02,
+   "y": -1233.96,
+   "heading": 91.40934942853778,
+   "facing": [
+    -0.9996974896700255,
+    -0.024595307427420224
+   ],
+   "building_id": 9,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_lf",
+   "target_sector": 100188,
+   "inbound": 1091463,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    64.02,
+    -1233.96
+   ],
+   "style": "strip_casino_tower",
+   "door_pos": [
+    63.77,
+    -1233.966,
+    271.41
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Moviewalk Bar",
+   "text_id": 11086,
+   "kind": "pub",
+   "x": 368.14,
+   "y": -1510.87,
+   "heading": 1.4634031033036763,
+   "facing": [
+    -0.025538425547030258,
+    0.9996738412205147
+   ],
+   "building_id": 26,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_lg",
+   "target_sector": 100189,
+   "inbound": 1091462,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    368.14,
+    -1510.87
+   ],
+   "style": "strip_casino_tower",
+   "door_pos": [
+    368.134,
+    -1510.62,
+    181.46
+   ]
+  }
+ ]
+}

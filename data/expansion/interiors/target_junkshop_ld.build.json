@@ -1,0 +1,68 @@
+{
+  "scene": "target_junkshop_ld",
+  "sector_id": 100221,
+  "chunks": [
+    "80008000"
+  ],
+  "tris": 7813,
+  "textures": [
+    "cornice_brown03",
+    "cornice_chrome01",
+    "cornice_vegas02",
+    "cornice_white02",
+    "floor_carpetblue01",
+    "floor_carpetgreen01",
+    "floor_concrete01_worn",
+    "floor_sidewalk03",
+    "floor_soil_02",
+    "glass_tint01",
+    "metal_black_02",
+    "paint_blue01",
+    "paint_cream01",
+    "paint_green01",
+    "paint_red01",
+    "panel_shop01",
+    "stone_path01",
+    "textures_cc_scene_lawford2_palette_4amlc_1",
+    "tropic_garden02",
+    "wall02",
+    "wall08",
+    "wall_brick10",
+    "wall_concrete05",
+    "wall_old_white01",
+    "wall_panel_blue02",
+    "wall_panel_cream02",
+    "wall_panel_red02",
+    "wall_wood_old",
+    "window_04_bright",
+    "window_04_cool_bright"
+  ],
+  "shards": {
+    "collision_80008000": {
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 132
+    },
+    "static_80008000_NoBlend": {
+      "geoms": 30,
+      "verts": 12826,
+      "tris": 7813,
+      "collision_solids": 0
+    }
+  },
+  "collision_polys": 132,
+  "lights": 7,
+  "portals": [
+    {
+      "oid": 90100221,
+      "dest": 100131,
+      "pos": [
+        40.0,
+        9.8,
+        0.0
+      ],
+      "name": "exit_lawford"
+    }
+  ]
+}

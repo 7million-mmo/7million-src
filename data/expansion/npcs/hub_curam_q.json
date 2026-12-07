@@ -1,0 +1,199 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_curam_q",
+ "sector_id": 100304,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60030400,
+   "name": "Gamona Lady S",
+   "stable_id": 27930,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 707.0,
+   "y": 1189.0,
+   "h": 90.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60030400,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "Hey, you! Got a minute?"
+    ]
+   }
+  },
+  {
+   "oid": 60030401,
+   "name": "Gamona Lady C",
+   "stable_id": 27931,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 707.22,
+   "y": 1192.66,
+   "h": 83.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60030401,
+    "greet": [
+     "Step right up!",
+     "Best prices in town, friend!"
+    ]
+   }
+  },
+  {
+   "oid": 60030402,
+   "name": "Benedetta 'Black Betty' D'Alimonte",
+   "stable_id": 27950,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 707.89,
+   "y": 1196.26,
+   "h": 76.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60030402,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 61050000,
+   "name": "Prison Guest",
+   "stable_id": 3301,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 742.5,
+   "y": 1424.5,
+   "h": 247.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 1009,
+    "skin": 814,
+    "hair": 1403,
+    "beard": 0,
+    "shirt_id": 1765,
+    "legs_id": 1433,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     742.5,
+     1424.5
+    ],
+    "leash": 69.1,
+    "speed": 4.12,
+    "node": 273,
+    "seed": 61050000
+   }
+  },
+  {
+   "oid": 61050001,
+   "name": "Prison Guest",
+   "stable_id": 3301,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 862.5,
+   "y": 1142.5,
+   "h": 111.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1006,
+    "skin": 816,
+    "hair": 1398,
+    "beard": 534,
+    "shirt_id": 1767,
+    "legs_id": 2164,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     862.5,
+     1142.5
+    ],
+    "leash": 75.7,
+    "speed": 3.38,
+    "node": 83,
+    "seed": 61050001
+   }
+  },
+  {
+   "oid": 61050002,
+   "name": "Prison Guest",
+   "stable_id": 3275,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 882.5,
+   "y": 1398.5,
+   "h": 90.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 962,
+    "skin": 816,
+    "hair": 518,
+    "beard": 0,
+    "shirt_id": 1645,
+    "legs_id": 2260,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     882.5,
+     1398.5
+    ],
+    "leash": 87.2,
+    "speed": 3.33,
+    "node": 258,
+    "seed": 61050002
+   }
+  },
+  {
+   "oid": 61050003,
+   "name": "Prison Guest",
+   "stable_id": 3274,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 808.5,
+   "y": 1442.5,
+   "h": 346.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 1024,
+    "skin": 808,
+    "hair": 521,
+    "beard": 0,
+    "shirt_id": 2227,
+    "legs_id": 2142,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     808.5,
+     1442.5
+    ],
+    "leash": 79.0,
+    "speed": 3.87,
+    "node": 320,
+    "seed": 61050003
+   }
+  }
+ ]
+}

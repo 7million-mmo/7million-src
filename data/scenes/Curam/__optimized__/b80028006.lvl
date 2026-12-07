@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80028006' '' StaticModel 'data/scenes/Curam/__optimized__/collision_80028006.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Curam/__optimized__/static_80028006_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/Curam/__optimized__/static_80028006_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}

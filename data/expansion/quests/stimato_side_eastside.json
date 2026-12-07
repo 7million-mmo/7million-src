@@ -1,0 +1,409 @@
+{
+ "_comment": "Stimato side quests in Brazza / Stitch Streets (Eastside). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "hub_curam_stimato_hk",
+ "quests": [
+  {
+   "quest_id": 2131043,
+   "stable_id": 33255,
+   "_title": "The Three Widows' Wishes",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300057,
+   "prerequisites": [
+    2130045
+   ],
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1107.6,
+       "y": 241.5,
+       "radius": 8.0,
+       "hint": "outside the door of Brazza Fish Market",
+       "give": {
+        "stable_id": 31989,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1082.6,
+       "y": 249.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31989,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1119.4,
+       "y": 224.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31989,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    },
+    {
+     "flag": 41801,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1026.1,
+       "y": 86.5,
+       "radius": 8.0,
+       "hint": "outside the door of Bolce & Gabanna Garment Factory",
+       "give": {
+        "stable_id": 31992,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1057.6,
+       "y": 72.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31992,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1010.4,
+       "y": 94.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31992,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    },
+    {
+     "flag": 41802,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1429.4,
+       "y": -21.2,
+       "radius": 8.0,
+       "hint": "outside the door of Saint Peter's Chapel",
+       "give": {
+        "stable_id": 31995,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1414.9,
+       "y": -30.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31995,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1439.9,
+       "y": 1.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 31995,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 31989,
+     "count": 3,
+     "take": true
+    },
+    {
+     "item": 31992,
+     "count": 3,
+     "take": true
+    },
+    {
+     "item": 31995,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131044,
+   "stable_id": 33257,
+   "_title": "The Clothesline Raider",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300058,
+   "prerequisites": [
+    2130044
+   ],
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1132.5,
+       "y": 312.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34412,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1190.3,
+       "y": 274.3,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34412,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1182.4,
+       "y": 174.5,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34412,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1334.8,
+       "y": 119.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34412,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 34412,
+     "count": 4,
+     "take": true
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131045,
+   "stable_id": 33258,
+   "_title": "The Fountain",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300059,
+   "prerequisites": [
+    2130043
+   ],
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 998.5,
+       "y": 326.9,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34400,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1643.4,
+       "y": -404.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34400,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1074.7,
+       "y": -549.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 34400,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 34400,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131046,
+   "stable_id": 33270,
+   "_title": "The Relic",
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300060,
+   "prerequisites": [
+    2130043
+   ],
+   "skill_required": 10,
+   "objectives": [
+    {
+     "flag": 33717,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1429.4,
+       "y": -21.2,
+       "radius": 8.0,
+       "hint": "outside the door of Saint Peter's Chapel"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ]
+  }
+ ]
+}

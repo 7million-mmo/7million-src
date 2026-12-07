@@ -334,24 +334,50 @@ def rot_h(p: Vec, h_deg: float) -> Vec:
 
 @dataclass
 class Quad:
-    """One textured quad. ``pts`` counter-clockwise seen from the front."""
+    """One textured polygon (historically always a quad; 3..N vertices are
+    allowed, convex, counter-clockwise seen from the front).
+
+    ``vnormals`` (optional) gives one normal per vertex for smooth shading
+    (cylinders, lathes); when absent the face normal is used everywhere
+    (flat shading, the canonical look for boxy architecture)."""
     pts: List[Vec]
     uvs: List[Tuple[float, float]]
     tex: str
     normal: Optional[Vec] = None
     shade: float = 1.0          # multiplier applied on top of baked lighting
     group: str = "geom"
+    vnormals: Optional[List[Vec]] = None
 
     def __post_init__(self):
         if self.normal is None:
-            self.normal = v_norm(v_cross(v_sub(self.pts[1], self.pts[0]), v_sub(self.pts[2], self.pts[0])))
+            # Newell's method: robust for any planar polygon (and for
+            # quads whose first three points happen to be collinear).
+            nx = ny = nz = 0.0
+            n = len(self.pts)
+            for i in range(n):
+                a, b = self.pts[i], self.pts[(i + 1) % n]
+                nx += (a[1] - b[1]) * (a[2] + b[2])
+                ny += (a[2] - b[2]) * (a[0] + b[0])
+                nz += (a[0] - b[0]) * (a[1] + b[1])
+            self.normal = v_norm((nx, ny, nz)) if (nx or ny or nz) else (0.0, 0.0, 1.0)
+
+    def normal_at(self, i: int) -> Vec:
+        return self.vnormals[i] if self.vnormals else self.normal
+
+    def tri_count(self) -> int:
+        return max(0, len(self.pts) - 2)
 
     def transformed(self, pos: Vec, h: float) -> "Quad":
         return Quad([v_add(rot_h(p, h), pos) for p in self.pts], list(self.uvs), self.tex,
-                    rot_h(self.normal, h), self.shade, self.group)
+                    rot_h(self.normal, h), self.shade, self.group,
+                    [rot_h(n, h) for n in self.vnormals] if self.vnormals else None)
 
     def subdivide(self, max_size: float) -> List["Quad"]:
-        """Split into a grid so baked vertex lighting has enough samples."""
+        """Split into a grid so baked vertex lighting has enough samples.
+        Only 4-vertex polygons are split; triangles / n-gons pass through
+        (they come from small detailed props)."""
+        if len(self.pts) != 4:
+            return [self]
         a, b, c, d = self.pts
         ua, ub, uc, ud = self.uvs
         nu = max(1, int(math.ceil(v_len(v_sub(b, a)) / max_size)))
@@ -359,6 +385,7 @@ class Quad:
         if nu == 1 and nv == 1:
             return [self]
         out = []
+        vn = self.vnormals
 
         def lerp3(p, q, t):
             return (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t, p[2] + (q[2] - p[2]) * t)
@@ -377,9 +404,13 @@ class Quad:
                 def U(s, t):
                     return lerp2(lerp2(ua, ub, s), lerp2(ud, uc, s), t)
 
+                def N(s, t):
+                    return v_norm(lerp3(lerp3(vn[0], vn[1], s), lerp3(vn[3], vn[2], s), t))
+
                 out.append(Quad([P(s0, t0), P(s1, t0), P(s1, t1), P(s0, t1)],
                                 [U(s0, t0), U(s1, t0), U(s1, t1), U(s0, t1)],
-                                self.tex, self.normal, self.shade, self.group))
+                                self.tex, self.normal, self.shade, self.group,
+                                [N(s0, t0), N(s1, t0), N(s1, t1), N(s0, t1)] if vn else None))
         return out
 
 
@@ -531,7 +562,7 @@ class EggWriter:
         self.collision.append(poly)
 
     def tri_count(self) -> int:
-        return len(self.quads) * 2
+        return sum(q.tri_count() for q, _ in self.quads)
 
     def write(self, path: Path) -> None:
         path = Path(path)
@@ -561,8 +592,8 @@ class EggWriter:
             polys = []
             for q, cols in items:
                 idxs = []
-                for p, uv, c in zip(q.pts, q.uvs, cols):
-                    n = q.normal
+                for k, (p, uv, c) in enumerate(zip(q.pts, q.uvs, cols)):
+                    n = q.normal_at(k)
                     out.append(
                         f"    <Vertex> {vi} {{ {p[0]:.4f} {p[1]:.4f} {p[2]:.4f} "
                         f"<UV> {{ {uv[0]:.4f} {uv[1]:.4f} }} "

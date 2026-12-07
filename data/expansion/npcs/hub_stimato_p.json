@@ -1,0 +1,746 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_stimato_p",
+ "sector_id": 100259,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60025900,
+   "name": "Lawford Referee",
+   "stable_id": 33108,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1753.0,
+   "y": -1555.0,
+   "h": 270.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60025900,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 60025901,
+   "name": "Master Of The Tournament",
+   "stable_id": 33109,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1752.03,
+   "y": -1551.73,
+   "h": 303.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60025901,
+    "greet": [
+     "Take a look at my wares!",
+     "Step right up!"
+    ]
+   }
+  },
+  {
+   "oid": 60025902,
+   "name": "Stimato Referee",
+   "stable_id": 33110,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1749.44,
+   "y": -1549.52,
+   "h": 336.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60025902,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 61080000,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1889.4,
+   "y": -1647.84,
+   "h": 107.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1058,
+    "skin": 807,
+    "hair": 1375,
+    "beard": 0,
+    "shirt_id": 843,
+    "legs_id": 1863,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1890.5,
+     -1647.5
+    ],
+    "poi": 89,
+    "seed": 61080000
+   }
+  },
+  {
+   "oid": 61080001,
+   "name": "Congregation",
+   "stable_id": 32835,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1891.41,
+   "y": -1648.2,
+   "h": 232.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 964,
+    "skin": 813,
+    "hair": 1418,
+    "beard": 529,
+    "shirt_id": 1167,
+    "legs_id": 1665,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1890.5,
+     -1647.5
+    ],
+    "poi": 89,
+    "seed": 61080001
+   }
+  },
+  {
+   "oid": 61080002,
+   "name": "Congregation",
+   "stable_id": 32836,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1891.01,
+   "y": -1646.47,
+   "h": 333.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 1024,
+    "skin": 814,
+    "hair": 1397,
+    "beard": 0,
+    "shirt_id": 539,
+    "legs_id": 2214,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1890.5,
+     -1647.5
+    ],
+    "poi": 89,
+    "seed": 61080002
+   }
+  },
+  {
+   "oid": 61080003,
+   "name": "Congregation",
+   "stable_id": 32836,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1843.5,
+   "y": -1870.5,
+   "h": 90.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 990,
+    "skin": 816,
+    "hair": 1329,
+    "beard": 0,
+    "shirt_id": 1820,
+    "legs_id": 2115,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 55,
+    "home": [
+     1843.5,
+     -1870.5
+    ],
+    "roam": 0.36,
+    "seed": 61080003
+   }
+  },
+  {
+   "oid": 61080004,
+   "name": "Resident",
+   "stable_id": 23482,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1840.36,
+   "y": -1617.46,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1007,
+    "skin": 816,
+    "hair": 434,
+    "beard": 0,
+    "shirt_id": 1166,
+    "legs_id": 1939,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 49,
+    "home": [
+     1840.36,
+     -1617.46
+    ],
+    "roam": 0.52,
+    "seed": 61080004
+   }
+  },
+  {
+   "oid": 61080005,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1709.37,
+   "y": -1358.63,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1007,
+    "skin": 815,
+    "hair": 516,
+    "beard": 533,
+    "shirt_id": 548,
+    "legs_id": 736,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 23,
+    "home": [
+     1709.37,
+     -1358.63
+    ],
+    "roam": 0.44,
+    "seed": 61080005,
+    "barks": [
+     "Tournament's coming up - who are you backing?",
+     "Paradise City, eh?",
+     "Peace be with you.",
+     "The monks brew a fine ale."
+    ]
+   }
+  },
+  {
+   "oid": 61080006,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1958.5,
+   "y": -925.5,
+   "h": 64.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 859,
+    "skin": 755,
+    "hair": 474,
+    "beard": 0,
+    "shirt_id": 833,
+    "legs_id": 1656,
+    "shoes_id": 1092
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 57,
+    "home": [
+     1958.5,
+     -925.5
+    ],
+    "roam": 0.47,
+    "seed": 61080006
+   }
+  },
+  {
+   "oid": 61080007,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1919.34,
+   "y": -1244.65,
+   "h": 176.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1036,
+    "skin": 813,
+    "hair": 459,
+    "beard": 0,
+    "shirt_id": 2075,
+    "legs_id": 1583,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 260,
+    "home": [
+     1919.34,
+     -1244.65
+    ],
+    "roam": 0.51,
+    "seed": 61080007,
+    "barks": [
+     "Tournament's coming up - who are you backing?",
+     "Peace be with you.",
+     "Quiet out here, away from the city.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61080008,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1797.5,
+   "y": -1727.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1057,
+    "skin": 809,
+    "hair": 491,
+    "beard": 0,
+    "shirt_id": 2396,
+    "legs_id": 1624,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 73,
+    "home": [
+     1797.5,
+     -1727.5
+    ],
+    "roam": 0.28,
+    "seed": 61080008
+   }
+  },
+  {
+   "oid": 61080009,
+   "name": "Congregation",
+   "stable_id": 32815,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1700.5,
+   "y": -1547.5,
+   "h": 23.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 880,
+    "skin": 760,
+    "hair": 461,
+    "beard": 0,
+    "shirt_id": 2074,
+    "legs_id": 590,
+    "shoes_id": 733
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1700.5,
+     -1547.5
+    ],
+    "leash": 65.8,
+    "speed": 3.68,
+    "node": 722,
+    "seed": 61080009
+   }
+  },
+  {
+   "oid": 61080010,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1908.5,
+   "y": -1541.5,
+   "h": 46.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1052,
+    "skin": 807,
+    "hair": 1448,
+    "beard": 0,
+    "shirt_id": 2056,
+    "legs_id": 1624,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1908.5,
+     -1541.5
+    ],
+    "leash": 87.3,
+    "speed": 3.63,
+    "node": 757,
+    "seed": 61080010
+   }
+  },
+  {
+   "oid": 61080011,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1750.5,
+   "y": -1607.5,
+   "h": 355.7,
+   "appearance": {
+    "body_type": 2,
+    "face": 997,
+    "skin": 809,
+    "hair": 1448,
+    "beard": 1187,
+    "shirt_id": 739,
+    "legs_id": 1152,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1750.5,
+     -1607.5
+    ],
+    "leash": 61.7,
+    "speed": 3.24,
+    "node": 506,
+    "seed": 61080011
+   }
+  },
+  {
+   "oid": 61080012,
+   "name": "Congregation",
+   "stable_id": 32836,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1812.5,
+   "y": -1739.5,
+   "h": 295.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1012,
+    "skin": 807,
+    "hair": 455,
+    "beard": 0,
+    "shirt_id": 1166,
+    "legs_id": 2261,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1812.5,
+     -1739.5
+    ],
+    "leash": 82.4,
+    "speed": 3.59,
+    "node": 117,
+    "seed": 61080012
+   }
+  },
+  {
+   "oid": 61080013,
+   "name": "Congregation",
+   "stable_id": 32841,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 2339.5,
+   "y": -995.5,
+   "h": 316.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1069,
+    "skin": 808,
+    "hair": 1443,
+    "beard": 0,
+    "shirt_id": 1821,
+    "legs_id": 2185,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     2339.5,
+     -995.5
+    ],
+    "leash": 78.5,
+    "speed": 3.9,
+    "node": 2126,
+    "seed": 61080013
+   }
+  },
+  {
+   "oid": 61080014,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1830.5,
+   "y": -1601.5,
+   "h": 285.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1007,
+    "skin": 815,
+    "hair": 486,
+    "beard": 487,
+    "shirt_id": 1275,
+    "legs_id": 2203,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1830.5,
+     -1601.5
+    ],
+    "leash": 92.7,
+    "speed": 4.06,
+    "node": 530,
+    "seed": 61080014
+   }
+  },
+  {
+   "oid": 61080015,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1806.5,
+   "y": -1751.5,
+   "h": 330.1,
+   "appearance": {
+    "body_type": 1,
+    "face": 1072,
+    "skin": 814,
+    "hair": 516,
+    "beard": 0,
+    "shirt_id": 1765,
+    "legs_id": 1626,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1806.5,
+     -1751.5
+    ],
+    "leash": 108.2,
+    "speed": 3.93,
+    "node": 88,
+    "seed": 61080015
+   }
+  },
+  {
+   "oid": 61080016,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1698.5,
+   "y": -1613.5,
+   "h": 309.9,
+   "appearance": {
+    "body_type": 2,
+    "face": 1058,
+    "skin": 809,
+    "hair": 1417,
+    "beard": 0,
+    "shirt_id": 1167,
+    "legs_id": 1906,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1698.5,
+     -1613.5
+    ],
+    "leash": 85.8,
+    "speed": 3.46,
+    "node": 477,
+    "seed": 61080016
+   }
+  },
+  {
+   "oid": 61080017,
+   "name": "Congregation",
+   "stable_id": 32835,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1918.5,
+   "y": -923.5,
+   "h": 280.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 976,
+    "skin": 807,
+    "hair": 1431,
+    "beard": 0,
+    "shirt_id": 1819,
+    "legs_id": 1143,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1918.5,
+     -923.5
+    ],
+    "leash": 60.3,
+    "speed": 4.24,
+    "node": 2285,
+    "seed": 61080017
+   }
+  },
+  {
+   "oid": 61080018,
+   "name": "Congregation",
+   "stable_id": 32835,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1950.5,
+   "y": -1667.5,
+   "h": 68.2,
+   "appearance": {
+    "body_type": 2,
+    "face": 956,
+    "skin": 814,
+    "hair": 1421,
+    "beard": 0,
+    "shirt_id": 1102,
+    "legs_id": 2253,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1950.5,
+     -1667.5
+    ],
+    "leash": 57.6,
+    "speed": 3.45,
+    "node": 252,
+    "seed": 61080018
+   }
+  },
+  {
+   "oid": 61080019,
+   "name": "Congregation",
+   "stable_id": 32836,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1740.5,
+   "y": -1517.5,
+   "h": 139.5,
+   "appearance": {
+    "body_type": 4,
+    "face": 873,
+    "skin": 757,
+    "hair": 1412,
+    "beard": 0,
+    "shirt_id": 1738,
+    "legs_id": 1300,
+    "shoes_id": 1097
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1740.5,
+     -1517.5
+    ],
+    "leash": 63.5,
+    "speed": 3.34,
+    "node": 820,
+    "seed": 61080019
+   }
+  },
+  {
+   "oid": 61080020,
+   "name": "Congregation",
+   "stable_id": 32841,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1914.5,
+   "y": -1613.5,
+   "h": 151.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 975,
+    "skin": 813,
+    "hair": 1327,
+    "beard": 1184,
+    "shirt_id": 843,
+    "legs_id": 1291,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1914.5,
+     -1613.5
+    ],
+    "leash": 75.5,
+    "speed": 4.35,
+    "node": 493,
+    "seed": 61080020
+   }
+  }
+ ]
+}

@@ -646,7 +646,8 @@ class PlayerCharacterBase(GameObject):
     def getFactionReputationRanks(self):
         factionReputationList = self.getFactionReputationList()
         if factionReputationList:
-            return dict([element for element in factionReputationList])
+            # entries are (faction, rank[, progress]); map faction -> rank
+            return dict([(element[0], element[1]) for element in factionReputationList])
         else:
             return {}
         return

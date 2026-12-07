@@ -1,0 +1,51 @@
+{
+ "scene": "Curam",
+ "sector_id": 100132,
+ "style": "green",
+ "chunks": 128,
+ "tris_total": 643988,
+ "tris_per_chunk_avg": 5031,
+ "tris_per_chunk_max": 11235,
+ "max_chunk": "80018006",
+ "collision_polys": 7048,
+ "buildings": 188,
+ "building_fails": 0,
+ "doors": 33,
+ "doors_wired": [],
+ "door_notes": [
+  "door 30 \"'Full Jug' Pub\": wall < 3 u in front, no clear spot within 4 u (kept)"
+ ],
+ "door_shift_max": 3.2,
+ "props_baked": 944,
+ "lights": 148,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_ij_1",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92132011,
+   "x": -130.0,
+   "y": 37.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_dockside_2",
+   "to_scene": "hub_dockside",
+   "oid": 92132012,
+   "x": 67.0,
+   "y": 579.0,
+   "h": 0.0
+  }
+ ],
+ "barriers": 23,
+ "spawn": {
+  "pos": [
+   115.0,
+   373.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 15,
+ "stalls": 26,
+ "build_seconds": 25.0
+}

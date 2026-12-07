@@ -7,13 +7,21 @@
     "80007fff",
     "80008000"
   ],
-  "tris": 3230,
+  "tris": 17044,
   "textures": [
     "cornice_chrome01",
     "cornice_white02",
     "floor_carpetblue01",
     "floor_carpetred01",
+    "floor_soil_02",
+    "lamp_lens01_bright",
     "metal_black_02",
+    "paint_blue01",
+    "paint_cream01",
+    "paint_green01",
+    "paint_red01",
+    "paint_yellow01",
+    "palm_frond01_plant",
     "panel_shop01",
     "tropic_garden02",
     "wall02_bleached",
@@ -28,8 +36,10 @@
     "wall_panel_blue02",
     "wall_panel_cream02",
     "wall_panel_red02",
+    "wall_stimato17",
     "wall_wood_old",
-    "window_04_bright"
+    "window_04_bright",
+    "window_04_cool_bright"
   ],
   "shards": {
     "collision_7fff7fff": {
@@ -51,9 +61,15 @@
       "collision_solids": 110
     },
     "static_7fff8000_NoBlend": {
-      "geoms": 18,
-      "verts": 2200,
-      "tris": 1494,
+      "geoms": 26,
+      "verts": 12583,
+      "tris": 8252,
+      "collision_solids": 0
+    },
+    "static_7fff8000_Plant": {
+      "geoms": 1,
+      "verts": 224,
+      "tris": 112,
       "collision_solids": 0
     },
     "collision_80007fff": {
@@ -75,9 +91,15 @@
       "collision_solids": 126
     },
     "static_80008000_NoBlend": {
-      "geoms": 19,
-      "verts": 2578,
-      "tris": 1700,
+      "geoms": 22,
+      "verts": 12766,
+      "tris": 8588,
+      "collision_solids": 0
+    },
+    "static_80008000_Plant": {
+      "geoms": 1,
+      "verts": 112,
+      "tris": 56,
       "collision_solids": 0
     }
   },
@@ -86,7 +108,7 @@
   "portals": [
     {
       "oid": 90100174,
-      "dest": 100400,
+      "dest": 100131,
       "pos": [
         0.0,
         -0.2,

@@ -34,6 +34,7 @@ from typing import Dict, List, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # tools/ for chunk_kitbash
 
+import kits  # noqa: E402
 import sm_common  # noqa: E402
 from sm_common import (CANONICAL_SECTORS, DEFAULT_SKYBOX, SCENES_DIR, WORLD_SIZE, chunk_of, decode_coords,  # noqa: E402
                        encode_coords, entity_line, init_panda, read_config, register_portal,
@@ -71,7 +72,7 @@ def object_entries(plan_objects: List[dict], sector_id: int, default_kit: str) -
     """Plan ``objects`` -> sidecar entries + server registry rows."""
     out = []
     for o in plan_objects:
-        model_cfg = o.get("model_cfg") or f"data/models/world/indoor/{o.get('kit', default_kit)}/{o['piece']}.ini"
+        model_cfg = o.get("model_cfg") or kits.model_cfg(o.get('kit', default_kit), o['piece'])
         if o.get("kind", "minigame") == "minigame":
             e = minigame_entry(o["name"], o["oid"], o.get("text_id", 0), model_cfg, o["x"], o["y"], o.get("z", 0), o.get("h", 0),
                                o.get("minigame", "securityhacker"), o.get("skill", 1))

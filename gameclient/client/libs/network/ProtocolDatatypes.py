@@ -775,7 +775,8 @@ class Time(ProtocolBaseValue):
     @classmethod
     def fromDatagram(cls, datagramIt):
         t = datagramIt.readInt()
-        return Time(t / 3600, t % 3600 / 60, t % 60)
+        # Py3 port: integer division (datetime.time rejects floats)
+        return Time(t // 3600, t % 3600 // 60, t % 60)
 
     def __repr__(self):
         return '%s(%s, %s, %s)' % (self.__class__.__name__, self.value.hour, self.value.minute, self.value.second)

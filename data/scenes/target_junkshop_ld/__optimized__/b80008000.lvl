@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80008000' '' StaticModel 'data/scenes/target_junkshop_ld/__optimized__/collision_80008000.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/target_junkshop_ld/__optimized__/static_80008000_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'exit_lawford' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_lounge/door_leaf_2p4x5.ini' 40.000000 9.800000 0.000000 180.000000 {'objectID': 90100221, 'textId': 11101, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

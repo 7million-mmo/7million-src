@@ -6,101 +6,479 @@
   "kit": "kit_lawford_diner",
   "wall_thickness": 0.4,
   "outer": {
-    "sector_id": 100400,
-    "scene_name": "hub_lawford_palmview",
-    "_facade": "north face (normal +Y) of the beige box at x 1..25, y=-21.8, 7 high, facing the casino parking lot",
-    "door":  {"x": 13.0, "y": -21.55, "z": 0.0, "h": 180.0, "piece": "door_leaf_2p4x5", "frame": true},
-    "sign":  {"x": 13.0, "y": -21.65, "z": 5.6, "h": 180.0, "piece": "sign_neon_4x1"},
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 4 'Just Desert Diner', building 42), placed by tools/expansion/hub_builder.py",
+    "door": {
+      "x": 165.39,
+      "y": -1912.41,
+      "z": 0.0,
+      "h": 180.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    },
+    "sign": {
+      "x": 165.39,
+      "y": -1912.31,
+      "z": 5.6,
+      "h": 180.0,
+      "piece": "sign_neon_4x1"
+    },
     "dressing": [
-      {"piece": "planter_2x2", "x": 8.5,  "y": -20.6, "z": 0.0, "h": 0.0},
-      {"piece": "planter_2x2", "x": 17.5, "y": -20.6, "z": 0.0, "h": 0.0},
-      {"piece": "lamppost_camera_6", "x": 4.0,  "y": -14.0, "z": 0.0, "h": 180.0},
-      {"piece": "lamppost_camera_6", "x": 22.0, "y": -14.0, "z": 0.0, "h": 180.0}
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 168.39,
+        "y": -1911.21,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 162.39,
+        "y": -1911.21,
+        "z": 0.0,
+        "h": 0.0
+      }
     ],
-    "exit_spawn": {"pos": [13.0, -18.0, 0.0], "h": 0.0}
+    "exit_spawn": {
+      "pos": [
+        165.39,
+        -1908.16,
+        0.0
+      ],
+      "h": 0.0
+    }
   },
-  "entry_spawn": {"pos": [0.0, 2.5, 0.0], "h": 0.0},
-  "portal_oids": {"enter": 775783, "exit": 90100051},
-  "text_ids": {"enter": 11014, "exit": 11015},
-
+  "entry_spawn": {
+    "pos": [
+      0.0,
+      2.5,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 775783,
+    "exit": 90100051
+  },
+  "text_ids": {
+    "enter": 11014,
+    "exit": 11015
+  },
   "lighting": {
-    "ambient": [0.26, 0.22, 0.18],
-    "lamp_color": [1.0, 0.92, 0.78],
+    "ambient": [
+      0.26,
+      0.22,
+      0.18
+    ],
+    "lamp_color": [
+      1.0,
+      0.92,
+      0.78
+    ],
     "auto_room_light": true,
     "extra": [
-      {"pos": [0.0, 9.5, 5.5], "color": [1.0, 0.7, 0.75], "intensity": 0.5, "radius": 10, "_note": "pink neon spill from the jukebox wall"}
+      {
+        "pos": [
+          0.0,
+          9.5,
+          5.5
+        ],
+        "color": [
+          1.0,
+          0.7,
+          0.75
+        ],
+        "intensity": 0.5,
+        "radius": 10,
+        "_note": "pink neon spill from the jukebox wall"
+      }
     ]
   },
-
   "rooms": [
-    {"id": "dining",  "x0": -12.0, "y0": 0.0,  "x1": 12.0, "y1": 12.0, "height": 6.0,
-     "wall": "wall_cream", "skirting": "vinyl_red", "cornice": "cornice_chrome", "floor": "floor_checker", "ceiling": "wall_light", "light_intensity": 0.85},
-    {"id": "kitchen", "x0": -12.0, "y0": 12.4, "x1": 2.0,  "y1": 20.0, "height": 5.5,
-     "wall": "wall_old_white_worn", "skirting": "wall_trim", "cornice": null, "floor": "floor_concrete_worn", "ceiling": "wall_light", "light_intensity": 0.9},
-    {"id": "restroom_hall", "x0": 2.4, "y0": 12.4, "x1": 12.0, "y1": 16.0, "height": 5.5,
-     "wall": "wall_peach", "skirting": "wall_trim", "cornice": "cornice_white", "floor": "floor_tile", "ceiling": "wall_light", "light_intensity": 0.6},
-    {"id": "store",   "x0": 2.4,  "y0": 16.4, "x1": 12.0, "y1": 20.0, "height": 5.5,
-     "wall": "wall_old_white_worn", "skirting": "wall_trim", "cornice": null, "floor": "floor_concrete_worn", "ceiling": "wall_light", "light_intensity": 0.6}
+    {
+      "id": "dining",
+      "x0": -12.0,
+      "y0": 0.0,
+      "x1": 12.0,
+      "y1": 12.0,
+      "height": 6.0,
+      "wall": "wall_cream",
+      "skirting": "vinyl_red",
+      "cornice": "cornice_chrome",
+      "floor": "floor_checker",
+      "ceiling": "wall_light",
+      "light_intensity": 0.85
+    },
+    {
+      "id": "kitchen",
+      "x0": -12.0,
+      "y0": 12.4,
+      "x1": 2.0,
+      "y1": 20.0,
+      "height": 5.5,
+      "wall": "wall_old_white_worn",
+      "skirting": "wall_trim",
+      "cornice": null,
+      "floor": "floor_concrete_worn",
+      "ceiling": "wall_light",
+      "light_intensity": 0.9
+    },
+    {
+      "id": "restroom_hall",
+      "x0": 2.4,
+      "y0": 12.4,
+      "x1": 12.0,
+      "y1": 16.0,
+      "height": 5.5,
+      "wall": "wall_peach",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_tile",
+      "ceiling": "wall_light",
+      "light_intensity": 0.6
+    },
+    {
+      "id": "store",
+      "x0": 2.4,
+      "y0": 16.4,
+      "x1": 12.0,
+      "y1": 20.0,
+      "height": 5.5,
+      "wall": "wall_old_white_worn",
+      "skirting": "wall_trim",
+      "cornice": null,
+      "floor": "floor_concrete_worn",
+      "ceiling": "wall_light",
+      "light_intensity": 0.6
+    }
   ],
-
   "openings": [
-    {"rooms": ["dining", "kitchen"],        "at": -9.0, "width": 2.4, "height": 5.0, "frame": true},
-    {"rooms": ["dining", "restroom_hall"],  "at": 9.0,  "width": 2.4, "height": 5.0, "frame": true},
-    {"rooms": ["restroom_hall", "store"],   "at": 7.0,  "width": 2.4, "height": 5.0, "frame": true},
-    {"rooms": ["kitchen", "store"],         "at": 18.0, "width": 2.4, "height": 5.0, "frame": true}
+    {
+      "rooms": [
+        "dining",
+        "kitchen"
+      ],
+      "at": -9.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "dining",
+        "restroom_hall"
+      ],
+      "at": 9.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "restroom_hall",
+        "store"
+      ],
+      "at": 7.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    },
+    {
+      "rooms": [
+        "kitchen",
+        "store"
+      ],
+      "at": 18.0,
+      "width": 2.4,
+      "height": 5.0,
+      "frame": true
+    }
   ],
-
   "portals": [
-    {"name": "exit_palmview", "room": "dining", "side": "S", "at": 0.0, "width": 2.4, "height": 5.0,
-     "piece": "door_leaf_2p4x5", "oid_key": "exit", "text_key": "exit", "dest_sector_id": 100400}
+    {
+      "name": "exit_palmview",
+      "room": "dining",
+      "side": "S",
+      "at": 0.0,
+      "width": 2.4,
+      "height": 5.0,
+      "piece": "door_leaf_2p4x5",
+      "oid_key": "exit",
+      "text_key": "exit",
+      "dest_sector_id": 100131
+    }
   ],
-
   "props": [
-    {"piece": "bar_counter_8x1p2",  "x": -4.0,  "y": 9.5,  "h": 0},
-    {"piece": "stool_0p8",          "x": -7.0,  "y": 8.2,  "h": 0},
-    {"piece": "stool_0p8",          "x": -5.0,  "y": 8.2,  "h": 0},
-    {"piece": "stool_0p8",          "x": -3.0,  "y": 8.2,  "h": 0},
-    {"piece": "stool_0p8",          "x": -1.0,  "y": 8.2,  "h": 0},
-    {"piece": "menu_board_4x1p2",   "x": -4.0,  "y": 11.9, "z": 3.4, "h": 0},
-    {"piece": "jukebox_1p6x1x4",    "x": 3.5,   "y": 11.4, "h": 0},
-    {"piece": "shelf_unit_3x1x5",   "x": -9.5,  "y": 11.4, "h": 0},
-
-    {"piece": "booth_4x2p4",        "x": -9.5,  "y": 1.4,  "h": 0},
-    {"piece": "booth_4x2p4",        "x": -4.5,  "y": 1.4,  "h": 0},
-    {"piece": "booth_4x2p4",        "x": 4.5,   "y": 1.4,  "h": 0},
-    {"piece": "booth_4x2p4",        "x": 9.5,   "y": 1.4,  "h": 0},
-    {"piece": "booth_4x2p4",        "x": 10.6,  "y": 5.5,  "h": 90},
-    {"piece": "booth_4x2p4",        "x": 10.6,  "y": 10.0, "h": 90},
-    {"piece": "table_2x2",          "x": 4.0,   "y": 6.5,  "h": 0},
-    {"piece": "chair_1x1",          "x": 4.0,   "y": 5.0,  "h": 180},
-    {"piece": "chair_1x1",          "x": 4.0,   "y": 8.0,  "h": 0},
-    {"piece": "table_2x2",          "x": 0.0,   "y": 6.5,  "h": 0},
-    {"piece": "chair_1x1",          "x": 0.0,   "y": 5.0,  "h": 180},
-    {"piece": "chair_1x1",          "x": 0.0,   "y": 8.0,  "h": 0},
-    {"piece": "planter_2x2",        "x": -11.0, "y": 11.0, "h": 0},
-    {"piece": "ceiling_light_2x2",  "x": -6.0,  "y": 4.0,  "z": 6.0, "h": 0},
-    {"piece": "ceiling_light_2x2",  "x": 6.0,   "y": 4.0,  "z": 6.0, "h": 0},
-    {"piece": "ceiling_light_2x2",  "x": -6.0,  "y": 9.0,  "z": 6.0, "h": 0},
-    {"piece": "ceiling_light_2x2",  "x": 6.0,   "y": 9.0,  "z": 6.0, "h": 0},
-
-    {"piece": "kitchen_range_4x1x3","x": -8.0,  "y": 19.5, "h": 0},
-    {"piece": "kitchen_range_4x1x3","x": -3.5,  "y": 19.5, "h": 0},
-    {"piece": "fridge_2x1x5",       "x": 1.0,   "y": 19.5, "h": 0},
-    {"piece": "fridge_2x1x5",       "x": -11.0, "y": 14.5, "h": 90},
-    {"piece": "table_2x2",          "x": -5.0,  "y": 15.5, "h": 0},
-    {"piece": "shelf_unit_3x1x5",   "x": -2.0,  "y": 12.9, "h": 180},
-    {"piece": "ceiling_light_2x2",  "x": -5.0,  "y": 16.0, "z": 5.5, "h": 0},
-
-    {"piece": "shelf_unit_3x1x5",   "x": 4.0,   "y": 19.5, "h": 0},
-    {"piece": "shelf_unit_3x1x5",   "x": 7.5,   "y": 19.5, "h": 0},
-    {"piece": "shelf_unit_3x1x5",   "x": 11.5,  "y": 18.0, "h": 90},
-    {"piece": "ceiling_light_2x2",  "x": 7.0,   "y": 14.2, "z": 5.5, "h": 0},
-    {"piece": "ceiling_light_2x2",  "x": 7.0,   "y": 18.2, "z": 5.5, "h": 0}
+    {
+      "piece": "bar_counter_8x1p2",
+      "x": -4.0,
+      "y": 9.5,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -7.0,
+      "y": 8.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -5.0,
+      "y": 8.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -3.0,
+      "y": 8.2,
+      "h": 0
+    },
+    {
+      "piece": "stool_0p8",
+      "x": -1.0,
+      "y": 8.2,
+      "h": 0
+    },
+    {
+      "piece": "menu_board_4x1p2",
+      "x": -4.0,
+      "y": 11.9,
+      "z": 3.4,
+      "h": 0
+    },
+    {
+      "piece": "jukebox_1p6x1x4",
+      "x": 3.5,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": -9.5,
+      "y": 11.4,
+      "h": 0
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": -9.5,
+      "y": 1.4,
+      "h": 0
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": -4.5,
+      "y": 1.4,
+      "h": 0
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": 4.5,
+      "y": 1.4,
+      "h": 0
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": 9.5,
+      "y": 1.4,
+      "h": 0
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": 10.6,
+      "y": 5.5,
+      "h": 90
+    },
+    {
+      "piece": "booth_4x2p4",
+      "x": 10.6,
+      "y": 10.0,
+      "h": 90
+    },
+    {
+      "piece": "table_2x2",
+      "x": 4.0,
+      "y": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 4.0,
+      "y": 5.0,
+      "h": 180
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 4.0,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "table_2x2",
+      "x": 0.0,
+      "y": 6.5,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 0.0,
+      "y": 5.0,
+      "h": 180
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 0.0,
+      "y": 8.0,
+      "h": 0
+    },
+    {
+      "piece": "planter_2x2",
+      "x": -11.0,
+      "y": 11.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -6.0,
+      "y": 4.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 6.0,
+      "y": 4.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -6.0,
+      "y": 9.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 6.0,
+      "y": 9.0,
+      "z": 6.0,
+      "h": 0
+    },
+    {
+      "piece": "kitchen_range_4x1x3",
+      "x": -8.0,
+      "y": 19.5,
+      "h": 0
+    },
+    {
+      "piece": "kitchen_range_4x1x3",
+      "x": -3.5,
+      "y": 19.5,
+      "h": 0
+    },
+    {
+      "piece": "fridge_2x1x5",
+      "x": 1.0,
+      "y": 19.5,
+      "h": 0
+    },
+    {
+      "piece": "fridge_2x1x5",
+      "x": -11.0,
+      "y": 14.5,
+      "h": 90
+    },
+    {
+      "piece": "table_2x2",
+      "x": -5.0,
+      "y": 15.5,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": -2.0,
+      "y": 12.9,
+      "h": 180
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": -5.0,
+      "y": 16.0,
+      "z": 5.5,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 4.0,
+      "y": 19.5,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 7.5,
+      "y": 19.5,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 11.5,
+      "y": 18.0,
+      "h": 90
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 7.0,
+      "y": 14.2,
+      "z": 5.5,
+      "h": 0
+    },
+    {
+      "piece": "ceiling_light_2x2",
+      "x": 7.0,
+      "y": 18.2,
+      "z": 5.5,
+      "h": 0
+    }
   ],
-
   "npcs": [
-    {"oid": 60005101, "name": "Sister Diolaim CM", "role": "quest_giver", "x": 7.5,  "y": 6.6, "h": 180.0, "_where": "at the window tables",
-     "quest_ids": [2005101, 2040000], "_quests": "2040000 Trainspotting (canonical Curam quest text 29220; hack the two Palmview cameras)"},
-    {"oid": 60005100, "name": "Sister Diolaim CL", "role": "vendor",      "x": -4.0, "y": 10.6, "h": 180.0, "_where": "behind the counter", "_talk_target": "quest 2040002 step 1"}
-  ]
+    {
+      "oid": 60005101,
+      "name": "Sister Diolaim CM",
+      "role": "quest_giver",
+      "x": 7.5,
+      "y": 6.6,
+      "h": 180.0,
+      "_where": "at the window tables",
+      "quest_ids": [
+        2005101,
+        2040000
+      ],
+      "_quests": "2040000 Trainspotting (canonical Curam quest text 29220; hack the two Palmview cameras)"
+    },
+    {
+      "oid": 60005100,
+      "name": "Sister Diolaim CL",
+      "role": "vendor",
+      "x": -4.0,
+      "y": 10.6,
+      "h": 180.0,
+      "_where": "behind the counter",
+      "_talk_target": "quest 2040002 step 1"
+    }
+  ],
+  "_previous_outer": {
+    "sector_id": 100400,
+    "scene_name": "hub_lawford_palmview",
+    "door": {
+      "x": 13.0,
+      "y": -21.55,
+      "z": 0.0,
+      "h": 180.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    }
+  }
 }

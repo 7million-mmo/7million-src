@@ -34,7 +34,7 @@ import time
 from itertools import count
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-from server.world import FACTION_START_SECTOR, DEFAULT_SECTOR_ID as _DEFAULT_SECTOR_ID
+from server.world import FACTION_START_SECTOR, DEFAULT_SECTOR_ID as _DEFAULT_SECTOR_ID, start_location
 
 DEFAULT_DB_PATH = os.environ.get(
     "SVR_DB_PATH",
@@ -311,16 +311,19 @@ def create_avatar(
     shirt: int = 0, legs: int = 0, shoes: int = 0,
     sector_id: Optional[int] = None,
 ) -> int:
+    pos, heading = (0.0, 0.0, 0.0), 0.0
     if sector_id is None:
-        sector_id = FACTION_START_SECTOR.get(faction, _DEFAULT_SECTOR_ID)
+        # faction start sector, or the SVR_START_SECTOR override + its spawn
+        sector_id, pos, heading = start_location(faction)
     oid = next_object_id()
     conn().execute(
         "INSERT INTO avatars(object_id, username, name, body_type, face, skin,"
         " hair, beard, sideburns, faction, title_id, sector_id,"
-        " shirt_id, legs_id, shoes_id, created_at)"
-        " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        " shirt_id, legs_id, shoes_id, created_at, pos_x, pos_y, pos_z, heading)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         (oid, username, name, body_type, face, skin, hair, beard, sideburns,
-         faction, title_id, sector_id, shirt, legs, shoes, int(time.time())),
+         faction, title_id, sector_id, shirt, legs, shoes, int(time.time()),
+         float(pos[0]), float(pos[1]), float(pos[2]), float(heading)),
     )
     logging.info("[db] created avatar oid=%d name=%r for %r", oid, name, username)
     # Seed a tiny starter inventory so the bag UI has something to show.

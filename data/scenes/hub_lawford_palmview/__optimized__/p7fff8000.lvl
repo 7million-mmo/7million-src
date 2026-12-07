@@ -3,3 +3,19 @@ Layer <env_t> False
 Layer <collision> False
 Layer <wos> False
 MiniGameTrigger <wos> 'cam_post_2' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/lamppost_camera_6.ini' -34.000000 30.000000 0.000000 90.000000 {'objectID': 70040002, 'textId': 40003, 'miniGameType': 2, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Entity <env> 'st_car_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/car_sedan_red.ini' -66.300000 5.500000 0.000000 0.000000 {}
+Entity <env> 'st_car_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/car_suv_silver.ini' -60.800000 5.500000 0.000000 0.000000 {}
+Entity <env> 'st_car_3' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/car_wagon_teal.ini' -44.800000 5.500000 0.000000 180.000000 {}
+Entity <env> 'st_car_4' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/car_wagon_tan.ini' -39.500000 5.500000 0.000000 0.000000 {}
+Entity <env> 'st_billboard' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/billboard_roadside.ini' -77.000000 2.000000 0.000000 90.000000 {}
+Entity <env> 'st_psign' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/sign_parking_post.ini' -71.500000 12.000000 0.000000 90.000000 {}
+Entity <env> 'st_bus' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/bus_shelter.ini' -62.000000 24.500000 0.000000 180.000000 {}
+Entity <env> 'st_meter_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/parking_meter.ini' -53.000000 26.000000 0.000000 180.000000 {}
+Entity <env> 'st_meter_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/parking_meter.ini' -49.000000 26.000000 0.000000 180.000000 {}
+Entity <env> 'st_hydrant_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/fire_hydrant.ini' -42.000000 25.800000 0.000000 0.000000 {}
+Entity <env> 'st_fountain' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/fountain_tiered.ini' -10.000000 79.000000 0.000000 0.000000 {}
+Entity <env> 'st_cafe' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/cafe_table_umbrella.ini' -11.000000 59.500000 0.000000 20.000000 {}
+Entity <env> 'st_bench_2' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/park_bench.ini' -27.000000 79.000000 0.000000 90.000000 {}
+Entity <env> 'st_bin_3' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/trash_can.ini' -27.000000 72.500000 0.000000 0.000000 {}
+Entity <env> 'st_palm_3' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/palm_tree_24.ini' -48.500000 76.000000 0.000000 250.000000 {}
+Entity <env> 'st_signal_1' '' StaticModel 'data/models/world/outdoor/kit_lawford_street/traffic_light_mast.ini' -47.500000 54.000000 0.000000 180.000000 {}

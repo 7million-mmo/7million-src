@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_phone_001' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_phone_booth.ini' -481.450000 650.315000 0.000000 0.000000 {'objectID': 70103001, 'textId': 1038, 'miniGameType': 4, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}

@@ -1,0 +1,1919 @@
+{
+ "_comment": "Curam chapter 1 (Outskirts): main chain 'Fresh Off The Boat' + Outskirts side stories. Generated from canonical eng_quest.csv texts; see docs/expansion/08_story_curam.md.",
+ "faction": "curam",
+ "hub": "Curam",
+ "quests": [
+  {
+   "quest_id": 2110001,
+   "stable_id": 18428,
+   "_title": "Welcome To Paradise City",
+   "chain": "curam_main",
+   "chain_step": 1,
+   "giver": 62100001,
+   "turn_in": 62100003,
+   "next_quest_id": 2110002,
+   "skill_required": 1,
+   "auto_accept": true,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100132
+      },
+      {
+       "type": "talk",
+       "npc": 62100003
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20,
+   "say": {
+    "offer": "Cead Mille Failte! Pixie's in a flap about somethin' - go see her.",
+    "complete": "Whadda YOU want!?"
+   }
+  },
+  {
+   "quest_id": 2110002,
+   "stable_id": 11766,
+   "_title": "A Solid Plan",
+   "chain": "curam_main",
+   "chain_step": 2,
+   "giver": 62100003,
+   "next_quest_id": 2110003,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100002
+      },
+      {
+       "type": "deliver",
+       "item": 11911,
+       "npc": 62100003,
+       "from_npc": 62100002
+      }
+     ]
+    }
+   ],
+   "cash_reward": 120,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110003,
+   "stable_id": 1981,
+   "_title": "The Package",
+   "chain": "curam_main",
+   "chain_step": 3,
+   "giver": 62100003,
+   "next_quest_id": 2110004,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -1039.4,
+       "y": 844.9,
+       "radius": 6.0,
+       "hint": "door \"Pavillion\"",
+       "give": {
+        "stable_id": 1782,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1782,
+       "npc": 62100003
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110004,
+   "stable_id": 1986,
+   "_title": "Looking For Wheezer",
+   "chain": "curam_main",
+   "chain_step": 4,
+   "giver": 62100001,
+   "turn_in": 62100006,
+   "next_quest_id": 2110005,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100001
+      },
+      {
+       "type": "talk",
+       "npc": 62100006
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110005,
+   "stable_id": 1987,
+   "_title": "Roses For Rosie",
+   "chain": "curam_main",
+   "chain_step": 5,
+   "giver": 62100006,
+   "turn_in": 62100007,
+   "next_quest_id": 2110006,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -1100.8,
+       "y": 809.0,
+       "radius": 6.0,
+       "hint": "door \"Green Man Florists\"",
+       "give": {
+        "stable_id": 1785,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1785,
+       "npc": 62100007
+      }
+     ]
+    }
+   ],
+   "cash_reward": 180,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110006,
+   "stable_id": 1988,
+   "_title": "Scotty's Plates",
+   "chain": "curam_main",
+   "chain_step": 6,
+   "giver": 62100003,
+   "turn_in": 62100009,
+   "next_quest_id": 2110007,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100003
+      },
+      {
+       "type": "deliver",
+       "item": 1783,
+       "npc": 62100009,
+       "from_npc": 62100003
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110007,
+   "stable_id": 1989,
+   "_title": "Call To Action",
+   "chain": "curam_main",
+   "chain_step": 7,
+   "giver": 62100009,
+   "next_quest_id": 2110008,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -1019.9,
+       "y": 770.3,
+       "radius": 6.0,
+       "hint": "door \"The Press Printworks\"",
+       "give": {
+        "stable_id": 1823,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1823,
+       "npc": 62100009
+      }
+     ]
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110008,
+   "stable_id": 1990,
+   "_title": "The Backwater",
+   "chain": "curam_main",
+   "chain_step": 8,
+   "giver": 62100009,
+   "turn_in": 62100010,
+   "next_quest_id": 2110009,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100010
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110009,
+   "stable_id": 8175,
+   "_title": "Out Of Baccy",
+   "chain": "curam_main",
+   "chain_step": 9,
+   "giver": 62100010,
+   "next_quest_id": 2110010,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -912.1,
+       "y": 817.4,
+       "radius": 6.0,
+       "hint": "door \"Smoky's Pipes\"",
+       "give": {
+        "stable_id": 1786,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1786,
+       "npc": 62100010
+      }
+     ]
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110010,
+   "stable_id": 1991,
+   "_title": "Smokin' Hot Diamonds",
+   "chain": "curam_main",
+   "chain_step": 10,
+   "giver": 62100010,
+   "next_quest_id": 2110011,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -912.1,
+       "y": 817.4,
+       "radius": 6.0,
+       "hint": "door \"Smoky's Pipes\"",
+       "give": {
+        "stable_id": 1788,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1788,
+       "npc": 62100010
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110011,
+   "stable_id": 8177,
+   "_title": "Old Sparring Partner",
+   "chain": "curam_main",
+   "chain_step": 11,
+   "giver": 62100010,
+   "turn_in": 62100013,
+   "next_quest_id": 2110012,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100013
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110012,
+   "stable_id": 8173,
+   "_title": "Club In Peril",
+   "chain": "curam_main",
+   "chain_step": 12,
+   "giver": 62100013,
+   "next_quest_id": 2110013,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -793.0,
+       "y": 673.1,
+       "radius": 6.0,
+       "hint": "door \"Boxing Club\"",
+       "give": {
+        "stable_id": 1792,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1792,
+       "npc": 62100013
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110013,
+   "stable_id": 8174,
+   "_title": "The Truth Must Out",
+   "chain": "curam_main",
+   "chain_step": 13,
+   "giver": 62100013,
+   "turn_in": 62100017,
+   "next_quest_id": 2110014,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 5205,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 5205,
+       "npc": 62100017
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110014,
+   "stable_id": 8186,
+   "_title": "Frontpage News",
+   "chain": "curam_main",
+   "chain_step": 14,
+   "giver": 62100017,
+   "next_quest_id": 2110015,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 9957,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -537.7,
+       "y": 384.7,
+       "radius": 6.0,
+       "hint": "door \"Paradise City Times\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110015,
+   "stable_id": 8193,
+   "_title": "The Bridge",
+   "chain": "curam_main",
+   "chain_step": 15,
+   "giver": 62100017,
+   "turn_in": 62100038,
+   "next_quest_id": 2110016,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100038
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110016,
+   "stable_id": 10445,
+   "_title": "The Market",
+   "chain": "curam_main",
+   "chain_step": 16,
+   "giver": 62100038,
+   "turn_in": 62100039,
+   "next_quest_id": 2110101,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100039
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110020,
+   "stable_id": 8200,
+   "_title": "The South Side Gang",
+   "chain": "curam_southside",
+   "chain_step": 1,
+   "giver": 62100018,
+   "turn_in": 62100019,
+   "next_quest_id": 2110021,
+   "prerequisites": [
+    2110008
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100019
+      }
+     ]
+    }
+   ],
+   "cash_reward": 120,
+   "reputation_rewards": [
+    [
+     977,
+     8
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110021,
+   "stable_id": 8185,
+   "_title": "Curt's Shirt",
+   "chain": "curam_southside",
+   "chain_step": 2,
+   "giver": 62100019,
+   "turn_in": 62100018,
+   "next_quest_id": 2110022,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 1789,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 1789,
+       "npc": 62100018
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     8
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110022,
+   "stable_id": 8201,
+   "_title": "Rare Recordings",
+   "chain": "curam_southside",
+   "chain_step": 3,
+   "giver": 62100018,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -959.1,
+       "y": 694.2,
+       "radius": 6.0,
+       "hint": "door \"Guitar Rockstar Record Store\"",
+       "give": {
+        "stable_id": 1791,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1791,
+       "npc": 62100018
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110023,
+   "stable_id": 8181,
+   "_title": "The North Side Gang",
+   "chain": "curam_northside",
+   "chain_step": 1,
+   "giver": 62100022,
+   "next_quest_id": 2110024,
+   "prerequisites": [
+    2110008
+   ],
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2149,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     8
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110024,
+   "stable_id": 8182,
+   "_title": "Pistol Beer",
+   "chain": "curam_northside",
+   "chain_step": 2,
+   "giver": 62100022,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -667.4,
+       "y": 721.7,
+       "radius": 6.0,
+       "hint": "door \"Cam's Cornershop\"",
+       "give": {
+        "stable_id": 1790,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1790,
+       "npc": 62100022
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110025,
+   "stable_id": 8194,
+   "_title": "Love Song",
+   "chain": "curam_romeo",
+   "chain_step": 1,
+   "giver": 62100015,
+   "turn_in": 62100014,
+   "next_quest_id": 2110026,
+   "prerequisites": [
+    2110011
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -959.1,
+       "y": 694.2,
+       "radius": 6.0,
+       "hint": "door \"Guitar Rockstar Record Store\"",
+       "give": {
+        "stable_id": 1794,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1794,
+       "npc": 62100014
+      }
+     ]
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110026,
+   "stable_id": 8183,
+   "_title": "Love Hurts",
+   "chain": "curam_romeo",
+   "chain_step": 2,
+   "giver": 62100014,
+   "next_quest_id": 2110027,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 1795,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 9943,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -796.0,
+       "y": 673.1,
+       "radius": 6.0,
+       "hint": "door \"Boxing Club\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110027,
+   "stable_id": 16865,
+   "_title": "Dinner For Two",
+   "chain": "curam_romeo",
+   "chain_step": 3,
+   "giver": 62100015,
+   "next_quest_id": 2110028,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 16866,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -749.2,
+       "y": 562.9,
+       "radius": 6.0,
+       "hint": "door \"The Restaurant\""
+      }
+     ]
+    },
+    {
+     "flag": 16867,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -754.2,
+       "y": 565.9,
+       "radius": 6.0,
+       "hint": "door \"The Restaurant\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110028,
+   "stable_id": 21251,
+   "_title": "My Precious",
+   "chain": "curam_romeo",
+   "chain_step": 4,
+   "giver": 62100015,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -790.0,
+       "y": 673.1,
+       "radius": 6.0,
+       "hint": "door \"Boxing Club\"",
+       "give": {
+        "stable_id": 16969,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 16969,
+       "npc": 62100015
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110029,
+   "stable_id": 8184,
+   "_title": "The Return Of The Loot",
+   "giver": 62100033,
+   "prerequisites": [
+    2110010
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -505.2,
+       "y": 362.8,
+       "radius": 6.0,
+       "hint": "door \"Freight Barge No. 2-531\"",
+       "give": [
+        {
+         "stable_id": 1803,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 17079,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 17080,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 1803,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 17079,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 17080,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110030,
+   "stable_id": 8187,
+   "_title": "Bigmouth Strikes",
+   "chain": "curam_bigmouth",
+   "chain_step": 1,
+   "giver": 62100036,
+   "prerequisites": [
+    2110012
+   ],
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 1805,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 9958,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -451.8,
+       "y": 618.0,
+       "radius": 6.0,
+       "hint": "door \"Chunks\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 45
+  },
+  {
+   "quest_id": 2110031,
+   "stable_id": 8188,
+   "_title": "Bleeding Heart",
+   "chain": "curam_red",
+   "chain_step": 1,
+   "giver": 62100034,
+   "next_quest_id": 2110032,
+   "prerequisites": [
+    2110010
+   ],
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2194,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110032,
+   "stable_id": 8189,
+   "_title": "The Jalapeno Shipment",
+   "chain": "curam_red",
+   "chain_step": 2,
+   "giver": 62100034,
+   "next_quest_id": 2110033,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -456.6,
+       "y": 558.1,
+       "radius": 6.0,
+       "hint": "door \"Freight Barge No. 3-960\"",
+       "give": {
+        "stable_id": 1807,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 1807,
+       "npc": 62100034
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110033,
+   "stable_id": 8190,
+   "_title": "Some Like It Hot",
+   "chain": "curam_red",
+   "chain_step": 3,
+   "giver": 62100034,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "accept_items": [
+    {
+     "stable_id": 1809,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 9962,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -451.8,
+       "y": 618.0,
+       "radius": 6.0,
+       "hint": "door \"Chunks\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110034,
+   "stable_id": 8191,
+   "_title": "No Nonsense Reggie",
+   "chain": "curam_gray",
+   "chain_step": 1,
+   "giver": 62100023,
+   "next_quest_id": 2110035,
+   "prerequisites": [
+    2110009
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -669.5,
+       "y": 724.9,
+       "radius": 6.0,
+       "hint": "door \"Cam's Cornershop\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110035,
+   "stable_id": 13596,
+   "_title": "Rich Pickings",
+   "chain": "curam_gray",
+   "chain_step": 2,
+   "giver": 62100023,
+   "turn_in": 62100035,
+   "next_quest_id": 2110036,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100035
+      }
+     ]
+    }
+   ],
+   "cash_reward": 120,
+   "reputation_rewards": [
+    [
+     977,
+     8
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110036,
+   "stable_id": 8195,
+   "_title": "No Nonsense Ronnie",
+   "chain": "curam_gray",
+   "chain_step": 3,
+   "giver": 62100035,
+   "skill_required": 1,
+   "accept_items": [
+    {
+     "stable_id": 16793,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -443.0,
+       "y": 449.5,
+       "radius": 4.0,
+       "hint": "door \"Freight Barge No. 1-482\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -438.0,
+       "y": 447.5,
+       "radius": 4.0,
+       "hint": "door \"Freight Barge No. 1-482\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -433.0,
+       "y": 449.5,
+       "radius": 4.0,
+       "hint": "door \"Freight Barge No. 1-482\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 45
+  },
+  {
+   "quest_id": 2110037,
+   "stable_id": 8199,
+   "_title": "Moonshine's Artefact",
+   "giver": 62100032,
+   "prerequisites": [
+    2110012
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -440.0,
+       "y": 449.5,
+       "radius": 6.0,
+       "hint": "door \"Freight Barge No. 1-482\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -505.2,
+       "y": 364.8,
+       "radius": 6.0,
+       "hint": "door \"Freight Barge No. 2-531\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -456.6,
+       "y": 558.1,
+       "radius": 6.0,
+       "hint": "door \"Freight Barge No. 3-960\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 350,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 45
+  },
+  {
+   "quest_id": 2110038,
+   "stable_id": 8176,
+   "_title": "A Pair Of Brown Eyes",
+   "giver": 62100008,
+   "prerequisites": [
+    2110005
+   ],
+   "skill_required": 1,
+   "collect": [
+    {
+     "item": 2194,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110039,
+   "stable_id": 21249,
+   "_title": "The Pub Run",
+   "giver": 62100001,
+   "prerequisites": [
+    2110008
+   ],
+   "skill_required": 1,
+   "is_daily": true,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -955.1,
+       "y": 749.2,
+       "radius": 6.0,
+       "hint": "door \"Brannigan's\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -697.4,
+       "y": 685.1,
+       "radius": 6.0,
+       "hint": "door \"Canalside Inn\""
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -438.8,
+       "y": 404.1,
+       "radius": 6.0,
+       "hint": "door \"O'Breedy's\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110040,
+   "stable_id": 21246,
+   "_title": "Brannigan Family Affairs",
+   "chain": "curam_brannigan",
+   "chain_step": 1,
+   "giver": 62100011,
+   "turn_in": 62100012,
+   "next_quest_id": 2110041,
+   "prerequisites": [
+    2110008
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -905.6,
+       "y": 760.6,
+       "radius": 6.0,
+       "hint": "box behind the car park",
+       "give": {
+        "stable_id": 18478,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 18478,
+       "npc": 62100012
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110041,
+   "stable_id": 21247,
+   "_title": "The Kid",
+   "chain": "curam_brannigan",
+   "chain_step": 2,
+   "giver": 62100012,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 34899,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100025
+      }
+     ]
+    },
+    {
+     "flag": 34900,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100026
+      }
+     ]
+    },
+    {
+     "flag": 34901,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100027
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110042,
+   "stable_id": 21248,
+   "_title": "West Side Story",
+   "giver": 62100020,
+   "prerequisites": [
+    2110011
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 21857,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100028,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Consuela (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 21858,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100029,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Teresita (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 21859,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100030,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Rosalia (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     977,
+     12
+    ]
+   ],
+   "skill_points_reward": 40
+  },
+  {
+   "quest_id": 2110043,
+   "stable_id": 21245,
+   "_title": "Brothers Grim",
+   "giver": 62100021,
+   "prerequisites": [
+    2110009
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 21615,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100031,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Abel Grim (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110044,
+   "stable_id": 21250,
+   "_title": "Repair The Bike",
+   "giver": 62100024,
+   "prerequisites": [
+    2110008
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 21595,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "minigame": "electricity",
+       "count": 1,
+       "sector": 100132
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110045,
+   "stable_id": 21252,
+   "_title": "Have You Learned Your Lessons?",
+   "giver": 62100016,
+   "prerequisites": [
+    2110012
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 21862,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "solve",
+       "object": 70103013,
+       "hint": "street CCTV (securityhacker)"
+      }
+     ]
+    },
+    {
+     "flag": 21863,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "solve",
+       "object": 70103016,
+       "hint": "street CCTV (securityhacker)"
+      }
+     ]
+    },
+    {
+     "flag": 21864,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "solve",
+       "object": 70103015,
+       "hint": "street CCTV (securityhacker)"
+      }
+     ]
+    },
+    {
+     "flag": 21865,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "solve",
+       "object": 70103018,
+       "hint": "street CCTV (securityhacker)"
+      }
+     ]
+    },
+    {
+     "flag": 21866,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "solve",
+       "object": 70103017,
+       "hint": "street CCTV (securityhacker)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     15
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110047,
+   "stable_id": 55009,
+   "_title": "Poke a Toy!",
+   "giver": 62100004,
+   "prerequisites": [
+    2110003
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -788.0,
+       "y": 673.1,
+       "radius": 6.0,
+       "hint": "door \"Boxing Club\"",
+       "give": {
+        "stable_id": 55012,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -745.2,
+       "y": 562.9,
+       "radius": 6.0,
+       "hint": "door \"The Restaurant\"",
+       "give": {
+        "stable_id": 55012,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -665.7,
+       "y": 721.7,
+       "radius": 6.0,
+       "hint": "door \"Cam's Cornershop\"",
+       "give": {
+        "stable_id": 55012,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 55012,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     977,
+     10
+    ]
+   ],
+   "skill_points_reward": 30
+  }
+ ]
+}

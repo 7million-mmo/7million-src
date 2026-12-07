@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_news_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_newspaper_boxes_3.ini' 201.035000 -339.870000 0.000000 270.000000 {'objectID': 70102003, 'textId': 42002, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_atm_016' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_lawford_street/atm_kiosk.ini' 175.294000 -334.939000 0.000000 101.700000 {'objectID': 70102016, 'textId': 42001, 'miniGameType': 1, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}

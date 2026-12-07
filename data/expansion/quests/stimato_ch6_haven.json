@@ -1,0 +1,342 @@
+{
+ "_comment": "Stimato main story, chapter 6 'The Emissary' - Baritone's Headquarters and the Monastery in Haven (canonical 53128/53129/48739/48715/48718/48723). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "hub_stimato_p",
+ "quests": [
+  {
+   "quest_id": 2130055,
+   "stable_id": 53128,
+   "_title": "Get The Emissary's Correspondence",
+   "chain": "stimato_main",
+   "chain_step": 55,
+   "hub": "hub_stimato_p",
+   "giver": 62300052,
+   "skill_required": 12,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2278.3,
+       "y": -1059.3,
+       "radius": 8.0,
+       "hint": "outside the door of Monastery"
+      },
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2296.6,
+       "y": -1021.2,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 53274,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 53274,
+       "npc": 62300052
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2700,
+   "skill_points_reward": 360,
+   "reputation_rewards": [
+    [
+     979,
+     41
+    ]
+   ],
+   "next_quest_id": 2130056
+  },
+  {
+   "quest_id": 2130056,
+   "stable_id": 53129,
+   "_title": "Drunk On Duty",
+   "chain": "stimato_main",
+   "chain_step": 56,
+   "hub": "hub_stimato_p",
+   "giver": 62300052,
+   "skill_required": 12,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 53277,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2299.7,
+       "y": -1100.4,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2700,
+   "skill_points_reward": 360,
+   "reputation_rewards": [
+    [
+     979,
+     41
+    ]
+   ],
+   "next_quest_id": 2130057
+  },
+  {
+   "quest_id": 2130057,
+   "stable_id": 48739,
+   "_title": "Monastery Perimeter",
+   "chain": "stimato_main",
+   "chain_step": 57,
+   "hub": "hub_stimato_p",
+   "giver": 62300053,
+   "skill_required": 12,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2258.5,
+       "y": -1001.4,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2700,
+   "skill_points_reward": 360,
+   "reputation_rewards": [
+    [
+     979,
+     41
+    ]
+   ],
+   "next_quest_id": 2130058
+  },
+  {
+   "quest_id": 2130058,
+   "stable_id": 48715,
+   "_title": "The Monastery Plan",
+   "chain": "stimato_main",
+   "chain_step": 58,
+   "hub": "hub_stimato_p",
+   "giver": 62300050,
+   "skill_required": 13,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2296.6,
+       "y": -1021.2,
+       "radius": 8.0,
+       "give": [
+        {
+         "stable_id": 52699,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 52700,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      },
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2299.7,
+       "y": -1100.4,
+       "radius": 8.0,
+       "give": [
+        {
+         "stable_id": 52701,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 52702,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      },
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2278.3,
+       "y": -1059.3,
+       "radius": 8.0,
+       "hint": "outside the door of Monastery",
+       "give": {
+        "stable_id": 52703,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 52699,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52700,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52701,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52702,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52703,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 3087,
+   "skill_points_reward": 390,
+   "reputation_rewards": [
+    [
+     979,
+     44
+    ]
+   ],
+   "next_quest_id": 2130059
+  },
+  {
+   "quest_id": 2130059,
+   "stable_id": 48718,
+   "_title": "The Boss",
+   "chain": "stimato_main",
+   "chain_step": 59,
+   "hub": "hub_stimato_p",
+   "giver": 62300050,
+   "turn_in": 62300051,
+   "skill_required": 13,
+   "accept_items": [
+    {
+     "stable_id": 53228,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 53228,
+       "npc": 62300051
+      }
+     ]
+    }
+   ],
+   "cash_reward": 3087,
+   "skill_points_reward": 390,
+   "reputation_rewards": [
+    [
+     979,
+     44
+    ]
+   ],
+   "next_quest_id": 2130060
+  },
+  {
+   "quest_id": 2130060,
+   "stable_id": 48723,
+   "_title": "Hunting Down The Imposter",
+   "chain": "stimato_main",
+   "chain_step": 60,
+   "hub": "hub_stimato_p",
+   "giver": 62300051,
+   "skill_required": 14,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 52982,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2278.3,
+       "y": -1059.3,
+       "radius": 8.0,
+       "hint": "outside the door of Monastery"
+      },
+      {
+       "type": "visit",
+       "sector": 100259,
+       "x": 2316.4,
+       "y": -1304.5,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 10500,
+   "skill_points_reward": 840,
+   "reputation_rewards": [
+    [
+     979,
+     141
+    ]
+   ]
+  }
+ ]
+}

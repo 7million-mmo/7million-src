@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_crates_050' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 1505.141000 -440.859000 0.000000 135.000000 {'objectID': 70104050, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_barrels_055' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 1513.000000 -441.000000 0.000000 180.000000 {'objectID': 70104055, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_barrels_056' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 1449.000000 -471.000000 0.000000 270.000000 {'objectID': 70104056, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_barrels_057' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 1447.644000 -417.521000 0.000000 231.030000 {'objectID': 70104057, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

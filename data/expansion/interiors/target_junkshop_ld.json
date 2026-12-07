@@ -1,0 +1,412 @@
+{
+  "_comment": "The Junk Shop (canonical stub target_junkshop_ld / 100221): pawn/junk shop floor with glass display counters and register, plus a back office. Laid out inside one streaming cell (0..80). Built by tools/expansion/interior_builder.py (Package D).",
+  "sector_id": 100221,
+  "scene_name": "target_junkshop_ld",
+  "display_name": "The Junk Shop",
+  "kit": "kit_lawford_lounge",
+  "wall_thickness": 0.4,
+  "map_door": {
+    "layout": "data/config/dialogs/hubs/LawfordExplored_Layout.ini",
+    "text_id": 11100,
+    "map_pos": [
+      419,
+      549
+    ],
+    "_note": "canonical city-map door icon (gameobjectName 11100 'The Junk Shop'); outer block below is the temporary cc_scene_lawford2 hookup"
+  },
+  "outer": {
+    "sector_id": 100131,
+    "scene_name": "Lawford",
+    "_facade": "hub door from the city map (blueprint door 9 'The Junk Shop', building 40), placed by tools/expansion/hub_builder.py",
+    "door": {
+      "x": 78.5,
+      "y": -1905.17,
+      "z": 0.0,
+      "h": 180.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    },
+    "sign": {
+      "x": 78.5,
+      "y": -1905.07,
+      "z": 5.6,
+      "h": 180.0,
+      "piece": "sign_neon_4x1"
+    },
+    "dressing": [
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 81.5,
+        "y": -1903.97,
+        "z": 0.0,
+        "h": 0.0
+      },
+      {
+        "piece": "planter_2x2",
+        "kit": "kit_lawford_motel",
+        "x": 75.5,
+        "y": -1903.97,
+        "z": 0.0,
+        "h": 0.0
+      }
+    ],
+    "exit_spawn": {
+      "pos": [
+        78.5,
+        -1900.92,
+        0.0
+      ],
+      "h": 0.0
+    }
+  },
+  "entry_spawn": {
+    "pos": [
+      40.0,
+      12.6,
+      0.0
+    ],
+    "h": 0.0
+  },
+  "portal_oids": {
+    "enter": 1632924,
+    "exit": 90100221
+  },
+  "text_ids": {
+    "enter": 11100,
+    "exit": 11101
+  },
+  "lighting": {
+    "ambient": [
+      0.25,
+      0.22,
+      0.19
+    ],
+    "lamp_color": [
+      1.0,
+      0.92,
+      0.78
+    ],
+    "auto_room_light": true,
+    "extra": [
+      {
+        "pos": [
+          40.0,
+          17.5,
+          4.0
+        ],
+        "color": [
+          0.85,
+          0.92,
+          1.0
+        ],
+        "intensity": 0.45,
+        "radius": 8,
+        "_note": "vitrine glow"
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "shop",
+      "x0": 30.0,
+      "y0": 10.0,
+      "x1": 50.0,
+      "y1": 26.0,
+      "height": 6.5,
+      "wall": "wall_plaster",
+      "skirting": "wall_trim",
+      "cornice": "cornice_white",
+      "floor": "floor_tile",
+      "ceiling": "wall_light",
+      "light_intensity": 0.85,
+      "role": "public",
+      "shell": {
+        "wainscot": "panel_shop",
+        "dado_rail": "wood",
+        "wainscot_stiles": 0,
+        "ceiling_style": "beams",
+        "ceiling_trim": "wood",
+        "coffer_spacing": 4.0,
+        "floor_border": "floor_stone",
+        "floor_border_inset": 0.5,
+        "fixture": "fan"
+      }
+    },
+    {
+      "id": "back_office",
+      "x0": 34.0,
+      "y0": 26.4,
+      "x1": 46.0,
+      "y1": 36.0,
+      "height": 6.0,
+      "wall": "wall_concrete",
+      "skirting": "wall_trim",
+      "cornice": "cornice_vegas",
+      "floor": "floor_concrete_worn",
+      "ceiling": "wall_light",
+      "light_intensity": 0.65,
+      "role": "utility",
+      "shell": {
+        "crown": "stepped",
+        "skirting_profile": "stepped",
+        "casing": "wood"
+      }
+    }
+  ],
+  "openings": [
+    {
+      "rooms": [
+        "shop",
+        "back_office"
+      ],
+      "at": 40.0,
+      "width": 2.4,
+      "height": 5.0
+    }
+  ],
+  "windows": [
+    {
+      "room": "shop",
+      "side": "E",
+      "at": 21.0,
+      "width": 3.0,
+      "height": 2.6,
+      "sill": 2.2
+    },
+    {
+      "room": "shop",
+      "side": "W",
+      "at": 18.5,
+      "width": 3.0,
+      "height": 2.6,
+      "sill": 2.2
+    },
+    {
+      "room": "back_office",
+      "side": "E",
+      "at": 31.0,
+      "width": 2.4,
+      "height": 2.0,
+      "sill": 2.6,
+      "glass": "window_bright"
+    }
+  ],
+  "portals": [
+    {
+      "name": "exit_lawford",
+      "room": "shop",
+      "side": "S",
+      "at": 40.0,
+      "width": 2.4,
+      "height": 5.0,
+      "piece": "door_leaf_2p4x5",
+      "oid_key": "exit",
+      "text_key": "exit"
+    }
+  ],
+  "props": [
+    {
+      "piece": "display_case_glass",
+      "x": 35.4,
+      "y": 17.6,
+      "h": 0
+    },
+    {
+      "piece": "counter_4x1p2",
+      "x": 40.0,
+      "y": 17.6,
+      "h": 0
+    },
+    {
+      "piece": "display_case_glass",
+      "x": 44.6,
+      "y": 17.6,
+      "h": 0
+    },
+    {
+      "piece": "cash_register",
+      "x": 40.6,
+      "y": 17.7,
+      "z": 2.4,
+      "h": 0
+    },
+    {
+      "piece": "table_lamp",
+      "x": 38.9,
+      "y": 17.9,
+      "z": 2.4,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 32.0,
+      "y": 25.4,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 35.6,
+      "y": 25.4,
+      "h": 0
+    },
+    {
+      "piece": "bookshelf_books",
+      "x": 44.4,
+      "y": 25.45,
+      "h": 0
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 47.6,
+      "y": 25.2,
+      "h": 0
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 48.8,
+      "y": 25.2,
+      "h": 0
+    },
+    {
+      "piece": "tv_on_stand",
+      "x": 30.8,
+      "y": 13.6,
+      "h": 90
+    },
+    {
+      "piece": "armchair",
+      "x": 31.4,
+      "y": 22.0,
+      "h": 90
+    },
+    {
+      "piece": "floor_lamp_shade",
+      "x": 30.9,
+      "y": 24.0,
+      "h": 0
+    },
+    {
+      "piece": "upright_piano",
+      "x": 49.05,
+      "y": 13.2,
+      "h": 270
+    },
+    {
+      "piece": "potted_plant",
+      "x": 48.8,
+      "y": 23.4,
+      "h": 0
+    },
+    {
+      "piece": "briefcase",
+      "x": 34.2,
+      "y": 11.4,
+      "h": 20
+    },
+    {
+      "piece": "strongbox_1x1",
+      "x": 45.4,
+      "y": 11.0,
+      "h": 0
+    },
+    {
+      "piece": "luggage_rack_1x2",
+      "x": 36.0,
+      "y": 13.0,
+      "h": 90
+    },
+    {
+      "piece": "wall_art_city",
+      "x": 50.0,
+      "y": 17.0,
+      "h": 270
+    },
+    {
+      "piece": "wall_art_palms",
+      "x": 34.6,
+      "y": 10.0,
+      "h": 180
+    },
+    {
+      "piece": "office_desk",
+      "x": 40.0,
+      "y": 32.8,
+      "h": 180
+    },
+    {
+      "piece": "office_chair",
+      "x": 40.0,
+      "y": 34.6,
+      "h": 0
+    },
+    {
+      "piece": "chair_1x1",
+      "x": 40.0,
+      "y": 30.6,
+      "h": 180
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 35.0,
+      "y": 35.2,
+      "h": 0
+    },
+    {
+      "piece": "filing_cabinet",
+      "x": 36.2,
+      "y": 35.2,
+      "h": 0
+    },
+    {
+      "piece": "shelf_unit_3x1x5",
+      "x": 34.5,
+      "y": 29.5,
+      "h": 90
+    },
+    {
+      "piece": "strongbox_1x1",
+      "x": 45.2,
+      "y": 35.2,
+      "h": 0
+    },
+    {
+      "piece": "wall_art_palms",
+      "x": 46.0,
+      "y": 34.0,
+      "h": 270
+    }
+  ],
+  "npcs": [
+    {
+      "oid": 60022101,
+      "name": "Dante Pacini",
+      "role": "vendor",
+      "x": 40.0,
+      "y": 19.4,
+      "h": 180.0,
+      "_where": "behind the counter, at the register"
+    },
+    {
+      "oid": 60022100,
+      "name": "Christine 'Chrissy' Lawford",
+      "role": "quest_giver",
+      "x": 37.6,
+      "y": 34.4,
+      "h": 180.0,
+      "_where": "back office, beside the desk"
+    }
+  ],
+  "_previous_outer": {
+    "sector_id": 100124,
+    "scene_name": "cc_scene_lawford2",
+    "door": {
+      "x": -134.75,
+      "y": 86.0,
+      "z": 0.0,
+      "h": 90.0,
+      "piece": "door_leaf_2p4x5",
+      "frame": true
+    }
+  }
+}

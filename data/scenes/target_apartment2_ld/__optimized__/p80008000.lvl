@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_bookshelf_001' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_bookshelf_books.ini' 49.450000 15.600000 0.000000 270.000000 {'objectID': 70201001, 'textId': 1002, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_office_002' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_office_desk.ini' 32.400000 16.800000 0.000000 90.000000 {'objectID': 70201002, 'textId': 1007, 'miniGameType': 4, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_fridge_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_fridge_2x1x5.ini' 38.500000 31.400000 0.000000 0.000000 {'objectID': 70201003, 'textId': 1124, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_wardrobe_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5.ini' 41.200000 30.000000 0.000000 90.000000 {'objectID': 70201004, 'textId': 1043, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_filing_005' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_filing_cabinet.ini' 49.200000 25.400000 0.000000 270.000000 {'objectID': 70201005, 'textId': 1011, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

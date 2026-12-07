@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_jukebox_001' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_jukebox_1p6x1x4.ini' 3.500000 11.400000 0.000000 0.000000 {'objectID': 70204001, 'textId': 1046, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_fridge_002' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_fridge_2x1x5.ini' 1.000000 19.500000 0.000000 0.000000 {'objectID': 70204002, 'textId': 1124, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_trash_003' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 1710.044000 -892.910000 0.000000 90.000000 {'objectID': 70104003, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_barrels_058' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 1707.000000 -939.000000 0.000000 90.000000 {'objectID': 70104058, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_061' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 1735.000000 -883.000000 0.000000 240.000000 {'objectID': 70104061, 'textId': 1258}

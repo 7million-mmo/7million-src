@@ -33,6 +33,42 @@ DEFAULT_SPAWN_POSITION: Tuple[float, float, float] = (0.0, 0.0, 0.0)
 DEFAULT_SPAWN_HEADING = 0.0
 
 
+def _hub_spawns() -> dict:
+    """Spawn points written by tools/expansion/hub_builder.py."""
+    import json, os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "data", "expansion", "hub_spawns.json")
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def start_location(faction: int) -> Tuple[int, Tuple[float, float, float], float]:
+    """(sector_id, position, heading) for a new avatar of ``faction``.
+
+    Default: the faction start sector at the origin (unchanged behaviour).
+    ``SVR_START_SECTOR`` (server/config.py) overrides the sector; the
+    position comes from ``SVR_START_POS`` or the hub's generated spawn point.
+    """
+    from server import config
+    sector = FACTION_START_SECTOR.get(faction, DEFAULT_SECTOR_ID)
+    pos, heading = DEFAULT_SPAWN_POSITION, DEFAULT_SPAWN_HEADING
+    if config.START_SECTOR:
+        sector = config.START_SECTOR
+        sp = _hub_spawns().get(str(sector))
+        if sp:
+            pos, heading = tuple(float(v) for v in sp["pos"]), float(sp.get("h", 0.0))
+        if config.START_POS:
+            vals = [float(v) for v in config.START_POS.replace(" ", "").split(",")]
+            pos = (vals + [0.0, 0.0, 0.0])[:3]
+            pos = (pos[0], pos[1], pos[2])
+        if config.START_HEADING:
+            heading = float(config.START_HEADING)
+    return sector, pos, heading
+
+
 @dataclass
 class PlayerState:
     object_id: int

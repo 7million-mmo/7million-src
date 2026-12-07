@@ -42,6 +42,41 @@ for _name, _val in (("unicode", str), ("basestring", str), ("long", int), ("xran
         setattr(builtins, _name, _val)
 
 
+_WOBJS = None
+
+
+def _world_objects() -> dict:
+    global _WOBJS
+    if _WOBJS is None:
+        import json
+        _WOBJS = json.loads(sm_common.WORLD_OBJECTS_JSON.read_text("utf-8")) if sm_common.WORLD_OBJECTS_JSON.exists() else {}
+    return _WOBJS
+
+
+def _check_world_object(lvl: str, oid: int, rec: dict) -> list:
+    """world_objects.json economy fields: loot/reward tables exist, loot items
+    are real catalog items (eng_item.csv row + mapped icon)."""
+    import json
+    errs = []
+    try:
+        sys.path.insert(0, str(sm_common.REPO_ROOT))
+        from server import world_objects as wo  # noqa: E402  (pure data tables)
+    except Exception as e:  # noqa: BLE001
+        return [f"cannot import server.world_objects: {e}"]
+    cat_p = sm_common.REPO_ROOT / "data" / "expansion" / "item_catalog.json"
+    cat = json.loads(cat_p.read_text("utf-8"))["items"] if cat_p.exists() else {}
+    if rec.get("loot_table") and rec["loot_table"] not in wo.LOOT_TABLES:
+        errs.append(f"{lvl}: object {oid} unknown loot_table {rec['loot_table']}")
+    if rec.get("kind") == "minigame" and rec.get("reward") and rec["reward"] not in wo.REWARD_TABLES:
+        errs.append(f"{lvl}: object {oid} unknown reward {rec['reward']}")
+    for t in [wo.LOOT_TABLES.get(rec.get("loot_table"), {}).get("pool", []),
+              wo.REWARD_TABLES.get(rec.get("reward"), {}).get("items", (0, []))[1]]:
+        for key, _w in t:
+            if key not in ("cloth", "bag") and str(int(key)) not in cat:
+                errs.append(f"{lvl}: object {oid} loot item {key} not in item_catalog.json")
+    return errs
+
+
 def main(argv=None) -> int:
     argv = list(argv or sys.argv[1:])
     sm_common.init_panda()
@@ -115,15 +150,18 @@ def main(argv=None) -> int:
                     errors.append(f"{lvl}: portal {oid} not in portalToSector")
                 elif str(int(oid)) not in spawns:
                     errors.append(f"{lvl}: portal {oid} has no spawn point (data/expansion/portal_spawns.json)")
-            elif cls in ("MiniGameTrigger", "Container"):
+            elif cls in ("MiniGameTrigger", "Container", "Sign", "Mailbox", "Advertisment") and \
+                    (cls in ("MiniGameTrigger", "Container") or el[2].strip("'").startswith("wo_")):
                 oid = data.get("objectID")
-                wobjs = json.loads(sm_common.WORLD_OBJECTS_JSON.read_text("utf-8")) if sm_common.WORLD_OBJECTS_JSON.exists() else {}
+                wobjs = _world_objects()
                 if oid is None or str(int(oid)) not in wobjs:
                     errors.append(f"{lvl}: {cls} {oid} not registered in world_objects.json")
                 elif cls == "MiniGameTrigger" and int(data.get("miniGameType", 0)) not in (1, 2, 3, 4, 5):
                     errors.append(f"{lvl}: MiniGameTrigger {oid} has invalid miniGameType")
-                elif cls == "Container" and not wobjs[str(int(oid))].get("loot"):
+                elif cls == "Container" and not (wobjs[str(int(oid))].get("loot") or wobjs[str(int(oid))].get("loot_table")):
                     errors.append(f"{lvl}: Container {oid} has no loot")
+                else:
+                    errors += _check_world_object(lvl, int(oid), wobjs[str(int(oid))])
             n_ent += 1
 
     if sm_common.SCENES_INI.exists():

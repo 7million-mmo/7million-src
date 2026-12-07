@@ -153,7 +153,8 @@ class HttpDownloaderTask:
                     return False
             if self.downloadMd5 is not None:
                 fileMd5 = fileMD5(self.downloadFilename).hex()
-                if self.downloadMd5.lower() == fileMd5.lower():
+                # newspaperPublishedMsg hands us an MD5 protocol object (str() = hex)
+                if str(self.downloadMd5).lower() == fileMd5.lower():
                     return True
                 # MD5 mismatch but file exists - upstream server is gone (game shut down 2010);
                 # accept the local file rather than try to redownload from a dead URL.

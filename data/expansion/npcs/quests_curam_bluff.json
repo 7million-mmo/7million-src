@@ -1,0 +1,79 @@
+{
+ "sector_id": 100107,
+ "npcs": [
+  {
+   "oid": 62100401,
+   "name": "Liam 'Chief' Kelly",
+   "stable_id": 48696,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110201,
+    2110202,
+    2110203,
+    2110208
+   ],
+   "x": 724.56,
+   "y": 956.99,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1015,
+    "skin": 807,
+    "hair": 434,
+    "shirt_id": 2459,
+    "legs_id": 2458,
+    "shoes_id": 2460
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100402,
+   "name": "Ian 'The' McKensie",
+   "stable_id": 48694,
+   "role": "quest_giver",
+   "gender": "male",
+   "quest_ids": [
+    2110203,
+    2110207
+   ],
+   "x": 724.56,
+   "y": 948.46,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 749,
+    "skin": 808,
+    "hair": 480,
+    "shirt_id": 2459,
+    "legs_id": 2367,
+    "shoes_id": 2372
+   },
+   "behavior": "idle"
+  },
+  {
+   "oid": 62100403,
+   "name": "Maureen 'Ice Queen' Maher",
+   "stable_id": 51829,
+   "role": "quest_giver",
+   "gender": "female",
+   "quest_ids": [
+    2110204,
+    2110205
+   ],
+   "x": 727.0,
+   "y": 947.24,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 924,
+    "skin": 753,
+    "hair": 472,
+    "shirt_id": 2369,
+    "legs_id": 2368,
+    "shoes_id": 2371
+   },
+   "behavior": "idle"
+  }
+ ]
+}

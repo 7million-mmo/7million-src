@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_cctv_019' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' -141.000000 -249.000000 0.000000 300.000000 {'objectID': 70102019, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_dumpster_050' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' -148.412000 -264.878000 0.000000 101.700000 {'objectID': 70102050, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}

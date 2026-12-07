@@ -51,6 +51,7 @@ from client.libs.network.ProtocolDatatypes import (
 )
 
 from server import config, db, quests, minigames, world_npcs, vendor_catalog, objectives
+from server import world_objects
 from server.handlers import (
     Session,
     GAME_HANDLERS,
@@ -232,39 +233,26 @@ def _quest_state_map(avatar_oid: int) -> dict[int, int]:
     """
     return {
         qid: objectives.state_for(qid, prog)
-        for qid, prog in objectives.player_quests(int(avatar_oid)).items()
+        for qid, prog in objectives.player_states(int(avatar_oid)).items()
     }
 
 
 def _quest_desc(avatar_oid: int, quest_id: int, state: int | None = None):
     """questDescription tuple with this avatar's objective progress."""
-    prog = objectives.player_quests(avatar_oid).get(int(quest_id), {})
+    prog = objectives.player_states(avatar_oid).get(int(quest_id), objectives.QState())
     if state is None:
         state = objectives.state_for(quest_id, prog)
-    return quests.build_description(int(quest_id), int(state), objectives.wire_flags(quest_id, prog))
+    return quests.build_description(int(quest_id), int(state), objectives.wire_flags(quest_id, prog),
+                                    objectives.wire_items(quest_id, prog))
 
 
-async def _fire_objective_event(session: Session, etype: str, target: int) -> None:
+async def _fire_objective_event(session: Session, etype: str, target: int, **kw) -> None:
     """Advance every accepted quest that waits for ``etype``/``target`` and
-    push the native progress / finished messages."""
-    if session.avatar_oid is None:
-        return
-    advances = objectives.apply_event(session.avatar_oid, etype, int(target), session.sector_id)
-    if not advances:
-        return
-    finished: set[int] = set()
-    for a in advances:
-        await send_packet(session, P.questObjectiveFlagProgressMsg,
-                          QuestID(a.quest_id), _SID(a.flag), ProgressInt(a.bits, a.maximum))
-        if a.finished:
-            finished.add(a.quest_id)
-    for qid in finished:
-        await send_packet(session, P.questFinishedMsg, QuestID(qid), _B(True))
-    await _refresh_npc_categories(session)
-    await _send_world_objects(session)
+    push the native progress / finished messages (server/objectives.py)."""
+    await objectives.fire(session, etype, int(target), **kw)
 
 
-def _npc_category_bits(npc: world_npcs.NpcDef, qstate: dict[int, int]) -> int:
+def _npc_category_bits(npc: world_npcs.NpcDef, qstate: dict[int, int], avatar_oid: int | None = None) -> int:
     """Compose the ``npcCategoryNotificationMsg`` bitfield for one NPC.
 
     Looks at every quest the NPC offers and sets one of:
@@ -281,19 +269,22 @@ def _npc_category_bits(npc: world_npcs.NpcDef, qstate: dict[int, int]) -> int:
     """
     bits = 0
     role = getattr(npc, "role", "quest_giver")
-    if role == "quest_giver" or npc.quest_ids:
+    # quest list: NPC quest_ids + quests naming it giver/turn_in, gated by
+    # prerequisites / skill / faction / daily reset (server/quests.py)
+    shown = (quests.npc_dialog_quests(int(npc.oid), npc.quest_ids, int(avatar_oid), qstate)
+             if avatar_oid is not None else [(q, qstate.get(int(q))) for q in quests.npc_quest_ids(int(npc.oid), npc.quest_ids)])
+    if role == "quest_giver" or shown:
         bits |= P.NC_QuestGiverValue
     if role == "vendor":
         bits |= P.NC_VendorValue
     if role == "trainer":
         bits |= P.NC_TrainerValue
-    for qid in npc.quest_ids:
+    for qid, st in shown:
         qd = quests.get(qid)
         if qd is None:
             continue
         is_daily = bool(qd.get("is_daily", False))
         is_repeat = bool(qd.get("is_repeatable", False))
-        st = qstate.get(int(qid))
         if st is None:
             # Unaccepted -> offered.
             if is_daily:
@@ -318,7 +309,7 @@ async def _send_npc_categories(session: Session, npc: world_npcs.NpcDef) -> None
     if session.avatar_oid is None:
         return
     qstate = _quest_state_map(session.avatar_oid)
-    bits = _npc_category_bits(npc, qstate)
+    bits = _npc_category_bits(npc, qstate, session.avatar_oid)
     await _send_safe(
         session, P.npcCategoryNotificationMsg,
         ObjectID(int(npc.oid)), _BF(int(bits)),
@@ -373,19 +364,8 @@ async def _send_world_objects(session: Session) -> None:
     (drives the client's trigger particles / cursors / minimap icons)."""
     if session.avatar_oid is None:
         return
-    objs = objectives.objects_in_sector(session.sector_id)
-    if not objs:
-        return
-    mg = [_mg_trigger_status(session, oid, o) for oid, o in objs if o.get("kind") == "minigame"]
-    looted = db.looted_set(session.avatar_oid)
-    loot = []
-    for oid, o in objs:
-        if o.get("kind") != "container":
-            continue
-        status = objectives.LOOT_INACTIVE if oid in looted else objectives.LOOT_LOCKED
-        # lootTriggerStati record: [ObjectID, Byte, StableID, [ObjectID], [StableID]]
-        loot.append((ObjectID(int(oid)), Byte(status), _SID(objectives.relevance_for(session.avatar_oid, oid)), [], []))
-    await _send_safe(session, P.worldObjectsNotificationMsg, mg, loot, [], [])
+    # per-avatar / global state, respawns and cooldowns: server/world_objects.py
+    await world_objects.send_notifications(session)
 
 
 def _valuable_fields(item: dict) -> tuple:
@@ -450,7 +430,8 @@ def _send_npc_setup_pack(session: Session, npc: world_npcs.NpcDef):
             # First field = NPC name (eng_name.csv id), second = NPC title /
             # role label (eng_npcTitle.csv id) shown beneath the name.
             {_B(False): (StableID(int(npc.stable_id)),
-                         StringID(int(getattr(npc, "title_stable_id", 0) or npc.stable_id)))},
+                         StringID(int(getattr(npc, "title_stable_id", 0)
+                                      or (0 if getattr(npc, "role", "") == "ambient" else npc.stable_id))))},
         )),
     ]
 
@@ -461,24 +442,11 @@ def _send_npc_setup_pack(session: Session, npc: world_npcs.NpcDef):
 # ---------------------------------------------------------------------------
 
 async def _send_player_stats(session: Session, av) -> None:
-    """updateCharacterStatisticsMsg, PC variant."""
-    pc_fields = (
-        String(av["name"][:16] or "Player"),
-        [],  # reputation list (empty for now)
-        Byte(int(av["duellist_rank"])),  ProgressInt(int(av["duellist_pts"]),  100),
-        Byte(int(av["popularity_rank"])),ProgressInt(int(av["popularity_pts"]),100),
-        Byte(int(av["coolness_rank"])),  ProgressInt(int(av["coolness_pts"]),  100),
-        Byte(int(av["leadership_rank"])),ProgressInt(int(av["leadership_pts"]),100),
-        Byte(0),                          # gotStarStatus
-        StableID(int(av["title_id"])),
-    )
-    await send_packet(
-        session, P.updateCharacterStatisticsMsg,
-        ObjectID(int(av["object_id"])),
-        Byte(int(av["skill_level"])),
-        StableID(int(av["faction"])),
-        {_B(True): pc_fields},
-    )
+    """updateCharacterStatisticsMsg, PC variant (ranks, reputation, star
+    status as seen by ``session``, title) + personal scores — see
+    server/progression.py."""
+    from server import progression
+    await progression.send_player_stats(session, av)
 
 
 async def _send_equipment(session: Session, av) -> None:
@@ -527,32 +495,15 @@ async def _send_friends_list(session: Session, av) -> None:
 
 
 async def _send_achievement_log(session: Session, av) -> None:
-    rows = db.achievements_of(int(av["object_id"]))
-    # achievementStatesLogMsg expects an ``achievement`` record. We have no
-    # data yet, so emit a single empty placeholder if there are no rows
-    # would still need a valid record. Skip altogether — the descriptor is
-    # not a list, so we just don't send the message.
-    if not rows:
-        return
-    # NB: descriptor is a single record, not a list — only send first row.
-    r = rows[0]
-    await send_packet(
-        session, P.achievementStatesLogMsg,
-        StableID(int(r["achievement_id"])),
-        Byte(0),
-        Int(0),                                  # display order
-        _B(bool(r["completed"])),
-        _B(False),
-        Int(0), Int(0),                          # date / time placeholders
-        {_B(False): ({_B(False): []},)},  # outer→criteria; inner False→empty [Boolean] list
-    )
+    """Full achievement log (every achievement, with progress) — server/progression.py."""
+    from server import progression
+    await progression.send_achievement_log(session)
 
 
 async def _send_visited_hubs(session: Session) -> None:
-    # 12 booleans (one per major hub). Default everyone has visited the
-    # spawn city only.
-    bools = [_B(i == 0) for i in range(12)]
-    await send_packet(session, P.visitedHubsMsg, *bools)
+    """12 city-map districts the player has entered — server/progression.py."""
+    from server import progression
+    await progression.send_visited_hubs(session)
 
 
 async def _send_enter_sector(session: Session, av) -> None:
@@ -606,6 +557,8 @@ async def _stream_post_login(session: Session, av) -> None:
     # Finally hand the player the world.
     await _send_enter_sector(session, av)
     await _send_quest_log(session, av)
+    # bags, carried items, equipped clothes and the money display
+    await world_objects.send_inventory(session)
     logging.info("[game] streamed post-login state for oid=%d sector=%d",
                  int(av["object_id"]), int(av["sector_id"]))
 
@@ -614,21 +567,12 @@ async def _send_quest_log(session: Session, av) -> None:
     """Send each accepted quest as a ``questLogMsg``; auto-accept a starter
     quest the first time a player logs in so the quest UI has content."""
     rows = db.quests_of(int(av["object_id"]))
-    if not rows:
-        # First login: auto-accept chain-starting quests for every faction
-        # plus the daily/repeatable shared quests, so new players have a
-        # full starting log ready to turn in.
-        starters: set[int] = set()
-        for fac in ("curam", "lawford", "stimato"):
-            starters.update(quests.quest_chain_starts(fac))
-        for qid in quests.all_quest_ids():
-            q = quests.get(qid)
-            if q is None:
-                continue
-            if int(q.get("skill_required", 1)) > 1:
-                continue
-            if qid in starters or q.get("is_repeatable") or q.get("is_daily"):
-                db.accept_quest(int(av["object_id"]), qid)
+    if not rows and not quests.history(int(av["object_id"])):
+        # First login: legacy starter chains + quests marked auto_accept
+        # for the avatar's faction (server/quests.py starter_quests).
+        for qid in quests.starter_quests(int(av["faction"] or 0)):
+            db.accept_quest(int(av["object_id"]), qid)
+            objectives.init_quest_state(int(av["object_id"]), qid)   # (items handed out on next giver talk)
         rows = db.quests_of(int(av["object_id"]))
     for row in rows:
         qid = int(row["quest_id"])
@@ -667,6 +611,14 @@ async def _on_lease(session: Session, reader: ByteBufferReader, serial: int) -> 
     if av is None:
         await send_ctl(session, _CTL_GAME_LOGIN_DENIED)
         return
+    if config.FORCE_START and config.START_SECTOR:
+        # SVR_FORCE_START: put existing avatars at the override start too
+        from server.world import start_location
+        sec, pos, hdg = start_location(int(av["faction"]))
+        db.update_sector(int(av["object_id"]), sec)
+        db.update_position(int(av["object_id"]), pos[0], pos[1], pos[2], hdg)
+        av = db.get_avatar(int(avatar_oid))
+        logging.info("[game] SVR_FORCE_START: oid=%d -> sector %d at %s", int(av["object_id"]), sec, pos)
 
     session.username = username
     session.avatar_oid = int(av["object_id"])
@@ -722,6 +674,7 @@ async def _on_movement(session: Session, reader: ByteBufferReader, serial: int) 
         ObjectID(int(session.avatar_oid)),
         _F(vx), _F(vy), _F(x), _F(y), Heading(h),
     )
+    await objectives.on_position(session, session.sector_id, x, y)   # quest visit/escort steps
 
 
 @game(P.updatePlayerJumpVelocityMsg)
@@ -818,6 +771,17 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
         return
     role = getattr(npc, "role", "quest_giver")
     await _fire_objective_event(session, "talk", target_oid)
+    if role == "ambient":
+        # townsfolk (server/npc_life.py): stop, turn to the player, one line
+        from server import npc_life
+        await send_ack(session, serial)
+        await npc_life.on_activate(session, npc)
+        return
+    # quest content wins over a vendor/trainer role while the NPC has quests
+    # to offer / take back from this player (server/quests.py)
+    if role in ("vendor", "trainer") and action == P.AC_ActivateNPC and quests.npc_dialog_quests(
+            int(npc.oid), npc.quest_ids, session.avatar_oid, _quest_state_map(session.avatar_oid)):
+        role = "quest_giver"
 
     # Vendor: open the in-game vendor dialog by streaming the wares as a
     # ``placeBagItemWithItemListMsg`` answer. The client's
@@ -826,36 +790,8 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
     # serial; once it sees ``SlotID == SISpecial_VendorBag`` it pops the
     # ``VendorDialog`` for the NPC.
     if role == "vendor":
-        title = int(getattr(npc, "title_stable_id", 0) or 0)
-        wares = vendor_catalog.get_inventory(title)
-        # Remember which vendor is open so subsequent buyItemMsg packets
-        # can resolve the catalog slot back to a concrete item entry.
-        session.last_vendor_title = title
-        # Bag-item commonPart: the wares grid label + a couple of
-        # placeholder fields. Stable id falls back to the EasyBuyVendor
-        # name so the UI always renders something.
-        bag_label = title or vendor_catalog.VENDOR_BAG_LABEL_STABLE_ID
-        from client.libs.network.ProtocolDatatypes import (
-            Price as _Price, CoinPrice as _CoinPrice,
-            RequiredSkill as _ReqSkill, Stacking as _Stack, Rarity as _Rarity,
-            IsQuestRelevant as _IsQR, Binding as _Binding,
-            IsBound as _IsBound, IsLocked as _IsLocked,
-            IsPlaceHolder as _IsPH, IsNew as _IsNew, IconID as _IconID,
-        )
-        bag_common = (
-            _SID(int(bag_label)),
-            _Price(0), _CoinPrice(0), _ReqSkill(1), _Stack(1), _Rarity(3),
-            _IsQR(False), _Binding(0), _IsBound(False), _IsLocked(False),
-            _IsPH(False), _IsNew(False), _IconID(0),
-            [],  # empty ItemConditions
-        )
-        items = [quests._item_choice(it) for it in wares]
-        await send_packet(
-            session, P.placeBagItemWithItemListMsg,
-            Serial(serial), BagID(P.BI_Player), SlotID(P.SISpecial_VendorBag),
-            *bag_common,
-            items,
-        )
+        # themed stock + buy/sell rates per shop type (server/vendor_catalog.py)
+        await world_objects.open_vendor(session, serial, npc)
         return
     if role == "trainer":
         await send_ack(session, serial)
@@ -869,11 +805,15 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
         return
     qstate = _quest_state_map(session.avatar_oid)
     descs: list = []
-    for qid in npc.quest_ids:
-        st = qstate.get(int(qid), P.QS_Offered)
-        d = _quest_desc(session.avatar_oid, int(qid), int(st))
+    line = None
+    for qid, st in quests.npc_dialog_quests(int(npc.oid), npc.quest_ids, session.avatar_oid, qstate):
+        d = _quest_desc(session.avatar_oid, int(qid), int(P.QS_Offered if st is None else st))
         if d is not None:
             descs.append(d)
+            key = "offer" if st is None else ("complete" if st == P.QS_ReadyForCompletion else "progress")
+            line = line or quests.say(qid, key)
+    if line:
+        await _npc_say(session, npc, line)
     if not descs:
         await send_ack(session, serial)
         await _npc_say(session, npc,
@@ -896,87 +836,33 @@ async def _on_obj_action(session: Session, reader: ByteBufferReader, serial: int
 # ---------------------------------------------------------------------------
 
 async def _on_world_object_action(session: Session, serial: int, oid: int, action: int) -> None:
-    obj = objectives.world_object(oid)
-    if obj is None:
+    # triggers (skill gate, global lock, cooldown, stakes/payouts), loot
+    # containers (tables, cash cheques, respawn) and plain props ("use"):
+    # server/world_objects.py
+    if not await world_objects.object_action(session, serial, oid, action):
         await send_ack(session, serial)
-        return
-    kind = obj.get("kind")
-    if kind == "minigame" and action == P.AC_StartMiniGame:
-        if oid in session.extra.get("solved_triggers", set()):
-            await send_reject(session, serial, 0, "already solved")
-            return
-        mg_type = int(obj.get("minigame_type", P.MC_CodeCracker))
-        kwargs = {k: obj[k] for k in ("duration_s", "num_types", "width", "height") if k in obj}
-        if minigames.get_active(session.avatar_oid) is not None:
-            await send_reject(session, serial, 0, "minigame already running")
-            return
-        # answer the question first; the info-screen message that start()
-        # emits is not in executeObjectActionMsg's allowedAnswers.
-        await send_ack(session, serial)
-        g = await minigames.start(send_packet, session, mg_type, **kwargs)
-        if g is None:
-            await _system_chat(session, "Could not start the minigame.")
-            return
-        session.extra["active_trigger"] = int(oid)
-        await _send_world_objects(session)
-        return
-    if kind == "container" and action == P.AC_OpenLootContainer:
-        await _open_loot_container(session, serial, oid, obj)
-        return
-    # signs / props: a plain click counts as "use" for objectives
-    await send_ack(session, serial)
-    await _fire_objective_event(session, "use", oid)
 
 
 async def _open_loot_container(session: Session, serial: int, oid: int, obj: dict) -> None:
-    """Container flow (client ``LootContainerLogic``): the client shows a
-    progress dialog on click; after ``open_time`` we ack, send
-    ``openLootContainerMsg(numSlots)`` (creates BI_LootBag, fades the dialog)
-    and place one item per slot.  The window shows once every slot is filled."""
-    if db.has_looted(session.avatar_oid, oid):
-        await send_reject(session, serial, 0, "already emptied")
-        return
-    if session.extra.get("loot"):
-        await send_reject(session, serial, 0, "another container is open")
-        return
-    items = list(obj.get("loot", []))
-    if not items:
-        await send_reject(session, serial, 0, "empty")
-        return
-    session.extra["loot"] = {"oid": int(oid), "slots": {}, "pending": True}
-
-    async def _deliver() -> None:
-        # don't block this connection's dispatcher while the client's
-        # progress bar runs
-        await asyncio.sleep(float(obj.get("open_time", 2.5)))
-        if session.avatar_oid is None or session.extra.get("loot", {}).get("oid") != int(oid):
-            return
-        session.extra["loot"] = {"oid": int(oid), "slots": {i: it for i, it in enumerate(items)}}
-        await send_ack(session, serial)
-        await send_packet(session, P.openLootContainerMsg, Byte(len(items)))
-        for i, it in enumerate(items):
-            await send_packet(session, P.placeValuableItemMsg, Serial(0), BagID(P.BI_LootBag), SlotID(i), *_valuable_fields(it))
-
-    asyncio.create_task(_deliver())
+    await world_objects.open_container(session, serial, oid, obj)
 
 
 async def _finish_loot(session: Session) -> None:
-    loot = session.extra.pop("loot", None)
-    if not loot or loot.get("pending"):
-        return
-    if not loot["slots"]:
-        db.mark_looted(session.avatar_oid, loot["oid"])
-        await _fire_objective_event(session, "loot", loot["oid"])
-        await _send_world_objects(session)
+    # marks emptied / keeps leftovers, fires objectives.on_loot
+    await world_objects.finish_loot(session)
 
 
 async def _on_minigame_finished(_send_packet, session: Session, game, result: int) -> None:
-    oid = session.extra.pop("active_trigger", None)
+    # releases the trigger lock, persists "solved", pays out (world_objects)
+    oid = await world_objects.on_minigame_finished(session, game, result)
+    mg_type = getattr(game, "game_type", None)
     if oid is None:
+        if result == P.GR_Victory:
+            await objectives.on_minigame_won(session, mg_type)
         return
     if result == P.GR_Victory:
         session.extra.setdefault("solved_triggers", set()).add(int(oid))
-        await _fire_objective_event(session, "solve", int(oid))
+        await objectives.on_minigame_solved(session, int(oid), mg_type)
     await _send_world_objects(session)
 
 
@@ -1291,84 +1177,9 @@ async def _on_remove_friend(session: Session, reader: ByteBufferReader, serial: 
 
 
 # ---------------------------------------------------------------------------
-# Groups
+# Crews (groups) and gangs: implemented in server/social.py / server/agreements.py, registered
+# by server/social_hooks.install() (called from start()).
 # ---------------------------------------------------------------------------
-
-@game(P.invitePlayerToGroupMsg)
-async def _on_invite_group(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    # Without group state we just confirm a one-person group.
-    if session.avatar_oid is not None:
-        await send_packet(session, P.groupDescriptionMsg,
-                          Serial(serial), [ObjectID(session.avatar_oid)])
-
-
-@game(P.leaveGroupMsg)
-async def _on_leave_group(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    await send_packet(session, P.groupDescriptionMsg, Serial(serial), [])
-
-
-@game(P.kickPlayerFromGroupMsg)
-async def _on_kick_group(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    await send_packet(session, P.groupDescriptionMsg,
-                      Serial(serial),
-                      [ObjectID(session.avatar_oid)] if session.avatar_oid else [])
-
-
-# ---------------------------------------------------------------------------
-# Gangs
-# ---------------------------------------------------------------------------
-
-@game(P.createGangMsg)
-async def _on_create_gang(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    name = _S.fromDatagram(reader).value
-    if session.avatar_oid is None:
-        await send_reject(session, serial, 0, "no avatar"); return
-    gang_id = db.create_gang(name, session.avatar_oid)
-    if gang_id is None:
-        await send_reject(session, serial, 0, "gang name taken"); return
-    await send_ack(session, serial)
-    members = [ObjectID(o) for o in db.gang_members(gang_id)]
-    await send_packet(session, P.gangDescriptionMsg, Serial(serial), String(name), members)
-
-
-@game(P.invitePlayerToGangMsg)
-async def _on_invite_gang(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    other_oid = int(_O.fromDatagram(reader).getID())
-    if session.avatar_oid is None:
-        return
-    g = db.gang_for(session.avatar_oid)
-    if g is None:
-        await send_reject(session, serial, 0, "no gang"); return
-    db.gang_add(int(g["gang_id"]), other_oid)
-    members = [ObjectID(o) for o in db.gang_members(int(g["gang_id"]))]
-    await send_packet(session, P.gangDescriptionMsg,
-                      Serial(serial), String(g["name"]), members)
-
-
-@game(P.leaveGangMsg)
-async def _on_leave_gang(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    if session.avatar_oid is None:
-        return
-    g = db.gang_for(session.avatar_oid)
-    if g is not None:
-        db.gang_remove(int(g["gang_id"]), session.avatar_oid)
-    await send_packet(session, P.gangDescriptionMsg, Serial(serial), String(""), [])
-
-
-@game(P.kickPlayerFromGangMsg)
-async def _on_kick_gang(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    other_oid = int(_O.fromDatagram(reader).getID())
-    if session.avatar_oid is None:
-        return
-    g = db.gang_for(session.avatar_oid)
-    if g is None:
-        return
-    db.gang_remove(int(g["gang_id"]), other_oid)
-    members = [ObjectID(o) for o in db.gang_members(int(g["gang_id"]))]
-    await send_packet(session, P.gangDescriptionMsg,
-                      Serial(serial), String(g["name"]), members)
 
 
 # ---------------------------------------------------------------------------
@@ -1397,27 +1208,13 @@ async def _on_move_item(session: Session, reader: ByteBufferReader, serial: int)
 
 @game(P.takeLootMsg)
 async def _on_take_loot(session: Session, reader: ByteBufferReader, serial: int) -> None:
+    # items go to the first free bag slot; cash cheques answer with
+    # chequeNotificationMsg (server/world_objects.py)
     slot = int(SlotID.fromDatagram(reader))
-    loot = session.extra.get("loot")
-    if not loot or loot.get("pending") or slot not in loot["slots"] or session.avatar_oid is None:
+    if session.avatar_oid is None:
         await send_reject(session, serial, 0, "nothing there")
         return
-    free_slot = db.first_empty_slot(session.avatar_oid, bag_id=P.BI_MainBag)
-    if free_slot is None:
-        await send_reject(session, serial, 0, "bag full")
-        await _system_chat(session, "Your bag is full.")
-        return
-    it = loot["slots"].pop(slot)
-    db.add_item(session.avatar_oid, bag_id=P.BI_MainBag, slot_id=free_slot,
-                item_type=int(it.get("item_type", P.IT_VALUABLE)), stable_id=int(it.get("stable_id", 0)),
-                icon_id=int(it.get("icon_id", 0)), rarity=int(it.get("rarity", 3)),
-                price=int(it.get("price", 0)), is_new=True)
-    # the answer itself places the item; the client removes the loot slot
-    # (ItemFactory.handleTakeLootAnswers) and re-dispatches the placement.
-    await send_packet(session, P.placeValuableItemMsg, Serial(serial), BagID(P.BI_MainBag), SlotID(free_slot),
-                      *_valuable_fields(it))
-    if not loot["slots"]:
-        await _finish_loot(session)
+    await world_objects.take_loot(session, serial, slot)
 
 
 @game(P.closeLootWindowMsg)
@@ -1428,71 +1225,13 @@ async def _on_close_loot(session: Session, reader: ByteBufferReader, serial: int
 
 @game(P.buyItemMsg)
 async def _on_buy(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    """Buy a single item from the currently open vendor bag.
-
-    Wire format: ``buyItemMsg`` body = ``[SlotID]`` — the slot inside the
-    vendor bag that the player clicked. We resolve it back to the catalog
-    entry by remembering which NPC opened the dialog (the most recent
-    vendor click goes through ``_on_obj_action`` above and stashes the
-    title on ``session.last_vendor_title``).
-
-    On success: deduct the price, append the item to the player's first
-    free slot in BI_MainBag, send ``placeValuableItemMsg`` so the bag UI
-    updates, then ``accountStateMsg`` so the cash counter ticks down.
-    """
+    """Buy the item at ``SlotID`` of the open vendor rack (world_objects.buy:
+    price check incl. the shop's buy rate, bag space, persistence, the
+    placement answers the question, money via chequeNotificationMsg)."""
     slot = int(SlotID.fromDatagram(reader))
     if session.avatar_oid is None:
         await send_reject(session, serial, 0, "no avatar"); return
-    title = int(getattr(session, "last_vendor_title", 0) or 0)
-    item = vendor_catalog.item_at_slot(title, slot)
-    if item is None:
-        await send_reject(session, serial, 0, "no such item")
-        return
-    price = int(item.get("price", 0))
-    cash = db.adjust_cash(session.avatar_oid, 0)
-    if cash < price:
-        await send_reject(session, serial, 0, "not enough cash")
-        await _system_chat(session, "You can't afford that.")
-        return
-    free_slot = db.first_empty_slot(session.avatar_oid, P.BI_MainBag)
-    if free_slot is None:
-        await send_reject(session, serial, 0, "bag full")
-        await _system_chat(session, "Your bag is full.")
-        return
-    new_cash = db.adjust_cash(session.avatar_oid, -price)
-    db.add_item(
-        session.avatar_oid,
-        bag_id=P.BI_MainBag, slot_id=free_slot,
-        item_type=int(item.get("item_type", P.IT_VALUABLE)),
-        stable_id=int(item.get("stable_id", 0)),
-        icon_id=int(item.get("icon_id", 0)),
-        rarity=int(item.get("rarity", 3)),
-        price=price,
-        is_new=True,
-    )
-    # Mirror the new item to the client. placeValuableItemMsg body =
-    # ``_placeItemHeader + _itemCommonPart`` (no specific suffix for
-    # IT_VALUABLE).
-    from client.libs.network.ProtocolDatatypes import (
-        Price as _Price, CoinPrice as _CoinPrice,
-        RequiredSkill as _ReqSkill, Stacking as _Stack, Rarity as _Rarity,
-        IsQuestRelevant as _IsQR, Binding as _Binding,
-        IsBound as _IsBound, IsLocked as _IsLocked,
-        IsPlaceHolder as _IsPH, IsNew as _IsNew, IconID as _IconID,
-    )
-    await send_packet(
-        session, P.placeValuableItemMsg,
-        Serial(serial), BagID(P.BI_MainBag), SlotID(free_slot),
-        _SID(int(item.get("stable_id", 0))),
-        _Price(price), _CoinPrice(0), _ReqSkill(1), _Stack(1),
-        _Rarity(int(item.get("rarity", 3))),
-        _IsQR(False), _Binding(0), _IsBound(False), _IsLocked(False),
-        _IsPH(False), _IsNew(True), _IconID(int(item.get("icon_id", 0))),
-        [],
-    )
-    sub = db.account_subscription(session.username or "")
-    await send_packet(session, P.accountStateMsg,
-                      Long(int(new_cash)), Byte(int(sub)), Byte(0), Byte(0))
+    await world_objects.buy(session, serial, slot)
 
 
 @game(P.sellItemMsg)
@@ -1500,36 +1239,24 @@ async def _on_sell(session: Session, reader: ByteBufferReader, serial: int) -> N
     bag = int(BagID.fromDatagram(reader))
     slot = int(SlotID.fromDatagram(reader))
     if session.avatar_oid is None:
-        await send_reject(session, serial, 0, "no avatar"); return
-    row = db.item_at(session.avatar_oid, bag, slot)
-    if row is None:
-        await send_reject(session, serial, 0, "no item"); return
-    price = int(row["price"]) or 1
-    db.remove_item(session.avatar_oid, bag, slot)
-    new_cash = db.adjust_cash(session.avatar_oid, price)
-    # Slot is now empty.
-    await send_packet(session, P.placeNoneItemMsg,
-                      Serial(serial), BagID(bag), SlotID(slot))
-    sub = db.account_subscription(session.username or "")
-    await send_packet(session, P.accountStateMsg,
-                      Long(int(new_cash)), Byte(int(sub)), Byte(0), Byte(0))
+        return
+    await world_objects.sell(session, bag, slot)
 
 
 @game(P.closeVendorMsg)
 async def _on_close_vendor(session: Session, reader: ByteBufferReader, serial: int) -> None:
+    world_objects.close_vendor(session)
     await send_packet(session, P.abortVendorMsg, Serial(serial))
 
 
-@game(P.initiateTradeMsg)
-async def _on_initiate_trade(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    await _system_chat(session, "Player-to-player trading isn't open yet.")
+# initiateTradeMsg: server/agreements.py (see social_hooks.install)
 
 
 @game(P.beginEasyBuyMsg)
 async def _on_easy_buy(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    await send_packet(session, P.abortVendorMsg, Serial(serial))
-    await _system_chat(session, "Easy-buy vendor isn't stocked yet.")
+    if session.avatar_oid is None:
+        await send_reject(session, serial, 0, "no avatar"); return
+    await world_objects.open_easy_buy(session, serial)
 
 
 @game(P.useToolbagItemMsg)
@@ -1550,15 +1277,29 @@ async def _on_quest_accepted(session: Session, reader: ByteBufferReader, serial:
     qid = int(QuestID.fromDatagram(reader))
     if session.avatar_oid is None or quests.get(qid) is None:
         await send_reject(session, serial, 0, "unknown quest"); return
+    if qid not in _quest_state_map(session.avatar_oid) and not quests.can_offer(session.avatar_oid, qid):
+        await send_reject(session, serial, 0, "quest not available"); return
     db.accept_quest(session.avatar_oid, qid)
     await send_ack(session, serial)
-    # Objective-less quests advance straight to ReadyForCompletion; quests
-    # with objectives start InProgress and are driven by _fire_objective_event.
+    await _quest_started(session, qid)
+
+
+async def _quest_started(session: Session, qid: int) -> None:
+    """Common tail of accept / chained auto-accept: hand out accept_items,
+    pre-count collect rows, send the log entry, refresh markers, and let
+    already-satisfied steps (e.g. accepted inside the target sector) fire."""
+    out = objectives.init_quest_state(session.avatar_oid, qid)
+    objectives.invalidate_position_cache(session)
     desc = _quest_desc(session.avatar_oid, qid)
-    await send_packet(session, P.questLogMsg, [desc])
+    if desc is not None:
+        await send_packet(session, P.questLogMsg, [desc])
+    await objectives.push(session, out)
+    giver = quests.giver_of(qid)
+    line = quests.say(qid, "accept")
+    if line and giver and world_npcs.get(giver) is not None:
+        await _npc_say(session, world_npcs.get(giver), line)
     await _refresh_npc_categories(session)
     await _send_world_objects(session)
-    # a step may already be satisfied (e.g. accepted inside the target sector)
     await _fire_objective_event(session, "enter_sector", session.sector_id)
 
 
@@ -1566,70 +1307,153 @@ async def _on_quest_accepted(session: Session, reader: ByteBufferReader, serial:
 async def _on_quest_cancel(session: Session, reader: ByteBufferReader, serial: int) -> None:
     qid = int(QuestID.fromDatagram(reader))
     if session.avatar_oid is not None:
-        db.cancel_quest(session.avatar_oid, qid)
+        if db.cancel_quest(session.avatar_oid, qid):
+            for sid, bag, slot in objectives.take_on_completion(session.avatar_oid, qid) if quests.accept_items(qid) else []:
+                await _send_safe(session, P.placeNoneItemMsg, Serial(0), BagID(bag), SlotID(slot))
+        objectives.invalidate_position_cache(session)
     await send_ack(session, serial)
     await send_packet(session, P.questFinishedMsg, QuestID(qid), _B(False))
     await _refresh_npc_categories(session)
+
+
+def _quest_give_item(avatar_oid: int, it: dict) -> int | None:
+    slot = db.first_empty_slot(avatar_oid, bag_id=P.BI_MainBag)
+    if slot is None:
+        return None
+    db.add_item(avatar_oid, bag_id=P.BI_MainBag, slot_id=slot,
+                item_type=int(it.get("item_type", 5)),
+                stable_id=int(it.get("stable_id", 0)),
+                icon_id=int(it.get("icon_id", 0)),
+                rarity=int(it.get("rarity", 3)),
+                price=int(it.get("price", 0)),
+                quest_relevant=bool(it.get("quest_relevant", False)),
+                is_new=True)
+    return slot
+
+
+async def _quest_give_item_live(session: Session, it: dict) -> bool:
+    """objectives IO: put an item into the player's bags and mirror it
+    (server/world_objects.give_item knows bag capacity + every item type)."""
+    give = getattr(world_objects, "give_item", None)
+    if give is not None:
+        if await give(session, dict(it)) is not None:
+            return True
+        await _system_chat(session, "Your bag is full.")
+        return False
+    slot = _quest_give_item(session.avatar_oid, it)
+    if slot is None:
+        await _system_chat(session, "Your bag is full.")
+        return False
+    if int(it.get("item_type", P.IT_VALUABLE)) == P.IT_VALUABLE:
+        await _send_safe(session, P.placeValuableItemMsg, Serial(0), BagID(P.BI_MainBag), SlotID(slot),
+                         *_valuable_fields(it))
+    return True
+
+
+async def _quest_npc_say(session: Session, npc_oid: int, text: str) -> None:
+    npc = world_npcs.get(int(npc_oid))
+    if npc is not None:
+        await _npc_say(session, npc, text)
+
+
+async def _quest_remove_item(session: Session, bag: int, slot: int) -> None:
+    await _send_safe(session, P.placeNoneItemMsg, Serial(0), BagID(int(bag)), SlotID(int(slot)))
+
+
+async def _quest_refresh(session: Session) -> None:
+    objectives.invalidate_position_cache(session)
+    await _refresh_npc_categories(session)
+    await _send_world_objects(session)
+
+
+objectives.bind(send_packet=send_packet, npc_say=_quest_npc_say, chat=_system_chat,
+                refresh=_quest_refresh, give_item=_quest_give_item_live, remove_item=_quest_remove_item)
+
+
+@slash_command("quest")
+async def _slash_quest(session: Session, args: list[str]) -> None:
+    """`/quest` list log · `/quest step <id>` finish next step · `/quest accept <id>`
+    · `/quest reset` (debug: clears log + completion history)."""
+    if session.avatar_oid is None:
+        return
+    sub = args[0].lower() if args else "list"
+    if sub == "list":
+        for line in objectives.describe(session.avatar_oid) or ["(no accepted quests)"]:
+            await _system_chat(session, "[quest] " + line)
+    elif sub == "step" and len(args) > 1 and args[1].isdigit():
+        await objectives.push(session, objectives.force_step(session.avatar_oid, int(args[1])))
+    elif sub == "accept" and len(args) > 1 and args[1].isdigit() and quests.get(int(args[1])):
+        db.accept_quest(session.avatar_oid, int(args[1]))
+        await _quest_started(session, int(args[1]))
+    elif sub == "reset":
+        for row in db.quests_of(session.avatar_oid):
+            db.cancel_quest(session.avatar_oid, int(row["quest_id"]))
+            await send_packet(session, P.questFinishedMsg, QuestID(int(row["quest_id"])), _B(False))
+        quests._hconn().execute("DELETE FROM quest_history WHERE avatar_oid=?", (int(session.avatar_oid),))
+        await _quest_refresh(session)
+        await _system_chat(session, "[quest] log and history cleared")
+    else:
+        await _system_chat(session, "[quest] usage: /quest [list|step <id>|accept <id>|reset]")
 
 
 @game(P.questCompletionMsg)
 async def _on_quest_complete(session: Session, reader: ByteBufferReader, serial: int) -> None:
     qid = int(QuestID.fromDatagram(reader))
     chosen_reward_sid = int(_SID.fromDatagram(reader))
-    _O.fromDatagram(reader)  # NPC oid
+    npc_oid = int(_O.fromDatagram(reader))
     qd = quests.get(qid)
     if session.avatar_oid is None or qd is None:
         await send_reject(session, serial, 0, "unknown quest"); return
     if _quest_state_map(session.avatar_oid).get(qid) != P.QS_ReadyForCompletion:
         await send_reject(session, serial, 0, "quest objectives not finished"); return
+    turn_in = quests.turn_in_of(qid)
+    if turn_in is not None and npc_oid and npc_oid != turn_in:
+        await send_reject(session, serial, 0, "return this quest to someone else"); return
+    await send_ack(session, serial)
+
+    # Collected / delivered quest items leave the bag.
+    for sid, bag, slot in objectives.take_on_completion(session.avatar_oid, qid):
+        await _send_safe(session, P.placeNoneItemMsg, Serial(0), BagID(bag), SlotID(slot))
 
     # Cash reward.
     cash_delta = quests.cash_reward(qid)
     new_cash = db.adjust_cash(session.avatar_oid, cash_delta) if cash_delta else 0
 
-    # Fixed reward items.
-    for it in quests.reward_items(qid):
-        slot = db.first_empty_slot(session.avatar_oid, bag_id=1)
-        if slot is None:
+    # Fixed reward items + the chosen one.
+    gifts = list(quests.reward_items(qid))
+    gifts += [it for it in quests.choice_rewards(qid) if int(it.get("stable_id", 0)) == chosen_reward_sid][:1]
+    for it in gifts:
+        if not await _quest_give_item_live(session, it):
             break
-        db.add_item(session.avatar_oid, bag_id=1, slot_id=slot,
-                    item_type=int(it.get("item_type", 5)),
-                    stable_id=int(it.get("stable_id", 0)),
-                    icon_id=int(it.get("icon_id", 0)),
-                    rarity=int(it.get("rarity", 3)),
-                    price=int(it.get("price", 0)),
-                    is_new=True)
-
-    # One-of choice reward.
-    for it in quests.choice_rewards(qid):
-        if int(it.get("stable_id", 0)) != chosen_reward_sid:
-            continue
-        slot = db.first_empty_slot(session.avatar_oid, bag_id=1)
-        if slot is not None:
-            db.add_item(session.avatar_oid, bag_id=1, slot_id=slot,
-                        item_type=int(it.get("item_type", 5)),
-                        stable_id=int(it.get("stable_id", 0)),
-                        icon_id=int(it.get("icon_id", 0)),
-                        rarity=int(it.get("rarity", 3)),
-                        price=int(it.get("price", 0)),
-                        is_new=True)
-        break
 
     db.cancel_quest(session.avatar_oid, qid)
-    await send_ack(session, serial)
+    quests.record_completion(session.avatar_oid, qid)
+    # Skill XP / reputation / achievements: server/progression.py reads
+    # quests.skill_points_reward / reputation_rewards on "quest_completed".
+    try:
+        from server import progression
+        await progression.on_event(session, "quest_completed", quest_id=qid)
+    except Exception:
+        logging.exception("[quests] progression quest_completed failed")
     await send_packet(session, P.questFinishedMsg, QuestID(qid), _B(True))
+    line = quests.say(qid, "complete")
+    tnpc = world_npcs.get(npc_oid) if npc_oid else None
+    if line and tnpc is not None:
+        await _npc_say(session, tnpc, line)
     # Auto-accept the chained follow-up quest, if any.
     nxt = quests.next_quest(qid)
     if nxt is not None and quests.get(nxt) is not None:
         db.accept_quest(session.avatar_oid, nxt)
-        ndesc = _quest_desc(session.avatar_oid, nxt)
-        if ndesc is not None:
-            await send_packet(session, P.questLogMsg, [ndesc])
+        await _quest_started(session, nxt)
     await _refresh_npc_categories(session)
     if cash_delta:
         sub = db.account_subscription(session.username or "")
         await send_packet(session, P.accountStateMsg,
                           Long(int(new_cash)), Byte(int(sub)), Byte(0), Byte(0))
+    try:
+        await objectives.on_event(session, "quest_completed", qid)
+    except Exception:
+        logging.exception("[quests] quest_completed event failed")
 
 
 @game(P.requestTrackedQuestMsg)
@@ -1654,18 +1478,7 @@ async def _on_reject_dialog(session: Session, reader: ByteBufferReader, serial: 
 # Title / tutorial / personal misc
 # ---------------------------------------------------------------------------
 
-@game(P.chooseTitleMsg)
-async def _on_choose_title(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    title_id = int(_SID.fromDatagram(reader))
-    if session.avatar_oid is not None:
-        db.update_title(session.avatar_oid, title_id)
-        # Re-stream stats to every peer in the sector so the new title
-        # shows up over their head.
-        av = db.get_avatar(session.avatar_oid)
-        if av is not None:
-            for peer in _sector_peers(session.sector_id, exclude_oid=session.avatar_oid):
-                await _send_player_stats(peer, av)
-    await send_ack(session, serial)
+# chooseTitleMsg: server/social.py (see social_hooks.install)
 
 
 @game(P.clientFinishedTutorialMsg)
@@ -1676,90 +1489,9 @@ async def _on_finished_tutorial(session: Session, reader: ByteBufferReader, seri
 
 
 # ---------------------------------------------------------------------------
-# Stars / hearts / challenges
+# Stars / hearts / duels / agreements / looking-for-players: implemented in server/social.py / server/agreements.py, registered
+# by server/social_hooks.install() (called from start()).
 # ---------------------------------------------------------------------------
-
-@game(P.giveStarMsg)
-async def _on_give_star(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    target_oid = int(_O.fromDatagram(reader).getID())
-    target = ONLINE.get(target_oid)
-    if target is not None:
-        await send_packet(
-            target, P.updateCoolnessPointsMsg,
-            Int(1), ProgressInt(0, 100),
-            ObjectID(session.avatar_oid or 0),
-        )
-    # Acknowledge to sender so the local UI can dismiss its waiting state.
-    await send_ack(session, serial)
-
-
-@game(P.revokeStarMsg)
-async def _on_revoke_star(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    await send_ack(session, serial)
-
-
-@game(P.giveHeartMsg)
-async def _on_give_heart(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    await send_ack(session, serial)
-
-
-@game(P.challengeMsg)
-async def _on_challenge(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _O.fromDatagram(reader)
-    await send_reject(session, serial, 0, "duels disabled")
-
-
-@game(P.cancelAgreementMsg)
-async def _on_cancel_agreement(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    await send_packet(session, P.cancelAgreementNotificationMsg)
-
-
-@game(P.acceptAgreementMsg)
-async def _on_accept_agreement(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    await send_ack(session, serial)
-
-
-# ---------------------------------------------------------------------------
-# Looking for players
-# ---------------------------------------------------------------------------
-
-@game(P.lookingForPlayersMsg)
-async def _on_lfp(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _Byte.fromDatagram(reader); _SID.fromDatagram(reader); _S.fromDatagram(reader)
-    # Reply with currently-online players (excluding self).
-    players = []
-    for oid, sess in ONLINE.items():
-        if oid == session.avatar_oid:
-            continue
-        av = db.get_avatar(oid)
-        if av is None:
-            continue
-        players.append((
-            ObjectID(oid), String(av["name"]), Byte(int(av["skill_level"])),
-            String(""),
-        ))
-    await send_packet(session, P.playersFoundMsg, Serial(serial), players)
-
-
-@game(P.whoIsLookingMsg)
-async def _on_who_looking(session: Session, reader: ByteBufferReader, serial: int) -> None:
-    _Byte.fromDatagram(reader)
-    players = []
-    for oid, sess in ONLINE.items():
-        if oid == session.avatar_oid:
-            continue
-        av = db.get_avatar(oid)
-        if av is None:
-            continue
-        players.append((
-            ObjectID(oid), String(av["name"]),
-            Byte(int(av["skill_level"])),
-            StableID(int(av["faction"])),
-            String(""),
-        ))
-    await send_packet(session, P.playersLookingMsg, Serial(serial), players)
 
 
 # ---------------------------------------------------------------------------
@@ -1940,6 +1672,11 @@ async def _handle_client(reader: asyncio.StreamReader, writer: asyncio.StreamWri
         logging.exception("[game] handler crashed for %s", peer)
     finally:
         if session.avatar_oid is not None:
+            try:   # release trades/duels/crew/invites (server/social_hooks.py)
+                from server import social_hooks
+                await social_hooks.on_disconnect(session)
+            except Exception:
+                logging.debug("[game] social disconnect hook failed", exc_info=True)
             g = minigames.ACTIVE_GAMES.pop(session.avatar_oid, None)
             if g is not None and g.timer_task is not None:
                 g.timer_task.cancel()
@@ -1977,7 +1714,18 @@ async def start() -> asyncio.base_events.Server:
     world_npcs.load_scene_metadata()
     quests.load_quests()
     objectives.load_world_objects()
+    world_objects.ensure_schema()
+    world_objects.load()
+    world_objects.bind(chat=_system_chat, sector_sessions=lambda sid: list(_sector_set(sid)),
+                       online=lambda: list(ONLINE.values()))
+    asyncio.get_running_loop().create_task(world_objects.ticker())
     minigames.on_finished = _on_minigame_finished
+    # ambient NPC life: pedestrians, idle emotes, barks (server/npc_life.py)
+    from server import npc_life
+    npc_life.start(lambda: SECTORS)
+    # social / PvP / progression handlers + event hooks (server/social_hooks.py)
+    from server import social_hooks
+    social_hooks.install()
     srv = await asyncio.start_server(
         _handle_client,
         config.GAME_HOST,

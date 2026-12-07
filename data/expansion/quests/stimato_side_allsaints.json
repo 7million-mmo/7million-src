@@ -1,0 +1,582 @@
+{
+ "_comment": "Stimato side quests in All Saints, Hoffa and Deco Heights: Crashing The Procession, Big Vito, Jazz Palumberi. Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "Stimato",
+ "quests": [
+  {
+   "quest_id": 2131026,
+   "stable_id": 25869,
+   "_title": "Holy Order",
+   "hub": "Stimato",
+   "giver": 62300038,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 5,
+   "objectives": [
+    {
+     "flag": 25965,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1674.4,
+       "y": -274.5,
+       "radius": 8.0,
+       "hint": "outside the door of All Saints Cathedral"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131027,
+   "stable_id": 25878,
+   "_title": "Crashing The Procession - Part I",
+   "chain": "stimato_procession",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300046,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 26876,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300047
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1773.0,
+       "y": -478.9,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 26878,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1745.6,
+       "y": -508.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 26879,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1800.3,
+       "y": -473.4,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 26880,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "talk",
+       "npc": 62300047
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 26878,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 26879,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 26880,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2131029
+  },
+  {
+   "quest_id": 2131028,
+   "stable_id": 25879,
+   "_title": "The Long Walk",
+   "hub": "Stimato",
+   "giver": 62300039,
+   "prerequisites": [
+    2130015
+   ],
+   "skill_required": 5,
+   "objectives": [
+    {
+     "flag": 26370,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62300040
+      }
+     ]
+    }
+   ],
+   "cash_reward": 687,
+   "skill_points_reward": 150,
+   "reputation_rewards": [
+    [
+     979,
+     20
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131029,
+   "stable_id": 25880,
+   "_title": "Crashing The Procession - Part II",
+   "chain": "stimato_procession",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300046,
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 26372,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1605.0,
+       "y": -555.6,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26373,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1625.1,
+       "y": -604.8,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26374,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1559.4,
+       "y": -561.0,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2131030
+  },
+  {
+   "quest_id": 2131030,
+   "stable_id": 25881,
+   "_title": "Crashing The Procession - Part III",
+   "chain": "stimato_procession",
+   "chain_step": 3,
+   "hub": "Stimato",
+   "giver": 62300046,
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1647.0,
+       "y": -592.1,
+       "radius": 8.0,
+       "give": {
+        "stable_id": 26126,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 26126,
+       "npc": 62300046
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2131031
+  },
+  {
+   "quest_id": 2131031,
+   "stable_id": 25882,
+   "_title": "Crashing The Procession - Part IV",
+   "chain": "stimato_procession",
+   "chain_step": 4,
+   "hub": "Stimato",
+   "giver": 62300046,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 26375,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1537.5,
+       "y": 33.9,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26376,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1630.6,
+       "y": -50.0,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26377,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1692.6,
+       "y": -197.9,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26378,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1780.3,
+       "y": -278.2,
+       "radius": 8.0
+      }
+     ]
+    },
+    {
+     "flag": 26379,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1699.9,
+       "y": -493.5,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2131032
+  },
+  {
+   "quest_id": 2131032,
+   "stable_id": 25883,
+   "_title": "Crashing The Procession - Part V",
+   "chain": "stimato_procession",
+   "chain_step": 5,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300046,
+   "turn_in": 62300071,
+   "skill_required": 7,
+   "cash_reward": 379,
+   "skill_points_reward": 70,
+   "reputation_rewards": [
+    [
+     979,
+     13
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131033,
+   "stable_id": 25888,
+   "_title": "The Whole Lot",
+   "chain": "stimato_vito",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300035,
+   "turn_in": 62300036,
+   "prerequisites": [
+    2130027
+   ],
+   "skill_required": 7,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1515.6,
+       "y": -657.8,
+       "radius": 8.0,
+       "hint": "outside the door of House Of Deco"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2131034
+  },
+  {
+   "quest_id": 2131034,
+   "stable_id": 27964,
+   "_title": "Back To Vito",
+   "chain": "stimato_vito",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300036,
+   "turn_in": 62300035,
+   "skill_required": 7,
+   "cash_reward": 379,
+   "skill_points_reward": 70,
+   "reputation_rewards": [
+    [
+     979,
+     13
+    ]
+   ],
+   "next_quest_id": 2131035
+  },
+  {
+   "quest_id": 2131035,
+   "stable_id": 25889,
+   "_title": "The Debt Collector",
+   "chain": "stimato_vito",
+   "chain_step": 3,
+   "hub": "Stimato",
+   "giver": 62300035,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 25962,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1712.7,
+       "y": -376.7,
+       "radius": 8.0,
+       "hint": "outside the door of All Slots"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ]
+  },
+  {
+   "quest_id": 2131037,
+   "stable_id": 25893,
+   "_title": "Home Advantage",
+   "chain": "stimato_jazz",
+   "chain_step": 1,
+   "hub": "Stimato",
+   "giver": 62300044,
+   "prerequisites": [
+    2130022
+   ],
+   "skill_required": 6,
+   "objectives": [
+    {
+     "flag": 25967,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1566.7,
+       "y": 123.3,
+       "radius": 8.0,
+       "hint": "outside the door of Arena Basement"
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1639.7,
+       "y": 150.7,
+       "radius": 8.0
+      },
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1734.6,
+       "y": 119.7,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "skill_points_reward": 180,
+   "reputation_rewards": [
+    [
+     979,
+     23
+    ]
+   ],
+   "next_quest_id": 2131038
+  },
+  {
+   "quest_id": 2131038,
+   "stable_id": 25895,
+   "_title": "Vito's Little Book Of Debtors",
+   "chain": "stimato_jazz",
+   "chain_step": 2,
+   "hub": "Stimato",
+   "giver": 62300044,
+   "skill_required": 7,
+   "objectives": [
+    {
+     "flag": 25968,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100133,
+       "x": 1583.1,
+       "y": -57.3,
+       "radius": 8.0,
+       "hint": "outside the door of Bigga Bets",
+       "give": {
+        "stable_id": 23118,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 23118,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 1137,
+   "skill_points_reward": 210,
+   "reputation_rewards": [
+    [
+     979,
+     26
+    ]
+   ],
+   "next_quest_id": 2131039
+  }
+ ]
+}

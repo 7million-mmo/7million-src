@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_diner_lc' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_diner/door_leaf_2p4x5.ini' 165.390000 -1912.410000 0.000000 180.000000 {'objectID': 775783, 'textId': 11014, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'frame_target_diner_lc' '' StaticModel 'data/models/world/indoor/kit_lawford_diner/doorframe_2p4x5.ini' 165.390000 -1912.410000 0.000000 180.000000 {}
+Entity <env> 'sign_target_diner_lc' '' StaticModel 'data/models/world/indoor/kit_lawford_diner/sign_neon_4x1.ini' 165.390000 -1912.310000 5.600000 180.000000 {}
+Entity <env> 'dress_target_diner_lc_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 168.390000 -1911.210000 0.000000 0.000000 {}
+Entity <env> 'dress_target_diner_lc_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 162.390000 -1911.210000 0.000000 0.000000 {}

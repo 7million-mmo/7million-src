@@ -1,0 +1,41 @@
+{
+ "scene": "hub_dockside",
+ "sector_id": 100322,
+ "style": "green",
+ "chunks": 110,
+ "tris_total": 230280,
+ "tris_per_chunk_avg": 2093,
+ "tris_per_chunk_max": 8403,
+ "max_chunk": "7ffd8007",
+ "collision_polys": 3555,
+ "buildings": 96,
+ "building_fails": 0,
+ "doors": 0,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.0,
+ "props_baked": 365,
+ "lights": 141,
+ "gates": [
+  {
+   "name": "gate_Curam_1",
+   "to_scene": "Curam",
+   "oid": 92322011,
+   "x": 80.0,
+   "y": 577.0,
+   "h": 180.0
+  }
+ ],
+ "barriers": 22,
+ "spawn": {
+  "pos": [
+   215.0,
+   781.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 5,
+ "stalls": 0,
+ "build_seconds": 11.2
+}

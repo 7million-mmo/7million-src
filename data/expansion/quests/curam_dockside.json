@@ -1,0 +1,1455 @@
+{
+ "_comment": "Captain Booty's Pirate Camp at Dockside (open to every faction) + the Outskirts/Market recruiters.",
+ "faction": "curam",
+ "hub": "hub_dockside",
+ "quests": [
+  {
+   "quest_id": 2110301,
+   "stable_id": 54444,
+   "_title": "Pirate Open-Day (1)",
+   "hub": "Curam",
+   "chain": "pirates_dockside",
+   "chain_step": 1,
+   "giver": 62100005,
+   "turn_in": 62100513,
+   "next_quest_id": 2110304,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100322
+      },
+      {
+       "type": "talk",
+       "npc": 62100513
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     54329,
+     10
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110302,
+   "stable_id": 54451,
+   "_title": "Pirates Wanted! (2)",
+   "hub": "Curam",
+   "chain": "pirates_dockside",
+   "chain_step": 1,
+   "giver": 62100066,
+   "turn_in": 62100514,
+   "next_quest_id": 2110303,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100322
+      },
+      {
+       "type": "talk",
+       "npc": 62100514
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     54329,
+     10
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110303,
+   "stable_id": 54446,
+   "_title": "Humvees Ahoy!",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 2,
+   "giver": 62100514,
+   "turn_in": 62100501,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100501
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110304,
+   "stable_id": 54447,
+   "_title": "Speedboats Ahoy!",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 2,
+   "giver": 62100513,
+   "turn_in": 62100501,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100501
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110305,
+   "stable_id": 54448,
+   "_title": "Walkers Ahoy!",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 2,
+   "giver": 62100512,
+   "turn_in": 62100501,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100501
+      }
+     ]
+    }
+   ],
+   "cash_reward": 100,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 15
+  },
+  {
+   "quest_id": 2110306,
+   "stable_id": 54436,
+   "_title": "Pieces-Of-Eight",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 3,
+   "giver": 62100501,
+   "next_quest_id": 2110315,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -198.0,
+       "y": 696.4,
+       "radius": 5.0,
+       "hint": "treasure chest 1",
+       "give": {
+        "stable_id": 54304,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 22.4,
+       "y": 693.7,
+       "radius": 5.0,
+       "hint": "treasure chest 2",
+       "give": {
+        "stable_id": 54304,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 165.8,
+       "y": 757.2,
+       "radius": 5.0,
+       "hint": "treasure chest 3",
+       "give": {
+        "stable_id": 54304,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 54304,
+     "count": 3,
+     "take": true
+    }
+   ],
+   "cash_reward": 250,
+   "reputation_rewards": [
+    [
+     54329,
+     25
+    ]
+   ],
+   "skill_points_reward": 30
+  },
+  {
+   "quest_id": 2110315,
+   "stable_id": 54454,
+   "_title": "Badship Booty Needs New Crew",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 4,
+   "giver": 62100501,
+   "turn_in": 62100508,
+   "next_quest_id": 2110316,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100508
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110316,
+   "stable_id": 54453,
+   "_title": "Ahoy Badship Booty!",
+   "hub": "hub_dockside",
+   "chain": "pirates_dockside",
+   "chain_step": 5,
+   "giver": 62100508,
+   "turn_in": 62100509,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100509
+      }
+     ]
+    }
+   ],
+   "cash_reward": 200,
+   "reputation_rewards": [
+    [
+     54329,
+     20
+    ]
+   ],
+   "skill_points_reward": 25
+  },
+  {
+   "quest_id": 2110307,
+   "stable_id": 54434,
+   "_title": "X Marks The Spot",
+   "hub": "hub_dockside",
+   "chain": "pirates_flag",
+   "chain_step": 1,
+   "giver": 62100502,
+   "next_quest_id": 2110308,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -215.6,
+       "y": 669.4,
+       "radius": 5.0,
+       "hint": "X mark 1",
+       "give": {
+        "stable_id": 54309,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 21.1,
+       "y": 757.2,
+       "radius": 5.0,
+       "hint": "X mark 2",
+       "give": {
+        "stable_id": 54310,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -149.3,
+       "y": 632.9,
+       "radius": 5.0,
+       "hint": "X mark 3",
+       "give": {
+        "stable_id": 54311,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 54309,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 54310,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 54311,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     54329,
+     25
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110308,
+   "stable_id": 54435,
+   "_title": "Hoist The Flag",
+   "hub": "hub_dockside",
+   "chain": "pirates_flag",
+   "chain_step": 2,
+   "giver": 62100502,
+   "skill_required": 1,
+   "faction_only": false,
+   "accept_items": [
+    {
+     "stable_id": 54312,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 54475,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 175.3,
+       "y": 643.7,
+       "radius": 6.0,
+       "hint": "Pirate Camp flagpole"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     54329,
+     25
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110309,
+   "stable_id": 54432,
+   "_title": "Stuffed Parrots",
+   "hub": "hub_dockside",
+   "chain": "pirates_bob",
+   "chain_step": 1,
+   "giver": 62100503,
+   "next_quest_id": 2110310,
+   "skill_required": 1,
+   "faction_only": false,
+   "accept_items": [
+    {
+     "stable_id": 54336,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -199.4,
+       "y": 600.4,
+       "radius": 5.0,
+       "hint": "parrot perch 1"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -50.6,
+       "y": 619.4,
+       "radius": 5.0,
+       "hint": "parrot perch 2"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 60.3,
+       "y": 639.6,
+       "radius": 5.0,
+       "hint": "parrot perch 3"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 299.7,
+       "y": 632.9,
+       "radius": 5.0,
+       "hint": "parrot perch 4"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 201.0,
+       "y": 686.9,
+       "radius": 5.0,
+       "hint": "parrot perch 5"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     54329,
+     25
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110310,
+   "stable_id": 54433,
+   "_title": "Rat Catcher",
+   "hub": "hub_dockside",
+   "chain": "pirates_bob",
+   "chain_step": 2,
+   "giver": 62100503,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -269.7,
+       "y": 699.1,
+       "radius": 5.0,
+       "hint": "rat trap 1",
+       "give": {
+        "stable_id": 54306,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -31.7,
+       "y": 699.1,
+       "radius": 5.0,
+       "hint": "rat trap 2",
+       "give": {
+        "stable_id": 54306,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 127.9,
+       "y": 703.2,
+       "radius": 5.0,
+       "hint": "rat trap 3",
+       "give": {
+        "stable_id": 54306,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 99.5,
+       "y": 759.9,
+       "radius": 5.0,
+       "hint": "rat trap 4",
+       "give": {
+        "stable_id": 54306,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 294.3,
+       "y": 804.5,
+       "radius": 5.0,
+       "hint": "rat trap 5",
+       "give": {
+        "stable_id": 54306,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 54306,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 300,
+   "reputation_rewards": [
+    [
+     54329,
+     25
+    ]
+   ],
+   "skill_points_reward": 35
+  },
+  {
+   "quest_id": 2110311,
+   "stable_id": 54438,
+   "_title": "Grog Tasting",
+   "hub": "hub_dockside",
+   "giver": 62100504,
+   "skill_required": 1,
+   "faction_only": false,
+   "is_repeatable": true,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -284.6,
+       "y": 604.5,
+       "radius": 5.0,
+       "hint": "grog keg",
+       "give": {
+        "stable_id": 54307,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 54307,
+       "npc": 62100504
+      }
+     ]
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110312,
+   "stable_id": 54437,
+   "_title": "Duelling The 'Dockside Dogs'",
+   "hub": "hub_dockside",
+   "chain": "pirates_duels",
+   "chain_step": 1,
+   "giver": 62100505,
+   "next_quest_id": 2110313,
+   "prerequisites": [
+    2110306
+   ],
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 54730,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100521,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Moby Pick (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 54731,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100522,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Code Buccaneer (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 54732,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100523,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Lazaretto 'Hax' (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     54329,
+     35
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110313,
+   "stable_id": 54439,
+   "_title": "Duelling The 'Bootytown Rats'",
+   "hub": "hub_dockside",
+   "chain": "pirates_duels",
+   "chain_step": 2,
+   "giver": 62100505,
+   "skill_required": 3,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 54733,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100524,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Lock Bust-aaar! (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 54734,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100525,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Jack 'Hacker' Tar (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 54735,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100526,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Long Code Silver (any minigame)"
+      }
+     ]
+    },
+    {
+     "flag": 54736,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100527,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of RAM Pirate (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     54329,
+     45
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110314,
+   "stable_id": 54440,
+   "_title": "Captain's Salute",
+   "hub": "hub_dockside",
+   "giver": 62100506,
+   "prerequisites": [
+    2110306
+   ],
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 55019,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 150.9,
+       "y": 842.4,
+       "radius": 5.0,
+       "hint": "shore cannon 1"
+      }
+     ]
+    },
+    {
+     "flag": 55020,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 178.0,
+       "y": 847.8,
+       "radius": 5.0,
+       "hint": "shore cannon 2"
+      }
+     ]
+    },
+    {
+     "flag": 55021,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 241.5,
+       "y": 851.9,
+       "radius": 5.0,
+       "hint": "shore cannon 3"
+      }
+     ]
+    },
+    {
+     "flag": 55022,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 256.4,
+       "y": 849.1,
+       "radius": 5.0,
+       "hint": "shore cannon 4"
+      }
+     ]
+    },
+    {
+     "flag": 55023,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 291.6,
+       "y": 839.7,
+       "radius": 5.0,
+       "hint": "shore cannon 5"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     54329,
+     35
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110317,
+   "stable_id": 54456,
+   "_title": "Full Sail",
+   "hub": "hub_dockside",
+   "giver": 62100510,
+   "prerequisites": [
+    2110316
+   ],
+   "skill_required": 1,
+   "faction_only": false,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 54461,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 206.4,
+       "y": 904.6,
+       "radius": 4.0,
+       "hint": "sails"
+      }
+     ]
+    },
+    {
+     "flag": 54462,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 206.4,
+       "y": 912.7,
+       "radius": 4.0,
+       "hint": "ship's wheel"
+      }
+     ]
+    },
+    {
+     "flag": 54463,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 195.6,
+       "y": 849.1,
+       "radius": 5.0,
+       "hint": "navigation carts"
+      }
+     ]
+    },
+    {
+     "flag": 54465,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 241.5,
+       "y": 931.6,
+       "radius": 6.0,
+       "hint": "treasure island"
+      }
+     ]
+    },
+    {
+     "flag": 54464,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 206.4,
+       "y": 919.4,
+       "radius": 4.0,
+       "hint": "mast / Jolly Roger"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     54329,
+     45
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110318,
+   "stable_id": 54457,
+   "_title": "Sea Battle",
+   "hub": "hub_dockside",
+   "giver": 62100511,
+   "prerequisites": [
+    2110316
+   ],
+   "skill_required": 1,
+   "faction_only": false,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 54469,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 207.7,
+       "y": 899.2,
+       "radius": 4.0,
+       "hint": "gun port 1"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 207.7,
+       "y": 899.2,
+       "radius": 4.0,
+       "hint": "gun port 2"
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 202.3,
+       "y": 910.0,
+       "radius": 4.0,
+       "hint": "gun port 3"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     54329,
+     45
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110319,
+   "stable_id": 54441,
+   "_title": "Booty's Black Pearls",
+   "hub": "hub_dockside",
+   "chain": "pirates_booty",
+   "chain_step": 1,
+   "giver": 62100509,
+   "next_quest_id": 2110320,
+   "prerequisites": [
+    2110317,
+    2110318
+   ],
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 195.6,
+       "y": 849.1,
+       "radius": 5.0,
+       "hint": "pearl 1",
+       "give": {
+        "stable_id": 54302,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 225.3,
+       "y": 864.0,
+       "radius": 5.0,
+       "hint": "pearl 2",
+       "give": {
+        "stable_id": 54302,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 207.7,
+       "y": 900.5,
+       "radius": 5.0,
+       "hint": "pearl 3",
+       "give": {
+        "stable_id": 54302,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 248.3,
+       "y": 828.9,
+       "radius": 5.0,
+       "hint": "pearl 4",
+       "give": {
+        "stable_id": 54302,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 160.4,
+       "y": 830.2,
+       "radius": 5.0,
+       "hint": "pearl 5",
+       "give": {
+        "stable_id": 54302,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 54302,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 700,
+   "reputation_rewards": [
+    [
+     54329,
+     50
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2110320,
+   "stable_id": 54442,
+   "_title": "Booty's Crystal Skulls",
+   "hub": "hub_dockside",
+   "chain": "pirates_booty",
+   "chain_step": 2,
+   "giver": 62100509,
+   "skill_required": 1,
+   "faction_only": false,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -98.0,
+       "y": 596.4,
+       "radius": 5.0,
+       "hint": "skull 1",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -230.5,
+       "y": 681.5,
+       "radius": 5.0,
+       "hint": "skull 2",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": -8.7,
+       "y": 704.5,
+       "radius": 5.0,
+       "hint": "skull 3",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 96.8,
+       "y": 716.7,
+       "radius": 5.0,
+       "hint": "skull 4",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 242.9,
+       "y": 780.2,
+       "radius": 5.0,
+       "hint": "skull 5",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 287.5,
+       "y": 769.4,
+       "radius": 5.0,
+       "hint": "skull 6",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100322,
+       "x": 206.4,
+       "y": 915.4,
+       "radius": 5.0,
+       "hint": "skull 7",
+       "give": {
+        "stable_id": 54303,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 54303,
+     "count": 7,
+     "take": true
+    }
+   ],
+   "cash_reward": 900,
+   "reputation_rewards": [
+    [
+     54329,
+     60
+    ]
+   ],
+   "skill_points_reward": 100
+  },
+  {
+   "quest_id": 2110321,
+   "stable_id": 54458,
+   "_title": "Row Boat Crew",
+   "hub": "hub_dockside",
+   "chain": "pirates_puzzle",
+   "chain_step": 1,
+   "giver": 62100507,
+   "next_quest_id": 2110322,
+   "skill_required": 1,
+   "faction_only": false,
+   "collect": [
+    {
+     "item": 2149,
+     "count": 2,
+     "take": true
+    }
+   ],
+   "cash_reward": 150,
+   "reputation_rewards": [
+    [
+     54329,
+     15
+    ]
+   ],
+   "skill_points_reward": 20
+  },
+  {
+   "quest_id": 2110322,
+   "stable_id": 54459,
+   "_title": "Frigate's Crew",
+   "hub": "hub_dockside",
+   "chain": "pirates_puzzle",
+   "chain_step": 2,
+   "giver": 62100507,
+   "next_quest_id": 2110323,
+   "skill_required": 1,
+   "faction_only": false,
+   "collect": [
+    {
+     "item": 2149,
+     "count": 12,
+     "take": true
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     54329,
+     35
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110323,
+   "stable_id": 54460,
+   "_title": "Mixed Blessings",
+   "hub": "hub_dockside",
+   "chain": "pirates_puzzle",
+   "chain_step": 3,
+   "giver": 62100507,
+   "skill_required": 1,
+   "faction_only": false,
+   "collect": [
+    {
+     "item": 2194,
+     "count": 5,
+     "take": true
+    },
+    {
+     "item": 2203,
+     "count": 5,
+     "take": true
+    },
+    {
+     "item": 2200,
+     "count": 5,
+     "take": true
+    }
+   ],
+   "cash_reward": 800,
+   "reputation_rewards": [
+    [
+     54329,
+     50
+    ]
+   ],
+   "skill_points_reward": 90
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80177fec' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/collision_80177fec.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80177fec_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80177fec_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80177fec_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/hub_stimato_p/__optimized__/static_80177fec_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}

@@ -1,0 +1,347 @@
+{
+ "scene": "hub_lawford_hk_stimato_ij",
+ "sector_id": 100274,
+ "style": "green",
+ "chunks": 208,
+ "tris_total": 732061,
+ "tris_per_chunk_avg": 3520,
+ "tris_per_chunk_max": 11245,
+ "max_chunk": "800a7ff1",
+ "collision_polys": 10042,
+ "buildings": 64,
+ "building_fails": 0,
+ "doors": 8,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.79,
+ "props_baked": 1756,
+ "lights": 293,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_1",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92274011,
+   "x": 486.0,
+   "y": -1073.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_2",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92274012,
+   "x": 586.0,
+   "y": -1073.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_3",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92274013,
+   "x": 719.0,
+   "y": -1073.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_curam_lawford_stimato_lmn_4",
+   "to_scene": "hub_curam_lawford_stimato_lmn",
+   "oid": 92274014,
+   "x": 897.0,
+   "y": -1073.0,
+   "h": 0.0
+  },
+  {
+   "name": "gate_hub_stimato_p_5",
+   "to_scene": "hub_stimato_p",
+   "oid": 92274015,
+   "x": 1681.0,
+   "y": -1826.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_stimato_p_6",
+   "to_scene": "hub_stimato_p",
+   "oid": 92274016,
+   "x": 1683.0,
+   "y": -1851.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_stimato_p_7",
+   "to_scene": "hub_stimato_p",
+   "oid": 92274017,
+   "x": 1683.0,
+   "y": -1656.0,
+   "h": 270.0
+  },
+  {
+   "name": "gate_hub_stimato_p_8",
+   "to_scene": "hub_stimato_p",
+   "oid": 92274018,
+   "x": 1683.0,
+   "y": -1396.0,
+   "h": 270.0
+  }
+ ],
+ "barriers": 32,
+ "spawn": {
+  "pos": [
+   1107.0,
+   -1143.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 46,
+ "stalls": 619,
+ "build_seconds": 32.9,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "SS Barbarossa",
+   "text_id": 20022,
+   "kind": "portal",
+   "x": 1457.4299999999998,
+   "y": -1498.22,
+   "heading": 243.43827861824604,
+   "facing": [
+    0.8944531797063942,
+    -0.44716161431088985
+   ],
+   "building_id": 47,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_fishingtrawler_si",
+   "target_sector": 100267,
+   "inbound": 2211001,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1457.43,
+    -1498.22
+   ],
+   "style": "boat",
+   "door_pos": [
+    1457.654,
+    -1498.332,
+    63.44
+   ]
+  },
+  {
+   "id": 1,
+   "name": "'Twin Palms' Residence",
+   "text_id": 20010,
+   "kind": "portal",
+   "x": 760.28,
+   "y": -1733.78,
+   "heading": 90.0,
+   "facing": [
+    -1.0,
+    6.123233995736766e-17
+   ],
+   "building_id": 60,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_condo2_lk",
+   "target_sector": 100265,
+   "inbound": 2210994,
+   "plan": null,
+   "shift": 0.11,
+   "blueprint_xy": [
+    760.28,
+    -1733.67
+   ],
+   "style": "shed",
+   "door_pos": [
+    760.03,
+    -1733.78,
+    270.0
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Studio A",
+   "text_id": 20014,
+   "kind": "portal",
+   "x": 724.2,
+   "y": -1400.65,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 24,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_filmstudio1_lh",
+   "target_sector": 100126,
+   "inbound": 2210996,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    724.2,
+    -1400.65
+   ],
+   "style": "factory",
+   "door_pos": [
+    724.45,
+    -1400.65,
+    90.0
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Cupola's Residence",
+   "text_id": 20012,
+   "kind": "portal",
+   "x": 869.91,
+   "y": -1185.58,
+   "heading": 268.78414117151453,
+   "facing": [
+    0.9997748485506142,
+    -0.021219147145831858
+   ],
+   "building_id": 18,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_condo3_lk",
+   "target_sector": 100266,
+   "inbound": 2210997,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    869.91,
+    -1185.58
+   ],
+   "style": "desert_house",
+   "door_pos": [
+    870.16,
+    -1185.585,
+    88.78
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Bel Canto Opera House",
+   "text_id": 20034,
+   "kind": "portal",
+   "x": 1474.96,
+   "y": -1077.35,
+   "heading": 356.35089804909916,
+   "facing": [
+    0.0636457960038663,
+    0.9979725510508966
+   ],
+   "building_id": 7,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_operahouse_sj",
+   "target_sector": 100209,
+   "inbound": 564084,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1474.96,
+    -1077.35
+   ],
+   "style": "civic",
+   "door_pos": [
+    1474.976,
+    -1077.101,
+    176.35
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Hotel Grande",
+   "text_id": 20121,
+   "kind": "portal",
+   "x": 1161.933703172196,
+   "y": -1399.2966920949789,
+   "heading": 182.67173684368026,
+   "facing": [
+    0.046613707471808034,
+    -0.998912990342869
+   ],
+   "building_id": 36,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_grandhotel01_si",
+   "target_sector": 100268,
+   "inbound": 2210998,
+   "plan": null,
+   "shift": 0.79,
+   "blueprint_xy": [
+    1162.72,
+    -1399.26
+   ],
+   "style": "desert_house",
+   "door_pos": [
+    1161.945,
+    -1399.546,
+    2.67
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Shakey's Bar",
+   "text_id": 11194,
+   "kind": "pub",
+   "x": 901.8299905524439,
+   "y": -1773.9099999821487,
+   "heading": 89.89173872313484,
+   "facing": [
+    -0.9999982148656772,
+    0.0018895146093636762
+   ],
+   "building_id": 61,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_lk",
+   "target_sector": 100280,
+   "inbound": 2222467,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    901.83,
+    -1773.91
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    901.58,
+    -1773.91,
+    269.89
+   ]
+  },
+  {
+   "id": 7,
+   "name": "'Bel Canto' Wine Bar",
+   "text_id": 11196,
+   "kind": "pub",
+   "x": 1341.74,
+   "y": -1350.7,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 25,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_sj",
+   "target_sector": 100281,
+   "inbound": 2222468,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    1341.74,
+    -1350.7
+   ],
+   "style": "city_shop_row",
+   "door_pos": [
+    1341.74,
+    -1350.95,
+    0.0
+   ]
+  }
+ ]
+}

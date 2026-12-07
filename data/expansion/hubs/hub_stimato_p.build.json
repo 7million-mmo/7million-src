@@ -1,0 +1,65 @@
+{
+ "scene": "hub_stimato_p",
+ "sector_id": 100259,
+ "style": "green",
+ "chunks": 156,
+ "tris_total": 754247,
+ "tris_per_chunk_avg": 4835,
+ "tris_per_chunk_max": 12283,
+ "max_chunk": "80167ff2",
+ "collision_polys": 9594,
+ "buildings": 80,
+ "building_fails": 0,
+ "doors": 2,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.0,
+ "props_baked": 2495,
+ "lights": 85,
+ "gates": [
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_1",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92259011,
+   "x": 1681.0,
+   "y": -1850.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_2",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92259012,
+   "x": 1681.0,
+   "y": -1799.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_3",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92259013,
+   "x": 1681.0,
+   "y": -1675.0,
+   "h": 90.0
+  },
+  {
+   "name": "gate_hub_lawford_hk_stimato_ij_4",
+   "to_scene": "hub_lawford_hk_stimato_ij",
+   "oid": 92259014,
+   "x": 1681.0,
+   "y": -1395.0,
+   "h": 90.0
+  }
+ ],
+ "barriers": 7,
+ "spawn": {
+  "pos": [
+   1747.0,
+   -1555.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 8,
+ "stalls": 16,
+ "build_seconds": 31.9
+}

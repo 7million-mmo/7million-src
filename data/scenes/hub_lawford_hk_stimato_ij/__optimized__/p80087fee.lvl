@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+MiniGameTrigger <wos> 'wo_phone_008' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_phone_booth.ini' 699.331000 -1412.534000 0.000000 0.680000 {'objectID': 70111008, 'textId': 1038, 'miniGameType': 4, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+MiniGameTrigger <wos> 'wo_cctv_022' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 659.000000 -1437.000000 0.000000 300.000000 {'objectID': 70111022, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Container <wos> 'wo_barrels_063' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/barrel_pair.ini' 681.000000 -1407.000000 0.000000 0.000000 {'objectID': 70111063, 'textId': 1055, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}

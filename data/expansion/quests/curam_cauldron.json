@@ -1,0 +1,402 @@
+{
+ "_comment": "Curam chapter 3: The Leprechaun's Cauldron riddle trail (Bumblebore -> Doc O'Keefe) + Moonshine's thread.",
+ "faction": "curam",
+ "hub": "Curam",
+ "quests": [
+  {
+   "quest_id": 2110108,
+   "stable_id": 8172,
+   "_title": "The Rainbow",
+   "chain": "curam_main",
+   "chain_step": 24,
+   "giver": 62100037,
+   "next_quest_id": 2110109,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100037
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -537.7,
+       "y": 384.7,
+       "radius": 6.0,
+       "hint": "door \"Paradise City Times\""
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110109,
+   "stable_id": 8210,
+   "_title": "The Doctor Joins The Hunt",
+   "chain": "curam_main",
+   "chain_step": 25,
+   "giver": 62100046,
+   "next_quest_id": 2110110,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100046
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -30.4,
+       "y": 117.7,
+       "radius": 6.0,
+       "hint": "door \"Croft Flowers Shop\"",
+       "give": {
+        "stable_id": 8779,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8779,
+       "npc": 62100046
+      }
+     ]
+    }
+   ],
+   "cash_reward": 550,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 65
+  },
+  {
+   "quest_id": 2110110,
+   "stable_id": 8223,
+   "_title": "A Horn To Sound The Hunt",
+   "chain": "curam_main",
+   "chain_step": 26,
+   "giver": 62100046,
+   "next_quest_id": 2110111,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 121.0,
+       "y": 410.5,
+       "radius": 6.0,
+       "hint": "door \"'Fine Tuned' Music Workshop\"",
+       "give": {
+        "stable_id": 6247,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 6247,
+       "npc": 62100046
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110111,
+   "stable_id": 8208,
+   "_title": "Still The Beating Heart",
+   "chain": "curam_main",
+   "chain_step": 27,
+   "giver": 62100046,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -112.7,
+       "y": 488.9,
+       "radius": 6.0,
+       "hint": "door \"Covered Market\"",
+       "give": {
+        "stable_id": 8776,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8776,
+       "npc": 62100046
+      }
+     ]
+    }
+   ],
+   "cash_reward": 700,
+   "reputation_rewards": [
+    [
+     977,
+     40
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2110120,
+   "stable_id": 8206,
+   "_title": "The Moonstone Necklace",
+   "chain": "curam_moonshine",
+   "chain_step": 1,
+   "giver": 62100048,
+   "turn_in": 62100040,
+   "next_quest_id": 2110121,
+   "prerequisites": [
+    2110102
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -120.2,
+       "y": 483.9,
+       "radius": 6.0,
+       "hint": "door \"Covered Market\"",
+       "give": {
+        "stable_id": 8778,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 8778,
+       "npc": 62100040
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110121,
+   "stable_id": 8209,
+   "_title": "The Boxing Hare",
+   "chain": "curam_moonshine",
+   "chain_step": 2,
+   "giver": 62100040,
+   "next_quest_id": 2110122,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -163.2,
+       "y": 477.0,
+       "radius": 6.0,
+       "hint": "door \"Market Pub\"",
+       "give": {
+        "stable_id": 8770,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": -66.4,
+       "y": 288.0,
+       "radius": 6.0,
+       "hint": "door \"'Angel & Harp' Bar\"",
+       "give": {
+        "stable_id": 8771,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "visit",
+       "sector": 100132,
+       "x": 148.0,
+       "y": 454.3,
+       "radius": 6.0,
+       "hint": "door \"'Full Jug' Pub\"",
+       "give": {
+        "stable_id": 8772,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 8770,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 8771,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 8772,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 550,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 65
+  },
+  {
+   "quest_id": 2110122,
+   "stable_id": 33111,
+   "_title": "A Duel With Moonshine",
+   "chain": "curam_moonshine",
+   "chain_step": 3,
+   "giver": 62100040,
+   "next_quest_id": 2110123,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 34918,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100041,
+       "hint": "challenge"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "hint": "challenge of Moonshine's Duellist (any minigame)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     977,
+     35
+    ]
+   ],
+   "skill_points_reward": 80
+  },
+  {
+   "quest_id": 2110123,
+   "stable_id": 33118,
+   "_title": "Go To The Tournament - Curam Challenger!",
+   "chain": "curam_moonshine",
+   "chain_step": 4,
+   "giver": 62100040,
+   "turn_in": 60031500,
+   "next_quest_id": 2100001,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100315
+      },
+      {
+       "type": "talk",
+       "npc": 60031500
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     25
+    ]
+   ],
+   "skill_points_reward": 60
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_news_005' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_newspaper_boxes_3.ini' -227.276000 516.984000 0.000000 269.280000 {'objectID': 70103005, 'textId': 42002, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_fusebox_024' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/utility_cabinet.ini' -220.414000 544.414000 0.000000 225.000000 {'objectID': 70103024, 'textId': 44, 'miniGameType': 5, 'skillLevel': 1, 'requiredSkillLevel': 1, 'itemsAllowed': True}
+Container <wos> 'wo_dumpster_045' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/dumpster.ini' -211.424000 504.576000 0.000000 315.000000 {'objectID': 70103045, 'textId': 1017, 'openTime': 2.5, 'minMoney': 0, 'maxMoney': 0}

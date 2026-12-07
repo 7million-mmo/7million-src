@@ -1,0 +1,3722 @@
+{
+ "schema": "7m.citymap.blueprint",
+ "version": 1,
+ "generated_by": "tools/expansion/citymap.py",
+ "hub": {
+  "key": "hubHareGreenAndPalmView",
+  "scene": "hub_curam_lawford_ij",
+  "sector_id": 100208,
+  "hub_name_key": "hubNameHareGreenAndPalmView",
+  "display_name": "Hare Green & Palm View",
+  "world_bounds": {
+   "left": -770.0,
+   "top": 75.0,
+   "right": 734.4,
+   "bottom": -984.4
+  },
+  "image_size": [
+   994,
+   700
+  ],
+  "units_per_px": [
+   1.513481,
+   1.513429
+  ],
+  "explored_png": "data/textures/gui/CityMap/hub_curam_lawford_ij_Explored.png",
+  "unknown_png": "data/textures/gui/CityMap/hub_curam_lawford_ij_Unknown.png",
+  "explored_layout": "data/config/dialogs/hubs/hub_curam_lawford_ijExplored_Layout.ini",
+  "overview_click_rects_px": [
+   [
+    298,
+    272,
+    139,
+    184
+   ]
+  ]
+ },
+ "pixel_convention": {
+  "origin": "top-left corner of the 994x700 hub image; +x right, +y down; pixel i spans [i,i+1)",
+  "px_to_world": "x = left + px*units_per_px[0]; y = top - py*units_per_px[1]",
+  "door_icon": "layout pos Vec(px,0,py) is the CENTRE of a 10x10 px icon in the same space",
+  "world": "Z-up, x east, y north, 1 unit ~ 0.45 m, chunks 80x80 (sm_common.encode_coords)",
+  "polygons": "world coords, counter-clockwise (y up), not closed (first != last)",
+  "heading": "Panda3D H in degrees: 0 faces +Y (north), 90 faces -X (west); facing = (-sin H, cos H)"
+ },
+ "classes": {
+  "png": "hub_curam_lawford_ij.classes.png",
+  "palette": [
+   {
+    "id": 0,
+    "name": "outside",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "desc": "not owned by this hub (neighbour / off-map)"
+   },
+   {
+    "id": 1,
+    "name": "void",
+    "rgb": [
+     40,
+     0,
+     40
+    ],
+    "desc": "owned but black fog: beyond the world edge, no geometry"
+   },
+   {
+    "id": 2,
+    "name": "road",
+    "rgb": [
+     90,
+     90,
+     96
+    ],
+    "desc": "asphalt carriageway (markings folded in)"
+   },
+   {
+    "id": 3,
+    "name": "sidewalk",
+    "rgb": [
+     190,
+     186,
+     170
+    ],
+    "desc": "paved pedestrian strip / kerb next to roads"
+   },
+   {
+    "id": 4,
+    "name": "plaza",
+    "rgb": [
+     226,
+     196,
+     140
+    ],
+    "desc": "larger paved pedestrian area, courtyard, tiled square"
+   },
+   {
+    "id": 5,
+    "name": "parking",
+    "rgb": [
+     130,
+     130,
+     160
+    ],
+    "desc": "parking lot / paved yard (grey, striped)"
+   },
+   {
+    "id": 6,
+    "name": "building",
+    "rgb": [
+     200,
+     40,
+     40
+    ],
+    "desc": "roof = building footprint (see buildings[] for roof colour)"
+   },
+   {
+    "id": 7,
+    "name": "grass",
+    "rgb": [
+     90,
+     200,
+     60
+    ],
+    "desc": "lawn / park grass"
+   },
+   {
+    "id": 8,
+    "name": "trees",
+    "rgb": [
+     20,
+     110,
+     30
+    ],
+    "desc": "dense vegetation, tree canopy, hedges, jungle"
+   },
+   {
+    "id": 9,
+    "name": "sand",
+    "rgb": [
+     230,
+     170,
+     90
+    ],
+    "desc": "desert sand / dirt"
+   },
+   {
+    "id": 10,
+    "name": "rock",
+    "rgb": [
+     140,
+     80,
+     50
+    ],
+    "desc": "rock, cliff, rough desert scrub"
+   },
+   {
+    "id": 11,
+    "name": "water",
+    "rgb": [
+     20,
+     50,
+     160
+    ],
+    "desc": "deep water (river, sea, canal)"
+   },
+   {
+    "id": 12,
+    "name": "shallow_water",
+    "rgb": [
+     60,
+     170,
+     200
+    ],
+    "desc": "shallow / coastal water"
+   },
+   {
+    "id": 13,
+    "name": "beach",
+    "rgb": [
+     250,
+     230,
+     160
+    ],
+    "desc": "beach sand next to water"
+   },
+   {
+    "id": 14,
+    "name": "pool",
+    "rgb": [
+     0,
+     230,
+     255
+    ],
+    "desc": "swimming pool / fountain basin"
+   },
+   {
+    "id": 15,
+    "name": "sports",
+    "rgb": [
+     240,
+     120,
+     200
+    ],
+    "desc": "sports field / track / court"
+   },
+   {
+    "id": 16,
+    "name": "bridge",
+    "rgb": [
+     255,
+     255,
+     0
+    ],
+    "desc": "bridge / pier / boardwalk over water"
+   },
+   {
+    "id": 17,
+    "name": "unknown",
+    "rgb": [
+     255,
+     0,
+     255
+    ],
+    "desc": "unclassified"
+   },
+   {
+    "id": 18,
+    "name": "rail",
+    "rgb": [
+     255,
+     90,
+     0
+    ],
+    "desc": "elevated rail / viaduct (long straight dark strip)"
+   }
+  ],
+  "pixel_counts": {
+   "outside": 390096,
+   "void": 21750,
+   "road": 44144,
+   "sidewalk": 13725,
+   "plaza": 22730,
+   "parking": 4816,
+   "building": 29045,
+   "grass": 46553,
+   "trees": 76434,
+   "sand": 5295,
+   "rock": 13787,
+   "water": 26953,
+   "shallow_water": 48,
+   "beach": 8,
+   "pool": 0,
+   "sports": 0,
+   "bridge": 416,
+   "unknown": 0,
+   "rail": 0
+  },
+  "area_world": {
+   "void": 49819.4,
+   "road": 101113.8,
+   "sidewalk": 31437.7,
+   "plaza": 52064.1,
+   "parking": 11031.3,
+   "building": 66528.9,
+   "grass": 106631.8,
+   "trees": 175075.5,
+   "sand": 12128.4,
+   "rock": 31579.7,
+   "water": 61737.1,
+   "shallow_water": 109.9,
+   "beach": 18.3,
+   "pool": 0.0,
+   "sports": 0.0,
+   "bridge": 952.9,
+   "unknown": 0.0,
+   "rail": 0.0
+  }
+ },
+ "ownership": {
+  "owned_px": 305758,
+  "geometry_px": 284008,
+  "owned_area": 700352.5,
+  "bbox_px": [
+   239,
+   19,
+   735,
+   672
+  ],
+  "bbox_world": [
+   -408.28,
+   -942.02,
+   342.41,
+   46.24
+  ],
+  "chunks": [
+   {
+    "cx": -6,
+    "cy": -12,
+    "code": "7ffa7ff4",
+    "fraction": 0.064
+   },
+   {
+    "cx": -5,
+    "cy": -12,
+    "code": "7ffb7ff4",
+    "fraction": 0.775
+   },
+   {
+    "cx": -4,
+    "cy": -12,
+    "code": "7ffc7ff4",
+    "fraction": 0.778
+   },
+   {
+    "cx": -3,
+    "cy": -12,
+    "code": "7ffd7ff4",
+    "fraction": 0.766
+   },
+   {
+    "cx": -2,
+    "cy": -12,
+    "code": "7ffe7ff4",
+    "fraction": 0.759
+   },
+   {
+    "cx": -1,
+    "cy": -12,
+    "code": "7fff7ff4",
+    "fraction": 0.761
+   },
+   {
+    "cx": 0,
+    "cy": -12,
+    "code": "80007ff4",
+    "fraction": 0.762
+   },
+   {
+    "cx": 1,
+    "cy": -12,
+    "code": "80017ff4",
+    "fraction": 0.753
+   },
+   {
+    "cx": 2,
+    "cy": -12,
+    "code": "80027ff4",
+    "fraction": 0.771
+   },
+   {
+    "cx": 3,
+    "cy": -12,
+    "code": "80037ff4",
+    "fraction": 0.761
+   },
+   {
+    "cx": 4,
+    "cy": -12,
+    "code": "80047ff4",
+    "fraction": 0.107
+   },
+   {
+    "cx": -6,
+    "cy": -11,
+    "code": "7ffa7ff5",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -11,
+    "code": "7ffb7ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -11,
+    "code": "7ffc7ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -11,
+    "code": "7ffd7ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -11,
+    "code": "7ffe7ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -11,
+    "code": "7fff7ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -11,
+    "code": "80007ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -11,
+    "code": "80017ff5",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -11,
+    "code": "80027ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -11,
+    "code": "80037ff5",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -11,
+    "code": "80047ff5",
+    "fraction": 0.166
+   },
+   {
+    "cx": -6,
+    "cy": -10,
+    "code": "7ffa7ff6",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -10,
+    "code": "7ffb7ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -10,
+    "code": "7ffc7ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -10,
+    "code": "7ffd7ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -10,
+    "code": "7ffe7ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -10,
+    "code": "7fff7ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -10,
+    "code": "80007ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -10,
+    "code": "80017ff6",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -10,
+    "code": "80027ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -10,
+    "code": "80037ff6",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -10,
+    "code": "80047ff6",
+    "fraction": 0.167
+   },
+   {
+    "cx": -6,
+    "cy": -9,
+    "code": "7ffa7ff7",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -9,
+    "code": "7ffb7ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -9,
+    "code": "7ffc7ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -9,
+    "code": "7ffd7ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -9,
+    "code": "7ffe7ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -9,
+    "code": "7fff7ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -9,
+    "code": "80007ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -9,
+    "code": "80017ff7",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -9,
+    "code": "80027ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -9,
+    "code": "80037ff7",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -9,
+    "code": "80047ff7",
+    "fraction": 0.158
+   },
+   {
+    "cx": -6,
+    "cy": -8,
+    "code": "7ffa7ff8",
+    "fraction": 0.093
+   },
+   {
+    "cx": -5,
+    "cy": -8,
+    "code": "7ffb7ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": -4,
+    "cy": -8,
+    "code": "7ffc7ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": -3,
+    "cy": -8,
+    "code": "7ffd7ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": -2,
+    "cy": -8,
+    "code": "7ffe7ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": -1,
+    "cy": -8,
+    "code": "7fff7ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": 0,
+    "cy": -8,
+    "code": "80007ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": 1,
+    "cy": -8,
+    "code": "80017ff8",
+    "fraction": 0.968
+   },
+   {
+    "cx": 2,
+    "cy": -8,
+    "code": "80027ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": 3,
+    "cy": -8,
+    "code": "80037ff8",
+    "fraction": 0.986
+   },
+   {
+    "cx": 4,
+    "cy": -8,
+    "code": "80047ff8",
+    "fraction": 0.161
+   },
+   {
+    "cx": -6,
+    "cy": -7,
+    "code": "7ffa7ff9",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -7,
+    "code": "7ffb7ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -7,
+    "code": "7ffc7ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -7,
+    "code": "7ffd7ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -7,
+    "code": "7ffe7ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -7,
+    "code": "7fff7ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -7,
+    "code": "80007ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -7,
+    "code": "80017ff9",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -7,
+    "code": "80027ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -7,
+    "code": "80037ff9",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -7,
+    "code": "80047ff9",
+    "fraction": 0.171
+   },
+   {
+    "cx": -6,
+    "cy": -6,
+    "code": "7ffa7ffa",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -6,
+    "code": "7ffb7ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -6,
+    "code": "7ffc7ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -6,
+    "code": "7ffd7ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -6,
+    "code": "7ffe7ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -6,
+    "code": "7fff7ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -6,
+    "code": "80007ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -6,
+    "code": "80017ffa",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -6,
+    "code": "80027ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -6,
+    "code": "80037ffa",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -6,
+    "code": "80047ffa",
+    "fraction": 0.161
+   },
+   {
+    "cx": -6,
+    "cy": -5,
+    "code": "7ffa7ffb",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -5,
+    "code": "7ffb7ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -5,
+    "code": "7ffc7ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": -3,
+    "cy": -5,
+    "code": "7ffd7ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": -2,
+    "cy": -5,
+    "code": "7ffe7ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -5,
+    "code": "7fff7ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -5,
+    "code": "80007ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -5,
+    "code": "80017ffb",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -5,
+    "code": "80027ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -5,
+    "code": "80037ffb",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -5,
+    "code": "80047ffb",
+    "fraction": 0.163
+   },
+   {
+    "cx": -6,
+    "cy": -4,
+    "code": "7ffa7ffc",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -4,
+    "code": "7ffb7ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -4,
+    "code": "7ffc7ffc",
+    "fraction": 0.951
+   },
+   {
+    "cx": -3,
+    "cy": -4,
+    "code": "7ffd7ffc",
+    "fraction": 0.32
+   },
+   {
+    "cx": -2,
+    "cy": -4,
+    "code": "7ffe7ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": -1,
+    "cy": -4,
+    "code": "7fff7ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -4,
+    "code": "80007ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -4,
+    "code": "80017ffc",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -4,
+    "code": "80027ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -4,
+    "code": "80037ffc",
+    "fraction": 1.005
+   },
+   {
+    "cx": 4,
+    "cy": -4,
+    "code": "80047ffc",
+    "fraction": 0.16
+   },
+   {
+    "cx": -6,
+    "cy": -3,
+    "code": "7ffa7ffd",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -3,
+    "code": "7ffb7ffd",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -3,
+    "code": "7ffc7ffd",
+    "fraction": 0.539
+   },
+   {
+    "cx": -2,
+    "cy": -3,
+    "code": "7ffe7ffd",
+    "fraction": 0.807
+   },
+   {
+    "cx": -1,
+    "cy": -3,
+    "code": "7fff7ffd",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -3,
+    "code": "80007ffd",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -3,
+    "code": "80017ffd",
+    "fraction": 0.986
+   },
+   {
+    "cx": 2,
+    "cy": -3,
+    "code": "80027ffd",
+    "fraction": 1.005
+   },
+   {
+    "cx": 3,
+    "cy": -3,
+    "code": "80037ffd",
+    "fraction": 0.941
+   },
+   {
+    "cx": 4,
+    "cy": -3,
+    "code": "80047ffd",
+    "fraction": 0.084
+   },
+   {
+    "cx": -6,
+    "cy": -2,
+    "code": "7ffa7ffe",
+    "fraction": 0.095
+   },
+   {
+    "cx": -5,
+    "cy": -2,
+    "code": "7ffb7ffe",
+    "fraction": 1.005
+   },
+   {
+    "cx": -4,
+    "cy": -2,
+    "code": "7ffc7ffe",
+    "fraction": 0.565
+   },
+   {
+    "cx": -3,
+    "cy": -2,
+    "code": "7ffd7ffe",
+    "fraction": 0.002
+   },
+   {
+    "cx": -2,
+    "cy": -2,
+    "code": "7ffe7ffe",
+    "fraction": 0.985
+   },
+   {
+    "cx": -1,
+    "cy": -2,
+    "code": "7fff7ffe",
+    "fraction": 1.005
+   },
+   {
+    "cx": 0,
+    "cy": -2,
+    "code": "80007ffe",
+    "fraction": 1.005
+   },
+   {
+    "cx": 1,
+    "cy": -2,
+    "code": "80017ffe",
+    "fraction": 0.834
+   },
+   {
+    "cx": 2,
+    "cy": -2,
+    "code": "80027ffe",
+    "fraction": 0.391
+   },
+   {
+    "cx": 3,
+    "cy": -2,
+    "code": "80037ffe",
+    "fraction": 0.444
+   },
+   {
+    "cx": -6,
+    "cy": -1,
+    "code": "7ffa7fff",
+    "fraction": 0.093
+   },
+   {
+    "cx": -5,
+    "cy": -1,
+    "code": "7ffb7fff",
+    "fraction": 0.986
+   },
+   {
+    "cx": -4,
+    "cy": -1,
+    "code": "7ffc7fff",
+    "fraction": 0.692
+   },
+   {
+    "cx": -3,
+    "cy": -1,
+    "code": "7ffd7fff",
+    "fraction": 0.009
+   },
+   {
+    "cx": -2,
+    "cy": -1,
+    "code": "7ffe7fff",
+    "fraction": 0.958
+   },
+   {
+    "cx": -1,
+    "cy": -1,
+    "code": "7fff7fff",
+    "fraction": 0.986
+   },
+   {
+    "cx": 0,
+    "cy": -1,
+    "code": "80007fff",
+    "fraction": 0.723
+   },
+   {
+    "cx": 1,
+    "cy": -1,
+    "code": "80017fff",
+    "fraction": 0.423
+   },
+   {
+    "cx": -6,
+    "cy": 0,
+    "code": "7ffa8000",
+    "fraction": 0.042
+   },
+   {
+    "cx": -5,
+    "cy": 0,
+    "code": "7ffb8000",
+    "fraction": 0.525
+   },
+   {
+    "cx": -4,
+    "cy": 0,
+    "code": "7ffc8000",
+    "fraction": 0.521
+   },
+   {
+    "cx": -3,
+    "cy": 0,
+    "code": "7ffd8000",
+    "fraction": 0.379
+   },
+   {
+    "cx": -2,
+    "cy": 0,
+    "code": "7ffe8000",
+    "fraction": 0.528
+   },
+   {
+    "cx": -1,
+    "cy": 0,
+    "code": "7fff8000",
+    "fraction": 0.52
+   },
+   {
+    "cx": 0,
+    "cy": 0,
+    "code": "80008000",
+    "fraction": 0.013
+   }
+  ]
+ },
+ "buildings": {
+  "file": "hub_curam_lawford_ij.buildings.json",
+  "count": 72,
+  "by_roof_class": {
+   "dark_grey": 49,
+   "terracotta": 9,
+   "brown": 7,
+   "grey": 5,
+   "blue": 1,
+   "red": 1
+  },
+  "total_footprint": 66529.1
+ },
+ "roads": {
+  "nodes": [
+   {
+    "id": 0,
+    "x": -233.47,
+    "y": 36.41,
+    "px": [
+     354.5,
+     25.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 1,
+    "x": -134.59,
+    "y": 31.36,
+    "px": [
+     419.8,
+     28.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 2,
+    "x": -253.15,
+    "y": 13.71,
+    "px": [
+     341.5,
+     40.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 3,
+    "x": -253.15,
+    "y": -7.48,
+    "px": [
+     341.5,
+     54.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 4,
+    "x": -51.85,
+    "y": -15.05,
+    "px": [
+     474.5,
+     59.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 5,
+    "x": -51.6,
+    "y": -47.34,
+    "px": [
+     474.7,
+     80.8
+    ],
+    "degree": 1
+   },
+   {
+    "id": 6,
+    "x": -26.5,
+    "y": -69.53,
+    "px": [
+     491.2,
+     95.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 7,
+    "x": -287.96,
+    "y": -90.72,
+    "px": [
+     318.5,
+     109.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 8,
+    "x": -287.96,
+    "y": -102.83,
+    "px": [
+     318.5,
+     117.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 9,
+    "x": -133.58,
+    "y": -128.56,
+    "px": [
+     420.5,
+     134.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 10,
+    "x": -60.93,
+    "y": -130.45,
+    "px": [
+     468.5,
+     135.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 11,
+    "x": -60.6,
+    "y": -232.14,
+    "px": [
+     468.7,
+     202.9
+    ],
+    "degree": 4
+   },
+   {
+    "id": 12,
+    "x": -139.64,
+    "y": -237.52,
+    "px": [
+     416.5,
+     206.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 13,
+    "x": 96.47,
+    "y": -246.76,
+    "px": [
+     572.5,
+     212.6
+    ],
+    "degree": 3
+   },
+   {
+    "id": 14,
+    "x": 272.22,
+    "y": -245.47,
+    "px": [
+     688.6,
+     211.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 15,
+    "x": 226.63,
+    "y": -246.6,
+    "px": [
+     658.5,
+     212.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 16,
+    "x": 320.46,
+    "y": -249.63,
+    "px": [
+     720.5,
+     214.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 17,
+    "x": 189.29,
+    "y": -254.68,
+    "px": [
+     633.8,
+     217.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 18,
+    "x": 321.98,
+    "y": -276.87,
+    "px": [
+     721.5,
+     232.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 19,
+    "x": -262.23,
+    "y": -313.19,
+    "px": [
+     335.5,
+     256.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 20,
+    "x": -280.39,
+    "y": -314.71,
+    "px": [
+     323.5,
+     257.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 21,
+    "x": -354.55,
+    "y": -343.46,
+    "px": [
+     274.5,
+     276.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 22,
+    "x": 321.98,
+    "y": -354.06,
+    "px": [
+     721.5,
+     283.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 23,
+    "x": -257.69,
+    "y": -438.81,
+    "px": [
+     338.5,
+     339.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 24,
+    "x": 85.87,
+    "y": -440.32,
+    "px": [
+     565.5,
+     340.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 25,
+    "x": -60.18,
+    "y": -570.73,
+    "px": [
+     469.0,
+     426.7
+    ],
+    "degree": 3
+   },
+   {
+    "id": 26,
+    "x": 190.3,
+    "y": -570.1,
+    "px": [
+     634.5,
+     426.2
+    ],
+    "degree": 3
+   },
+   {
+    "id": 27,
+    "x": 34.42,
+    "y": -576.53,
+    "px": [
+     531.5,
+     430.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 28,
+    "x": -124.5,
+    "y": -608.31,
+    "px": [
+     426.5,
+     451.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 29,
+    "x": -144.18,
+    "y": -649.18,
+    "px": [
+     413.5,
+     478.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 30,
+    "x": 320.46,
+    "y": -668.85,
+    "px": [
+     720.5,
+     491.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 31,
+    "x": 318.95,
+    "y": -703.66,
+    "px": [
+     719.5,
+     514.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 32,
+    "x": 107.06,
+    "y": -707.06,
+    "px": [
+     579.5,
+     516.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 33,
+    "x": 141.87,
+    "y": -706.69,
+    "px": [
+     602.5,
+     516.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 34,
+    "x": -168.39,
+    "y": -718.79,
+    "px": [
+     397.5,
+     524.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 35,
+    "x": 213.01,
+    "y": -727.87,
+    "px": [
+     649.5,
+     530.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 36,
+    "x": 169.11,
+    "y": -729.39,
+    "px": [
+     620.5,
+     531.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 37,
+    "x": -141.15,
+    "y": -732.41,
+    "px": [
+     415.5,
+     533.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 38,
+    "x": -25.12,
+    "y": -755.62,
+    "px": [
+     492.2,
+     548.8
+    ],
+    "degree": 3
+   },
+   {
+    "id": 39,
+    "x": -85.15,
+    "y": -756.63,
+    "px": [
+     452.5,
+     549.5
+    ],
+    "degree": 3
+   },
+   {
+    "id": 40,
+    "x": -60.93,
+    "y": -847.43,
+    "px": [
+     468.5,
+     609.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 41,
+    "x": -174.45,
+    "y": -858.03,
+    "px": [
+     393.5,
+     616.5
+    ],
+    "degree": 1
+   },
+   {
+    "id": 42,
+    "x": 70.74,
+    "y": -930.67,
+    "px": [
+     555.5,
+     664.5
+    ],
+    "degree": 1
+   }
+  ],
+  "edges": [
+   {
+    "id": 0,
+    "a": 0,
+    "b": 1,
+    "length": 99.58,
+    "width_median": 15.13,
+    "width_min": 12.11,
+    "width_max": 21.19,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -233.47,
+      36.41,
+      12.11
+     ],
+     [
+      -216.82,
+      33.38,
+      15.13
+     ],
+     [
+      -139.64,
+      34.89,
+      15.13
+     ],
+     [
+      -135.09,
+      31.87,
+      21.19
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "a": 1,
+    "b": 6,
+    "length": 208.08,
+    "width_median": 15.13,
+    "width_min": 15.13,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -133.58,
+      31.87,
+      21.19
+     ],
+     [
+      -127.53,
+      34.89,
+      15.13
+     ],
+     [
+      -29.15,
+      33.38,
+      18.16
+     ],
+     [
+      -26.12,
+      27.33,
+      22.04
+     ],
+     [
+      -26.12,
+      -13.54,
+      21.19
+     ],
+     [
+      -29.15,
+      -19.59,
+      15.13
+     ],
+     [
+      -26.12,
+      -68.02,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 2,
+    "a": 1,
+    "b": 6,
+    "length": 199.76,
+    "width_median": 21.19,
+    "width_min": 12.11,
+    "width_max": 30.27,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -135.09,
+      30.35,
+      24.22
+     ],
+     [
+      -135.09,
+      -42.29,
+      21.19
+     ],
+     [
+      -133.58,
+      -55.91,
+      18.16
+     ],
+     [
+      -129.04,
+      -64.99,
+      23.05
+     ],
+     [
+      -121.47,
+      -68.02,
+      21.19
+     ],
+     [
+      -74.56,
+      -68.02,
+      19.14
+     ],
+     [
+      -71.53,
+      -71.05,
+      15.13
+     ],
+     [
+      -27.64,
+      -69.53,
+      27.41
+     ]
+    ]
+   },
+   {
+    "id": 3,
+    "a": 2,
+    "b": 3,
+    "length": 21.19,
+    "width_median": 12.11,
+    "width_min": 12.11,
+    "width_max": 12.11,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -253.15,
+      13.71,
+      12.11
+     ],
+     [
+      -253.15,
+      -7.48,
+      12.11
+     ]
+    ]
+   },
+   {
+    "id": 4,
+    "a": 4,
+    "b": 5,
+    "length": 54.58,
+    "width_median": 15.13,
+    "width_min": 9.08,
+    "width_max": 21.4,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -51.85,
+      -15.05,
+      15.13
+     ],
+     [
+      -62.45,
+      -15.05,
+      18.41
+     ],
+     [
+      -68.5,
+      -22.62,
+      21.19
+     ],
+     [
+      -68.5,
+      -33.21,
+      21.19
+     ],
+     [
+      -65.47,
+      -36.24,
+      15.13
+     ],
+     [
+      -56.39,
+      -36.24,
+      12.48
+     ],
+     [
+      -53.37,
+      -39.26,
+      10.91
+     ],
+     [
+      -53.37,
+      -45.32,
+      9.08
+     ]
+    ]
+   },
+   {
+    "id": 5,
+    "a": 6,
+    "b": 10,
+    "length": 85.88,
+    "width_median": 21.19,
+    "width_min": 18.41,
+    "width_max": 24.4,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -26.12,
+      -71.05,
+      24.4
+     ],
+     [
+      -26.12,
+      -116.45,
+      21.19
+     ],
+     [
+      -29.15,
+      -125.53,
+      21.83
+     ],
+     [
+      -36.72,
+      -128.56,
+      21.4
+     ],
+     [
+      -59.42,
+      -130.07,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 6,
+    "a": 7,
+    "b": 8,
+    "length": 12.11,
+    "width_median": 9.08,
+    "width_min": 9.08,
+    "width_max": 9.08,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -287.96,
+      -90.72,
+      9.08
+     ],
+     [
+      -287.96,
+      -102.83,
+      9.08
+     ]
+    ]
+   },
+   {
+    "id": 7,
+    "a": 9,
+    "b": 10,
+    "length": 72.77,
+    "width_median": 21.19,
+    "width_min": 17.65,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -133.58,
+      -128.56,
+      21.19
+     ],
+     [
+      -122.99,
+      -128.56,
+      21.19
+     ],
+     [
+      -107.85,
+      -133.1,
+      18.16
+     ],
+     [
+      -98.77,
+      -133.1,
+      18.16
+     ],
+     [
+      -88.18,
+      -128.56,
+      21.19
+     ],
+     [
+      -62.45,
+      -130.07,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 8,
+    "a": 10,
+    "b": 11,
+    "length": 95.38,
+    "width_median": 18.16,
+    "width_min": 15.13,
+    "width_max": 30.27,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -60.93,
+      -131.58,
+      27.24
+     ],
+     [
+      -60.93,
+      -145.2,
+      24.22
+     ],
+     [
+      -65.47,
+      -154.28,
+      15.13
+     ],
+     [
+      -65.47,
+      -176.99,
+      15.13
+     ],
+     [
+      -60.93,
+      -183.04,
+      24.22
+     ],
+     [
+      -57.91,
+      -220.88,
+      18.16
+     ],
+     [
+      -59.42,
+      -223.9,
+      21.19
+     ]
+    ]
+   },
+   {
+    "id": 9,
+    "a": 14,
+    "b": 15,
+    "length": 239.33,
+    "width_median": 18.16,
+    "width_min": 12.11,
+    "width_max": 26.04,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      275.06,
+      -242.06,
+      24.4
+     ],
+     [
+      272.03,
+      -151.26,
+      20.31
+     ],
+     [
+      265.98,
+      -143.69,
+      18.41
+     ],
+     [
+      237.22,
+      -142.18,
+      21.19
+     ],
+     [
+      229.65,
+      -146.72,
+      21.83
+     ],
+     [
+      226.63,
+      -158.82,
+      20.31
+     ],
+     [
+      229.65,
+      -181.53,
+      15.13
+     ],
+     [
+      229.65,
+      -202.71,
+      15.13
+     ],
+     [
+      226.63,
+      -208.77,
+      18.16
+     ],
+     [
+      226.63,
+      -246.6,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 10,
+    "a": 17,
+    "b": 13,
+    "length": 200.11,
+    "width_median": 21.19,
+    "width_min": 15.13,
+    "width_max": 48.43,
+    "bridge": false,
+    "parking_fraction": 0.18,
+    "points": [
+     [
+      188.79,
+      -254.17,
+      24.4
+     ],
+     [
+      181.22,
+      -249.63,
+      21.19
+     ],
+     [
+      157.01,
+      -249.63,
+      22.04
+     ],
+     [
+      146.41,
+      -243.58,
+      23.64
+     ],
+     [
+      141.87,
+      -228.44,
+      21.19
+     ],
+     [
+      141.87,
+      -216.34,
+      21.19
+     ],
+     [
+      138.85,
+      -211.79,
+      15.13
+     ],
+     [
+      140.36,
+      -184.55,
+      21.83
+     ],
+     [
+      131.28,
+      -178.5,
+      21.19
+     ],
+     [
+      110.09,
+      -178.5,
+      21.4
+     ],
+     [
+      107.06,
+      -183.04,
+      18.16
+     ],
+     [
+      101.01,
+      -210.28,
+      24.22
+     ],
+     [
+      101.01,
+      -239.04,
+      48.43
+     ]
+    ]
+   },
+   {
+    "id": 11,
+    "a": 13,
+    "b": 11,
+    "length": 162.14,
+    "width_median": 24.02,
+    "width_min": 15.13,
+    "width_max": 46.99,
+    "bridge": false,
+    "parking_fraction": 0.61,
+    "points": [
+     [
+      99.49,
+      -239.04,
+      46.99
+     ],
+     [
+      96.47,
+      -236.01,
+      43.34
+     ],
+     [
+      28.36,
+      -236.01,
+      36.82
+     ],
+     [
+      22.31,
+      -232.98,
+      34.51
+     ],
+     [
+      10.2,
+      -232.98,
+      33.43
+     ],
+     [
+      2.63,
+      -237.52,
+      27.24
+     ],
+     [
+      -59.42,
+      -237.52,
+      34.25
+     ]
+    ]
+   },
+   {
+    "id": 12,
+    "a": 11,
+    "b": 12,
+    "length": 79.55,
+    "width_median": 21.19,
+    "width_min": 15.13,
+    "width_max": 32.74,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -62.45,
+      -237.52,
+      32.74
+     ],
+     [
+      -77.58,
+      -236.01,
+      21.19
+     ],
+     [
+      -88.18,
+      -237.52,
+      21.19
+     ],
+     [
+      -92.72,
+      -240.55,
+      15.13
+     ],
+     [
+      -116.93,
+      -240.55,
+      18.16
+     ],
+     [
+      -119.96,
+      -237.52,
+      21.4
+     ],
+     [
+      -139.64,
+      -237.52,
+      21.19
+     ]
+    ]
+   },
+   {
+    "id": 13,
+    "a": 11,
+    "b": 25,
+    "length": 329.92,
+    "width_median": 21.19,
+    "width_min": 21.19,
+    "width_max": 32.18,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -60.93,
+      -239.04,
+      32.18
+     ],
+     [
+      -60.93,
+      -568.96,
+      29.96
+     ]
+    ]
+   },
+   {
+    "id": 14,
+    "a": 13,
+    "b": 24,
+    "length": 186.54,
+    "width_median": 21.19,
+    "width_min": 15.13,
+    "width_max": 27.24,
+    "bridge": false,
+    "parking_fraction": 0.08,
+    "points": [
+     [
+      90.41,
+      -254.17,
+      27.24
+     ],
+     [
+      87.39,
+      -278.39,
+      21.19
+     ],
+     [
+      87.39,
+      -354.06,
+      21.19
+     ],
+     [
+      84.36,
+      -378.27,
+      15.13
+     ],
+     [
+      85.87,
+      -440.32,
+      18.16
+     ]
+    ]
+   },
+   {
+    "id": 15,
+    "a": 14,
+    "b": 16,
+    "length": 45.8,
+    "width_median": 18.16,
+    "width_min": 15.13,
+    "width_max": 26.04,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      275.06,
+      -243.58,
+      26.04
+     ],
+     [
+      320.46,
+      -249.63,
+      23.05
+     ]
+    ]
+   },
+   {
+    "id": 16,
+    "a": 14,
+    "b": 15,
+    "length": 42.62,
+    "width_median": 21.19,
+    "width_min": 21.19,
+    "width_max": 26.04,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      269.0,
+      -248.12,
+      26.04
+     ],
+     [
+      256.9,
+      -249.63,
+      24.22
+     ],
+     [
+      226.63,
+      -246.6,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 17,
+    "a": 15,
+    "b": 17,
+    "length": 37.31,
+    "width_median": 21.19,
+    "width_min": 15.13,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      226.63,
+      -246.6,
+      24.22
+     ],
+     [
+      209.98,
+      -248.12,
+      21.19
+     ],
+     [
+      190.3,
+      -254.17,
+      23.05
+     ]
+    ]
+   },
+   {
+    "id": 18,
+    "a": 17,
+    "b": 26,
+    "length": 315.8,
+    "width_median": 19.14,
+    "width_min": 15.13,
+    "width_max": 27.91,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      188.79,
+      -255.68,
+      26.04
+     ],
+     [
+      188.79,
+      -292.01,
+      18.16
+     ],
+     [
+      191.82,
+      -302.6,
+      18.16
+     ],
+     [
+      191.82,
+      -320.76,
+      15.43
+     ],
+     [
+      188.79,
+      -325.3,
+      18.16
+     ],
+     [
+      191.82,
+      -332.87,
+      15.43
+     ],
+     [
+      191.82,
+      -349.52,
+      17.65
+     ],
+     [
+      188.79,
+      -357.08,
+      18.16
+     ],
+     [
+      190.3,
+      -568.96,
+      27.24
+     ]
+    ]
+   },
+   {
+    "id": 19,
+    "a": 20,
+    "b": 19,
+    "length": 104.88,
+    "width_median": 12.11,
+    "width_min": 9.08,
+    "width_max": 21.19,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -280.39,
+      -314.71,
+      12.11
+     ],
+     [
+      -281.9,
+      -275.36,
+      12.11
+     ],
+     [
+      -275.85,
+      -267.79,
+      21.19
+     ],
+     [
+      -266.77,
+      -273.85,
+      12.84
+     ],
+     [
+      -259.2,
+      -282.93,
+      10.91
+     ],
+     [
+      -256.17,
+      -298.06,
+      18.41
+     ],
+     [
+      -262.23,
+      -304.11,
+      9.08
+     ],
+     [
+      -262.23,
+      -313.19,
+      9.08
+     ]
+    ]
+   },
+   {
+    "id": 20,
+    "a": 18,
+    "b": 22,
+    "length": 77.19,
+    "width_median": 18.16,
+    "width_min": 18.16,
+    "width_max": 21.19,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      321.98,
+      -276.87,
+      18.16
+     ],
+     [
+      321.98,
+      -354.06,
+      18.16
+     ]
+    ]
+   },
+   {
+    "id": 21,
+    "a": 21,
+    "b": 23,
+    "length": 163.96,
+    "width_median": 24.22,
+    "width_min": 9.08,
+    "width_max": 48.43,
+    "bridge": false,
+    "parking_fraction": 0.48,
+    "points": [
+     [
+      -354.55,
+      -343.46,
+      12.11
+     ],
+     [
+      -354.55,
+      -354.06,
+      12.11
+     ],
+     [
+      -348.5,
+      -366.16,
+      15.43
+     ],
+     [
+      -348.5,
+      -373.73,
+      15.43
+     ],
+     [
+      -345.47,
+      -379.79,
+      25.86
+     ],
+     [
+      -345.47,
+      -402.49,
+      30.27
+     ],
+     [
+      -339.41,
+      -410.05,
+      42.38
+     ],
+     [
+      -339.41,
+      -416.11,
+      42.38
+     ],
+     [
+      -334.87,
+      -420.65,
+      45.4
+     ],
+     [
+      -321.25,
+      -426.7,
+      33.3
+     ],
+     [
+      -307.63,
+      -428.22,
+      30.27
+     ],
+     [
+      -297.04,
+      -432.76,
+      21.19
+     ],
+     [
+      -280.39,
+      -434.27,
+      17.65
+     ],
+     [
+      -271.31,
+      -438.81,
+      9.08
+     ],
+     [
+      -257.69,
+      -438.81,
+      9.08
+     ]
+    ]
+   },
+   {
+    "id": 22,
+    "a": 25,
+    "b": 28,
+    "length": 88.28,
+    "width_median": 19.14,
+    "width_min": 18.16,
+    "width_max": 27.41,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -62.45,
+      -570.48,
+      27.41
+     ],
+     [
+      -70.02,
+      -573.5,
+      18.16
+     ],
+     [
+      -113.91,
+      -575.02,
+      23.64
+     ],
+     [
+      -121.47,
+      -584.1,
+      19.14
+     ],
+     [
+      -124.5,
+      -608.31,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 23,
+    "a": 25,
+    "b": 27,
+    "length": 92.75,
+    "width_median": 21.19,
+    "width_min": 18.16,
+    "width_max": 27.24,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -57.91,
+      -571.99,
+      27.07
+     ],
+     [
+      10.2,
+      -571.99,
+      21.19
+     ],
+     [
+      34.42,
+      -576.53,
+      25.86
+     ]
+    ]
+   },
+   {
+    "id": 24,
+    "a": 26,
+    "b": 27,
+    "length": 156.08,
+    "width_median": 21.19,
+    "width_min": 18.16,
+    "width_max": 25.86,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      188.79,
+      -570.48,
+      24.22
+     ],
+     [
+      184.25,
+      -573.5,
+      18.16
+     ],
+     [
+      167.6,
+      -575.02,
+      21.19
+     ],
+     [
+      40.47,
+      -573.5,
+      21.19
+     ],
+     [
+      34.42,
+      -576.53,
+      25.86
+     ]
+    ]
+   },
+   {
+    "id": 25,
+    "a": 26,
+    "b": 30,
+    "length": 212.87,
+    "width_median": 18.41,
+    "width_min": 15.13,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      191.82,
+      -570.48,
+      24.22
+     ],
+     [
+      217.55,
+      -575.02,
+      23.05
+     ],
+     [
+      225.11,
+      -581.07,
+      21.4
+     ],
+     [
+      228.14,
+      -591.67,
+      21.19
+     ],
+     [
+      226.63,
+      -658.26,
+      21.19
+     ],
+     [
+      232.68,
+      -667.34,
+      20.31
+     ],
+     [
+      276.57,
+      -665.82,
+      15.13
+     ],
+     [
+      282.63,
+      -668.85,
+      21.19
+     ],
+     [
+      320.46,
+      -668.85,
+      18.16
+     ]
+    ]
+   },
+   {
+    "id": 26,
+    "a": 27,
+    "b": 32,
+    "length": 194.39,
+    "width_median": 21.19,
+    "width_min": 18.16,
+    "width_max": 28.72,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      34.42,
+      -576.53,
+      25.86
+     ],
+     [
+      34.42,
+      -696.09,
+      21.4
+     ],
+     [
+      40.47,
+      -702.15,
+      23.05
+     ],
+     [
+      48.04,
+      -705.17,
+      22.04
+     ],
+     [
+      97.98,
+      -703.66,
+      21.19
+     ],
+     [
+      105.55,
+      -706.69,
+      25.86
+     ]
+    ]
+   },
+   {
+    "id": 27,
+    "a": 28,
+    "b": 29,
+    "length": 88.44,
+    "width_median": 24.31,
+    "width_min": 6.77,
+    "width_max": 38.53,
+    "bridge": false,
+    "parking_fraction": 0.54,
+    "points": [
+     [
+      -124.5,
+      -608.31,
+      24.22
+     ],
+     [
+      -162.34,
+      -608.31,
+      33.3
+     ],
+     [
+      -163.85,
+      -611.34,
+      38.53
+     ],
+     [
+      -162.34,
+      -634.04,
+      21.4
+     ],
+     [
+      -150.23,
+      -647.66,
+      9.08
+     ],
+     [
+      -144.18,
+      -649.18,
+      12.11
+     ]
+    ]
+   },
+   {
+    "id": 28,
+    "a": 28,
+    "b": 39,
+    "length": 176.62,
+    "width_median": 21.19,
+    "width_min": 18.16,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -124.5,
+      -608.31,
+      24.22
+     ],
+     [
+      -121.47,
+      -614.37,
+      18.16
+     ],
+     [
+      -122.99,
+      -708.2,
+      21.19
+     ],
+     [
+      -121.47,
+      -736.95,
+      21.19
+     ],
+     [
+      -118.45,
+      -749.06,
+      20.31
+     ],
+     [
+      -110.88,
+      -753.6,
+      20.31
+     ],
+     [
+      -85.15,
+      -756.63,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 29,
+    "a": 31,
+    "b": 33,
+    "length": 177.24,
+    "width_median": 21.19,
+    "width_min": 18.16,
+    "width_max": 24.4,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      318.95,
+      -703.66,
+      21.19
+     ],
+     [
+      170.63,
+      -703.66,
+      21.19
+     ],
+     [
+      141.87,
+      -706.69,
+      24.4
+     ]
+    ]
+   },
+   {
+    "id": 30,
+    "a": 32,
+    "b": 33,
+    "length": 33.29,
+    "width_median": 21.19,
+    "width_min": 21.19,
+    "width_max": 24.4,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      108.58,
+      -706.69,
+      24.4
+     ],
+     [
+      141.87,
+      -706.69,
+      24.4
+     ]
+    ]
+   },
+   {
+    "id": 31,
+    "a": 32,
+    "b": 33,
+    "length": 135.75,
+    "width_median": 21.19,
+    "width_min": 15.13,
+    "width_max": 29.96,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      107.06,
+      -708.2,
+      27.91
+     ],
+     [
+      107.06,
+      -755.12,
+      18.16
+     ],
+     [
+      116.14,
+      -762.68,
+      19.14
+     ],
+     [
+      135.82,
+      -762.68,
+      19.38
+     ],
+     [
+      138.85,
+      -759.66,
+      20.31
+     ],
+     [
+      141.87,
+      -706.69,
+      24.4
+     ]
+    ]
+   },
+   {
+    "id": 32,
+    "a": 34,
+    "b": 37,
+    "length": 35.43,
+    "width_median": 9.08,
+    "width_min": 6.05,
+    "width_max": 18.41,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -168.39,
+      -718.79,
+      9.08
+     ],
+     [
+      -153.26,
+      -717.28,
+      9.08
+     ],
+     [
+      -147.2,
+      -721.82,
+      18.16
+     ],
+     [
+      -145.69,
+      -727.87,
+      15.13
+     ],
+     [
+      -141.15,
+      -732.41,
+      6.05
+     ]
+    ]
+   },
+   {
+    "id": 33,
+    "a": 35,
+    "b": 36,
+    "length": 47.32,
+    "width_median": 15.13,
+    "width_min": 12.11,
+    "width_max": 24.22,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      213.01,
+      -727.87,
+      12.11
+     ],
+     [
+      205.44,
+      -727.87,
+      12.11
+     ],
+     [
+      193.33,
+      -733.93,
+      24.22
+     ],
+     [
+      185.76,
+      -733.93,
+      24.22
+     ],
+     [
+      176.68,
+      -727.87,
+      12.11
+     ],
+     [
+      169.11,
+      -729.39,
+      12.11
+     ]
+    ]
+   },
+   {
+    "id": 34,
+    "a": 39,
+    "b": 38,
+    "length": 59.95,
+    "width_median": 21.93,
+    "width_min": 18.41,
+    "width_max": 24.96,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -85.15,
+      -756.63,
+      24.22
+     ],
+     [
+      -73.04,
+      -752.09,
+      22.04
+     ],
+     [
+      -26.12,
+      -755.12,
+      24.96
+     ]
+    ]
+   },
+   {
+    "id": 35,
+    "a": 38,
+    "b": 42,
+    "length": 266.37,
+    "width_median": 18.16,
+    "width_min": 18.16,
+    "width_max": 24.4,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -24.61,
+      -755.12,
+      24.4
+     ],
+     [
+      -17.04,
+      -752.09,
+      18.16
+     ],
+     [
+      58.63,
+      -753.6,
+      19.38
+     ],
+     [
+      69.23,
+      -761.17,
+      21.4
+     ],
+     [
+      70.74,
+      -930.67,
+      18.41
+     ]
+    ]
+   },
+   {
+    "id": 36,
+    "a": 38,
+    "b": 41,
+    "length": 365.06,
+    "width_median": 18.16,
+    "width_min": 18.16,
+    "width_max": 45.4,
+    "bridge": false,
+    "parking_fraction": 0.13,
+    "points": [
+     [
+      -24.61,
+      -756.63,
+      27.41
+     ],
+     [
+      -27.64,
+      -920.08,
+      24.22
+     ],
+     [
+      -153.26,
+      -921.59,
+      18.41
+     ],
+     [
+      -166.88,
+      -912.51,
+      20.31
+     ],
+     [
+      -168.39,
+      -888.3,
+      36.32
+     ],
+     [
+      -163.85,
+      -879.22,
+      45.4
+     ],
+     [
+      -174.45,
+      -867.11,
+      24.22
+     ],
+     [
+      -174.45,
+      -858.03,
+      24.22
+     ]
+    ]
+   },
+   {
+    "id": 37,
+    "a": 39,
+    "b": 40,
+    "length": 120.72,
+    "width_median": 15.13,
+    "width_min": 3.03,
+    "width_max": 30.42,
+    "bridge": false,
+    "parking_fraction": 0.0,
+    "points": [
+     [
+      -85.15,
+      -756.63,
+      24.22
+     ],
+     [
+      -85.15,
+      -780.84,
+      30.42
+     ],
+     [
+      -71.53,
+      -782.36,
+      24.22
+     ],
+     [
+      -65.47,
+      -786.9,
+      18.16
+     ],
+     [
+      -60.93,
+      -812.63,
+      12.11
+     ],
+     [
+      -51.85,
+      -814.14,
+      12.11
+     ],
+     [
+      -48.83,
+      -818.68,
+      12.11
+     ],
+     [
+      -48.83,
+      -835.33,
+      12.11
+     ],
+     [
+      -59.42,
+      -842.89,
+      6.05
+     ],
+     [
+      -60.93,
+      -847.43,
+      9.08
+     ]
+    ]
+   }
+  ],
+  "total_length": 5085.0,
+  "note": "centrelines of the road raster (classes 'road' + 'parking' + road bridges; parking_fraction>0.5 means the edge crosses a square/lot); points are [x, y, width] in world units; sidewalks are class 'sidewalk' in the raster"
+ },
+ "doors": [
+  {
+   "id": 0,
+   "text_id": 11180,
+   "name": "Gardners' Residence",
+   "leave_text_id": 11181,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    675.0,
+    455.0
+   ],
+   "icon_world": [
+    251.6,
+    -613.61
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 58,
+   "building_distance_px": 3.0,
+   "door_world": [
+    256.47,
+    -614.31
+   ],
+   "door_px": [
+    678.22,
+    455.46
+   ],
+   "facade_side": "W",
+   "facing": [
+    -0.9899,
+    0.1414
+   ],
+   "heading_deg": 81.9,
+   "facade_edge_index": 9,
+   "facade_length": 21.4,
+   "faces_pavement": true,
+   "snap_distance_px": 3.25,
+   "target": {
+    "text_key": "target_condo_li",
+    "scene": "target_condo1_li",
+    "sector_id": 100216,
+    "resolution": "fuzzy",
+    "candidates": [
+     "target_condo1_li",
+     "target_condo2_lk",
+     "target_condo3_lk"
+    ],
+    "portal_oids": [
+     1998382
+    ],
+    "target_inbound_portals": [
+     1998382
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "recovered"
+  },
+  {
+   "id": 1,
+   "text_id": 11182,
+   "name": "Palmview Pictures",
+   "leave_text_id": 11183,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    515.0,
+    496.0
+   ],
+   "icon_world": [
+    9.44,
+    -675.66
+   ],
+   "pixel_class": "building",
+   "inside_owned_area": true,
+   "building_id": 61,
+   "building_distance_px": 0.0,
+   "door_world": [
+    10.96,
+    -675.66
+   ],
+   "door_px": [
+    516.0,
+    496.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    1.0,
+    0.0
+   ],
+   "heading_deg": 270.0,
+   "facade_edge_index": 8,
+   "facade_length": 7.57,
+   "faces_pavement": true,
+   "snap_distance_px": 1.0,
+   "target": {
+    "text_key": "target_multiplex_li",
+    "scene": "target_multiplex_li",
+    "sector_id": 100217,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1997538
+    ],
+    "target_inbound_portals": [
+     1997538
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 2,
+   "text_id": 11170,
+   "name": "'The March Hares' Club",
+   "leave_text_id": 11171,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    460.0,
+    83.0
+   ],
+   "icon_world": [
+    -73.8,
+    -50.61
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 10,
+   "building_distance_px": 6.71,
+   "door_world": [
+    -81.37,
+    -47.59
+   ],
+   "door_px": [
+    455.0,
+    81.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    0.8944,
+    0.4472
+   ],
+   "heading_deg": 296.6,
+   "facade_edge_index": 1,
+   "facade_length": 6.77,
+   "faces_pavement": true,
+   "snap_distance_px": 5.39,
+   "target": {
+    "text_key": "target_boxingclub_ci",
+    "scene": "target_boxingclub_ci",
+    "sector_id": 100108,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1998550,
+     1998551
+    ],
+    "target_inbound_portals": [
+     1998550,
+     1998551
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 3,
+   "text_id": 11174,
+   "name": "The Dogs' Stadium",
+   "leave_text_id": 11175,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    579.0,
+    158.0
+   ],
+   "icon_world": [
+    106.31,
+    -164.12
+   ],
+   "pixel_class": "grass",
+   "inside_owned_area": true,
+   "building_id": 12,
+   "building_distance_px": 2.0,
+   "door_world": [
+    106.31,
+    -162.61
+   ],
+   "door_px": [
+    579.0,
+    157.0
+   ],
+   "facade_side": "S",
+   "facing": [
+    0.0,
+    -1.0
+   ],
+   "heading_deg": 180.0,
+   "facade_edge_index": 45,
+   "facade_length": 19.67,
+   "faces_pavement": true,
+   "snap_distance_px": 1.0,
+   "target": {
+    "text_key": "target_grandstand_ci",
+    "scene": "target_grandstand_ci",
+    "sector_id": 100022,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1998553,
+     1998599
+    ],
+    "target_inbound_portals": [
+     1998553,
+     1998599
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "synthesized"
+  },
+  {
+   "id": 4,
+   "text_id": 11168,
+   "name": "Hare Green Bank",
+   "leave_text_id": 11169,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    698.0,
+    147.0
+   ],
+   "icon_world": [
+    286.41,
+    -147.47
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 22,
+   "building_distance_px": 4.0,
+   "door_world": [
+    292.46,
+    -147.47
+   ],
+   "door_px": [
+    702.0,
+    147.0
+   ],
+   "facade_side": "W",
+   "facing": [
+    -1.0,
+    0.0
+   ],
+   "heading_deg": 90.0,
+   "facade_edge_index": 8,
+   "facade_length": 24.22,
+   "faces_pavement": true,
+   "snap_distance_px": 4.0,
+   "target": {
+    "text_key": "target_bank_cj",
+    "scene": "target_bank_cj",
+    "sector_id": 100065,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1999900
+    ],
+    "target_inbound_portals": [
+     1999900
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 5,
+   "text_id": 20120,
+   "name": "Cool Chemicals",
+   "leave_text_id": null,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    474.0,
+    599.0
+   ],
+   "icon_world": [
+    -52.61,
+    -831.54
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 66,
+   "building_distance_px": 7.0,
+   "door_world": [
+    -61.69,
+    -831.54
+   ],
+   "door_px": [
+    468.0,
+    599.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    1.0,
+    0.0
+   ],
+   "heading_deg": 270.0,
+   "facade_edge_index": 18,
+   "facade_length": 18.16,
+   "faces_pavement": true,
+   "snap_distance_px": 6.0,
+   "target": {
+    "text_key": "",
+    "scene": null,
+    "sector_id": null,
+    "resolution": "none",
+    "candidates": []
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 6,
+   "text_id": 11186,
+   "name": "Elysium Fields Retirement Home",
+   "leave_text_id": 11187,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    607.0,
+    443.0
+   ],
+   "icon_world": [
+    148.68,
+    -595.45
+   ],
+   "pixel_class": "plaza",
+   "inside_owned_area": true,
+   "building_id": 59,
+   "building_distance_px": 1.0,
+   "door_world": [
+    148.68,
+    -596.96
+   ],
+   "door_px": [
+    607.0,
+    444.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 0,
+   "facade_length": 22.7,
+   "faces_pavement": true,
+   "snap_distance_px": 1.0,
+   "target": {
+    "text_key": "target_vipretirement_lj",
+    "scene": "target_vipretirement_lj",
+    "sector_id": 100127,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1998381,
+     2059894
+    ],
+    "target_inbound_portals": [
+     1998381,
+     2059894
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 7,
+   "text_id": 11176,
+   "name": "Hare Green Labyrinth",
+   "leave_text_id": 11177,
+   "icon": "portalOnMap",
+   "kind": "portal",
+   "icon_px": [
+    427.0,
+    294.0
+   ],
+   "icon_world": [
+    -123.74,
+    -369.95
+   ],
+   "pixel_class": "trees",
+   "inside_owned_area": true,
+   "building_id": 48,
+   "building_distance_px": 5.0,
+   "door_world": [
+    -129.8,
+    -368.43
+   ],
+   "door_px": [
+    423.0,
+    293.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.2425,
+    0.9701
+   ],
+   "heading_deg": 346.0,
+   "facade_edge_index": 0,
+   "facade_length": 6.24,
+   "faces_pavement": false,
+   "snap_distance_px": 4.12,
+   "target": {
+    "text_key": "target_labyrinth_ci",
+    "scene": "target_labyrinth_ci",
+    "sector_id": 100212,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1998552
+    ],
+    "target_inbound_portals": [
+     1998552
+    ],
+    "listed_in_targetsForSector": true,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 8,
+   "text_id": 11178,
+   "name": "The Dog & Hare Pub",
+   "leave_text_id": 11179,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    483.0,
+    118.0
+   ],
+   "icon_world": [
+    -38.99,
+    -103.58
+   ],
+   "pixel_class": "sidewalk",
+   "inside_owned_area": true,
+   "building_id": 16,
+   "building_distance_px": 2.83,
+   "door_world": [
+    -40.5,
+    -102.07
+   ],
+   "door_px": [
+    482.0,
+    117.0
+   ],
+   "facade_side": "E",
+   "facing": [
+    0.8321,
+    0.5547
+   ],
+   "heading_deg": 303.7,
+   "facade_edge_index": 3,
+   "facade_length": 5.46,
+   "faces_pavement": true,
+   "snap_distance_px": 1.41,
+   "target": {
+    "text_key": "pub_cj",
+    "scene": "pub_cj",
+    "sector_id": 100263,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1999901
+    ],
+    "target_inbound_portals": [
+     1999901
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  },
+  {
+   "id": 9,
+   "text_id": 11188,
+   "name": "The Silver Palms' Bar",
+   "leave_text_id": 11189,
+   "icon": "portalToPubOnMap",
+   "kind": "pub",
+   "icon_px": [
+    626.0,
+    540.0
+   ],
+   "icon_world": [
+    177.44,
+    -742.25
+   ],
+   "pixel_class": "road",
+   "inside_owned_area": true,
+   "building_id": 67,
+   "building_distance_px": 3.0,
+   "door_world": [
+    177.44,
+    -746.79
+   ],
+   "door_px": [
+    626.0,
+    543.0
+   ],
+   "facade_side": "N",
+   "facing": [
+    0.0,
+    1.0
+   ],
+   "heading_deg": 0.0,
+   "facade_edge_index": 0,
+   "facade_length": 9.08,
+   "faces_pavement": true,
+   "snap_distance_px": 3.0,
+   "target": {
+    "text_key": "pub_lj",
+    "scene": "pub_lj",
+    "sector_id": 100264,
+    "resolution": "exact",
+    "candidates": [],
+    "portal_oids": [
+     1998383
+    ],
+    "target_inbound_portals": [
+     1998383
+    ],
+    "listed_in_targetsForSector": false,
+    "has_interior_plan": false
+   },
+   "building_source": "detected"
+  }
+ ],
+ "stats": {
+  "building_count": 72,
+  "door_count": 10,
+  "doors_with_building": 10,
+  "doors_resolved": 9,
+  "road_nodes": 43,
+  "road_edges": 38,
+  "chunk_count": 134
+ }
+}

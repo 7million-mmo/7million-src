@@ -1,0 +1,3912 @@
+{
+ "kit": "kit_canonical",
+ "generator": "tools/expansion/extract_canonical.py",
+ "description": "Props cut out of the canonical baked exterior shards (vertex-lit, original textures). Origin = floor centre, front faces -Y. 'placement' = terrain classes an automated placer may use; 'footprint' = [x, y] extent in units (1 unit ~ 0.45 m).",
+ "placements": [
+  "sidewalk",
+  "plaza",
+  "park",
+  "parking",
+  "roadside",
+  "desert",
+  "waterfront",
+  "shopfront",
+  "building"
+ ],
+ "props": [
+  {
+   "name": "palm_tall",
+   "category": "tree",
+   "placement": [
+    "park",
+    "sidewalk",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_tall.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_tall.bam",
+   "footprint": [
+    6.77,
+    7.62
+   ],
+   "height": 15.22,
+   "size": [
+    6.77,
+    7.62,
+    15.22
+   ],
+   "footprint_radius": 5.1,
+   "mount": "ground",
+   "tris": 228,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_5.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_6.bam.pz"
+    ],
+    "bounds": [
+     -135.0,
+     221.93,
+     -0.05,
+     -128.23,
+     229.55,
+     15.17
+    ],
+    "origin": [
+     -131.615,
+     225.743,
+     -0.052
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "palm_slim",
+   "category": "tree",
+   "placement": [
+    "park",
+    "sidewalk",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_slim.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_slim.bam",
+   "footprint": [
+    12.1,
+    11.43
+   ],
+   "height": 31.95,
+   "size": [
+    12.1,
+    11.43,
+    31.95
+   ],
+   "footprint_radius": 8.32,
+   "mount": "ground",
+   "tris": 209,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8000_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8000_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -275.37,
+     13.3,
+     -0.09,
+     -263.27,
+     24.73,
+     31.86
+    ],
+    "origin": [
+     -269.32,
+     19.017,
+     -0.088
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "palm_double",
+   "category": "tree",
+   "placement": [
+    "park",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_double.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_double.bam",
+   "footprint": [
+    23.13,
+    12.7
+   ],
+   "height": 23.63,
+   "size": [
+    23.13,
+    12.7,
+    23.63
+   ],
+   "footprint_radius": 13.19,
+   "mount": "ground",
+   "tris": 696,
+   "kinds": [
+    "Alpha",
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -174.6,
+     251.85,
+     -0.2,
+     -161.58,
+     274.88,
+     23.43
+    ],
+    "origin": [
+     -167.999,
+     263.397,
+     -0.203
+    ],
+    "heading_applied": 88.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "palm_curved",
+   "category": "tree",
+   "placement": [
+    "park",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_curved.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_curved.bam",
+   "footprint": [
+    12.58,
+    12.74
+   ],
+   "height": 23.63,
+   "size": [
+    12.58,
+    12.74,
+    23.63
+   ],
+   "footprint_radius": 8.95,
+   "mount": "ground",
+   "tris": 454,
+   "kinds": [
+    "Alpha",
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -174.42,
+     297.08,
+     -0.2,
+     -161.84,
+     309.82,
+     23.43
+    ],
+    "origin": [
+     -168.129,
+     303.447,
+     -0.203
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "palm_grass_bed",
+   "category": "tree",
+   "placement": [
+    "park",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_grass_bed.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_grass_bed.bam",
+   "footprint": [
+    16.05,
+    16.11
+   ],
+   "height": 16.27,
+   "size": [
+    16.05,
+    16.11,
+    16.27
+   ],
+   "footprint_radius": 11.37,
+   "mount": "ground",
+   "tris": 1277,
+   "kinds": [
+    "Alpha",
+    "Mask",
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_NoBlend_3.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_NoBlend_4.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -76.98,
+     49.93,
+     -1.11,
+     -60.93,
+     66.05,
+     15.17
+    ],
+    "origin": [
+     -68.956,
+     57.989,
+     -1.107
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "stone_path01.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo",
+    "tropic_garden02.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "palm_with_shrub",
+   "category": "tree",
+   "placement": [
+    "park",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/palm_with_shrub.ini",
+   "model": "data/models/world/outdoor/kit_canonical/palm_with_shrub.bam",
+   "footprint": [
+    9.53,
+    6.57
+   ],
+   "height": 15.22,
+   "size": [
+    9.53,
+    6.57,
+    15.22
+   ],
+   "footprint_radius": 5.79,
+   "mount": "ground",
+   "tris": 416,
+   "kinds": [
+    "Alpha",
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8001_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8001_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8001_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -5.07,
+     145.23,
+     -0.05,
+     4.34,
+     152.0,
+     15.17
+    ],
+    "origin": [
+     -0.265,
+     148.514,
+     -0.052
+    ],
+    "heading_applied": 184.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "bush_fan",
+   "category": "plant",
+   "placement": [
+    "park",
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/bush_fan.ini",
+   "model": "data/models/world/outdoor/kit_canonical/bush_fan.bam",
+   "footprint": [
+    9.72,
+    9.72
+   ],
+   "height": 5.22,
+   "size": [
+    9.72,
+    9.72,
+    5.22
+   ],
+   "footprint_radius": 6.87,
+   "mount": "ground",
+   "tris": 207,
+   "kinds": [
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_NoBlend_2.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -86.14,
+     177.58,
+     -1.11,
+     -76.42,
+     187.3,
+     4.11
+    ],
+    "origin": [
+     -81.28,
+     182.441,
+     -1.107
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "bush_dry",
+   "category": "plant",
+   "placement": [
+    "desert",
+    "park"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/bush_dry.ini",
+   "model": "data/models/world/outdoor/kit_canonical/bush_dry.bam",
+   "footprint": [
+    5.03,
+    4.74
+   ],
+   "height": 2.14,
+   "size": [
+    5.03,
+    4.74,
+    2.14
+   ],
+   "footprint_radius": 3.46,
+   "mount": "ground",
+   "tris": 212,
+   "kinds": [
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd8003_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -177.98,
+     268.93,
+     -0.05,
+     -172.95,
+     273.68,
+     2.09
+    ],
+    "origin": [
+     -175.466,
+     271.305,
+     -0.049
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "plant_bigleaf",
+   "category": "plant",
+   "placement": [
+    "park",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/plant_bigleaf.ini",
+   "model": "data/models/world/outdoor/kit_canonical/plant_bigleaf.bam",
+   "footprint": [
+    3.89,
+    2.74
+   ],
+   "height": 4.09,
+   "size": [
+    3.89,
+    2.74,
+    4.09
+   ],
+   "footprint_radius": 2.38,
+   "mount": "ground",
+   "tris": 54,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -122.15,
+     262.59,
+     8.96,
+     -118.86,
+     266.38,
+     13.06
+    ],
+    "origin": [
+     -120.852,
+     264.647,
+     8.964
+    ],
+    "heading_applied": 112.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "bush_blueflower",
+   "category": "plant",
+   "placement": [
+    "park",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/bush_blueflower.ini",
+   "model": "data/models/world/outdoor/kit_canonical/bush_blueflower.bam",
+   "footprint": [
+    4.9,
+    4.9
+   ],
+   "height": 2.52,
+   "size": [
+    4.9,
+    4.9,
+    2.52
+   ],
+   "footprint_radius": 3.46,
+   "mount": "ground",
+   "tris": 188,
+   "kinds": [
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008001_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008001_NoBlend_2.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008001_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -0.34,
+     125.54,
+     -0.05,
+     4.56,
+     130.44,
+     2.47
+    ],
+    "origin": [
+     2.107,
+     127.991,
+     -0.051
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "flowerbed_red",
+   "category": "plant",
+   "placement": [
+    "park",
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/flowerbed_red.ini",
+   "model": "data/models/world/outdoor/kit_canonical/flowerbed_red.bam",
+   "footprint": [
+    6.16,
+    2.04
+   ],
+   "height": 0.67,
+   "size": [
+    6.16,
+    2.04,
+    0.67
+   ],
+   "footprint_radius": 3.25,
+   "mount": "ground",
+   "tris": 100,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_NoBlend_3.bam.pz"
+    ],
+    "bounds": [
+     -75.08,
+     36.99,
+     0.0,
+     -68.92,
+     39.04,
+     0.67
+    ],
+    "origin": [
+     -71.999,
+     38.015,
+     0.002
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "hedge_block",
+   "category": "plant",
+   "placement": [
+    "park",
+    "plaza",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/hedge_block.ini",
+   "model": "data/models/world/outdoor/kit_canonical/hedge_block.bam",
+   "footprint": [
+    8.0,
+    3.32
+   ],
+   "height": 6.3,
+   "size": [
+    8.0,
+    3.32,
+    6.3
+   ],
+   "footprint_radius": 4.33,
+   "mount": "ground",
+   "tris": 10,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffd7fff_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -189.0,
+     -16.0,
+     0.0,
+     -185.68,
+     -8.0,
+     6.3
+    ],
+    "origin": [
+     -187.338,
+     -12.0,
+     0.0
+    ],
+    "heading_applied": 90.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "planter_round_flowers",
+   "category": "plant",
+   "placement": [
+    "plaza",
+    "sidewalk",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/planter_round_flowers.ini",
+   "model": "data/models/world/outdoor/kit_canonical/planter_round_flowers.bam",
+   "footprint": [
+    2.97,
+    2.97
+   ],
+   "height": 2.27,
+   "size": [
+    2.97,
+    2.97,
+    2.27
+   ],
+   "footprint_radius": 2.1,
+   "mount": "ground",
+   "tris": 125,
+   "kinds": [
+    "NoBlend",
+    "Plant"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8001_NoBlend_5.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8001_Plant_0.bam.pz"
+    ],
+    "bounds": [
+     -141.0,
+     156.01,
+     -0.0,
+     -138.03,
+     158.98,
+     2.27
+    ],
+    "origin": [
+     -139.517,
+     157.493,
+     -0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "floor_soil_02.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo",
+    "wall_concrete05.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "streetlamp_curved",
+   "category": "tree",
+   "placement": [
+    "roadside",
+    "sidewalk",
+    "parking"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/streetlamp_curved.ini",
+   "model": "data/models/world/outdoor/kit_canonical/streetlamp_curved.bam",
+   "footprint": [
+    4.84,
+    1.47
+   ],
+   "height": 13.39,
+   "size": [
+    4.84,
+    1.47,
+    13.39
+   ],
+   "footprint_radius": 2.53,
+   "mount": "ground",
+   "tris": 102,
+   "kinds": [
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8001_NoBlend_5.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8001_NoBlend_6.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8001_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -138.24,
+     115.38,
+     0.0,
+     -136.76,
+     120.22,
+     13.39
+    ],
+    "origin": [
+     -137.5,
+     117.804,
+     0.0
+    ],
+    "heading_applied": 270.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "lamppost_globe",
+   "category": "lamp",
+   "placement": [
+    "sidewalk",
+    "plaza",
+    "park"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/lamppost_globe.ini",
+   "model": "data/models/world/outdoor/kit_canonical/lamppost_globe.bam",
+   "footprint": [
+    1.21,
+    1.21
+   ],
+   "height": 8.02,
+   "size": [
+    1.21,
+    1.21,
+    8.02
+   ],
+   "footprint_radius": 0.86,
+   "mount": "ground",
+   "tris": 138,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -125.61,
+     255.4,
+     0.0,
+     -124.39,
+     256.61,
+     8.02
+    ],
+    "origin": [
+     -125.0,
+     256.0,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "fountain_tiered",
+   "category": "fountain",
+   "placement": [
+    "plaza",
+    "park"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/fountain_tiered.ini",
+   "model": "data/models/world/outdoor/kit_canonical/fountain_tiered.bam",
+   "footprint": [
+    13.5,
+    13.5
+   ],
+   "height": 8.89,
+   "size": [
+    13.5,
+    13.5,
+    8.89
+   ],
+   "footprint_radius": 9.54,
+   "mount": "ground",
+   "tris": 1896,
+   "kinds": [
+    "NoBlend",
+    "Plant"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_NoBlend_4.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_Plant_0.bam.pz"
+    ],
+    "bounds": [
+     -75.75,
+     11.23,
+     0.17,
+     -62.25,
+     24.73,
+     9.06
+    ],
+    "origin": [
+     -69.0,
+     17.979,
+     0.167
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "fence_iron",
+   "category": "fence",
+   "placement": [
+    "park",
+    "sidewalk",
+    "parking"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/fence_iron.ini",
+   "model": "data/models/world/outdoor/kit_canonical/fence_iron.bam",
+   "footprint": [
+    8.03,
+    0.24
+   ],
+   "height": 5.19,
+   "size": [
+    8.03,
+    0.24,
+    5.19
+   ],
+   "footprint_radius": 4.02,
+   "mount": "ground",
+   "tris": 24,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffc8000_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -256.02,
+     27.37,
+     2.0,
+     -247.98,
+     27.61,
+     7.19
+    ],
+    "origin": [
+     -252.0,
+     27.494,
+     2.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "stanchion_rope",
+   "category": "fence",
+   "placement": [
+    "shopfront",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/stanchion_rope.ini",
+   "model": "data/models/world/outdoor/kit_canonical/stanchion_rope.bam",
+   "footprint": [
+    4.7,
+    0.69
+   ],
+   "height": 2.27,
+   "size": [
+    4.7,
+    0.69,
+    2.27
+   ],
+   "footprint_radius": 2.38,
+   "mount": "ground",
+   "tris": 80,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8000_NoBlend_3.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008000_NoBlend_5.bam.pz"
+    ],
+    "bounds": [
+     -2.85,
+     11.16,
+     0.0,
+     1.85,
+     11.84,
+     2.27
+    ],
+    "origin": [
+     -0.5,
+     11.5,
+     0.002
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "bollard_yellow",
+   "category": "bollard",
+   "placement": [
+    "sidewalk",
+    "parking",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/bollard_yellow.ini",
+   "model": "data/models/world/outdoor/kit_canonical/bollard_yellow.bam",
+   "footprint": [
+    0.54,
+    0.52
+   ],
+   "height": 2.24,
+   "size": [
+    0.54,
+    0.52,
+    2.24
+   ],
+   "footprint_radius": 0.37,
+   "mount": "ground",
+   "tris": 25,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8003_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     5.92,
+     226.67,
+     -0.24,
+     6.46,
+     227.18,
+     2.0
+    ],
+    "origin": [
+     6.19,
+     226.924,
+     -0.237
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "car_suv_red",
+   "category": "vehicle",
+   "placement": [
+    "parking",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/car_suv_red.ini",
+   "model": "data/models/world/outdoor/kit_canonical/car_suv_red.bam",
+   "footprint": [
+    9.32,
+    4.49
+   ],
+   "height": 4.1,
+   "size": [
+    9.32,
+    4.49,
+    4.1
+   ],
+   "footprint_radius": 5.17,
+   "mount": "ground",
+   "tris": 411,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -114.67,
+     229.97,
+     -0.08,
+     -108.0,
+     242.31,
+     4.02
+    ],
+    "origin": [
+     -111.337,
+     236.302,
+     -0.078
+    ],
+    "heading_applied": 90.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "car_sedan_pink",
+   "category": "vehicle",
+   "placement": [
+    "parking",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/car_sedan_pink.ini",
+   "model": "data/models/world/outdoor/kit_canonical/car_sedan_pink.bam",
+   "footprint": [
+    10.63,
+    4.32
+   ],
+   "height": 2.93,
+   "size": [
+    10.63,
+    4.32,
+    2.93
+   ],
+   "footprint_radius": 5.74,
+   "mount": "ground",
+   "tris": 374,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_5.bam.pz"
+    ],
+    "bounds": [
+     -108.17,
+     230.74,
+     -0.07,
+     -103.44,
+     241.63,
+     2.86
+    ],
+    "origin": [
+     -105.819,
+     236.319,
+     -0.068
+    ],
+    "heading_applied": 90.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "car_sedan_dark",
+   "category": "vehicle",
+   "placement": [
+    "parking",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/car_sedan_dark.ini",
+   "model": "data/models/world/outdoor/kit_canonical/car_sedan_dark.bam",
+   "footprint": [
+    10.22,
+    4.29
+   ],
+   "height": 2.92,
+   "size": [
+    10.22,
+    4.29,
+    2.92
+   ],
+   "footprint_radius": 5.54,
+   "mount": "ground",
+   "tris": 566,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -90.54,
+     231.77,
+     -0.05,
+     -85.81,
+     242.52,
+     2.86
+    ],
+    "origin": [
+     -87.877,
+     236.887,
+     -0.054
+    ],
+    "heading_applied": 272.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "car_sedan_silver",
+   "category": "vehicle",
+   "placement": [
+    "parking",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/car_sedan_silver.ini",
+   "model": "data/models/world/outdoor/kit_canonical/car_sedan_silver.bam",
+   "footprint": [
+    10.22,
+    4.29
+   ],
+   "height": 2.92,
+   "size": [
+    10.22,
+    4.29,
+    2.92
+   ],
+   "footprint_radius": 5.54,
+   "mount": "ground",
+   "tris": 566,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -28.67,
+     230.08,
+     -0.05,
+     -23.34,
+     241.23,
+     2.86
+    ],
+    "origin": [
+     -26.123,
+     236.113,
+     -0.054
+    ],
+    "heading_applied": 92.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_club7_neon",
+   "category": "sign",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_club7_neon.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_club7_neon.bam",
+   "footprint": [
+    6.51,
+    1.0
+   ],
+   "height": 24.0,
+   "size": [
+    6.51,
+    1.0,
+    24.0
+   ],
+   "footprint_radius": 3.29,
+   "mount": "wall",
+   "tris": 28,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8000_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -142.51,
+     62.0,
+     44.0,
+     -136.0,
+     63.0,
+     68.0
+    ],
+    "origin": [
+     -139.256,
+     62.5,
+     44.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_nevada_cactus_neon",
+   "category": "sign",
+   "placement": [
+    "roadside",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_nevada_cactus_neon.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_nevada_cactus_neon.bam",
+   "footprint": [
+    11.81,
+    0.64
+   ],
+   "height": 10.38,
+   "size": [
+    11.81,
+    0.64,
+    10.38
+   ],
+   "footprint_radius": 5.91,
+   "mount": "ground",
+   "tris": 136,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8004_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -113.02,
+     345.43,
+     6.67,
+     -101.21,
+     346.07,
+     17.05
+    ],
+    "origin": [
+     -107.117,
+     345.75,
+     6.674
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_parking_pylon",
+   "category": "sign",
+   "placement": [
+    "parking",
+    "roadside"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_parking_pylon.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_parking_pylon.bam",
+   "footprint": [
+    9.55,
+    6.0
+   ],
+   "height": 21.21,
+   "size": [
+    9.55,
+    6.0,
+    21.21
+   ],
+   "footprint_radius": 5.64,
+   "mount": "ground",
+   "tris": 414,
+   "kinds": [
+    "Alpha",
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_5.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_6.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     -86.0,
+     221.31,
+     -0.0,
+     -80.0,
+     230.86,
+     21.21
+    ],
+    "origin": [
+     -83.0,
+     226.085,
+     -0.0
+    ],
+    "heading_applied": 270.0
+   },
+   "textures": [
+    "floor_sand01.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo",
+    "wall04.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "dice_giant",
+   "category": "decor",
+   "placement": [
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/dice_giant.ini",
+   "model": "data/models/world/outdoor/kit_canonical/dice_giant.bam",
+   "footprint": [
+    13.38,
+    8.85
+   ],
+   "height": 13.34,
+   "size": [
+    13.38,
+    8.85,
+    13.34
+   ],
+   "footprint_radius": 8.02,
+   "mount": "ground",
+   "tris": 132,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8002_NoBlend_6.bam.pz"
+    ],
+    "bounds": [
+     -137.01,
+     194.87,
+     36.06,
+     -122.73,
+     203.57,
+     49.4
+    ],
+    "origin": [
+     -129.719,
+     199.232,
+     36.058
+    ],
+    "heading_applied": 337.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "star_sculpture",
+   "category": "decor",
+   "placement": [
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/star_sculpture.ini",
+   "model": "data/models/world/outdoor/kit_canonical/star_sculpture.bam",
+   "footprint": [
+    6.06,
+    5.92
+   ],
+   "height": 3.64,
+   "size": [
+    6.06,
+    5.92,
+    3.64
+   ],
+   "footprint_radius": 4.24,
+   "mount": "ground",
+   "tris": 40,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -83.74,
+     113.92,
+     0.37,
+     -77.68,
+     119.84,
+     4.0
+    ],
+    "origin": [
+     -80.707,
+     116.881,
+     0.367
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "kiosk_booth",
+   "category": "structure",
+   "placement": [
+    "sidewalk",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/kiosk_booth.ini",
+   "model": "data/models/world/outdoor/kit_canonical/kiosk_booth.bam",
+   "footprint": [
+    1.29,
+    1.17
+   ],
+   "height": 2.29,
+   "size": [
+    1.29,
+    1.17,
+    2.29
+   ],
+   "footprint_radius": 0.87,
+   "mount": "ground",
+   "tris": 80,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8003_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8003_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     12.98,
+     226.47,
+     -0.24,
+     14.26,
+     227.64,
+     2.05
+    ],
+    "origin": [
+     13.622,
+     227.056,
+     -0.237
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "marquee_banner",
+   "category": "sign",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/marquee_banner.ini",
+   "model": "data/models/world/outdoor/kit_canonical/marquee_banner.bam",
+   "footprint": [
+    12.27,
+    0.54
+   ],
+   "height": 1.67,
+   "size": [
+    12.27,
+    0.54,
+    1.67
+   ],
+   "footprint_radius": 6.14,
+   "mount": "wall",
+   "tris": 16,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -75.17,
+     267.46,
+     5.35,
+     -62.9,
+     268.0,
+     7.02
+    ],
+    "origin": [
+     -69.037,
+     267.732,
+     5.348
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo",
+    "wall_lightpanel05.txo",
+    "wall_panel_blue02.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_starburst_neon",
+   "category": "sign",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_starburst_neon.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_starburst_neon.bam",
+   "footprint": [
+    12.77,
+    1.57
+   ],
+   "height": 12.85,
+   "size": [
+    12.77,
+    1.57,
+    12.85
+   ],
+   "footprint_radius": 6.44,
+   "mount": "wall",
+   "tris": 76,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008000_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008000_NoBlend_5.bam.pz"
+    ],
+    "bounds": [
+     0.96,
+     29.98,
+     53.3,
+     13.74,
+     31.55,
+     66.15
+    ],
+    "origin": [
+     7.348,
+     30.765,
+     53.299
+    ],
+    "heading_applied": 359.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "spotlight_star",
+   "category": "decor",
+   "placement": [
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/spotlight_star.ini",
+   "model": "data/models/world/outdoor/kit_canonical/spotlight_star.bam",
+   "footprint": [
+    13.06,
+    11.75
+   ],
+   "height": 133.99,
+   "size": [
+    13.06,
+    11.75,
+    133.99
+   ],
+   "footprint_radius": 8.78,
+   "mount": "ground",
+   "tris": 128,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8002_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -75.53,
+     124.13,
+     3.68,
+     -62.47,
+     135.87,
+     137.67
+    ],
+    "origin": [
+     -69.0,
+     130.0,
+     3.681
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "obelisk_lamp",
+   "category": "lamp",
+   "placement": [
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/obelisk_lamp.ini",
+   "model": "data/models/world/outdoor/kit_canonical/obelisk_lamp.bam",
+   "footprint": [
+    4.0,
+    3.5
+   ],
+   "height": 7.0,
+   "size": [
+    4.0,
+    3.5,
+    7.0
+   ],
+   "footprint_radius": 2.66,
+   "mount": "ground",
+   "tris": 16,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8004_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -139.0,
+     338.0,
+     173.0,
+     -135.0,
+     341.5,
+     180.0
+    ],
+    "origin": [
+     -137.0,
+     339.749,
+     173.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "building02.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "shopfront_window_canopy",
+   "category": "decor",
+   "placement": [
+    "sidewalk",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/shopfront_window_canopy.ini",
+   "model": "data/models/world/outdoor/kit_canonical/shopfront_window_canopy.bam",
+   "footprint": [
+    11.61,
+    3.36
+   ],
+   "height": 7.09,
+   "size": [
+    11.61,
+    3.36,
+    7.09
+   ],
+   "footprint_radius": 6.04,
+   "mount": "ground",
+   "tris": 68,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008001_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_80008001_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     7.04,
+     132.24,
+     -0.02,
+     10.4,
+     143.85,
+     7.07
+    ],
+    "origin": [
+     8.72,
+     138.046,
+     -0.025
+    ],
+    "heading_applied": 90.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_2.txo",
+    "wall_concrete05.txo",
+    "wall_stone14_01.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "cypress",
+   "category": "tree",
+   "placement": [
+    "park",
+    "roadside",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/cypress.ini",
+   "model": "data/models/world/outdoor/kit_canonical/cypress.bam",
+   "footprint": [
+    1.31,
+    1.25
+   ],
+   "height": 5.37,
+   "size": [
+    1.31,
+    1.25,
+    5.37
+   ],
+   "footprint_radius": 0.91,
+   "mount": "ground",
+   "tris": 48,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2256.64,
+     -637.58,
+     9.25,
+     2257.95,
+     -636.33,
+     14.62
+    ],
+    "origin": [
+     2257.295,
+     -636.952,
+     9.249
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "tree_poplar",
+   "category": "tree",
+   "placement": [
+    "park",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/tree_poplar.ini",
+   "model": "data/models/world/outdoor/kit_canonical/tree_poplar.bam",
+   "footprint": [
+    11.42,
+    11.48
+   ],
+   "height": 31.45,
+   "size": [
+    11.42,
+    11.48,
+    31.45
+   ],
+   "footprint_radius": 8.1,
+   "mount": "ground",
+   "tris": 435,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2172.58,
+     -669.72,
+     53.0,
+     2184.0,
+     -658.24,
+     84.45
+    ],
+    "origin": [
+     2178.29,
+     -663.982,
+     53.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "tree_umbrella_pine",
+   "category": "tree",
+   "placement": [
+    "park",
+    "plaza",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/tree_umbrella_pine.ini",
+   "model": "data/models/world/outdoor/kit_canonical/tree_umbrella_pine.bam",
+   "footprint": [
+    16.67,
+    18.08
+   ],
+   "height": 16.1,
+   "size": [
+    16.67,
+    18.08,
+    16.1
+   ],
+   "footprint_radius": 12.3,
+   "mount": "ground",
+   "tris": 263,
+   "kinds": [
+    "Mask",
+    "NoBlend",
+    "Plant",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Plant_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     2175.4,
+     -657.58,
+     38.97,
+     2192.07,
+     -639.5,
+     55.07
+    ],
+    "origin": [
+     2183.735,
+     -648.538,
+     38.968
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "tree_leafy",
+   "category": "tree",
+   "placement": [
+    "park"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/tree_leafy.ini",
+   "model": "data/models/world/outdoor/kit_canonical/tree_leafy.bam",
+   "footprint": [
+    23.77,
+    15.33
+   ],
+   "height": 31.48,
+   "size": [
+    23.77,
+    15.33,
+    31.48
+   ],
+   "footprint_radius": 14.14,
+   "mount": "ground",
+   "tris": 273,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2210.54,
+     -692.04,
+     -0.0,
+     2226.76,
+     -667.84,
+     31.48
+    ],
+    "origin": [
+     2218.451,
+     -679.025,
+     -0.0
+    ],
+    "heading_applied": 260.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "potted_shrub_flowers",
+   "category": "planter",
+   "placement": [
+    "shopfront",
+    "plaza",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/potted_shrub_flowers.ini",
+   "model": "data/models/world/outdoor/kit_canonical/potted_shrub_flowers.bam",
+   "footprint": [
+    3.6,
+    3.88
+   ],
+   "height": 5.62,
+   "size": [
+    3.6,
+    3.88,
+    5.62
+   ],
+   "footprint_radius": 2.65,
+   "mount": "ground",
+   "tris": 135,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff8_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2184.19,
+     -626.95,
+     24.0,
+     2187.79,
+     -623.07,
+     29.62
+    ],
+    "origin": [
+     2185.99,
+     -625.007,
+     24.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "potted_plant",
+   "category": "plant",
+   "placement": [
+    "shopfront",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/potted_plant.ini",
+   "model": "data/models/world/outdoor/kit_canonical/potted_plant.bam",
+   "footprint": [
+    1.55,
+    1.32
+   ],
+   "height": 0.96,
+   "size": [
+    1.55,
+    1.32,
+    0.96
+   ],
+   "footprint_radius": 1.02,
+   "mount": "ground",
+   "tris": 109,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     2256.93,
+     -585.54,
+     10.0,
+     2258.48,
+     -584.23,
+     10.96
+    ],
+    "origin": [
+     2257.705,
+     -584.884,
+     9.999
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "potted_plant_pair",
+   "category": "plant",
+   "placement": [
+    "shopfront",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/potted_plant_pair.ini",
+   "model": "data/models/world/outdoor/kit_canonical/potted_plant_pair.bam",
+   "footprint": [
+    2.51,
+    1.6
+   ],
+   "height": 1.14,
+   "size": [
+    2.51,
+    1.6,
+    1.14
+   ],
+   "footprint_radius": 1.49,
+   "mount": "ground",
+   "tris": 218,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2205.14,
+     -652.68,
+     31.0,
+     2207.7,
+     -650.95,
+     32.14
+    ],
+    "origin": [
+     2206.429,
+     -651.675,
+     30.999
+    ],
+    "heading_applied": 166.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "rock_mound",
+   "category": "rock",
+   "placement": [
+    "desert",
+    "park",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/rock_mound.ini",
+   "model": "data/models/world/outdoor/kit_canonical/rock_mound.bam",
+   "footprint": [
+    9.28,
+    8.74
+   ],
+   "height": 4.79,
+   "size": [
+    9.28,
+    8.74,
+    4.79
+   ],
+   "footprint_radius": 6.37,
+   "mount": "ground",
+   "tris": 42,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2250.22,
+     -679.34,
+     -5.59,
+     2259.5,
+     -670.6,
+     -0.79
+    ],
+    "origin": [
+     2254.86,
+     -674.972,
+     -5.585
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "lamppost_lantern",
+   "category": "lamp",
+   "placement": [
+    "sidewalk",
+    "plaza",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/lamppost_lantern.ini",
+   "model": "data/models/world/outdoor/kit_canonical/lamppost_lantern.bam",
+   "footprint": [
+    1.5,
+    1.36
+   ],
+   "height": 7.95,
+   "size": [
+    1.5,
+    1.36,
+    7.95
+   ],
+   "footprint_radius": 1.01,
+   "mount": "ground",
+   "tris": 99,
+   "kinds": [
+    "NoBlend",
+    "Shadow"
+   ],
+   "collision": "trunk",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Shadow_0.bam.pz"
+    ],
+    "bounds": [
+     2267.67,
+     -688.33,
+     0.0,
+     2269.17,
+     -686.97,
+     7.95
+    ],
+    "origin": [
+     2268.42,
+     -687.652,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "wall_lantern",
+   "category": "lamp",
+   "placement": [
+    "building",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/wall_lantern.ini",
+   "model": "data/models/world/outdoor/kit_canonical/wall_lantern.bam",
+   "footprint": [
+    1.62,
+    1.28
+   ],
+   "height": 3.59,
+   "size": [
+    1.62,
+    1.28,
+    3.59
+   ],
+   "footprint_radius": 1.03,
+   "mount": "wall",
+   "tris": 90,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_3.bam.pz"
+    ],
+    "bounds": [
+     2262.5,
+     -605.99,
+     4.36,
+     2264.12,
+     -604.71,
+     7.95
+    ],
+    "origin": [
+     2263.31,
+     -605.347,
+     4.362
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "scooter_red",
+   "category": "vehicle",
+   "placement": [
+    "parking",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/scooter_red.ini",
+   "model": "data/models/world/outdoor/kit_canonical/scooter_red.bam",
+   "footprint": [
+    3.73,
+    1.21
+   ],
+   "height": 2.11,
+   "size": [
+    3.73,
+    1.21,
+    2.11
+   ],
+   "footprint_radius": 1.96,
+   "mount": "ground",
+   "tris": 300,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2263.21,
+     -607.7,
+     0.0,
+     2265.15,
+     -604.14,
+     2.11
+    ],
+    "origin": [
+     2264.105,
+     -605.979,
+     0.004
+    ],
+    "heading_applied": 71.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "cafe_chair",
+   "category": "furniture",
+   "placement": [
+    "plaza",
+    "shopfront",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/cafe_chair.ini",
+   "model": "data/models/world/outdoor/kit_canonical/cafe_chair.bam",
+   "footprint": [
+    1.43,
+    1.38
+   ],
+   "height": 2.02,
+   "size": [
+    1.43,
+    1.38,
+    2.02
+   ],
+   "footprint_radius": 1.0,
+   "mount": "ground",
+   "tris": 72,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2265.18,
+     -595.63,
+     0.0,
+     2266.61,
+     -594.25,
+     2.02
+    ],
+    "origin": [
+     2265.895,
+     -594.941,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "cafe_table",
+   "category": "furniture",
+   "placement": [
+    "plaza",
+    "shopfront",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/cafe_table.ini",
+   "model": "data/models/world/outdoor/kit_canonical/cafe_table.bam",
+   "footprint": [
+    2.0,
+    2.0
+   ],
+   "height": 1.66,
+   "size": [
+    2.0,
+    2.0,
+    1.66
+   ],
+   "footprint_radius": 1.41,
+   "mount": "ground",
+   "tris": 50,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2266.0,
+     -597.0,
+     0.0,
+     2268.0,
+     -595.0,
+     1.66
+    ],
+    "origin": [
+     2267.0,
+     -596.0,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "crate_wood",
+   "category": "crate",
+   "placement": [
+    "waterfront",
+    "parking",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/crate_wood.ini",
+   "model": "data/models/world/outdoor/kit_canonical/crate_wood.bam",
+   "footprint": [
+    2.23,
+    2.23
+   ],
+   "height": 2.23,
+   "size": [
+    2.23,
+    2.23,
+    2.23
+   ],
+   "footprint_radius": 1.58,
+   "mount": "ground",
+   "tris": 10,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2276.0,
+     -606.23,
+     0.0,
+     2278.23,
+     -604.0,
+     2.23
+    ],
+    "origin": [
+     2277.115,
+     -605.116,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "crate_stack_mixed",
+   "category": "crate",
+   "placement": [
+    "waterfront",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/crate_stack_mixed.ini",
+   "model": "data/models/world/outdoor/kit_canonical/crate_stack_mixed.bam",
+   "footprint": [
+    2.83,
+    1.28
+   ],
+   "height": 0.94,
+   "size": [
+    2.83,
+    1.28,
+    0.94
+   ],
+   "footprint_radius": 1.55,
+   "mount": "ground",
+   "tris": 160,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2276.36,
+     -609.91,
+     -0.06,
+     2277.64,
+     -607.09,
+     0.88
+    ],
+    "origin": [
+     2277.0,
+     -608.5,
+     -0.062
+    ],
+    "heading_applied": 270.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "crate_stack_red",
+   "category": "crate",
+   "placement": [
+    "waterfront",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/crate_stack_red.ini",
+   "model": "data/models/world/outdoor/kit_canonical/crate_stack_red.bam",
+   "footprint": [
+    1.28,
+    1.27
+   ],
+   "height": 1.72,
+   "size": [
+    1.28,
+    1.27,
+    1.72
+   ],
+   "footprint_radius": 0.9,
+   "mount": "ground",
+   "tris": 80,
+   "kinds": [
+    "Mask"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz"
+    ],
+    "bounds": [
+     2276.89,
+     -611.64,
+     0.01,
+     2278.17,
+     -610.36,
+     1.73
+    ],
+    "origin": [
+     2277.53,
+     -611.0,
+     0.013
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "crate_pair_red",
+   "category": "crate",
+   "placement": [
+    "waterfront",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/crate_pair_red.ini",
+   "model": "data/models/world/outdoor/kit_canonical/crate_pair_red.bam",
+   "footprint": [
+    1.28,
+    1.02
+   ],
+   "height": 0.87,
+   "size": [
+    1.28,
+    1.02,
+    0.87
+   ],
+   "footprint_radius": 0.82,
+   "mount": "ground",
+   "tris": 40,
+   "kinds": [
+    "Mask"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz"
+    ],
+    "bounds": [
+     2279.36,
+     -611.96,
+     0.01,
+     2280.64,
+     -610.94,
+     0.88
+    ],
+    "origin": [
+     2280.0,
+     -611.45,
+     0.013
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "crate_pile",
+   "category": "crate",
+   "placement": [
+    "waterfront",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/crate_pile.ini",
+   "model": "data/models/world/outdoor/kit_canonical/crate_pile.bam",
+   "footprint": [
+    4.08,
+    1.27
+   ],
+   "height": 1.79,
+   "size": [
+    4.08,
+    1.27,
+    1.79
+   ],
+   "footprint_radius": 2.14,
+   "mount": "ground",
+   "tris": 360,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2287.83,
+     -604.64,
+     -0.06,
+     2291.91,
+     -603.36,
+     1.73
+    ],
+    "origin": [
+     2289.87,
+     -604.0,
+     -0.062
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "lattice_fence",
+   "category": "fence",
+   "placement": [
+    "park",
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/lattice_fence.ini",
+   "model": "data/models/world/outdoor/kit_canonical/lattice_fence.bam",
+   "footprint": [
+    3.0,
+    0.88
+   ],
+   "height": 3.0,
+   "size": [
+    3.0,
+    0.88,
+    3.0
+   ],
+   "footprint_radius": 1.56,
+   "mount": "ground",
+   "tris": 46,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     2278.0,
+     -582.94,
+     0.0,
+     2281.0,
+     -582.06,
+     3.0
+    ],
+    "origin": [
+     2279.5,
+     -582.5,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "grid_wood_white01_mask.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "lattice_fence_double",
+   "category": "fence",
+   "placement": [
+    "park",
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/lattice_fence_double.ini",
+   "model": "data/models/world/outdoor/kit_canonical/lattice_fence_double.bam",
+   "footprint": [
+    4.0,
+    0.88
+   ],
+   "height": 3.0,
+   "size": [
+    4.0,
+    0.88,
+    3.0
+   ],
+   "footprint_radius": 2.05,
+   "mount": "ground",
+   "tris": 92,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     2281.06,
+     -596.0,
+     0.0,
+     2281.94,
+     -592.0,
+     3.0
+    ],
+    "origin": [
+     2281.5,
+     -594.0,
+     0.0
+    ],
+    "heading_applied": 90.0
+   },
+   "textures": [
+    "grid_wood_white01_mask.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "mooring_bollard",
+   "category": "bollard",
+   "placement": [
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/mooring_bollard.ini",
+   "model": "data/models/world/outdoor/kit_canonical/mooring_bollard.bam",
+   "footprint": [
+    1.66,
+    1.01
+   ],
+   "height": 0.94,
+   "size": [
+    1.66,
+    1.01,
+    0.94
+   ],
+   "footprint_radius": 0.97,
+   "mount": "ground",
+   "tris": 38,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2279.19,
+     -664.5,
+     -0.0,
+     2280.85,
+     -663.5,
+     0.94
+    ],
+    "origin": [
+     2280.02,
+     -664.0,
+     -0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "pergola",
+   "category": "structure",
+   "placement": [
+    "plaza",
+    "park",
+    "waterfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/pergola.ini",
+   "model": "data/models/world/outdoor/kit_canonical/pergola.bam",
+   "footprint": [
+    8.37,
+    7.58
+   ],
+   "height": 6.17,
+   "size": [
+    8.37,
+    7.58,
+    6.17
+   ],
+   "footprint_radius": 5.64,
+   "mount": "ground",
+   "tris": 95,
+   "kinds": [
+    "Alpha",
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff8_Alpha.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff8_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff8_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2179.83,
+     -616.8,
+     23.36,
+     2188.2,
+     -609.22,
+     29.53
+    ],
+    "origin": [
+     2184.015,
+     -613.008,
+     23.358
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "awning_white",
+   "category": "awning",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/awning_white.ini",
+   "model": "data/models/world/outdoor/kit_canonical/awning_white.bam",
+   "footprint": [
+    11.25,
+    2.02
+   ],
+   "height": 1.76,
+   "size": [
+    11.25,
+    2.02,
+    1.76
+   ],
+   "footprint_radius": 5.72,
+   "mount": "wall",
+   "tris": 18,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff8_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2188.0,
+     -620.61,
+     5.36,
+     2190.02,
+     -609.36,
+     7.12
+    ],
+    "origin": [
+     2189.01,
+     -614.988,
+     5.361
+    ],
+    "heading_applied": 270.0
+   },
+   "textures": [
+    "awning_closed06.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "balcony_iron",
+   "category": "facade",
+   "placement": [
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/balcony_iron.ini",
+   "model": "data/models/world/outdoor/kit_canonical/balcony_iron.bam",
+   "footprint": [
+    3.25,
+    1.34
+   ],
+   "height": 4.04,
+   "size": [
+    3.25,
+    1.34,
+    4.04
+   ],
+   "footprint_radius": 1.76,
+   "mount": "wall",
+   "tris": 82,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_Mask_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2223.2,
+     -667.33,
+     8.73,
+     2226.45,
+     -666.0,
+     12.77
+    ],
+    "origin": [
+     2224.825,
+     -666.665,
+     8.728
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo",
+    "textures_cc_scene_stimato_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "stairs_stone",
+   "category": "structure",
+   "placement": [
+    "building",
+    "plaza"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/stairs_stone.ini",
+   "model": "data/models/world/outdoor/kit_canonical/stairs_stone.bam",
+   "footprint": [
+    3.51,
+    2.51
+   ],
+   "height": 2.02,
+   "size": [
+    3.51,
+    2.51,
+    2.02
+   ],
+   "footprint_radius": 2.16,
+   "mount": "ground",
+   "tris": 18,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2258.0,
+     -587.5,
+     0.0,
+     2261.51,
+     -584.99,
+     2.02
+    ],
+    "origin": [
+     2259.755,
+     -586.247,
+     0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "fence_wood_rail",
+   "category": "fence",
+   "placement": [
+    "park",
+    "roadside",
+    "parking"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/fence_wood_rail.ini",
+   "model": "data/models/world/outdoor/kit_canonical/fence_wood_rail.bam",
+   "footprint": [
+    4.0,
+    0.31
+   ],
+   "height": 2.3,
+   "size": [
+    4.0,
+    0.31,
+    2.3
+   ],
+   "footprint_radius": 2.01,
+   "mount": "ground",
+   "tris": 44,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -26.93,
+     20.61,
+     -0.0,
+     -23.37,
+     22.6,
+     2.3
+    ],
+    "origin": [
+     -25.156,
+     21.62,
+     -0.002
+    ],
+    "heading_applied": 151.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "fence_wood_rail_long",
+   "category": "fence",
+   "placement": [
+    "park",
+    "roadside",
+    "parking"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/fence_wood_rail_long.ini",
+   "model": "data/models/world/outdoor/kit_canonical/fence_wood_rail_long.bam",
+   "footprint": [
+    8.0,
+    0.34
+   ],
+   "height": 2.3,
+   "size": [
+    8.0,
+    0.34,
+    2.3
+   ],
+   "footprint_radius": 4.0,
+   "mount": "ground",
+   "tris": 88,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -22.54,
+     22.99,
+     -0.0,
+     -15.45,
+     26.9,
+     2.3
+    ],
+    "origin": [
+     -19.003,
+     24.958,
+     -0.002
+    ],
+    "heading_applied": 152.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "fountain_tree",
+   "category": "tree",
+   "placement": [
+    "plaza",
+    "park"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/fountain_tree.ini",
+   "model": "data/models/world/outdoor/kit_canonical/fountain_tree.bam",
+   "footprint": [
+    7.08,
+    7.12
+   ],
+   "height": 7.66,
+   "size": [
+    7.08,
+    7.12,
+    7.66
+   ],
+   "footprint_radius": 5.02,
+   "mount": "ground",
+   "tris": 484,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_Alpha.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     -9.54,
+     18.8,
+     -0.24,
+     -2.47,
+     25.92,
+     7.42
+    ],
+    "origin": [
+     -6.005,
+     22.362,
+     -0.239
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo",
+    "textures_cc_scene_curam_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "building_levellers_pub",
+   "category": "building",
+   "placement": [
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/building_levellers_pub.ini",
+   "model": "data/models/world/outdoor/kit_canonical/building_levellers_pub.bam",
+   "footprint": [
+    12.02,
+    2.65
+   ],
+   "height": 26.18,
+   "size": [
+    12.02,
+    2.65,
+    26.18
+   ],
+   "footprint_radius": 6.16,
+   "mount": "ground",
+   "tris": 590,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     -20.93,
+     43.05,
+     -0.0,
+     -9.17,
+     51.01,
+     26.18
+    ],
+    "origin": [
+     -15.051,
+     47.028,
+     -0.002
+    ],
+    "heading_applied": 332.0
+   },
+   "textures": [
+    "cornice_brown03.txo",
+    "cornice_green03.txo",
+    "metal_black_02.txo",
+    "textures_cc_scene_curam_palette_3cmlc_1.txo",
+    "textures_cc_scene_curam_palette_3cmlc_2.txo",
+    "textures_cc_scene_curam_palette_4amlc_1.txo",
+    "wall_brick18.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "building_rowhouses",
+   "category": "building",
+   "placement": [
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/building_rowhouses.ini",
+   "model": "data/models/world/outdoor/kit_canonical/building_rowhouses.bam",
+   "footprint": [
+    25.11,
+    12.13
+   ],
+   "height": 34.18,
+   "size": [
+    25.11,
+    12.13,
+    34.18
+   ],
+   "footprint_radius": 13.94,
+   "mount": "ground",
+   "tris": 933,
+   "kinds": [
+    "Alpha",
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_Alpha.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     -37.93,
+     20.5,
+     -0.0,
+     -14.43,
+     37.97,
+     34.17
+    ],
+    "origin": [
+     -24.821,
+     27.978,
+     -0.002
+    ],
+    "heading_applied": 336.0
+   },
+   "textures": [
+    "cornice_brown03.txo",
+    "cornice_grey01.txo",
+    "cornice_grey02.txo",
+    "roof06.txo",
+    "textures_cc_scene_curam_palette_3cmlc_1.txo",
+    "textures_cc_scene_curam_palette_3cmlc_2.txo",
+    "textures_cc_scene_curam_palette_4amlc_1.txo",
+    "wall02.txo",
+    "wall_brick08.txo",
+    "wall_wood_old.txo",
+    "window_old02.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_pub_hanging",
+   "category": "sign",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_pub_hanging.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_pub_hanging.bam",
+   "footprint": [
+    3.43,
+    0.19
+   ],
+   "height": 3.19,
+   "size": [
+    3.43,
+    0.19,
+    3.19
+   ],
+   "footprint_radius": 1.72,
+   "mount": "wall",
+   "tris": 36,
+   "kinds": [
+    "Mask",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_Mask_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     6.09,
+     34.3,
+     7.82,
+     9.18,
+     36.07,
+     11.01
+    ],
+    "origin": [
+     7.634,
+     35.186,
+     7.821
+    ],
+    "heading_applied": 152.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo",
+    "textures_cc_scene_curam_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "door_double_green",
+   "category": "decor",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/door_double_green.ini",
+   "model": "data/models/world/outdoor/kit_canonical/door_double_green.bam",
+   "footprint": [
+    4.98,
+    0.2
+   ],
+   "height": 5.19,
+   "size": [
+    4.98,
+    0.2,
+    5.19
+   ],
+   "footprint_radius": 2.49,
+   "mount": "ground",
+   "tris": 82,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     9.26,
+     21.14,
+     -0.0,
+     11.77,
+     25.59,
+     5.19
+    ],
+    "origin": [
+     10.513,
+     23.366,
+     -0.002
+    ],
+    "heading_applied": 62.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "sign_hanging_shield",
+   "category": "sign",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/sign_hanging_shield.ini",
+   "model": "data/models/world/outdoor/kit_canonical/sign_hanging_shield.bam",
+   "footprint": [
+    3.53,
+    0.2
+   ],
+   "height": 2.13,
+   "size": [
+    3.53,
+    0.2,
+    2.13
+   ],
+   "footprint_radius": 1.77,
+   "mount": "wall",
+   "tris": 45,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_curam",
+    "shards": [
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_curam/__optimized__/static_80008000_NoBlend_1.bam.pz"
+    ],
+    "bounds": [
+     15.93,
+     18.26,
+     7.94,
+     19.05,
+     20.09,
+     10.07
+    ],
+    "origin": [
+     17.517,
+     19.179,
+     7.937
+    ],
+    "heading_applied": 331.0
+   },
+   "textures": [
+    "textures_cc_scene_curam_palette_3cmlc_1.txo",
+    "window_old02.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "shrub_flowering_ball",
+   "category": "decor",
+   "placement": [
+    "park",
+    "plaza",
+    "shopfront"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/shrub_flowering_ball.ini",
+   "model": "data/models/world/outdoor/kit_canonical/shrub_flowering_ball.bam",
+   "footprint": [
+    4.23,
+    4.55
+   ],
+   "height": 5.9,
+   "size": [
+    4.23,
+    4.55,
+    5.9
+   ],
+   "footprint_radius": 3.11,
+   "mount": "ground",
+   "tris": 108,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_1.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801b7ff7_NoBlend_2.bam.pz"
+    ],
+    "bounds": [
+     2201.85,
+     -659.14,
+     30.5,
+     2206.08,
+     -654.58,
+     36.4
+    ],
+    "origin": [
+     2203.965,
+     -656.861,
+     30.5
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_3.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "hedge_flowering",
+   "category": "plant",
+   "placement": [
+    "park",
+    "plaza",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/hedge_flowering.ini",
+   "model": "data/models/world/outdoor/kit_canonical/hedge_flowering.bam",
+   "footprint": [
+    17.15,
+    5.68
+   ],
+   "height": 1.07,
+   "size": [
+    17.15,
+    5.68,
+    1.07
+   ],
+   "footprint_radius": 9.03,
+   "mount": "ground",
+   "tris": 228,
+   "kinds": [
+    "NoBlend",
+    "Plant"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_Plant_0.bam.pz",
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff8_Plant_0.bam.pz"
+    ],
+    "bounds": [
+     2273.94,
+     -646.86,
+     -0.14,
+     2279.94,
+     -629.7,
+     0.94
+    ],
+    "origin": [
+     2277.102,
+     -638.2,
+     -0.138
+    ],
+    "heading_applied": 87.0
+   },
+   "textures": [
+    "net01_plant.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "potted_plant_tall",
+   "category": "plant",
+   "placement": [
+    "shopfront",
+    "sidewalk"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/potted_plant_tall.ini",
+   "model": "data/models/world/outdoor/kit_canonical/potted_plant_tall.bam",
+   "footprint": [
+    0.76,
+    0.87
+   ],
+   "height": 1.4,
+   "size": [
+    0.76,
+    0.87,
+    1.4
+   ],
+   "footprint_radius": 0.58,
+   "mount": "ground",
+   "tris": 60,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "box",
+   "source": {
+    "sector": "cc_scene_stimato",
+    "shards": [
+     "data/scenes/cc_scene_stimato/__optimized__/static_801c7ff7_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     2264.34,
+     -638.94,
+     6.0,
+     2265.1,
+     -638.06,
+     7.4
+    ],
+    "origin": [
+     2264.72,
+     -638.5,
+     6.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "textures_cc_scene_stimato_palette_3cmlc_1.txo",
+    "textures_cc_scene_stimato_palette_3cmlc_2.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "entrance_red_carpet",
+   "category": "decor",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/entrance_red_carpet.ini",
+   "model": "data/models/world/outdoor/kit_canonical/entrance_red_carpet.bam",
+   "footprint": [
+    4.62,
+    4.82
+   ],
+   "height": 5.02,
+   "size": [
+    4.62,
+    4.82,
+    5.02
+   ],
+   "footprint_radius": 3.34,
+   "mount": "ground",
+   "tris": 80,
+   "kinds": [
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7ffe8003_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -74.06,
+     263.37,
+     -0.0,
+     -69.44,
+     268.2,
+     5.02
+    ],
+    "origin": [
+     -71.75,
+     265.785,
+     -0.0
+    ],
+    "heading_applied": 0.0
+   },
+   "textures": [
+    "floor_carpetred01.txo",
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo"
+   ],
+   "neutralize": 0.35
+  },
+  {
+   "name": "door_double_service",
+   "category": "decor",
+   "placement": [
+    "shopfront",
+    "building"
+   ],
+   "model_cfg": "data/models/world/outdoor/kit_canonical/door_double_service.ini",
+   "model": "data/models/world/outdoor/kit_canonical/door_double_service.bam",
+   "footprint": [
+    4.4,
+    0.3
+   ],
+   "height": 5.02,
+   "size": [
+    4.4,
+    0.3,
+    5.02
+   ],
+   "footprint_radius": 2.21,
+   "mount": "ground",
+   "tris": 50,
+   "kinds": [
+    "Alpha",
+    "NoBlend"
+   ],
+   "collision": "none",
+   "source": {
+    "sector": "cc_scene_lawford2",
+    "shards": [
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8003_Alpha.bam.pz",
+     "data/scenes/cc_scene_lawford2/__optimized__/static_7fff8003_NoBlend_0.bam.pz"
+    ],
+    "bounds": [
+     -9.01,
+     289.8,
+     0.0,
+     -8.71,
+     294.2,
+     5.02
+    ],
+    "origin": [
+     -8.858,
+     292.0,
+     0.0
+    ],
+    "heading_applied": 270.0
+   },
+   "textures": [
+    "textures_cc_scene_lawford2_palette_3cmlc_1.txo",
+    "textures_cc_scene_lawford2_palette_4amlc_1.txo"
+   ],
+   "neutralize": 0.35
+  }
+ ]
+}

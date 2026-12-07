@@ -3133,3 +3133,756 @@
 ;40102.40013;Finde heraus, warum der Jackpot auszahlt.
 ;40102.40013.0;Knacke das Code-Panel des Jackpot-Automaten.
 ;40102.40013.1;Melde dich bei Chrissys Handlangerin an der Bar.
+;41900.41901;Bring das Paket zu Tyler Urban.
+;41900.41901.0;Reise nach Palmview.
+;41900.41901.1;Prüfe den Kameramast an der Plaza.
+;41900.41901.2;Hacke die erste Kamera.
+;41900.41901.3;Durchsuche den Aktenkoffer.
+;41900.41901.4;Übergib Tyler Urban das Paket.
+;41900.41902;Gelegenheitsjobs in Palmview.
+;41900.41902.0;Überliste zwei Sicherheitssysteme.
+;41900.41902.1;Untersuche den zweiten Kameramast.
+;41900.41902.2;Sprich mit Fredo DiNero.
+;41900.41902.3;Durchsuche einen Behälter in Palmview.
+;41900.41902.4;Begleite Fredo zurück zur Plaza.
+;41900.41902.5;Gewinne ein Duell.
+;41903.41904;Gewinne drei Minispiele in Palmview.
+;41903.41904.0;Drei Minispiele gewonnen.
+;33119.41910;Tritt dem Großen Turnier in Haven bei.
+;33119.41910.0;Reise nach Haven.
+;33119.41910.1;Finde den Turnierplatz im Park.
+;33119.41910.2;Sprich mit dem Turniermeister.
+;33121.41910;Tritt dem Großen Turnier in Haven bei.
+;33121.41910.0;Reise nach Haven.
+;33121.41910.1;Finde den Turnierplatz im Park.
+;33121.41910.2;Sprich mit dem Turniermeister.
+;33123.41910;Tritt dem Großen Turnier in Haven bei.
+;33123.41910.0;Reise nach Haven.
+;33123.41910.1;Finde den Turnierplatz im Park.
+;33123.41910.2;Sprich mit dem Turniermeister.
+;33114.41911;Finde die drei versteckten Hasen und nimm ihre Lose.
+;33114.41911.0;Du hast einen Hasen auf der Nordwiese gefangen und sein Los genommen.
+;33114.41911.1;Du hast einen Hasen zwischen den westlichen Bäumen gefangen und sein Los genommen.
+;33114.41911.2;Du hast einen Hasen auf der Ostwiese gefangen und sein Los genommen.
+;33115.41912;Bring den Aktenkoffer unversehrt zum Stimato-Schiedsrichter.
+;33115.41912.0;Auto gefunden und den Aktenkoffer an dich genommen.
+;33115.41912.1;Den Aktenkoffer dem Stimato-Schiedsrichter übergeben.
+;25824.41800;"Kaufe Donna Generosa vor der Mermaid Taverna die Spezialblaupause ab und bring sie Garupa."
+;25824.41800.0;"Spezialblaupause an Garupa übergeben."
+;25825.41800;"Schleiche dich an Bord des Fischtrawlers 'Sea Queen', durchsuche die Spinde nach der Glücks-Angelrute und bring sie Garupa zurück."
+;25825.41800.0;"Du hast Garupas Glücks-Angelrute gefunden."
+;25825.41800.1;"Angelrute an Garupa zurückgegeben."
+;25827.41800;"Brich bei 'Captain Fishy's' ein, knacke den Safe und bring Vinnies Chowder-Rezept zu Mama DeAngelis."
+;25827.41800.0;"Du hast Vinnies Chowder-Rezept aus dem Safe genommen."
+;25827.41800.1;"Rezept an Mama DeAngelis übergeben."
+;25830.41800;"Gelange über die Kajüte in den Laderaum der 'Paulie Shark', tausche deine tote Ratte gegen den Moet & Jambon und bring die Flasche zu 'Nose' Ferella."
+;25830.41800.0;"Flasche Moet & Jambon ausgetauscht."
+;25830.41800.1;"Moet & Jambon an 'Nose' Ferella übergeben."
+;25832.41800;"Übergib 'Paulie' DiNero auf dem Fun Pier die versiegelte Nachricht von 'Nose' Ferella."
+;25832.41800.0;"Versiegelte Nachricht übergeben."
+;25833.41800;"Brich bei 'Paradise Amusements' ein und schnapp dir die Geldkassette aus dem Kiosk."
+;25833.41800.0;"Geldkassette erbeutet."
+;25849.41800;"Brich in das 'Funwalk Theatre' ein und leere beide Safes der Theaterkasse."
+;25849.41800.0;"Beide Geldkassetten erbeutet."
+;25852.41800;"Brich bei 'Funwalk Pizzas' ein, finde das geheime Versteck und sammle die gesamte DiNero-Schmuggelware ein."
+;25852.41800.0;"Die gesamte Schmuggelware eingesammelt."
+;25876.41800;"Verschaffe dir Zutritt zum All Saints Hotel, nimm das Gästebuch von der Rezeption und das Videomaterial aus dem Safe des Managers und bring beides zu Sal Pacini."
+;25876.41800.0;"Gästebuch und Videomaterial sichergestellt."
+;25876.41800.1;"Gästebuch an Sal übergeben."
+;25876.41800.2;"Videomaterial an Sal übergeben."
+;25875.41800;"Überfalle alle drei Wettbüros in Hoffa und nimm aus jedem Büro ein Wettbuch mit."
+;25875.41800.0;"Wettbuch aus dem Bigga Bets."
+;25875.41800.1;"Wettbuch aus dem Brazza Bookie."
+;25875.41800.2;"Wettbuch aus dem Fortuna."
+;25871.41800;"Bring Sal Pacini am Kathedralenbrunnen den Aktenkoffer mit den Wettbüchern."
+;25871.41800.0;"Aktenkoffer übergeben."
+;25872.41800;"Bring Carlita Pacini den Brief von Sal."
+;25872.41800.0;"Brief übergeben."
+;25873.41800;"Dringe in die Stallions-Arena ein und schalte alle 3 Sabotagegeräte ab."
+;25873.41800.0;"Sabotagegeräte abgeschaltet."
+;25874.41800;"Brich durch die Hintertür in das Auktionshaus House Of Deco ein und zertrümmere alle 6 DiNero-Vasen."
+;25874.41800.0;"Alle DiNero-Vasen zerstört."
+;25884.41800;"Sammle die 6 Rosettenfenster-Scherben, die in All Saints und Deco Heights verstreut sind."
+;25884.41800.0;"Erste Rosettenscherbe gefunden."
+;25884.41800.1;"Zweite Rosettenscherbe gefunden."
+;25884.41800.2;"Dritte Rosettenscherbe gefunden."
+;25884.41800.3;"Vierte Rosettenscherbe gefunden."
+;25884.41800.4;"Fünfte Rosettenscherbe gefunden."
+;25884.41800.5;"Sechste Rosettenscherbe gefunden."
+;25877.41800;"Stiehl die letzte Rosettenscherbe aus DiNeros Penthouse und bring alle Scherben dem Restaurator an der Kathedrale."
+;25877.41800.0;"Letzte Rosettenscherbe an dich genommen."
+;25877.41800.1;"Alle Scherben beim Restaurator abgeliefert."
+;25897.41800;"Finde den Hippy-Gum-Dealer im All Saints Hotel und fotografiere dann die versteckten Räume des Fischhändlers."
+;25897.41800.0;"Der Dealer hat seine Quelle verraten: Neptune's Locker."
+;25897.41800.1;"Fotos der Sardellendosen gemacht."
+;25891.41800;"Zeige Sal Pacini die Fotos des Hippy-Gum-Schmugglerrings."
+;25891.41800.0;"Fotos an Sal übergeben."
+;25896.41800;"Schleiche dich an den Priestern vorbei in die All-Saints-Kathedrale, tausche Verettis Asche gegen die Fälschung und bring die echte Asche zu Forgetful Frank."
+;25896.41800.0;"Verettis Asche ausgetauscht."
+;25896.41800.1;"Verettis Asche an Forgetful Frank übergeben."
+;25892.41800;"Gelange durch die Hintertür in die Arena und lade die Konfettikanonen über dem Spielfeld mit Verettis Asche."
+;25892.41800.0;"Du bist in der Arena."
+;25892.41800.1;"Konfettikanonen geladen und abgefeuert."
+;25890.41800;"Bring Guiliana 'Judy' Baritone Juniors Blumen und seine Entschuldigung."
+;25890.41800.0;"Blumen übergeben."
+;25898.41800;"Schleiche dich in Cones' Parlour, nimm aus jeder Tiefkühltruhe einen Becher, mische Judys Lieblingskombination und bring sie ihr."
+;25898.41800.0;"Judys Lieblings-Eiskombination gemischt."
+;25898.41800.1;"Eis an Judy übergeben."
+;25900.41800;"Bring Sal Pacini den Brief von Baritone."
+;25900.41800.0;"Brief übergeben."
+;33120.41800;"Sprich mit Sals Fahrer an der Kathedrale und lass die Limousine für das große Turnier in Haven vorfahren."
+;33120.41800.0;"Sals Fahrer hat die Limousine bereit - Fredo DiNero fährt mit dir."
+;33121.41800;"Fahr mit Fredo 'Lounger' DiNero nach Haven und melde dich beim Meister des Turniers."
+;33121.41800.0;"Du bist in Haven angekommen."
+;33121.41800.1;"Du hast dich beim Meister des Turniers gemeldet."
+;33115.41800;"Finde auf dem Parkplatz in Haven das Auto mit dem wichtigen Aktenkoffer und bring den Koffer - ungeöffnet - zum Stimato-Schiedsrichter."
+;33115.41800.0;"Aktenkoffer an dich genommen - noch versiegelt."
+;33115.41800.1;"Aktenkoffer an den Stimato-Schiedsrichter übergeben."
+;33253.41800;"Finde Lazlos Lieferwagen voller billiger Stimato-Kopien in Brazza und schließe ihn ab."
+;33253.41800.0;"Lazlos Lieferwagen abgeschlossen."
+;34661.41800;"Bring Fiorella 'Fio' Franzetti die Tasche von Veretti Junior zurück."
+;34661.41800.0;"Tasche zurückgebracht."
+;33265.41800;"Brich in die Ironbride Works - Unit 1 und die Ironbride-Konservenfabrik ein und zerstöre alle 12 Fälschungskisten."
+;33265.41800.0;"6 Fälschungskisten in den Ironbride Works zerstört."
+;33265.41800.1;"6 Fälschungskisten in der Konservenfabrik zerstört."
+;33262.41800;"Bring Enrica Baritone vor dem Rathaus in Central den Verschwörungsartikel."
+;33262.41800.0;"Artikel an Enrica Baritone übergeben."
+;48768.41800;"Verschaffe dir Zutritt zum Rathaus, kopiere im Planungsamt die Akte 'Eastside Development' und bring die Kopie zu Tiny Tim."
+;48768.41800.0;"Kopie der Akte 'Eastside Development' angefertigt."
+;48768.41800.1;"Kopie an Tiny Tim übergeben."
+;53128.41800;"Brich in Flügel 1 des Klosters ein, stiehl die Korrespondenz des Gesandten aus dem hinteren Keller und bring sie zu Sly 'Knuckles' Bilboa."
+;53128.41800.0;"Du bist auf dem Klostergelände."
+;53128.41800.1;"Korrespondenz des Gesandten gestohlen."
+;53128.41800.2;"Korrespondenz an Sly übergeben."
+;48739.41800;"Hol die Tasche, die am Wachposten des Klosters liegt."
+;48739.41800.0;"Tasche abgeholt."
+;48715.41800;"Öffne die Truhe des Obermönchs in jedem Flügel des Klosters und sammle alle 5 Teile des Sicherheitsplans."
+;48715.41800.0;"Truhe in Flügel 1 geöffnet: Teile 1-2."
+;48715.41800.1;"Truhe in Flügel 2 geöffnet: Teile 3-4."
+;48715.41800.2;"Letzter Teil im Hauptgebäude gefunden: Teil 5."
+;48718.41800;"Bring Boss Don Antonio 'Tony' Baritone den Sicherheitsplan des Klosters."
+;48718.41800.0;"Sicherheitsplan an den Boss übergeben."
+;25831.41800;"Finde den richtigen Mülleimer am Boardwalk, öffne ihn und bring den Liebesbrief zu Roxanne zurück."
+;25831.41800.0;"Liebesbrief zurückgeholt."
+;25831.41800.1;"Liebesbrief an Roxanne zurückgegeben."
+;25835.41800;"Überquere die Gangway nach Funwalk und übergib Fabio 'Flatfoot' Fausto das Briefpaket."
+;25835.41800.0;"Paket übergeben."
+;25899.41800;"Dringe in Warren Buffits Penthouse ein, weiche dem Butler aus und sabotiere Fernseher, Ofen, PC und Telefon."
+;25899.41800.0;"Alle vier Geräte sabotiert."
+;25837.41800;"Besorge die 3 seltenen Weine aus den Bars der Gegend: Mermaid Taverna, Funwalk Bar und Saints & Sinners."
+;25837.41800.0;"Valpolicella Superiore 2003 aus der Mermaid Taverna."
+;25837.41800.1;"Chianti Classico Riserva 1999 aus der Funwalk Bar."
+;25837.41800.2;"Nero d'Avola 1984 aus dem Saints & Sinners."
+;25842.41800;"Bring Joey Rocco den Schlüssel für den Backstage-Bereich."
+;25842.41800.0;"Backstage-Schlüssel übergeben."
+;25851.41800;"Brich in 'Scoops Sarpico's Ice Cream Parlour' ein, lass die Kakerlaken frei und fotografiere jede befallene Station."
+;25851.41800.0;"Befall fotografiert."
+;25855.41800;"Gelange durch die Hintertür in das 'Funwalk Theatre' und zerstöre alle 3 Apparate von Dantoni."
+;25855.41800.0;"Alle 3 Apparate zerstört."
+;25853.41800;"Brich in die 'Funwalk Penny Arcade' ein, weiche dem Nachtwächter aus und sammle die 4 antiken Münzen aus den kaputten Automaten."
+;25853.41800.0;"Alle 4 antiken Münzen eingesammelt."
+;25881.41800;"Finde das Auto des Festwagen-Designers, brich es auf und bring die Entwürfe zu Bambino."
+;25881.41800.0;"Festwagen-Entwürfe gestohlen."
+;25881.41800.1;"Festwagen-Entwürfe an Bambino übergeben."
+;25888.41800;"Brich durch die Hintertür in das Auktionshaus House Of Deco ein und lade alle 8 Gemälde in den Lieferwagen."
+;25888.41800.0;"Alle 8 Gemälde verladen."
+;48750.41800;"Hol Berluscontis Tipp aus dem Mülleimer im Park von Central und bring ihn zu Jazz Palumberi."
+;48750.41800.0;"Tipp abgeholt."
+;48750.41800.1;"Tipp an Jazz übergeben."
+;33255.41800;"Suche vor dem Brazza-Fischmarkt nach den 3 Zutaten für den Fischeintopf."
+;33255.41800.0;"Erste Zutat gefunden."
+;33255.41800.1;"Zweite Zutat gefunden."
+;33255.41800.2;"Dritte Zutat gefunden."
+;33255.41801;"Suche vor der Textilfabrik nach 3 traditionellen Seidenschals."
+;33255.41801.0;"Erster Schal gefunden."
+;33255.41801.1;"Zweiter Schal gefunden."
+;33255.41801.2;"Dritter Schal gefunden."
+;33255.41802;"Suche vor der Sankt-Peter-Kapelle nach 3 Rosenkränzen."
+;33255.41802.0;"Erster Rosenkranz gefunden."
+;33255.41802.1;"Zweiter Rosenkranz gefunden."
+;33255.41802.2;"Dritter Rosenkranz gefunden."
+;33257.41800;"Stiehl 4 Kleidungsstücke von den Wäscheleinen, die überall in Brazza hängen."
+;33257.41800.0;"Erstes Kleidungsstück genommen."
+;33257.41800.1;"Zweites Kleidungsstück genommen."
+;33257.41800.2;"Drittes Kleidungsstück genommen."
+;33257.41800.3;"Viertes Kleidungsstück genommen."
+;33258.41800;"Nimm Wasserproben aus den Brunnen der Stadt, bis Lizzie den legendären Brunnen gefunden hat."
+;33258.41800.0;"Probe aus dem Brunnen in Brazza."
+;33258.41800.1;"Probe aus dem Brunnen in All Saints."
+;33258.41800.2;"Probe aus dem Brunnen am Rathaus."
+;48740.41800;"Finde den Taschendieb auf dem Platz in Deco Heights, gewinn Foxys Halskette im Duell zurück und gib sie ihr wieder."
+;48740.41800.0;"Du hast den Taschendieb herausgefordert."
+;48740.41800.1;"Du hast den Taschendieb im Duell besiegt."
+;48740.41800.2;"Halskette an Foxy zurückgegeben."
+;48730.41800;"Brich in die City Bank ein und plündere DiNeros Vermögen aus dem Haupttresor."
+;48730.41800.0;"DiNeros Vermögen erbeutet."
+;48730.41801;"Gib die Beutesäcke bei Dantes Handlanger ab."
+;48730.41801.0;"Beute beim Handlanger abgegeben."
+;48731.41800;"Sprich mit Paulie DiNero und bring ihn dazu, sein Glück am manipulierten Automaten zu versuchen."
+;48731.41800.0;"Paulie ist auf dem Weg ins All Slots."
+;48753.41800;"Brich in alle 5 Hotdog-Stände in Central ein und stiehl ihre Relish-Flaschen."
+;48753.41800.0;"Erste Relish-Flasche."
+;48753.41800.1;"Zweite Relish-Flasche."
+;48753.41800.2;"Dritte Relish-Flasche."
+;48753.41800.3;"Vierte Relish-Flasche."
+;48753.41800.4;"Fünfte Relish-Flasche - in dieser steckt ein Zettel!"
+;48758.41800;"Finde 3 Skandalakten, die heute rund um das Rathaus durchgesickert sind."
+;48758.41800.0;"Erste Skandalakte."
+;48758.41800.1;"Zweite Skandalakte."
+;48758.41800.2;"Dritte Skandalakte."
+;48760.41800;"Gewinne in Central 5 Duelle gegen Cúram-Krieger."
+;48760.41800.0;"Fünf Cúram-Krieger besiegt."
+;48761.41800;"Gewinne in Central 5 Duelle gegen Lawford-Partner."
+;48761.41800.0;"Fünf Lawford-Partner besiegt."
+;28044.41800;"Finde die erste Gamona-Ikone. Bring sie danach zu Gamona Man."
+;28044.41800.0;"Die erste Gamona-Ikone gehört dir."
+;28044.41800.1;"Gamona-Ikone übergeben."
+;28045.41800;"Finde die zweite Gamona-Ikone. Bring sie danach zu Gamona Man."
+;28045.41800.0;"Die zweite Gamona-Ikone gehört dir."
+;28045.41800.1;"Gamona-Ikone übergeben."
+;28047.41800;"Finde die dritte Gamona-Ikone. Bring sie danach zu Gamona Lady."
+;28047.41800.0;"Die dritte Gamona-Ikone gehört dir."
+;28047.41800.1;"Gamona-Ikone übergeben."
+;28048.41800;"Finde die vierte Gamona-Ikone. Bring sie danach zu Gamona Lady."
+;28048.41800.0;"Die vierte Gamona-Ikone gehört dir."
+;28048.41800.1;"Gamona-Ikone übergeben."
+;28049.41800;"Finde die fünfte Gamona-Ikone. Bring sie danach zu Gamona Lady."
+;28049.41800.0;"Die fünfte Gamona-Ikone gehört dir."
+;28049.41800.1;"Gamona-Ikone übergeben."
+;28050.41800;"Finde die letzte Gamona-Ikone. Bring sie danach zu Gamona Lady."
+;28050.41800.0;"Die letzte Gamona-Ikone gehört dir."
+;28050.41800.1;"Gamona-Ikone übergeben."
+;18427.41300;Finde Barton Pink in der Wohnwagensiedlung.
+;18427.41300.0;Geh hinunter zur Wohnwagensiedlung im Sprawl.
+;18427.41300.1;Sprich mit Barton Pink.
+;21347.41300;Hol Bartons Spezial-Bauplan bei Mr. Fixit ab.
+;21347.41300.0;Geh in Queen's Bar und kauf Mr. Fixit den Spezial-Bauplan ab.
+;1697.41300;Hol Bartons Kamera aus Wohnwagen Nr. 3.
+;1697.41300.0;Schleich dich an die Tür von Wohnwagen Nr. 3.
+;1697.41300.1;Knacke das Wohnwagenschloss (gewinne ein Lockcracker-Spiel).
+;1698.41300;Besorge den Ausweis des Fremden aus Wohnwagen Nr. 7.
+;1698.41300.0;Geh zur Tür von Wohnwagen Nr. 7.
+;1698.41300.1;Knacke das Schloss von Wohnwagen Nr. 7 (gewinne ein Lockcracker-Spiel).
+;1700.41300;Stiehl die Bowlingschuhe aus dem Safe des Bowlingbahn-Managers.
+;1700.41300.0;Spähe die Bowlingbahn aus.
+;1700.41300.1;Knacke den Safe des Managers (gewinne ein Codecracker-Spiel).
+;2005.41300;Lass Bartons Film entwickeln.
+;2005.41300.0;Gib Dave 'Pics' Koslowski: Spezialfotofilm.
+;8282.41300;Hol Pics' Tasche aus der Wäschekammer des Sun Fun Salon.
+;8282.41300.0;Schleich dich auf die Rückseite des Sun Fun Salon.
+;8282.41300.1;Öffne die Wäschekammer (gewinne ein Lockcracker-Spiel).
+;8319.41300;Stiehl Bartons Schnappschüsse aus Zimmer 3 des Moviewalk Hotels.
+;8319.41300.0;Betritt das Moviewalk Hotel.
+;8319.41300.1;Komm in Zimmer 3.
+;8319.41300.2;Knacke den Zimmersafe (gewinne ein Codecracker-Spiel).
+;14780.41300;Besorge Juckpulver.
+;14780.41300.0;Plündere das Vorratsregal des Sun Fun Salon nach Juckpulver.
+;8288.41300;Hol den Aktenkoffer des Anwalts aus Zimmer 101 des Cashville Motels.
+;8288.41300.0;Betritt das Cashville Motel.
+;8288.41300.1;Lenk die Empfangsdame Victoria Buckingham ab.
+;8288.41300.2;Schleich dich in Zimmer 101.
+;8288.41300.3;Knacke den Safe des Anwalts (gewinne ein Codecracker-Spiel).
+;8296.41300;Räum den versteckten Safe in der Desert Drive 250 aus.
+;8296.41300.0;Geh zur Desert Drive 250.
+;8296.41300.1;Knacke den versteckten Safe (gewinne ein Codecracker-Spiel).
+;8294.41300;Stiehl das Bargeld aus dem Just Desert Diner.
+;8294.41300.0;Betritt das Just Desert Diner.
+;8294.41300.1;Leere die Kasse hinter dem Tresen.
+;8294.41300.2;Erreiche den Safe des Managers im Lagerraum.
+;8294.41300.3;Knacke den Safe des Managers (gewinne ein Codecracker-Spiel).
+;13608.41300;Hol das Buch aus dem Schrank des beschatteten Wohnwagens.
+;13608.41300.0;Schleich dich an den beschatteten Wohnwagen.
+;13608.41300.1;Knacke das Wohnwagenschloss (gewinne ein Lockcracker-Spiel).
+;8318.41300;Komm in Zimmer 3 des Strip Hotels.
+;8318.41300.0;Lenk den Empfang des Strip Hotels ab.
+;8300.41300;Finde heraus, welchen Tisch 'Strike' Santana reserviert hat.
+;8300.41300.0;Betritt das Just Desert Diner.
+;8300.41300.1;Prüfe den Reservierungs-PC (gewinne ein Interfacehacker-Spiel).
+;8302.41300;Finde 3 Hinweise im Junk Shop.
+;8302.41300.0;Betritt den Junk Shop.
+;8302.41300.1;Durchsuche das Gepäck an der Tür (Hinweis 1).
+;8302.41300.2;Durchsuche die Kassette am Fenster (Hinweis 2).
+;8302.41300.3;Durchsuche die Regale hinten (Hinweis 3).
+;13609.41300;Bring die Hinweise zu Einstein.
+;13609.41300.0;Gib Emily 'Einstein' DeChapelle: McCluskys Hinweise.
+;8303.41300;Sichere das Gerät aus dem Wohnwagen, den Shuffles beobachtet.
+;8303.41300.0;Geh zum beschatteten Wohnwagen.
+;8303.41300.1;Öffne den Wohnwagen (gewinne ein Lockcracker-Spiel).
+;8309.41300;Hol das Motherboard der Alarmanlage aus der Staroil-Tankstelle.
+;8309.41300.0;Finde das versteckte Hinterzimmer der Tankstelle.
+;8309.41300.1;Öffne den PC und bau das Motherboard aus (gewinne ein Interfacehacker-Spiel).
+;13610.41300;Übergib Einsteins Ergebnisse an Craps.
+;13610.41300.0;Gib Frank 'Craps' Castle: Einsteins Ausdruck.
+;8306.41300;Komm in das Desert Gardens Apartment Nr. 2.
+;8306.41300.0;Betritt das Desert Gardens Apartment Nr. 2.
+;8306.41300.1;Knacke das Schloss zum Schlafzimmer (gewinne ein Lockcracker-Spiel).
+;14779.41300;Stiehl das Handbuch der Pinsetter-Maschine aus dem Büro der 'Big Strike'-Bahn.
+;14779.41300.0;Brich in die 'Big Strike'-Bowlingbahn ein.
+;14779.41300.1;Knacke den Büro-Safe (gewinne ein Codecracker-Spiel).
+;14774.41300;Finde Eddies 3 Glücksunterhosen.
+;14774.41300.0;Durchsuche die Wäscheleinen an der Desert Drive 241.
+;14774.41300.1;Sieh in den Wäschekörben hinter dem Strip Hotel nach.
+;14774.41300.2;Schau unter den Bänken vor Hopper's nach.
+;8330.41300;Kapp den Strom, um den Concierge abzulenken.
+;8330.41300.0;Betritt das Club 7 Penthouse.
+;8330.41300.1;Kapp den Strom im Stromraum (gewinne ein Electricity-Spiel).
+;8330.41301;Schnapp dir den Glücksanzug aus dem linken Penthouse.
+;8330.41301.0;Durchsuche das Büro nach Hose und Jackett.
+;8330.41301.1;Schnapp dir das Hemd aus dem Barlager.
+;14776.41300;Finde alle 5 rosa Diamanten.
+;14776.41300.0;Rosa Diamant 1: die Pflanzkübel vor dem Zeus Casino.
+;14776.41300.1;Rosa Diamant 2: der Vorplatz des Coconuts Casino.
+;14776.41300.2;Rosa Diamant 3: am Eingang des Ingot's Casino.
+;14776.41300.3;Rosa Diamant 4: die Treppe des Music Palace.
+;14776.41300.4;Rosa Diamant 5: vor dem 'Empire Of The Sun'.
+;8326.41300;Schleich dich in die Garderoben des Music Palace.
+;8326.41300.0;Komm an den Wachen am Bühneneingang des Music Palace vorbei.
+;8326.41300.1;Überliste die Backstage-Sicherung (gewinne ein Securityhacker-Spiel).
+;9997.41300;Bring das signierte T-Shirt zu Cyndy Hugs.
+;9997.41300.0;Gib Cyndy Hugs: T-Shirt mit Autogramm.
+;8327.41300;Stiehl die Demo-Aufnahmen der Rolling Bones.
+;8327.41300.0;Erreiche das Aufnahmestudio des Music Palace (Nordostseite).
+;8327.41300.1;Öffne den Bandsafe (gewinne ein Codecracker-Spiel).
+;8311.41300;Lock die Croupiers aus ihrem Wohnzimmer.
+;8311.41300.0;Geh zu Desert Gardens Nr. 4.
+;8311.41300.1;Manipuliere die Haushaltsgeräte als Ablenkung (gewinne ein Electricity-Spiel).
+;8313.41300;Stiehl die Auszeichnungen aus der Vitrine in der Lobby des Zeus Casino.
+;8313.41300.0;Brich ins Zeus Casino ein.
+;8313.41300.1;Überliste den Lobby-Alarm (gewinne ein Securityhacker-Spiel).
+;8313.41300.2;Öffne die Vitrine (gewinne ein Lockcracker-Spiel).
+;13613.41300;Komm in Greenbacks Penthouse auf dem Ingot's Casino.
+;13613.41300.0;Erreiche den Penthouse-Aufzug des Ingot's Casino.
+;29210.41300;Finde Dr. 'Pills' Donovan beim Boxclub in Hare Green.
+;29210.41300.0;Reise nach Hare Green & Palm View.
+;29210.41300.1;Sprich mit Dr. 'Pills' Donovan.
+;29218.41300;Hol Dr. Pills' Arzttasche aus dem Boxclub 'The March Hares'.
+;29218.41300.0;Geh zur Hintertür des Boxclubs.
+;29218.41300.1;Knacke das Schloss der Hintertür (gewinne ein Lockcracker-Spiel).
+;15820.41300;Bring das Maskierungsmittel zu Danny Boy nach Palmview.
+;15820.41300.0;Gib Daniel 'Danny Boy' Gardner: Maskierungsmittel.
+;29222.41300;Übergib Bill Jobs bei 'Cool Chemicals' das Maskierungsmittel.
+;29222.41300.0;Gib Bill Jobs: Maskierungsmittel.
+;16267.41300;Verschaff dir mit gefälschtem Ausweis Zutritt zur Forschungsanlage 'Cool Chemicals'.
+;16267.41300.0;Brich durch den Lieferanteneingang ein.
+;16267.41300.1;Fälsche einen Anlagenausweis (gewinne ein Interfacehacker-Spiel).
+;16267.41300.2;Spaziere mit dem falschen Ausweis durch den Haupteingang.
+;16267.41301;Maskiere die Prototyp-Steroide im Steroidlabor.
+;16267.41301.0;Öffne den Probensafe des Labors (gewinne ein Codecracker-Spiel).
+;8340.41300;Finde den USB-Dongle im Managerbüro der Forschungsanlage.
+;8340.41300.0;Brich in die Forschungsanlage ein.
+;8340.41300.1;Öffne das Managerbüro (gewinne ein Lockcracker-Spiel).
+;15774.41300;Komm als Gesundheitsinspektor in das Hundestadion.
+;15774.41300.0;Zeig am Empfang des Stadions den Gesundheitsausweis vor.
+;8363.41300;Brich in die Residenz der Gardners ein.
+;8363.41300.0;Geh zur Residenz der Gardners.
+;8363.41300.1;Knacke das Schloss der Residenz (gewinne ein Lockcracker-Spiel).
+;8363.41300.2;Öffne den Schranksafe: Manschettenknöpfe und ein Ohrring (gewinne ein Codecracker-Spiel).
+;48762.41300;Brich in den Nachtclub Snake Pit (Central) ein.
+;48762.41300.0;Geh in den Snake Pit und stiehl das Gästebuch.
+;48762.41300.1;Tausche in den Ruhmesgalerien die Gardner-Fotos aus (gewinne ein Securityhacker-Spiel).
+;29224.41300;Besorge den Studioausweis des Managers aus dem Multiplex 'Palmview Pictures'.
+;29224.41300.0;Brich ins 'Palmview Pictures' ein.
+;29224.41300.1;Knacke den Schreibtischsafe des Managers (gewinne ein Codecracker-Spiel).
+;29224.41301;Hol die Sheriff- und Revolverheld-Kostüme aus Studio A.
+;29224.41301.0;Reise nach Westside.
+;29224.41301.1;Komm mit dem Studioausweis auf das Gelände von Studio A.
+;29224.41301.2;Öffne den Garderobenwagen (gewinne ein Lockcracker-Spiel).
+;33157.41300;Fotografiere den Jahresplaner der Event-Managerin.
+;33157.41300.0;Brich in die Wohnung der Event-Managerin in der 'Twin Palms' Residence ein.
+;33157.41300.1;Knacke das Wohnungsschloss (gewinne ein Lockcracker-Spiel).
+;33157.41300.2;Fotografiere den Planer, ohne den Alarm auszulösen (gewinne ein Securityhacker-Spiel).
+;33138.41300;Durchsuche die Mülleimer von Movieville nach Hunters Presseausweis.
+;33138.41300.0;Durchsuche die Mülleimer vor dem Hotel Grande.
+;33138.41300.1;Durchsuche die Mülleimer bei Shakey's Bar.
+;33138.41300.2;Brich den verschlossenen Mülleimer auf (gewinne ein Lockcracker-Spiel).
+;33144.41300;Finde 5 Drehbuchauszüge in Movieville.
+;33144.41300.0;Drehbuchauszug 1: das Tor von Studio A.
+;33144.41300.1;Drehbuchauszug 2: vor Cupola's Residence.
+;33144.41300.2;Drehbuchauszug 3: die Terrasse des Hotel Grande.
+;33144.41300.3;Drehbuchauszug 4: die Tische vor Shakey's Bar.
+;33144.41300.4;Drehbuchauszug 5: bei der Weinbar 'Bel Canto'.
+;33154.41300;Sammle 12 weibliche Herzen für Arnold Reagan Jr.
+;33154.41300.0;Gewinne 12 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;30548.41300;Sammle 10 weibliche Herzen für Elsie.
+;30548.41300.0;Gewinne 10 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;30325.41300;Sammle 5 weibliche Lawford-Herzen für Jack 'Showtime' Palooka.
+;30325.41300.0;Gewinne 5 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;53123.41300;Triff 'Gentleman' George in Chrissys Hauptquartier.
+;53123.41300.0;Reise zum Casino Royale.
+;53123.41300.1;Sprich mit Gentleman' George Martin.
+;48708.41300;Hol die Sicherheitsplan-Teile 1-3 aus dem Safe des Barmanagers in Flügel 1.
+;48708.41300.0;Schleich dich in Flügel 1 des Casino Royale.
+;48708.41300.1;Knacke den Safe des Barmanagers in Flügel 1 (gewinne ein Codecracker-Spiel).
+;48708.41301;Hol die Sicherheitsplan-Teile 4-5 aus dem Safe des Barmanagers in Flügel 2.
+;48708.41301.0;Schleich dich in Flügel 2 des Casino Royale.
+;48708.41301.1;Knacke den Safe des Barmanagers in Flügel 2 (gewinne ein zweites Codecracker-Spiel).
+;48711.41300;Bring den Tresor-Sicherheitsplan zu Chrissy in den Junk Shop am Strip.
+;48711.41300.0;Betritt den Junk Shop.
+;48711.41300.1;Sprich mit Christine 'Chrissy' Lawford.
+;48712.41300;Gib dich im Kunstmuseum (Central) als Kurator aus.
+;48712.41300.0;Brich in das Hinterlager des Kunstmuseums ein.
+;48712.41300.1;Fälsche einen Transportauftrag (gewinne ein Interfacehacker-Spiel).
+;48728.41300;Plündere als 'Red Daredevils' den Tresor des Casino Royale.
+;48728.41300.0;Geh durch den Hintereingang des Casino Royale.
+;48728.41300.1;Schalte die Tresorlaser ab (gewinne ein Securityhacker-Spiel).
+;48728.41300.2;Knacke die Tresortür (gewinne ein Codecracker-Spiel).
+;48729.41300;Überbringe Ian 'The' McKensie Chrissys Botschaft.
+;48729.41300.0;Reise ins Cúram-Gebiet (McKensies Hauptquartier).
+;48729.41300.1;Übergib Ian 'The' McKensie Chrissys Botschaft.
+;48765.41300;Geh zum Telefonverteiler von Dice Enterprises.
+;48765.41300.0;Finde den Telefonverteiler vor Dice Enterprises.
+;48709.41300;Überbringe Enrica Baritone Georges Dossier.
+;48709.41300.0;Reise nach Haven (Baritones Hauptquartier).
+;48709.41300.1;Übergib Enrica Baritone Georges Dossier.
+;53126.41300;Komm in Flügel 1 des Casino Royale.
+;53126.41300.0;Schleich dich in Flügel 1.
+;53127.41300;Komm in den geschlossenen Flügel 2 des Casino Royale.
+;53127.41300.0;Schleich dich in Flügel 2.
+;2990.41300;Bring Natalie 'Sugar' Coleman 3 Lawford-Herzen.
+;2990.41300.0;Gewinne 3 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;8290.41300;Bring Sugar die Designerbrille.
+;8290.41300.0;Gib Natalie 'Sugar' Coleman: Designerbrille.
+;10480.41300;Finde Happys Bestellung zum Mitnehmen im Just Desert Diner.
+;10480.41300.0;Betritt das Just Desert Diner.
+;10480.41300.1;Durchsuche die Küche nach Happys Bestellung.
+;8301.41300;Finde Daisys Ohrring in der Desert Drive 241, ohne gesehen zu werden.
+;8301.41300.0;Geh zur Desert Drive 241.
+;8301.41300.1;Öffne das Schlafzimmer (gewinne ein Lockcracker-Spiel).
+;9995.41300;Bring Esmeralda Lopez 5 Lawford-Herzen.
+;9995.41300.0;Gewinne 5 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;8312.41300;Schnapp dir die Geldkassette aus dem Büro der 'Big Strike'-Bahn.
+;8312.41300.0;Komm in die 'Big Strike'-Bowlingbahn.
+;8312.41300.1;Öffne das Büro (gewinne ein Lockcracker-Spiel).
+;8312.41300.2;Öffne die Geldkassette (gewinne ein Codecracker-Spiel).
+;8315.41300;Leere alle 3 Geldkassetten im Tresor des Coconuts Casino.
+;8315.41300.0;Betritt das Coconuts Casino.
+;8315.41300.1;Komm ungesehen in den Kassenkäfig.
+;8315.41300.2;Geldkassette 1 (gewinne ein Codecracker-Spiel).
+;8315.41300.3;Geldkassette 2 (gewinne ein zweites Codecracker-Spiel).
+;8315.41300.4;Geldkassette 3 (gewinne ein drittes Codecracker-Spiel).
+;8324.41300;Schnapp dir beide Geldkassetten aus dem Büro des 'Stars'-Multiplex.
+;8324.41300.0;Brich ins Multiplex ein.
+;8324.41300.1;Lenk die Wachen ab (gewinne ein Securityhacker-Spiel).
+;8324.41300.2;Öffne die Geldkassetten (gewinne ein Codecracker-Spiel).
+;8317.41300;Hol das Versteck der Drei Bandidos aus Zimmer 1 des Moviewalk Hotels.
+;8317.41300.0;Betritt das Moviewalk Hotel.
+;8317.41300.1;Leih dir am Empfang eine Hoteluniform.
+;8317.41300.2;Komm in Zimmer 1.
+;8317.41300.3;Knacke den Zimmersafe (gewinne ein Codecracker-Spiel).
+;8316.41300;Finde das Versteck mit den falschen Chips in Zimmer 4 des Strip Hotels.
+;8316.41300.0;Erzähl dem Empfang des Strip Hotels, sein Auto werde abgeschleppt.
+;8316.41300.1;Komm in Zimmer 4 (gewinne ein Lockcracker-Spiel).
+;14778.41300;Finde alle 7 'Lex'-Kartenspiele am Strip.
+;14778.41300.0;Kartenspiel 1: beim Strip Hotel.
+;14778.41300.1;Kartenspiel 2: vor der Paradise Bar.
+;14778.41300.2;Kartenspiel 3: beim Guitar-Rockstar-Laden.
+;14778.41300.3;Kartenspiel 4: am Eingang der 'Big Strike'-Bahn.
+;14778.41300.4;Kartenspiel 5: beim Ingot's Casino.
+;14778.41300.5;Kartenspiel 6: am Moviewalk Hotel.
+;14778.41300.6;Kartenspiel 7: vor der Moviewalk Bar.
+;8291.41300;Überfall die Staroil-Tankstelle und hol ihre Geldkassette.
+;8291.41300.0;Komm in die Tankstelle.
+;8291.41300.1;Öffne die 'fette' Geldkassette (gewinne ein Codecracker-Spiel).
+;8292.41300;Komm am Empfang des Cashville Motels vorbei.
+;8292.41300.0;Betritt das Cashville Motel.
+;8292.41300.1;Lenk Victoria Buckingham am Empfang ab.
+;14781.41300;Stiehl Dustys Demobänder aus dem Safe des Concierge oben im Ingot's Casino.
+;14781.41300.0;Geh hinauf ins Ingot's Casino.
+;14781.41300.1;Kapp den Strom, um den Concierge abzulenken (gewinne ein Electricity-Spiel).
+;14781.41300.2;Knacke den Safe des Concierge (gewinne ein Codecracker-Spiel).
+;14783.41300;Finde das Aufnahmeband im Guitar Rockstar Music Store.
+;14783.41300.0;Brich in den Guitar Rockstar Music Store ein.
+;14783.41300.1;Lenk die Wachen ab (gewinne ein Securityhacker-Spiel).
+;14783.41300.2;Knacke den Safe im Hinterzimmer (gewinne ein Codecracker-Spiel).
+;8283.41300;Bring Britney Smears 1 Lawford-Herz.
+;8283.41300.0;Gewinne 1 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;30324.41300;Bring Porter 'Southpaw' Andrews 5 Lawford-Herzen.
+;30324.41300.0;Gewinne 5 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;30547.41300;Bring Dr. Scott 12 Herzen beliebiger Art.
+;30547.41300.0;Gewinne 12 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;30326.41300;Bring Nellie Young 10 Lawford-Herzen.
+;30326.41300.0;Gewinne 10 Duelle (jedes gewonnene Minispiel-Duell bringt dir ein Herz).
+;21349.41300;Durchsuche die Wüstenhügel nach Cowgirls Andenken.
+;21349.41300.0;Grab den ersten Hügel um.
+;21349.41300.1;Grab den zweiten Hügel um.
+;21349.41300.2;Grab den dritten Hügel um.
+;55010.41300;Sammle 3 antike Lawford-Silbermünzen.
+;55010.41300.0;Finde die Münze im Cashville Motel.
+;55010.41300.1;Finde die Münze im Just Desert Diner.
+;55010.41300.2;Finde die Münze an der Staroil-Tankstelle.
+;21351.41300;Hol die vier verlorenen Schnappschüsse von 'King' Fisk.
+;21351.41300.0;Schnappschuss 1: bei der Paradise Bar.
+;21351.41300.1;Schnappschuss 2: vor dem Club 7.
+;21351.41300.2;Schnappschuss 3: bei 'The Strip' Bar.
+;21351.41300.3;Schnappschuss 4: beim Coconuts Casino.
+;22780.41300;Kauf 3 verschiedene Martinis in 3 Bars am Strip.
+;22780.41300.0;Martini 1: 'The Strip' Bar.
+;22780.41300.1;Martini 2: Paradise Bar.
+;22780.41300.2;Martini 3: Moviewalk Bar.
+;22784.41300;Finde das Lieblingsgetränk des Geldtransporter-Fahrers heraus.
+;22784.41300.0;Sprich mit Lastwagenfahrer.
+;22784.41301;Zieh ihm den Führerschein aus der Tasche.
+;22784.41301.0;Klau den Führerschein (gewinne ein beliebiges Minispiel).
+;22783.41300;Öffne den Mülleimer bei der Filmstatue.
+;22783.41300.0;Finde den Mülleimer bei der Filmstatue.
+;22783.41300.1;Öffne den Mülleimer (gewinne ein Lockcracker-Spiel).
+;22786.41300;Bring Waves EMP-Gerät zum Plaza Man.
+;22786.41300.0;Gib The Plaza Man: EMP.
+;18428.41001;Finde Kim 'Pixie' Gallagher auf dem Platz in den Outskirts.
+;18428.41001.0;In Outskirts & Market angekommen.
+;18428.41001.1;Mit Kim 'Pixie' Gallagher gesprochen.
+;11766.41001;Kauf Pixies speziellen Plan bei Schwester Díolaim vor Andy's Tavern.
+;11766.41001.0;Schwester Díolaim hat dir den speziellen Plan verkauft.
+;11766.41001.1;Spezieller Plan an Kim 'Pixie' Gallagher übergeben.
+;1981.41001;Hol Kims Paket aus dem verschlossenen Pavillon.
+;1981.41001.0;Kims Paket im Pavillon gefunden.
+;1981.41001.1;Kims Paket an Kim 'Pixie' Gallagher übergeben.
+;1986.41001;Melde dich bei Seamus und finde dann Wheezer Quinn in den Gärten.
+;1986.41001.0;Seamus hat dir von Wheezer erzählt.
+;1986.41001.1;Mit Wheezer Quinn gesprochen.
+;1987.41001;Stiehl Blumen bei Green Man und bring sie Rosie 'Tapster' O'Connell.
+;1987.41001.0;Einen Strauß bei Green Man stibitzt.
+;1987.41001.1;Rosies Blumen an Rosie 'Tapster' O'Connell übergeben.
+;1988.41001;Hol die Druckplatten bei Pixie ab und bring sie Padraig 'Scotty' McDougal.
+;1988.41001.0;Pixie hat die Platten widerwillig herausgerückt.
+;1988.41001.1;Scottys Druckplatten an Padraig 'Scotty' McDougal übergeben.
+;1989.41001;Brich in die Druckerei 'The Press' ein, tausche die Titelseiten-Platten und knack den Safe.
+;1989.41001.0;Die Platten für morgen getauscht und den Safe geleert.
+;1989.41001.1;Druckplatten von Morgen an Padraig 'Scotty' McDougal übergeben.
+;1990.41001;Sprich mit 'Boosh' Brannigan vor Brannigan's.
+;1990.41001.0;Mit 'Boosh' Brannigan gesprochen.
+;8175.41001;Stiehl bei Smokys Pfeifen etwas Pfeifentabak für Boosh.
+;8175.41001.0;Pfeifentabak bei Smokys Pfeifen geklaut.
+;8175.41001.1;Pfeifenladen-Tabak an 'Boosh' Brannigan übergeben.
+;1991.41001;Brich noch einmal bei Smokys Pfeifen ein und schnapp dir Smokys Diamanten.
+;1991.41001.0;Smokys heiße Diamanten eingesackt.
+;1991.41001.1;Smokys Diamanten an 'Boosh' Brannigan übergeben.
+;8177.41001;Finde Barry 'Bruiser' Collins vor dem Box-Club.
+;8177.41001.0;Mit Barry 'Bruiser' Collins gesprochen.
+;8173.41001;Brich mit einem Partner in den Box-Club ein und stiehl die Verkaufsunterlagen aus dem Safe des Managers.
+;8173.41001.0;Die Verkaufsunterlagen aus dem Safe geholt.
+;8173.41001.1;Verkaufsunterlagen an Barry 'Bruiser' Collins übergeben.
+;8174.41001;Bring Bruisers Story zu Moira 'Blackfingers' Quinn an der Brücke hinter dem Restaurant.
+;8174.41001.0;Große Zeitung Neuigkeiten  an Moira 'Blackfingers' Quinn übergeben.
+;8193.41001;Triff Bulls Mann Shane 'No-Tooth' McGowan vor der Brücke zum Markt.
+;8193.41001.0;Mit Shane 'No-Tooth' McGowan gesprochen.
+;10445.41001;Triff Fran 'Frankie' Skinner vor der Markthalle.
+;10445.41001.0;Mit Fran 'Frankie' Skinner gesprochen.
+;8200.41001;Frag Mary 'Money' McLaren vor dem Gasthof am Kanal nach seltener Ware.
+;8200.41001.0;Mit Mary 'Money' McLaren gesprochen.
+;8185.41001;Bring Curts Hemd zu Susie 'Vicious'.
+;8185.41001.0;Curts Hemd an Susie 'Vicious' übergeben.
+;8201.41001;Lenk den Verkäufer ab und stiehl die Bass-Matlock-LP aus dem versteckten Hinterzimmer des Plattenladens.
+;8201.41001.0;Die Erstausgabe der Bass-Matlock-LP gestohlen.
+;8201.41001.1;Bass Matlock-LP an Susie 'Vicious' übergeben.
+;8182.41001;Brich in Cam's Eckladen ein und klau eine Kiste Pistol Beer.
+;8182.41001.0;Eine Kiste Pistol Beer abgestaubt.
+;8182.41001.1;Pistol Beer-Flasche an Janie 'Rotten' übergeben.
+;8194.41001;Stiehl die 'Love Division'-LP aus dem Lager des Plattenladens und bring sie Juliet Coogan.
+;8194.41001.0;Die unveröffentlichte 'Love Division'-LP geschnappt.
+;8194.41001.1;Love Division-LP an Juliet Coogan übergeben.
+;21251.41001;Hol Romeos Ring aus seinem Spind im Box-Club.
+;21251.41001.0;Romeos Ring aus der Umkleide geholt.
+;21251.41001.1;Romeos Ring an Romeo Maguire übergeben.
+;8184.41001;Hol die drei Teile von Bulls Beute vom Frachtkahn Nr. 2-531 zurück.
+;8184.41001.0;Alle drei Teile von Bulls Beute zurückgeholt.
+;8189.41001;Brich in den Frachtkahn Nr. 3-960 ein und stiehl eine Kiste Jalapeno-Schoten.
+;8189.41001.0;Eine Kiste Jalapeno-Schoten gestohlen.
+;8189.41001.1;Kiste mit Jalapeno-Schoten an Red O'Dare übergeben.
+;8191.41001;Brich in Cam's Eckladen ein und bring Reggie Geldkassette, Tageseinnahmen und Kleingeld.
+;8191.41001.0;Kassette, Tageseinnahmen und Kleingeld eingesackt.
+;13596.41001;Finde Ronnie Gray im Industriegebiet hinter der linken Brücke beim Restaurant.
+;13596.41001.0;Mit Ronnie Gray gesprochen.
+;8195.41001;Mach 3 Fotos von der illegalen Müllentsorgung auf Frachtkahn Nr. 1-482.
+;8195.41001.0;Die lecken Fässer fotografiert.
+;8195.41001.1;Das Abflussrohr fotografiert.
+;8195.41001.2;Die Frachtpapiere fotografiert.
+;8199.41001;Durchsuche die drei Frachtkähne nach Moonshines gestohlenem Artefakt.
+;8199.41001.0;Frachtkahn Nr. 1-482 durchsucht.
+;8199.41001.1;Frachtkahn Nr. 2-531 durchsucht.
+;8199.41001.2;Moonshines Artefakt auf Frachtkahn Nr. 3-960 gefunden.
+;21249.41001;Hol ein Brannigan's Stout, ein Canalside Heavy und ein O'Breedy Ale aus den jeweiligen Pubs.
+;21249.41001.0;Ein Brannigan's Stout besorgt.
+;21249.41001.1;Ein Canalside Heavy besorgt.
+;21249.41001.2;Ein O'Breedy Ale besorgt.
+;21246.41001;Finde die Kiste mit dem Basketball am Parkplatz bei Brannigan's und bring den Ball zu Young Brannigan.
+;21246.41001.0;Die Kiste mit dem Basketball gefunden und geöffnet.
+;21246.41001.1;Basketball an Young Brannigan übergeben.
+;55009.41001;Finde die 3 antiken Cúram-Silbermünzen beim Box-Club, beim Restaurant und bei Cam's Eckladen.
+;55009.41001.0;Eine Silbermünze beim Box-Club gefunden.
+;55009.41001.1;Eine Silbermünze beim Restaurant gefunden.
+;55009.41001.2;Eine Silbermünze bei Cam's Eckladen gefunden.
+;8202.41001;Schleich dich in Zimmer 1 des Hotels am Markt, nimm die Kundenliste aus dem Safe und bring sie Robert 'Wheeler' Harris.
+;8202.41001.0;Garys Kundenliste aus dem Safe in Zimmer 1 geholt.
+;8202.41001.1;Kundenliste an Robert 'Wheeler' Harris übergeben.
+;8207.41001;Schalte die Sicherheitsanlage der Markthalle aus und stiehl die ätzende Politur aus dem Antiquitätenladen.
+;8207.41001.0;Die erste Dose ätzende Politur sichergestellt.
+;8207.41001.1;Ätzende Politur an Robert 'Wheeler' Harris übergeben.
+;14615.41001;Überbring Patrick 'Black Paddy' Mulligan im Park vor dem Kino am Markt Wheelers Nachricht.
+;14615.41001.0;Mit Patrick 'Black Paddy' Mulligan gesprochen.
+;11276.41001;Hol die Dose ätzende Politur aus dem Putzraum des Kinos am Markt.
+;11276.41001.0;Die halbleere Dose aus dem Kino geholt.
+;11276.41001.1;Halbleere ätzende Politur an Patrick 'Black Paddy' Mulligan übergeben.
+;8222.41001;Melde dich bei Wheeler und stiehl dann die letzte Dose Politur aus der Musikwerkstatt 'Fine Tuned'.
+;8222.41001.0;Wheeler hat die letzte Dose aufgespürt.
+;8222.41001.1;Die letzte Dose ätzende Politur gestohlen.
+;8222.41001.2;Ätzende Politur an Robert 'Wheeler' Harris übergeben.
+;8204.41001;Komm an den Wachen von Mr. Rogers' Apartment am Ufer vorbei und überbring den schwarzen Punkt.
+;8204.41001.0;Den Strom abgestellt und an den Wachen vorbeigeschlichen.
+;8204.41001.1;Letzte Warnung an Mr. Rogers übergeben.
+;13597.41001;Sag Wheeler, dass Dirty Dan ins Lawford-Gebiet geflohen ist.
+;13597.41001.0;Mit Robert 'Wheeler' Harris gesprochen.
+;8203.41001;Schleich dich in Zimmer 3 des Hotels am Markt und tausche Lohans Bezahlung gegen den Dudelsack des Clans Lohan.
+;8203.41001.0;Die Bezahlung gegen den Clan-Dudelsack getauscht.
+;8203.41001.1;Clan Lohan-Dudelsack an Lynda Lohan übergeben.
+;11349.41001;Brich ins Büro des Kinos am Markt ein und tausche die Culloden-Rollen gegen 'Bravehead'.
+;11349.41001.0;Die Rollen gegen 'Bravehead' getauscht.
+;11349.41001.1;Culloden-Filmrollen an Lynda Lohan übergeben.
+;8205.41001;Schleich dich in die Zimmer 1, 2 und 3 des Market Inn und räum die Brieftaschen der Touristen aus.
+;8205.41001.0;Alle drei Touristen-Safes ausgeräumt.
+;11277.41001;Finde die versteckte Tür im 7-7-Eckladen und hol Lucky Edis Talisman.
+;11277.41001.0;Lucky Edis Talisman hinter der Geheimtür gefunden.
+;11277.41001.1;Lucky Edis Talisman an Elisabeth 'Lucky Edi' Davis übergeben.
+;11355.41001;Nutz den Geheimgang der Bande ins Cloverfield Apartment und schnapp dir die 3 Werkzeugkisten.
+;11355.41001.0;Die drei Werkzeugkisten der Bande geschnappt.
+;8225.41001;Brich in den Pfeifenladen 'Fine Oak' ein und misch den eingestellten Tabak nach.
+;8225.41001.0;Den Tabak von Fine Oak nach Rezept gemischt.
+;8225.41001.1;Erste Wahl-Tabak an Virtuous Vinnie übergeben.
+;11350.41001;Schleich dich ins Market Inn und liefere 'Black Market' Billy die Tabakkiste.
+;11350.41001.0;Am Wachmann des Market Inn vorbeigeschlichen.
+;11350.41001.1;Tabakkiste an Black Market Billy übergeben.
+;8221.41001;Nutz den Servicegang der Musikwerkstatt 'Fine Tuned' und befreie die legendäre Gitarre.
+;8221.41001.0;Jimi Gindrinks legendäre Gitarre befreit.
+;8221.41001.1;Legendäre Gitarre an 'Truck' Morrison übergeben.
+;8212.41001;Sammle die 3 seltenen Blumen aus den Gewächshäusern von LeFleurs Blumenladen.
+;8212.41001.0;Die erste seltene Blume genommen.
+;8212.41001.1;Die zweite seltene Blume genommen.
+;8212.41001.2;Die dritte seltene Blume genommen.
+;13598.41001;Brich bei McLaughlin's Locks ein und hol die Pläne vom PC des Inhabers.
+;13598.41001.0;Die Schlosspläne heruntergeladen.
+;13598.41001.1;Pläne des Schlossprototypen an Jon 'Saturday Johnny' McLaughlin übergeben.
+;22765.41001;Kauf Fattys drei Glücksdarts bei den Marktständen zurück.
+;22765.41001.0;Den ersten Glücksdart zurückgebracht.
+;22765.41001.1;Den zweiten Glücksdart zurückgebracht.
+;22765.41001.2;Den dritten Glücksdart zurückgebracht.
+;22767.41001;Finde den richtigen Mülleimer bei der Markthalle und hol die Baupläne.
+;22767.41001.0;Den richtigen Mülleimer geöffnet und die Baupläne genommen.
+;22767.41001.1;Plan an Anonymous Officer übergeben.
+;22769.41001;Finde Axels Lieferwagen, überliste die Alarmanlage und stiehl seine Spezialwerkzeugkiste.
+;22769.41001.0;Axels Lieferwagen gefunden.
+;22769.41001.1;Die Alarmanlage des Lieferwagens überlistet.
+;22769.41001.2;Axels Spezialwerkzeugkiste gestohlen.
+;22769.41001.3;Spezialwerkzeugkiste an Anonymous Officer übergeben.
+;22771.41001;Hör dir den Plaza Man an und überbring seine Warnung dem Officer.
+;22771.41001.0;Die Warnung des Plaza Man angehört.
+;22771.41001.1;Mit Anonymous Officer gesprochen.
+;22772.41001;Biete dem Plaza Man deine Dienste an, um seine Firma auszuspionieren.
+;22772.41001.0;Mit The Plaza Man gesprochen.
+;48726.41001;Finde heute Cats 5 Pfotenabdrücke, die im Viertel versteckt sind.
+;48726.41001.0;Einen von Cats Pfotenabdrücken gefunden.
+;48726.41001.1;Einen von Cats Pfotenabdrücken gefunden.
+;48726.41001.2;Einen von Cats Pfotenabdrücken gefunden.
+;48726.41001.3;Einen von Cats Pfotenabdrücken gefunden.
+;48726.41001.4;Einen von Cats Pfotenabdrücken gefunden.
+;22764.41001;Spür 5 Kristalle rund um den Markt auf.
+;22764.41001.0;Einen Kristall gefunden.
+;22764.41001.1;Einen Kristall gefunden.
+;22764.41001.2;Einen Kristall gefunden.
+;22764.41001.3;Einen Kristall gefunden.
+;22764.41001.4;Einen Kristall gefunden.
+;8172.41001;Hör dir Bumblebores Rätsel an und finde dann die 3 Teile der morgigen Ausgabe in der Druckerei der Paradise City Times.
+;8172.41001.0;Bumblebore hat dir das Regenbogen-Rätsel verraten.
+;8172.41001.1;Alle drei Teile der morgigen Ausgabe gefunden.
+;8210.41001;Melde dich bei Donald 'Doc' O'Keefe und durchsuche dann Croft Blumenladen nach dem geheimnisvollen Gegenstand.
+;8210.41001.0;Doc O'Keefe hat sich der Jagd angeschlossen.
+;8210.41001.1;Die gravierte Krone bei Croft Blumen gefunden.
+;8210.41001.2;Krone an Donald 'Doc' O'Keefe übergeben.
+;8223.41001;Stiehl Wodens Trompete aus dem versteckten Raum der Musikwerkstatt 'Fine Tuned'.
+;8223.41001.0;Wodens Trompete im versteckten Raum gefunden.
+;8223.41001.1;Wodens Trompete an Donald 'Doc' O'Keefe übergeben.
+;8208.41001;Finde den Gegenstand aus dem Rätsel im Antiquitätenladen der Markthalle.
+;8208.41001.0;Die kaputte Taschenuhr gefunden - stehengeblieben um 6 vor 9.
+;8208.41001.1;Kaputte Uhr an Donald 'Doc' O'Keefe übergeben.
+;8206.41001;Stiehl die Mondsteinkette beim Juwelier in der Markthalle und bring sie Fiona 'Moonshine' McCarthy.
+;8206.41001.0;Die Mondsteinkette gestohlen.
+;8206.41001.1;Mondsteinhalsband an Fiona 'Moonshine' McCarthy übergeben.
+;8209.41001;Halte Ausschau nach den 3 Teilen des zerbrochenen 'Boxing Hare'-Siegels.
+;8209.41001.0;Ein Teil des Boxing-Hare-Siegels bei Pub am Markt gefunden.
+;8209.41001.1;Ein Teil des Boxing-Hare-Siegels bei Bar 'Angel & Harp' gefunden.
+;8209.41001.2;Ein Teil des Boxing-Hare-Siegels bei Pub 'Full Jug' gefunden.
+;33118.41001;Betritt McKensies Hauptquartier auf dem Bluff und melde dich als Cúram-Herausforderer für das Große Turnier.
+;33118.41001.0;McKensies Hauptquartier betreten.
+;33118.41001.1;Als Cúram-Herausforderer gemeldet.
+;53125.41001;Reise zum Bluff und triff Liam 'Chief' Kelly vor McKensies Hauptquartier.
+;53125.41001.0;Auf dem Bluff angekommen.
+;53125.41001.1;McKensies Hauptquartier gefunden.
+;53125.41001.2;Mit Liam 'Chief' Kelly gesprochen.
+;48751.41001;Setz zur Insel über und verschaff dir Zugang zum City Prison.
+;48751.41001.0;Auf der Insel angekommen.
+;48751.41001.1;Ins City Prison geschlichen.
+;48751.41002;Leere McKensies Verstecke in beiden Gefängnisflügeln (Kartenteile 1-5).
+;48751.41002.0;McKensies Versteck in Flügel 1 geleert (Teile 1-3).
+;48751.41002.1;McKensies Versteck in Flügel 2 geleert (Teile 4-5).
+;48705.41001;Bring McKensies zusammengesetzte Karte zu Ian 'The' McKensie.
+;48705.41001.0;'The' McKensie die Karte überreicht.
+;48756.41001;Hol die Tasche des Schlossers vom Wachposten des Gefängnisses.
+;48756.41001.0;Die Tasche vom Wachposten geholt.
+;48749.41001;Durchquere McKensies fallengespickten Unterschlupf unter dem City Prison und hol den Kessel.
+;48749.41001.0;Zur Insel zurückgekehrt.
+;48749.41001.1;McKensies Unterschlupf betreten.
+;48749.41001.2;Die Cúram-Motivteile auf das Bodenmotiv gelegt.
+;48749.41001.3;Den Kessel geholt!
+;48749.41001.4;Kessel an Ian 'The' McKensie übergeben.
+;54444.41001;Nimm das Piraten-Schnellboot nach Dockside und sprich mit deinem Begrüßer.
+;54444.41001.0;In Dockside angekommen.
+;54444.41001.1;Mit Booty's Outskirts Greeter gesprochen.
+;54451.41001;Nimm den Piraten-Humvee nach Dockside und sprich mit deinem Begrüßer.
+;54451.41001.0;In Dockside angekommen.
+;54451.41001.1;Mit Booty's Market Greeter gesprochen.
+;54446.41001;Melde dich bei Quartiermeister Hornswoggle im Piratenlager.
+;54446.41001.0;Mit Quartermaster Hornswoggle gesprochen.
+;54447.41001;Melde dich bei Quartiermeister Hornswoggle im Piratenlager.
+;54447.41001.0;Mit Quartermaster Hornswoggle gesprochen.
+;54448.41001;Melde dich bei Quartiermeister Hornswoggle im Piratenlager.
+;54448.41001.0;Mit Quartermaster Hornswoggle gesprochen.
+;54436.41001;Öffne Schatztruhen im Piratenlager, bis du 3 Piratenmünzen hast.
+;54436.41001.0;Eine Schatztruhe geöffnet und eine Piratenmünze gefunden.
+;54436.41001.1;Eine Schatztruhe geöffnet und eine Piratenmünze gefunden.
+;54436.41001.2;Eine Schatztruhe geöffnet und eine Piratenmünze gefunden.
+;54454.41001;Melde dich beim Ausguck am Piratensteg.
+;54454.41001.0;Mit Pirate Pier Lookout gesprochen.
+;54453.41001;Melde dich bei Captain Booty am Ende des Piratenstegs.
+;54453.41001.0;Mit Captain Booty gesprochen.
+;54434.41001;Grab an den X-Markierungen, bis du alle 3 Teile des Jolly Roger hast.
+;54434.41001.0;Teil 1 des Jolly Roger ausgegraben.
+;54434.41001.1;Teil 2 des Jolly Roger ausgegraben.
+;54434.41001.2;Teil 3 des Jolly Roger ausgegraben.
+;54432.41001;Finde und fotografiere alle 5 ausgestopften Papageien auf ihren Stangen.
+;54432.41001.0;Ausgestopften Papagei 1 fotografiert.
+;54432.41001.1;Ausgestopften Papagei 2 fotografiert.
+;54432.41001.2;Ausgestopften Papagei 3 fotografiert.
+;54432.41001.3;Ausgestopften Papagei 4 fotografiert.
+;54432.41001.4;Ausgestopften Papagei 5 fotografiert.
+;54433.41001;Öffne alle 5 Rattenfallen und schnapp dir die Ratten.
+;54433.41001.0;Rattenfalle 1 geleert.
+;54433.41001.1;Rattenfalle 2 geleert.
+;54433.41001.2;Rattenfalle 3 geleert.
+;54433.41001.3;Rattenfalle 4 geleert.
+;54433.41001.4;Rattenfalle 5 geleert.
+;54438.41001;Brich ein angekettetes Grogfass auf und bring Harry eine Probe guten Grogs.
+;54438.41001.0;Eine Probe guten Grogs aus dem Fass genommen.
+;54438.41001.1;Edle Grog Stichprobe an Harry Hogshead übergeben.
+;54441.41001;Sammle 5 schwarze Perlen auf dem Segeldeck und dem Kanonendeck.
+;54441.41001.0;Eine schwarze Perle gefunden.
+;54441.41001.1;Eine schwarze Perle gefunden.
+;54441.41001.2;Eine schwarze Perle gefunden.
+;54441.41001.3;Eine schwarze Perle gefunden.
+;54441.41001.4;Eine schwarze Perle gefunden.
+;54442.41001;Sammle 7 Kristallschädel, um Bootstrap Bill Bootys ruhelose Seele zu befreien.
+;54442.41001.0;Einen Kristallschädel gefunden.
+;54442.41001.1;Einen Kristallschädel gefunden.
+;54442.41001.2;Einen Kristallschädel gefunden.
+;54442.41001.3;Einen Kristallschädel gefunden.
+;54442.41001.4;Einen Kristallschädel gefunden.
+;54442.41001.5;Einen Kristallschädel gefunden.
+;54442.41001.6;Einen Kristallschädel gefunden.

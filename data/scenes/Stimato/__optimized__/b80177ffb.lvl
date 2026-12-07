@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80177ffb' '' StaticModel 'data/scenes/Stimato/__optimized__/collision_80177ffb.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Stimato/__optimized__/static_80177ffb_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}

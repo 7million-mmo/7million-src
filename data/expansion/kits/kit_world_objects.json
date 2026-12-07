@@ -1,0 +1,1583 @@
+{
+  "kit": "kit_world_objects",
+  "description": "Interactive world objects: loot containers (dumpster, crates, drums, lockers), minigame trigger props (utility cabinet / transformer = electricity, CCTV mast = security hacker, info terminal = interface hacker), district street signs and advert boards. Canonical tiles and texture_variants.py derivatives only.",
+  "default_room_style": {},
+  "materials": {
+    "wall_plaster": {
+      "texture": "wall02",
+      "tile": 1.0,
+      "source": "lawford2/curam",
+      "note": "tan/orange plaster, 64x64, 64 texel/unit"
+    },
+    "wall_plaster_b": {
+      "texture": "wall03",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "salmon plaster"
+    },
+    "wall_plaster_c": {
+      "texture": "wall04",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pink plaster"
+    },
+    "wall_light": {
+      "texture": "wall08",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "light grey-beige plaster (ceilings, corridors)"
+    },
+    "wall_blue": {
+      "texture": "wall13",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "light blue plaster"
+    },
+    "wall_peach": {
+      "texture": "wall14",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pale peach plaster 32x32"
+    },
+    "wall_trim": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark wood used as skirting board"
+    },
+    "wall_brick": {
+      "texture": "wall_brick03",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "grey tile"
+    },
+    "wall_brick_dark": {
+      "texture": "wall_brick10",
+      "tile": 1.0,
+      "source": "curam",
+      "note": "dark brick"
+    },
+    "wall_concrete": {
+      "texture": "wall_concrete05",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "beige concrete panels"
+    },
+    "wall_panel": {
+      "texture": "wall_casino_tower02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "grey vertical panelling"
+    },
+    "wall_blue_panel": {
+      "texture": "wall_panel_blue02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "dark blue metal panel"
+    },
+    "wall_lightpanel": {
+      "texture": "wall_lightpanel05",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "cream light panel"
+    },
+    "wall_stone": {
+      "texture": "wall_stone14_01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "white stone"
+    },
+    "wall_old_white": {
+      "texture": "wall_old_white01",
+      "tile": 2.0,
+      "source": "stimato",
+      "note": "pale lilac-white plaster"
+    },
+    "panel_shop": {
+      "texture": "panel_shop01",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "red-brown shop fascia 64x32"
+    },
+    "panel_window": {
+      "texture": "panel_window01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "white gradient panel"
+    },
+    "cornice_white": {
+      "texture": "cornice_white02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "grey dentil cornice"
+    },
+    "cornice_vegas": {
+      "texture": "cornice_vegas02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "pale blue cornice"
+    },
+    "floor_carpet": {
+      "texture": "floor_carpetred01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "red carpet 64x64, 64 texel/unit"
+    },
+    "floor_concrete": {
+      "texture": "floor_concrete01",
+      "tile": 1.0,
+      "source": "lawford2/stimato",
+      "note": ""
+    },
+    "floor_tile": {
+      "texture": "floor_sidewalk03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "beige tile slabs"
+    },
+    "floor_stone": {
+      "texture": "stone_path01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "floor_sand": {
+      "texture": "floor_sand01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "wood": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark aged wood"
+    },
+    "metal_black": {
+      "texture": "metal_black_02",
+      "tile": 40.0,
+      "source": "curam",
+      "note": "4x4 flat black metal (huge tile = flat colour)"
+    },
+    "garden": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "tropical leaves"
+    },
+    "roof": {
+      "texture": "roof03",
+      "tile": 8.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "stairs": {
+      "texture": "stairs01",
+      "tile": 1.0,
+      "source": "curam",
+      "note": ""
+    },
+    "light_band": {
+      "texture": "lightband_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "green LED strip"
+    },
+    "light_band_b": {
+      "texture": "lightband_2_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "green LED strip"
+    },
+    "neon_tube": {
+      "texture": "lightsnake_01_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "cyan neon tube"
+    },
+    "window_bright": {
+      "texture": "window_04_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm gold backlit window 64x128"
+    },
+    "neon_panel": {
+      "texture": "wall_casino_tower07_bright",
+      "tile": 6.0,
+      "source": "lawford2",
+      "note": "gold casino neon fascia"
+    },
+    "lattice_mask": {
+      "texture": "grid_wood_white01_mask",
+      "tile": 1.0,
+      "source": "stimato",
+      "note": "white wooden lattice"
+    },
+    "floor_checker": {
+      "texture": "floor_checker01",
+      "tile": 2.0,
+      "source": "derived<wall_stone14_01",
+      "note": "2x2 light/dark stone checker, 128px = 64 texel/unit"
+    },
+    "floor_carpet_blue": {
+      "texture": "floor_carpetblue01",
+      "tile": 1.0,
+      "source": "derived<floor_carpetred01",
+      "note": "hue-shifted carpet"
+    },
+    "floor_carpet_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 1.0,
+      "source": "derived<floor_carpetred01",
+      "note": ""
+    },
+    "floor_concrete_worn": {
+      "texture": "floor_concrete01_worn",
+      "tile": 1.0,
+      "source": "derived<floor_concrete01",
+      "note": "grime from floor_soil_02"
+    },
+    "vinyl_red": {
+      "texture": "wall_panel_red02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": "diner booth vinyl"
+    },
+    "wall_cream": {
+      "texture": "wall_panel_cream02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": "cream panelling"
+    },
+    "cornice_chrome": {
+      "texture": "cornice_chrome01",
+      "tile": 2.0,
+      "source": "derived<cornice_grey01",
+      "note": "chrome trim"
+    },
+    "panel_shop_worn": {
+      "texture": "panel_shop01_worn",
+      "tile": 4.0,
+      "source": "derived<panel_shop01",
+      "note": "worn shop fascia"
+    },
+    "wall_old_white_worn": {
+      "texture": "wall_old_white01_worn",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": "kitchen wall"
+    },
+    "wall_bleached": {
+      "texture": "wall02_bleached",
+      "tile": 1.0,
+      "source": "derived<wall02",
+      "note": "sun-bleached plaster (Palmview)"
+    },
+    "neon_pink": {
+      "texture": "lightsnake_01_1_pink_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": "emissive"
+    },
+    "neon_red": {
+      "texture": "lightsnake_01_1_red_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": "emissive"
+    },
+    "window_cool_bright": {
+      "texture": "window_04_cool_bright",
+      "tile": 2.0,
+      "source": "derived<window_04_bright",
+      "note": "cool backlit pane"
+    },
+    "terracotta": {
+      "texture": "wall_stimato17",
+      "tile": 2.0,
+      "source": "stimato",
+      "note": "orange mottled plaster = terracotta pot"
+    },
+    "soil": {
+      "texture": "floor_soil_02",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "potting soil"
+    },
+    "glass_tint": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "smoked glass (oven window, lens, jars)"
+    },
+    "paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "cream enamel (fridge, camera)"
+    },
+    "paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": "red enamel (chips, pockets, books)"
+    },
+    "paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "lens_bright": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "round lit lens, map once"
+    },
+    "lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "red lit button"
+    },
+    "lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": "green lit button"
+    },
+    "frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette",
+      "note": "palm frond, dual alpha"
+    },
+    "st_bark": {
+      "texture": "palmbark01",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "canonical palm trunk bark (shards' palms)"
+    },
+    "st_concrete": {
+      "texture": "floor_concrete01",
+      "tile": 2.0,
+      "source": "lawford2/stimato",
+      "note": ""
+    },
+    "st_stone": {
+      "texture": "wall_stone14_01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "white stone"
+    },
+    "st_sandstone": {
+      "texture": "floor_sidewalk03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "beige slabs"
+    },
+    "st_metal": {
+      "texture": "metal_black_02",
+      "tile": 40.0,
+      "source": "curam",
+      "note": "flat black metal"
+    },
+    "st_steel": {
+      "texture": "ship_metal_hull01",
+      "tile": 4.0,
+      "source": "stimato",
+      "note": "grey painted metal"
+    },
+    "st_chrome": {
+      "texture": "cornice_chrome01",
+      "tile": 2.0,
+      "source": "derived<cornice_grey01",
+      "note": "chrome"
+    },
+    "st_wood": {
+      "texture": "wall_wood_old",
+      "tile": 3.0,
+      "source": "curam",
+      "note": "dark aged wood"
+    },
+    "st_window": {
+      "texture": "panel_window01",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "white gradient panel"
+    },
+    "st_glow": {
+      "texture": "window_04_bright",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm backlit pane"
+    },
+    "st_screen": {
+      "texture": "window_04_cool_bright",
+      "tile": 2.0,
+      "source": "derived<window_04_bright",
+      "note": "cool lit screen"
+    },
+    "st_neon_cyan": {
+      "texture": "lightsnake_01_1_bright",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "cyan neon"
+    },
+    "st_neon_red": {
+      "texture": "lightsnake_01_1_red_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_pink": {
+      "texture": "lightsnake_01_1_pink_bright",
+      "tile": 1.0,
+      "source": "derived<lightsnake_01_1_bright",
+      "note": ""
+    },
+    "st_neon_gold": {
+      "texture": "wall_casino_tower07_bright",
+      "tile": 6.0,
+      "source": "lawford2",
+      "note": "gold casino neon"
+    },
+    "st_garden": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "tropical leaves"
+    },
+    "st_soil": {
+      "texture": "floor_soil_02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": ""
+    },
+    "st_terracotta": {
+      "texture": "wall04",
+      "tile": 1.0,
+      "source": "lawford2",
+      "note": "pink plaster (planter pots)"
+    },
+    "st_vinyl_red": {
+      "texture": "wall_panel_red02",
+      "tile": 4.0,
+      "source": "derived<wall_panel_blue02",
+      "note": ""
+    },
+    "st_frond": {
+      "texture": "palm_frond01_plant",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 frond tile",
+      "note": "dual alpha frond"
+    },
+    "st_bark_smooth": {
+      "texture": "palm_bark02",
+      "tile": 2.0,
+      "source": "derived<lawford2 palette 3cmlc_1 trunk tile",
+      "note": ""
+    },
+    "st_lens": {
+      "texture": "lamp_lens01_bright",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette traffic lamp",
+      "note": "unlit"
+    },
+    "st_lens_red": {
+      "texture": "lamp_lens01_red_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_lens_green": {
+      "texture": "lamp_lens01_green_bright",
+      "tile": 1.0,
+      "source": "derived<lamp_lens01_bright",
+      "note": ""
+    },
+    "st_sign_p": {
+      "texture": "sign_parking01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 'P' sign",
+      "note": ""
+    },
+    "st_sign_poker": {
+      "texture": "sign_poker01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette POKER sign",
+      "note": ""
+    },
+    "st_sign_nevada": {
+      "texture": "sign_nevada01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette Nevada Hotel sign",
+      "note": ""
+    },
+    "st_billboard": {
+      "texture": "billboard_palmview01",
+      "tile": 1.0,
+      "source": "derived<lawford2 alpha palette 'Palmview Pictures'",
+      "note": ""
+    },
+    "st_paint_red": {
+      "texture": "paint_red01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_blue": {
+      "texture": "paint_blue01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_green": {
+      "texture": "paint_green01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_yellow": {
+      "texture": "paint_yellow01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_paint_cream": {
+      "texture": "paint_cream01",
+      "tile": 4.0,
+      "source": "derived<ship_metal_hull01",
+      "note": ""
+    },
+    "st_awning_red": {
+      "texture": "awning_stripe_red01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": "striped fabric"
+    },
+    "st_awning_green": {
+      "texture": "awning_stripe_green01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_awning_blue": {
+      "texture": "awning_stripe_blue01",
+      "tile": 2.0,
+      "source": "derived<wall_old_white01",
+      "note": ""
+    },
+    "st_glass": {
+      "texture": "glass_tint01",
+      "tile": 2.0,
+      "source": "derived<panel_window01",
+      "note": "dark tinted glass"
+    },
+    "st_water": {
+      "texture": "water_pool01",
+      "tile": 4.0,
+      "source": "derived<lawford2 palette 3cmlc_2 pool water",
+      "note": ""
+    },
+    "car_wagon_tan": {
+      "texture": "car_wagon_tan01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 wagon sheet",
+      "note": ""
+    },
+    "car_wagon_teal": {
+      "texture": "car_wagon_teal01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_wagon_red": {
+      "texture": "car_wagon_red01",
+      "tile": 1.0,
+      "source": "derived<car_wagon_tan01",
+      "note": ""
+    },
+    "car_suv_silver": {
+      "texture": "car_suv_silver01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_1 SUV sheet",
+      "note": ""
+    },
+    "car_suv_black": {
+      "texture": "car_suv_black01",
+      "tile": 1.0,
+      "source": "derived<car_suv_silver01",
+      "note": ""
+    },
+    "car_truck_red": {
+      "texture": "car_truck_red01",
+      "tile": 1.0,
+      "source": "derived<lawford2 palette 3cmlc_2 truck sheet",
+      "note": ""
+    },
+    "car_truck_blue": {
+      "texture": "car_truck_blue01",
+      "tile": 1.0,
+      "source": "derived<car_truck_red01",
+      "note": ""
+    },
+    "fabric_blue": {
+      "texture": "floor_carpetblue01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "blue velvet upholstery"
+    },
+    "fabric_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 1.5,
+      "source": "derived<floor_carpetred01",
+      "note": "green upholstery"
+    },
+    "fabric_red": {
+      "texture": "floor_carpetred01",
+      "tile": 1.5,
+      "source": "lawford2",
+      "note": "red velvet upholstery / rug field"
+    },
+    "felt_green": {
+      "texture": "floor_carpetgreen01",
+      "tile": 2.0,
+      "source": "derived<floor_carpetred01",
+      "note": "pool-table cloth"
+    },
+    "paper_white": {
+      "texture": "wall_old_white01",
+      "tile": 1.0,
+      "source": "stimato",
+      "note": "paper, lamp shades, piano keys"
+    },
+    "brass": {
+      "texture": "cornice_brown03",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "warm brown metal trim"
+    },
+    "art_city": {
+      "texture": "textures_cc_scene_lawford2_palette_4amlc_1",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "sector palette atlas used whole as an abstract city collage"
+    },
+    "art_palms": {
+      "texture": "tropic_garden02",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "foliage texture used as a jungle painting"
+    },
+    "art_old": {
+      "texture": "window_old02",
+      "tile": 2.0,
+      "source": "lawford2",
+      "note": "old window texture used as a print"
+    },
+    "wood_light": {
+      "texture": "wall_warehouse03",
+      "tile": 4.0,
+      "source": "lawford2",
+      "note": "pale planked wood"
+    }
+  },
+  "pieces": [
+    {
+      "name": "barrel_pair",
+      "model": "data/models/world/outdoor/kit_world_objects/barrel_pair",
+      "size": [
+        2.35,
+        1.2,
+        2.12
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "container",
+        "placement:alley",
+        "placement:dock"
+      ],
+      "materials": [
+        "metal_black_02",
+        "paint_blue01",
+        "paint_red01"
+      ],
+      "derived_from": [
+        "metal_black_02.txo (curam)",
+        "paint_blue01.txo (derived<ship_metal_hull01)",
+        "paint_red01.txo (derived<ship_metal_hull01)"
+      ],
+      "portal_capable": false,
+      "geoms": 3,
+      "verts": 372,
+      "tris": 388,
+      "collision_solids": 4
+    },
+    {
+      "name": "cctv_post",
+      "model": "data/models/world/outdoor/kit_world_objects/cctv_post",
+      "size": [
+        0.72,
+        1.9,
+        7.2
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "trigger",
+        "minigame:securityhacker",
+        "placement:curb",
+        "placement:sidewalk"
+      ],
+      "materials": [
+        "floor_concrete01",
+        "glass_tint01",
+        "lamp_lens01_green_bright",
+        "lamp_lens01_red_bright",
+        "paint_cream01",
+        "paint_yellow01",
+        "ship_metal_hull01"
+      ],
+      "derived_from": [
+        "floor_concrete01.txo (lawford2/stimato)",
+        "glass_tint01.txo (derived<panel_window01)",
+        "lamp_lens01_green_bright.txo (derived<lamp_lens01_bright)",
+        "lamp_lens01_red_bright.txo (derived<lamp_lens01_bright)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "paint_yellow01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 7,
+      "verts": 256,
+      "tris": 142,
+      "collision_solids": 4
+    },
+    {
+      "name": "crate_stack",
+      "model": "data/models/world/outdoor/kit_world_objects/crate_stack",
+      "size": [
+        3.1,
+        1.55,
+        2.7
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "container",
+        "placement:alley",
+        "placement:dock"
+      ],
+      "materials": [
+        "wall_wood_old"
+      ],
+      "derived_from": [
+        "wall_wood_old.txo (curam)"
+      ],
+      "portal_capable": false,
+      "geoms": 1,
+      "verts": 180,
+      "tris": 102,
+      "collision_solids": 4
+    },
+    {
+      "name": "dumpster",
+      "model": "data/models/world/outdoor/kit_world_objects/dumpster",
+      "size": [
+        4.3,
+        2.3,
+        2.55
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "container",
+        "placement:alley",
+        "placement:parking"
+      ],
+      "materials": [
+        "metal_black_02",
+        "paint_cream01",
+        "paint_green01",
+        "ship_metal_hull01"
+      ],
+      "derived_from": [
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "paint_green01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 296,
+      "tris": 170,
+      "collision_solids": 4
+    },
+    {
+      "name": "info_terminal",
+      "model": "data/models/world/outdoor/kit_world_objects/info_terminal",
+      "size": [
+        1.6,
+        1.0,
+        4.35
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "trigger",
+        "minigame:interfacehacker",
+        "placement:sidewalk",
+        "placement:plaza"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "floor_concrete01",
+        "lightsnake_01_1_bright",
+        "paint_blue01",
+        "ship_metal_hull01",
+        "window_04_cool_bright"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "floor_concrete01.txo (lawford2/stimato)",
+        "lightsnake_01_1_bright.txo (lawford2)",
+        "paint_blue01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)",
+        "window_04_cool_bright.txo (derived<window_04_bright)"
+      ],
+      "portal_capable": false,
+      "geoms": 6,
+      "verts": 152,
+      "tris": 74,
+      "collision_solids": 4
+    },
+    {
+      "name": "locker_bank",
+      "model": "data/models/world/outdoor/kit_world_objects/locker_bank",
+      "size": [
+        3.0,
+        0.95,
+        4.6
+      ],
+      "tags": [
+        "prop",
+        "indoor",
+        "outdoor",
+        "container",
+        "placement:wall"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "paint_cream01",
+        "ship_metal_hull01"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 4,
+      "verts": 320,
+      "tris": 154,
+      "collision_solids": 4
+    },
+    {
+      "name": "poster_board",
+      "model": "data/models/world/outdoor/kit_world_objects/poster_board",
+      "size": [
+        5.5,
+        0.34,
+        5.3
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "advert",
+        "placement:plaza",
+        "placement:sidewalk"
+      ],
+      "materials": [
+        "billboard_palmview01"
+      ],
+      "derived_from": [
+        "billboard_palmview01.txo (derived<lawford2 alpha palette 'Palmview Pictures')"
+      ],
+      "portal_capable": false,
+      "geoms": 1,
+      "verts": 72,
+      "tris": 36,
+      "collision_solids": 2
+    },
+    {
+      "name": "street_sign",
+      "model": "data/models/world/outdoor/kit_world_objects/street_sign",
+      "size": [
+        3.2,
+        2.8,
+        6.7
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "sign",
+        "placement:curb",
+        "placement:intersection"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "metal_black_02",
+        "paint_cream01",
+        "paint_green01",
+        "ship_metal_hull01"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "metal_black_02.txo (curam)",
+        "paint_cream01.txo (derived<ship_metal_hull01)",
+        "paint_green01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 5,
+      "verts": 142,
+      "tris": 98,
+      "collision_solids": 4
+    },
+    {
+      "name": "transformer_box",
+      "model": "data/models/world/outdoor/kit_world_objects/transformer_box",
+      "size": [
+        3.2,
+        2.2,
+        2.65
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "trigger",
+        "minigame:electricity",
+        "placement:alley",
+        "placement:park"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "floor_concrete01",
+        "metal_black_02",
+        "paint_green01",
+        "paint_yellow01"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "floor_concrete01.txo (lawford2/stimato)",
+        "metal_black_02.txo (curam)",
+        "paint_green01.txo (derived<ship_metal_hull01)",
+        "paint_yellow01.txo (derived<ship_metal_hull01)"
+      ],
+      "portal_capable": false,
+      "geoms": 5,
+      "verts": 276,
+      "tris": 142,
+      "collision_solids": 4
+    },
+    {
+      "name": "utility_cabinet",
+      "model": "data/models/world/outdoor/kit_world_objects/utility_cabinet",
+      "size": [
+        1.9,
+        1.1,
+        2.82
+      ],
+      "tags": [
+        "prop",
+        "outdoor",
+        "trigger",
+        "minigame:electricity",
+        "placement:curb",
+        "placement:sidewalk"
+      ],
+      "materials": [
+        "cornice_chrome01",
+        "floor_concrete01",
+        "lamp_lens01_green_bright",
+        "metal_black_02",
+        "paint_yellow01",
+        "ship_metal_hull01"
+      ],
+      "derived_from": [
+        "cornice_chrome01.txo (derived<cornice_grey01)",
+        "floor_concrete01.txo (lawford2/stimato)",
+        "lamp_lens01_green_bright.txo (derived<lamp_lens01_bright)",
+        "metal_black_02.txo (curam)",
+        "paint_yellow01.txo (derived<ship_metal_hull01)",
+        "ship_metal_hull01.txo (stimato)"
+      ],
+      "portal_capable": false,
+      "geoms": 6,
+      "verts": 172,
+      "tris": 84,
+      "collision_solids": 4
+    },
+    {
+      "name": "hit_trash_can",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_trash_can",
+      "size": [
+        1.6,
+        1.6,
+        2.81
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of trash_can"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_newspaper_boxes_3",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_newspaper_boxes_3",
+      "size": [
+        3.78,
+        1.1,
+        2.78
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of newspaper_boxes_3"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_mailbox_blue",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_mailbox_blue",
+      "size": [
+        1.72,
+        1.49,
+        3.11
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of mailbox_blue"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_phone_booth",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_phone_booth",
+      "size": [
+        1.94,
+        1.94,
+        5.26
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of phone_booth"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_atm_kiosk",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_atm_kiosk",
+      "size": [
+        2.22,
+        1.97,
+        4.41
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of atm_kiosk"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_slot_machine_1x1x4",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_slot_machine_1x1x4",
+      "size": [
+        1.23,
+        1.12,
+        3.96
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of slot_machine_1x1x4"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_card_table_4x2p4",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_card_table_4x2p4",
+      "size": [
+        4.08,
+        2.657,
+        1.894
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of card_table_4x2p4"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_roulette_table_6x2p6",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_roulette_table_6x2p6",
+      "size": [
+        6.12,
+        2.87,
+        2.44
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of roulette_table_6x2p6"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_strongbox_1x1",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_strongbox_1x1",
+      "size": [
+        1.16,
+        1.21,
+        1.01
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of strongbox_1x1"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_cash_register",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_cash_register",
+      "size": [
+        1.32,
+        1.15,
+        1.36
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of cash_register"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_vending_machine_2x1p2x5",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_vending_machine_2x1p2x5",
+      "size": [
+        2.12,
+        1.35,
+        5.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of vending_machine_2x1p2x5"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_jukebox_1p6x1x4",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_jukebox_1p6x1x4",
+      "size": [
+        1.76,
+        1.2,
+        4.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of jukebox_1p6x1x4"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_office_desk",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_office_desk",
+      "size": [
+        4.12,
+        2.12,
+        2.91
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of office_desk"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_filing_cabinet",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_filing_cabinet",
+      "size": [
+        1.22,
+        1.62,
+        4.26
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of filing_cabinet"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_wardrobe_2x1x5",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_wardrobe_2x1x5",
+      "size": [
+        2.12,
+        1.168,
+        5.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of wardrobe_2x1x5"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_luggage_rack_1x2",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_luggage_rack_1x2",
+      "size": [
+        1.12,
+        2.12,
+        1.17
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of luggage_rack_1x2"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_fridge_2x1x5",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_fridge_2x1x5",
+      "size": [
+        2.12,
+        1.255,
+        5.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of fridge_2x1x5"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_display_case_glass",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_display_case_glass",
+      "size": [
+        4.22,
+        1.42,
+        2.56
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of display_case_glass"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_ice_machine_2x1x4",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_ice_machine_2x1x4",
+      "size": [
+        2.12,
+        1.34,
+        4.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of ice_machine_2x1x4"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_bookshelf_books",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_bookshelf_books",
+      "size": [
+        3.22,
+        1.12,
+        6.26
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of bookshelf_books"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_shelf_unit_3x1x5",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_shelf_unit_3x1x5",
+      "size": [
+        3.12,
+        1.12,
+        5.06
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of shelf_unit_3x1x5"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_tv_on_stand",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_tv_on_stand",
+      "size": [
+        3.32,
+        1.54,
+        3.46
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of tv_on_stand"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_pool_table",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_pool_table",
+      "size": [
+        6.12,
+        3.52,
+        2.19
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of pool_table"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    },
+    {
+      "name": "hit_cashier_cage_4x1p2",
+      "model": "data/models/world/outdoor/kit_world_objects/hit_cashier_cage_4x1p2",
+      "size": [
+        4.32,
+        1.52,
+        5.26
+      ],
+      "tags": [
+        "hitbox",
+        "overlay"
+      ],
+      "materials": [],
+      "derived_from": [
+        "collision twin of cashier_cage_4x1p2"
+      ],
+      "portal_capable": false,
+      "geoms": 0,
+      "verts": 0,
+      "tris": 0,
+      "collision_solids": 5
+    }
+  ],
+  "textures_copied": [
+    "billboard_palmview01",
+    "cornice_chrome01",
+    "floor_concrete01",
+    "glass_tint01",
+    "lamp_lens01_green_bright",
+    "lamp_lens01_red_bright",
+    "lightsnake_01_1_bright",
+    "metal_black_02",
+    "paint_blue01",
+    "paint_cream01",
+    "paint_green01",
+    "paint_red01",
+    "paint_yellow01",
+    "ship_metal_hull01",
+    "wall_wood_old",
+    "window_04_cool_bright"
+  ]
+}

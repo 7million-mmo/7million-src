@@ -1,0 +1,78 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_junkshop_ld",
+ "sector_id": 100221,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60022100,
+   "name": "Christine 'Chrissy' Lawford",
+   "stable_id": 48688,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 37.6,
+   "y": 34.4,
+   "h": 6.3,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60022100,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 60022101,
+   "name": "Dante Pacini",
+   "stable_id": 48689,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 40.0,
+   "y": 19.4,
+   "h": 0.0,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60022101,
+    "greet": [
+     "Step right up!",
+     "Best prices in town, friend!"
+    ]
+   }
+  },
+  {
+   "oid": 61140000,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 43.3,
+   "y": 11.2,
+   "h": 84.7,
+   "appearance": {
+    "body_type": 4,
+    "face": 846,
+    "skin": 751,
+    "hair": 512,
+    "beard": 0,
+    "shirt_id": 2229,
+    "legs_id": 2186,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     43.3,
+     11.2
+    ],
+    "roam": 0.0,
+    "seed": 61140000
+   }
+  }
+ ]
+}

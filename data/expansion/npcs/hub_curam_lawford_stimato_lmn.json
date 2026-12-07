@@ -1,0 +1,1901 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_curam_lawford_stimato_lmn",
+ "sector_id": 100287,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60028700,
+   "name": "Fabulous' Voudini",
+   "stable_id": 25800,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1083.5,
+   "y": -570.02,
+   "h": 90.0,
+   "canonical": true,
+   "near_door": "City Hall",
+   "behavior": {
+    "type": "stationary",
+    "seed": 60028700,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 60028701,
+   "name": "Father Antonio",
+   "stable_id": 25801,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1083.5,
+   "y": -579.22,
+   "h": 90.0,
+   "canonical": true,
+   "near_door": "City Hall",
+   "behavior": {
+    "type": "stationary",
+    "seed": 60028701,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 60028702,
+   "name": "Frankie 'Scoops' Sarpico",
+   "stable_id": 25802,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1083.5,
+   "y": -567.22,
+   "h": 90.0,
+   "canonical": true,
+   "near_door": "City Hall",
+   "behavior": {
+    "type": "stationary",
+    "seed": 60028702,
+    "greet": [
+     "Step right up!",
+     "Take a look at my wares!"
+    ]
+   }
+  },
+  {
+   "oid": 61110000,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 608.59,
+   "y": -110.87,
+   "h": 251.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1002,
+    "skin": 814,
+    "hair": 479,
+    "beard": 0,
+    "shirt_id": 1765,
+    "legs_id": 2114,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     607.5,
+     -110.5
+    ],
+    "poi": 568,
+    "seed": 61110000,
+    "barks": [
+     "Late for a meeting - again!",
+     "Traffic in Central is murder.",
+     "Nice weather.",
+     "City Hall never sleeps."
+    ]
+   }
+  },
+  {
+   "oid": 61110001,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 607.55,
+   "y": -109.35,
+   "h": 357.4,
+   "appearance": {
+    "body_type": 5,
+    "face": 934,
+    "skin": 760,
+    "hair": 467,
+    "beard": 0,
+    "shirt_id": 2053,
+    "legs_id": 2193,
+    "shoes_id": 1845
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     607.5,
+     -110.5
+    ],
+    "poi": 568,
+    "seed": 61110001,
+    "barks": [
+     "City Hall never sleeps.",
+     "Coffee. I need coffee.",
+     "Late for a meeting - again!",
+     "The library's quieter than a church."
+    ]
+   }
+  },
+  {
+   "oid": 61110002,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 606.62,
+   "y": -111.24,
+   "h": 130.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1020,
+    "skin": 816,
+    "hair": 1443,
+    "beard": 1186,
+    "shirt_id": 543,
+    "legs_id": 2261,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     607.5,
+     -110.5
+    ],
+    "poi": 568,
+    "seed": 61110002
+   }
+  },
+  {
+   "oid": 61110003,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 432.72,
+   "y": -67.63,
+   "h": 191.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1018,
+    "skin": 815,
+    "hair": 1136,
+    "beard": 0,
+    "shirt_id": 1381,
+    "legs_id": 2256,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     432.5,
+     -66.5
+    ],
+    "poi": 659,
+    "seed": 61110003,
+    "barks": [
+     "Paradise City, eh?",
+     "Coffee. I need coffee.",
+     "The library's quieter than a church.",
+     "Have you seen the new exhibit at the museum?"
+    ]
+   }
+  },
+  {
+   "oid": 61110004,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 433.04,
+   "y": -65.48,
+   "h": 332.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 956,
+    "skin": 809,
+    "hair": 1430,
+    "beard": 0,
+    "shirt_id": 1764,
+    "legs_id": 2206,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     432.5,
+     -66.5
+    ],
+    "poi": 659,
+    "seed": 61110004,
+    "barks": [
+     "Have you seen the new exhibit at the museum?",
+     "Coffee. I need coffee.",
+     "Traffic in Central is murder.",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61110005,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 431.39,
+   "y": -66.19,
+   "h": 74.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1047,
+    "skin": 811,
+    "hair": 1398,
+    "beard": 2418,
+    "shirt_id": 2079,
+    "legs_id": 1234,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     432.5,
+     -66.5
+    ],
+    "poi": 659,
+    "seed": 61110005
+   }
+  },
+  {
+   "oid": 61110006,
+   "name": "Architect",
+   "stable_id": 49069,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1080.72,
+   "y": -531.65,
+   "h": 42.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 815,
+    "hair": 1331,
+    "beard": 0,
+    "shirt_id": 1868,
+    "legs_id": 1583,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     1081.5,
+     -532.5
+    ],
+    "poi": 829,
+    "seed": 61110006,
+    "barks": [
+     "Have you seen the new exhibit at the museum?",
+     "Paradise City, eh?",
+     "Late for a meeting - again!",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61110007,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1082.22,
+   "y": -533.4,
+   "h": 218.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 921,
+    "skin": 752,
+    "hair": 1151,
+    "beard": 0,
+    "shirt_id": 563,
+    "legs_id": 1360,
+    "shoes_id": 1846
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     1081.5,
+     -532.5
+    ],
+    "poi": 829,
+    "seed": 61110007,
+    "barks": [
+     "Nice weather.",
+     "Paradise City, eh?",
+     "Late for a meeting - again!",
+     "Have you seen the new exhibit at the museum?"
+    ]
+   }
+  },
+  {
+   "oid": 61110008,
+   "name": "Librarian",
+   "stable_id": 45809,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 478.32,
+   "y": -990.03,
+   "h": 357.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1037,
+    "skin": 814,
+    "hair": 525,
+    "beard": 0,
+    "shirt_id": 2082,
+    "legs_id": 2204,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 184,
+    "home": [
+     478.32,
+     -990.03
+    ],
+    "roam": 0.44,
+    "seed": 61110008
+   }
+  },
+  {
+   "oid": 61110009,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 534.5,
+   "y": -387.5,
+   "h": 90.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 974,
+    "skin": 815,
+    "hair": 524,
+    "beard": 526,
+    "shirt_id": 1822,
+    "legs_id": 2250,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 221,
+    "home": [
+     534.5,
+     -387.5
+    ],
+    "roam": 0.49,
+    "seed": 61110009
+   }
+  },
+  {
+   "oid": 61110010,
+   "name": "Architect",
+   "stable_id": 49068,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 847.07,
+   "y": 47.77,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 999,
+    "skin": 812,
+    "hair": 482,
+    "beard": 0,
+    "shirt_id": 2396,
+    "legs_id": 2198,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 54,
+    "home": [
+     847.07,
+     47.77
+    ],
+    "roam": 0.22,
+    "seed": 61110010
+   }
+  },
+  {
+   "oid": 61110011,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 822.06,
+   "y": -77.94,
+   "h": 356.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 813,
+    "hair": 491,
+    "beard": 0,
+    "shirt_id": 2224,
+    "legs_id": 2140,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 80,
+    "home": [
+     822.06,
+     -77.94
+    ],
+    "roam": 0.55,
+    "seed": 61110011
+   }
+  },
+  {
+   "oid": 61110012,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1097.03,
+   "y": -442.56,
+   "h": 90.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 961,
+    "skin": 816,
+    "hair": 1138,
+    "beard": 526,
+    "shirt_id": 1102,
+    "legs_id": 1433,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 200,
+    "home": [
+     1097.03,
+     -442.56
+    ],
+    "roam": 0.3,
+    "seed": 61110012,
+    "barks": [
+     "The library's quieter than a church.",
+     "Paradise City, eh?",
+     "City Hall never sleeps.",
+     "Have you seen the new exhibit at the museum?"
+    ]
+   }
+  },
+  {
+   "oid": 61110013,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 528.43,
+   "y": -61.43,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 957,
+    "skin": 814,
+    "hair": 455,
+    "beard": 514,
+    "shirt_id": 2075,
+    "legs_id": 2163,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 64,
+    "home": [
+     528.43,
+     -61.43
+    ],
+    "roam": 0.21,
+    "seed": 61110013
+   }
+  },
+  {
+   "oid": 61110014,
+   "name": "Guest",
+   "stable_id": 18065,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1094.13,
+   "y": -827.81,
+   "h": 271.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 867,
+    "skin": 753,
+    "hair": 1321,
+    "beard": 0,
+    "shirt_id": 1805,
+    "legs_id": 1301,
+    "shoes_id": 1984
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 136,
+    "home": [
+     1094.13,
+     -827.81
+    ],
+    "roam": 0.6,
+    "seed": 61110014
+   }
+  },
+  {
+   "oid": 61110015,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 669.97,
+   "y": -176.89,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 887,
+    "skin": 754,
+    "hair": 467,
+    "beard": 0,
+    "shirt_id": 2072,
+    "legs_id": 1357,
+    "shoes_id": 1094
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 196,
+    "home": [
+     669.97,
+     -176.89
+    ],
+    "roam": 0.32,
+    "seed": 61110015,
+    "barks": [
+     "Nice weather.",
+     "The library's quieter than a church.",
+     "Paradise City, eh?",
+     "City Hall never sleeps."
+    ]
+   }
+  },
+  {
+   "oid": 61110016,
+   "name": "Librarian",
+   "stable_id": 45809,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 474.83,
+   "y": -58.57,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 5,
+    "face": 933,
+    "skin": 752,
+    "hair": 1450,
+    "beard": 0,
+    "shirt_id": 561,
+    "legs_id": 2125,
+    "shoes_id": 2038
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 890,
+    "home": [
+     474.83,
+     -58.57
+    ],
+    "roam": 0.32,
+    "seed": 61110016
+   }
+  },
+  {
+   "oid": 61110017,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1385.13,
+   "y": -825.86,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1019,
+    "skin": 816,
+    "hair": 451,
+    "beard": 0,
+    "shirt_id": 1736,
+    "legs_id": 1627,
+    "shoes_id": 1917
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 159,
+    "home": [
+     1385.13,
+     -825.86
+    ],
+    "roam": 0.43,
+    "seed": 61110017
+   }
+  },
+  {
+   "oid": 61110018,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 851.67,
+   "y": 38.73,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 4,
+    "face": 868,
+    "skin": 752,
+    "hair": 1321,
+    "beard": 0,
+    "shirt_id": 557,
+    "legs_id": 2118,
+    "shoes_id": 1342
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 53,
+    "home": [
+     851.67,
+     38.73
+    ],
+    "roam": 0.55,
+    "seed": 61110018
+   }
+  },
+  {
+   "oid": 61110019,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1167.77,
+   "y": -653.48,
+   "h": 197.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1057,
+    "skin": 809,
+    "hair": 1405,
+    "beard": 0,
+    "shirt_id": 2084,
+    "legs_id": 2184,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 18,
+    "home": [
+     1167.77,
+     -653.48
+    ],
+    "roam": 0.45,
+    "seed": 61110019
+   }
+  },
+  {
+   "oid": 61110020,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1095.49,
+   "y": -400.37,
+   "h": 262.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 1057,
+    "skin": 807,
+    "hair": 1311,
+    "beard": 0,
+    "shirt_id": 1286,
+    "legs_id": 1892,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 97,
+    "home": [
+     1095.49,
+     -400.37
+    ],
+    "roam": 0.6,
+    "seed": 61110020
+   }
+  },
+  {
+   "oid": 61110021,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 798.74,
+   "y": -145.56,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 977,
+    "skin": 812,
+    "hair": 1314,
+    "beard": 0,
+    "shirt_id": 1978,
+    "legs_id": 2154,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 94,
+    "home": [
+     798.74,
+     -145.56
+    ],
+    "roam": 0.59,
+    "seed": 61110021
+   }
+  },
+  {
+   "oid": 61110022,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 635.5,
+   "y": -679.5,
+   "h": 38.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1068,
+    "skin": 814,
+    "hair": 521,
+    "beard": 0,
+    "shirt_id": 1764,
+    "legs_id": 2162,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     635.5,
+     -679.5
+    ],
+    "leash": 104.1,
+    "speed": 4.16,
+    "node": 2458,
+    "seed": 61110022
+   }
+  },
+  {
+   "oid": 61110023,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 824.5,
+   "y": -263.5,
+   "h": 252.4,
+   "appearance": {
+    "body_type": 1,
+    "face": 977,
+    "skin": 813,
+    "hair": 1398,
+    "beard": 0,
+    "shirt_id": 1735,
+    "legs_id": 583,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     824.5,
+     -263.5
+    ],
+    "leash": 59.6,
+    "speed": 3.52,
+    "node": 4957,
+    "seed": 61110023
+   }
+  },
+  {
+   "oid": 61110024,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1058.5,
+   "y": -583.5,
+   "h": 314.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1006,
+    "skin": 816,
+    "hair": 1246,
+    "beard": 0,
+    "shirt_id": 786,
+    "legs_id": 2213,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1058.5,
+     -583.5
+    ],
+    "leash": 98.9,
+    "speed": 4.07,
+    "node": 3044,
+    "seed": 61110024
+   }
+  },
+  {
+   "oid": 61110025,
+   "name": "Architect",
+   "stable_id": 49068,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 408.5,
+   "y": -45.5,
+   "h": 288.1,
+   "appearance": {
+    "body_type": 2,
+    "face": 1006,
+    "skin": 812,
+    "hair": 1418,
+    "beard": 0,
+    "shirt_id": 2084,
+    "legs_id": 2159,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     408.5,
+     -45.5
+    ],
+    "leash": 75.4,
+    "speed": 4.35,
+    "node": 6630,
+    "seed": 61110025
+   }
+  },
+  {
+   "oid": 61110026,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1058.5,
+   "y": -469.5,
+   "h": 49.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 864,
+    "skin": 759,
+    "hair": 506,
+    "beard": 0,
+    "shirt_id": 1738,
+    "legs_id": 2183,
+    "shoes_id": 1345
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1058.5,
+     -469.5
+    ],
+    "leash": 72.0,
+    "speed": 4.36,
+    "node": 3723,
+    "seed": 61110026
+   }
+  },
+  {
+   "oid": 61110027,
+   "name": "Resident",
+   "stable_id": 8607,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 470.5,
+   "y": -217.5,
+   "h": 311.4,
+   "appearance": {
+    "body_type": 5,
+    "face": 947,
+    "skin": 757,
+    "hair": 473,
+    "beard": 0,
+    "shirt_id": 1271,
+    "legs_id": 1863,
+    "shoes_id": 1343
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     470.5,
+     -217.5
+    ],
+    "leash": 66.7,
+    "speed": 4.39,
+    "node": 5577,
+    "seed": 61110027
+   }
+  },
+  {
+   "oid": 61110028,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 542.5,
+   "y": -838.5,
+   "h": 134.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1017,
+    "skin": 816,
+    "hair": 1400,
+    "beard": 0,
+    "shirt_id": 2087,
+    "legs_id": 1662,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     542.5,
+     -838.5
+    ],
+    "leash": 95.2,
+    "speed": 4.0,
+    "node": 1417,
+    "seed": 61110028
+   }
+  },
+  {
+   "oid": 61110029,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1220.5,
+   "y": -391.5,
+   "h": 327.3,
+   "appearance": {
+    "body_type": 5,
+    "face": 888,
+    "skin": 758,
+    "hair": 472,
+    "beard": 0,
+    "shirt_id": 569,
+    "legs_id": 1952,
+    "shoes_id": 784
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1220.5,
+     -391.5
+    ],
+    "leash": 62.1,
+    "speed": 4.1,
+    "node": 4332,
+    "seed": 61110029
+   }
+  },
+  {
+   "oid": 61110030,
+   "name": "Architect",
+   "stable_id": 49069,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 530.5,
+   "y": -871.5,
+   "h": 232.3,
+   "appearance": {
+    "body_type": 4,
+    "face": 864,
+    "skin": 759,
+    "hair": 465,
+    "beard": 0,
+    "shirt_id": 2290,
+    "legs_id": 1623,
+    "shoes_id": 2038
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     530.5,
+     -871.5
+    ],
+    "leash": 56.6,
+    "speed": 3.59,
+    "node": 1189,
+    "seed": 61110030
+   }
+  },
+  {
+   "oid": 61110031,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 638.5,
+   "y": -697.5,
+   "h": 262.6,
+   "appearance": {
+    "body_type": 5,
+    "face": 873,
+    "skin": 755,
+    "hair": 500,
+    "beard": 0,
+    "shirt_id": 1108,
+    "legs_id": 602,
+    "shoes_id": 2034
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     638.5,
+     -697.5
+    ],
+    "leash": 84.4,
+    "speed": 4.15,
+    "node": 2343,
+    "seed": 61110031,
+    "barks": [
+     "Nice weather.",
+     "Paradise City, eh?",
+     "City Hall never sleeps.",
+     "Traffic in Central is murder."
+    ]
+   }
+  },
+  {
+   "oid": 61110032,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1052.5,
+   "y": -363.5,
+   "h": 263.9,
+   "appearance": {
+    "body_type": 0,
+    "face": 1055,
+    "skin": 811,
+    "hair": 1446,
+    "beard": 0,
+    "shirt_id": 1648,
+    "legs_id": 1143,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1052.5,
+     -363.5
+    ],
+    "leash": 99.8,
+    "speed": 4.27,
+    "node": 4527,
+    "seed": 61110032
+   }
+  },
+  {
+   "oid": 61110033,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1388.5,
+   "y": -511.5,
+   "h": 338.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 983,
+    "skin": 808,
+    "hair": 1428,
+    "beard": 0,
+    "shirt_id": 1980,
+    "legs_id": 1583,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1388.5,
+     -511.5
+    ],
+    "leash": 102.2,
+    "speed": 3.34,
+    "node": 3465,
+    "seed": 61110033
+   }
+  },
+  {
+   "oid": 61110034,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1393.5,
+   "y": -457.5,
+   "h": 70.9,
+   "appearance": {
+    "body_type": 5,
+    "face": 936,
+    "skin": 754,
+    "hair": 462,
+    "beard": 0,
+    "shirt_id": 2014,
+    "legs_id": 1595,
+    "shoes_id": 2035
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1393.5,
+     -457.5
+    ],
+    "leash": 91.6,
+    "speed": 4.16,
+    "node": 3892,
+    "seed": 61110034
+   }
+  },
+  {
+   "oid": 61110035,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 635.5,
+   "y": -112.5,
+   "h": 127.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 890,
+    "skin": 759,
+    "hair": 1128,
+    "beard": 0,
+    "shirt_id": 2073,
+    "legs_id": 2189,
+    "shoes_id": 2039
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     635.5,
+     -112.5
+    ],
+    "leash": 74.8,
+    "speed": 3.97,
+    "node": 6245,
+    "seed": 61110035
+   }
+  },
+  {
+   "oid": 61110036,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 635.5,
+   "y": -649.5,
+   "h": 194.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 959,
+    "skin": 814,
+    "hair": 1327,
+    "beard": 0,
+    "shirt_id": 843,
+    "legs_id": 2536,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     635.5,
+     -649.5
+    ],
+    "leash": 107.2,
+    "speed": 4.23,
+    "node": 2624,
+    "seed": 61110036
+   }
+  },
+  {
+   "oid": 61110037,
+   "name": "Librarian",
+   "stable_id": 45810,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1166.5,
+   "y": -571.5,
+   "h": 61.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 764,
+    "skin": 757,
+    "hair": 1444,
+    "beard": 0,
+    "shirt_id": 1109,
+    "legs_id": 2202,
+    "shoes_id": 1910
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1166.5,
+     -571.5
+    ],
+    "leash": 62.1,
+    "speed": 3.45,
+    "node": 3125,
+    "seed": 61110037
+   }
+  },
+  {
+   "oid": 61110038,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1079.5,
+   "y": -523.5,
+   "h": 349.9,
+   "appearance": {
+    "body_type": 3,
+    "face": 943,
+    "skin": 753,
+    "hair": 1389,
+    "beard": 0,
+    "shirt_id": 2063,
+    "legs_id": 1950,
+    "shoes_id": 1343
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1079.5,
+     -523.5
+    ],
+    "leash": 85.7,
+    "speed": 3.97,
+    "node": 3380,
+    "seed": 61110038
+   }
+  },
+  {
+   "oid": 61110039,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1388.5,
+   "y": -667.5,
+   "h": 241.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1023,
+    "skin": 811,
+    "hair": 1245,
+    "beard": 0,
+    "shirt_id": 1276,
+    "legs_id": 1254,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1388.5,
+     -667.5
+    ],
+    "leash": 74.3,
+    "speed": 4.07,
+    "node": 2542,
+    "seed": 61110039
+   }
+  },
+  {
+   "oid": 61110040,
+   "name": "Guest",
+   "stable_id": 15541,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1082.5,
+   "y": -655.5,
+   "h": 273.5,
+   "appearance": {
+    "body_type": 1,
+    "face": 1012,
+    "skin": 808,
+    "hair": 1443,
+    "beard": 534,
+    "shirt_id": 2228,
+    "legs_id": 2258,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1082.5,
+     -655.5
+    ],
+    "leash": 94.7,
+    "speed": 3.42,
+    "node": 2598,
+    "seed": 61110040
+   }
+  },
+  {
+   "oid": 61110041,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 386.5,
+   "y": -859.5,
+   "h": 353.8,
+   "appearance": {
+    "body_type": 1,
+    "face": 986,
+    "skin": 816,
+    "hair": 475,
+    "beard": 0,
+    "shirt_id": 2294,
+    "legs_id": 2256,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     386.5,
+     -859.5
+    ],
+    "leash": 58.3,
+    "speed": 3.26,
+    "node": 1290,
+    "seed": 61110041
+   }
+  },
+  {
+   "oid": 61110042,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 437.5,
+   "y": -229.5,
+   "h": 107.4,
+   "appearance": {
+    "body_type": 4,
+    "face": 942,
+    "skin": 756,
+    "hair": 1390,
+    "beard": 0,
+    "shirt_id": 578,
+    "legs_id": 1143,
+    "shoes_id": 2038
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     437.5,
+     -229.5
+    ],
+    "leash": 61.7,
+    "speed": 3.47,
+    "node": 5489,
+    "seed": 61110042
+   }
+  },
+  {
+   "oid": 61110043,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1286.5,
+   "y": -421.5,
+   "h": 4.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1026,
+    "skin": 808,
+    "hair": 1395,
+    "beard": 0,
+    "shirt_id": 2224,
+    "legs_id": 2145,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1286.5,
+     -421.5
+    ],
+    "leash": 60.1,
+    "speed": 3.66,
+    "node": 4189,
+    "seed": 61110043,
+    "barks": [
+     "Coffee. I need coffee.",
+     "Late for a meeting - again!",
+     "Traffic in Central is murder.",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61110044,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1083.5,
+   "y": -619.5,
+   "h": 357.2,
+   "appearance": {
+    "body_type": 4,
+    "face": 938,
+    "skin": 752,
+    "hair": 1391,
+    "beard": 0,
+    "shirt_id": 2015,
+    "legs_id": 1657,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1083.5,
+     -619.5
+    ],
+    "leash": 108.4,
+    "speed": 4.11,
+    "node": 2806,
+    "seed": 61110044
+   }
+  },
+  {
+   "oid": 61110045,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 989.5,
+   "y": -359.5,
+   "h": 187.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 977,
+    "skin": 812,
+    "hair": 1327,
+    "beard": 2417,
+    "shirt_id": 2293,
+    "legs_id": 791,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     989.5,
+     -359.5
+    ],
+    "leash": 92.5,
+    "speed": 4.15,
+    "node": 4522,
+    "seed": 61110045
+   }
+  },
+  {
+   "oid": 61110046,
+   "name": "Librarian",
+   "stable_id": 45809,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 434.5,
+   "y": -121.5,
+   "h": 131.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 924,
+    "skin": 752,
+    "hair": 462,
+    "beard": 0,
+    "shirt_id": 1261,
+    "legs_id": 2202,
+    "shoes_id": 2034
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     434.5,
+     -121.5
+    ],
+    "leash": 103.9,
+    "speed": 3.5,
+    "node": 6209,
+    "seed": 61110046
+   }
+  },
+  {
+   "oid": 61110047,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 470.5,
+   "y": -91.5,
+   "h": 14.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1037,
+    "skin": 808,
+    "hair": 1443,
+    "beard": 0,
+    "shirt_id": 2276,
+    "legs_id": 2255,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     470.5,
+     -91.5
+    ],
+    "leash": 80.1,
+    "speed": 3.89,
+    "node": 6332,
+    "seed": 61110047
+   }
+  },
+  {
+   "oid": 61110048,
+   "name": "Librarian",
+   "stable_id": 45809,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 635.5,
+   "y": -703.5,
+   "h": 193.3,
+   "appearance": {
+    "body_type": 4,
+    "face": 898,
+    "skin": 752,
+    "hair": 1323,
+    "beard": 0,
+    "shirt_id": 1813,
+    "legs_id": 792,
+    "shoes_id": 2042
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     635.5,
+     -703.5
+    ],
+    "leash": 105.4,
+    "speed": 4.25,
+    "node": 2294,
+    "seed": 61110048
+   }
+  },
+  {
+   "oid": 61110049,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1151.5,
+   "y": -485.5,
+   "h": 151.5,
+   "appearance": {
+    "body_type": 2,
+    "face": 990,
+    "skin": 817,
+    "hair": 1246,
+    "beard": 0,
+    "shirt_id": 2089,
+    "legs_id": 2183,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1151.5,
+     -485.5
+    ],
+    "leash": 62.1,
+    "speed": 3.4,
+    "node": 3590,
+    "seed": 61110049
+   }
+  },
+  {
+   "oid": 61110050,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 993.5,
+   "y": -367.5,
+   "h": 22.7,
+   "appearance": {
+    "body_type": 4,
+    "face": 916,
+    "skin": 752,
+    "hair": 505,
+    "beard": 0,
+    "shirt_id": 557,
+    "legs_id": 593,
+    "shoes_id": 2036
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     993.5,
+     -367.5
+    ],
+    "leash": 97.1,
+    "speed": 4.39,
+    "node": 4503,
+    "seed": 61110050
+   }
+  },
+  {
+   "oid": 61110051,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1037.5,
+   "y": -673.5,
+   "h": 166.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1068,
+    "skin": 807,
+    "hair": 493,
+    "beard": 1187,
+    "shirt_id": 2228,
+    "legs_id": 2191,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1037.5,
+     -673.5
+    ],
+    "leash": 64.3,
+    "speed": 4.01,
+    "node": 2493,
+    "seed": 61110051
+   }
+  },
+  {
+   "oid": 61110052,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1280.5,
+   "y": -709.5,
+   "h": 358.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1072,
+    "skin": 816,
+    "hair": 1141,
+    "beard": 522,
+    "shirt_id": 2018,
+    "legs_id": 2259,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1280.5,
+     -709.5
+    ],
+    "leash": 78.7,
+    "speed": 3.83,
+    "node": 2271,
+    "seed": 61110052
+   }
+  },
+  {
+   "oid": 61110053,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 554.5,
+   "y": -60.5,
+   "h": 15.6,
+   "appearance": {
+    "body_type": 3,
+    "face": 943,
+    "skin": 757,
+    "hair": 506,
+    "beard": 0,
+    "shirt_id": 566,
+    "legs_id": 598,
+    "shoes_id": 1848
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     554.5,
+     -60.5
+    ],
+    "leash": 66.4,
+    "speed": 3.4,
+    "node": 6463,
+    "seed": 61110053
+   }
+  },
+  {
+   "oid": 61110054,
+   "name": "Office Worker",
+   "stable_id": 10892,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 641.5,
+   "y": -166.5,
+   "h": 235.3,
+   "appearance": {
+    "body_type": 3,
+    "face": 907,
+    "skin": 757,
+    "hair": 1408,
+    "beard": 0,
+    "shirt_id": 1110,
+    "legs_id": 1638,
+    "shoes_id": 1092
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     641.5,
+     -166.5
+    ],
+    "leash": 57.1,
+    "speed": 4.02,
+    "node": 5961,
+    "seed": 61110054
+   }
+  },
+  {
+   "oid": 61110055,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1172.5,
+   "y": -665.5,
+   "h": 21.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1067,
+    "skin": 807,
+    "hair": 1405,
+    "beard": 0,
+    "shirt_id": 2087,
+    "legs_id": 1631,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1172.5,
+     -665.5
+    ],
+    "leash": 60.2,
+    "speed": 3.72,
+    "node": 2536,
+    "seed": 61110055
+   }
+  }
+ ]
+}

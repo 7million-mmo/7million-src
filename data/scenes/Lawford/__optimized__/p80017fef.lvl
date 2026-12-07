@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Portal <wos> 'door_target_casino1_lg' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/indoor/kit_lawford_casino/door_leaf_double_4x5.ini' 112.892000 -1331.957000 0.000000 0.420000 {'objectID': 1229650, 'textId': 11078, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}
+Entity <env> 'sign_target_casino1_lg' '' StaticModel 'data/models/world/indoor/kit_lawford_casino/sign_neon_4x1.ini' 112.893000 -1332.057000 5.600000 0.420000 {}
+Entity <env> 'dress_target_casino1_lg_0' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 109.101000 -1333.185000 0.000000 0.000000 {}
+Entity <env> 'dress_target_casino1_lg_1' '' StaticModel 'data/models/world/indoor/kit_lawford_motel/planter_2x2.ini' 116.701000 -1333.129000 0.000000 0.000000 {}

@@ -1,0 +1,8 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_trash_001' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 1734.314000 -769.816000 0.000000 291.790000 {'objectID': 70104001, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Container <wos> 'wo_trash_002' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_trash_can.ini' 1736.125000 -783.390000 0.000000 270.000000 {'objectID': 70104002, 'textId': 1016, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+MiniGameTrigger <wos> 'wo_cctv_014' 'data/gameobjects/MiniGameTrigger.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/cctv_post.ini' 1735.000000 -735.000000 0.000000 60.000000 {'objectID': 70104014, 'textId': 250, 'miniGameType': 2, 'skillLevel': 2, 'requiredSkillLevel': 2, 'itemsAllowed': True}
+Sign <wos> 'wo_sign_064' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 1705.000000 -763.000000 0.000000 240.000000 {'objectID': 70104064, 'textId': 1258}

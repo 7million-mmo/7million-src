@@ -1,0 +1,1077 @@
+{
+ "scene": "Curam",
+ "sector_id": 100132,
+ "style": "green",
+ "chunks": 128,
+ "tris_total": 643988,
+ "tris_per_chunk_avg": 5031,
+ "tris_per_chunk_max": 11235,
+ "max_chunk": "80018006",
+ "collision_polys": 7048,
+ "buildings": 188,
+ "building_fails": 0,
+ "doors": 33,
+ "doors_wired": [],
+ "door_notes": [
+  "door 30 \"'Full Jug' Pub\": wall < 3 u in front, no clear spot within 4 u (kept)"
+ ],
+ "door_shift_max": 3.2,
+ "props_baked": 944,
+ "lights": 148,
+ "gates": [
+  {
+   "name": "gate_hub_curam_lawford_ij_1",
+   "to_scene": "hub_curam_lawford_ij",
+   "oid": 92132011,
+   "x": -130.0,
+   "y": 37.0,
+   "h": 180.0
+  },
+  {
+   "name": "gate_hub_dockside_2",
+   "to_scene": "hub_dockside",
+   "oid": 92132012,
+   "x": 67.0,
+   "y": 579.0,
+   "h": 0.0
+  }
+ ],
+ "barriers": 23,
+ "spawn": {
+  "pos": [
+   115.0,
+   373.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 15,
+ "stalls": 26,
+ "build_seconds": 25.0,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "McLaughlin's Locks",
+   "text_id": 11096,
+   "kind": "portal",
+   "x": 189.36,
+   "y": 356.3,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 147,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_locksmith_cg",
+   "target_sector": 100201,
+   "inbound": 1672098,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    189.36,
+    356.3
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    189.36,
+    356.55,
+    180.0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Pavillion",
+   "text_id": 10000,
+   "kind": "portal",
+   "x": -1041.797880901729,
+   "y": 840.9000059356439,
+   "heading": 358.81519364257304,
+   "facing": [
+    0.020677298220015072,
+    0.9997862018143282
+   ],
+   "building_id": 4,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pavillion_ca",
+   "target_sector": 100017,
+   "inbound": 539552,
+   "plan": null,
+   "shift": 2.42,
+   "blueprint_xy": [
+    -1039.38,
+    840.85
+   ],
+   "style": "suburban_house",
+   "door_pos": [
+    -1041.793,
+    841.15,
+    178.82
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Paradise City Times",
+   "text_id": 10016,
+   "kind": "portal",
+   "x": -551.45,
+   "y": 385.47,
+   "heading": 269.147184349361,
+   "facing": [
+    0.9998892287529231,
+    -0.014883891422765383
+   ],
+   "building_id": 120,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_printworks_cd",
+   "target_sector": 100164,
+   "inbound": 865071,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -551.45,
+    385.47
+   ],
+   "style": "factory",
+   "door_pos": [
+    -551.2,
+    385.466,
+    89.15
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Market Inn",
+   "text_id": 11038,
+   "kind": "portal",
+   "x": -174.45448240929045,
+   "y": 122.82514223207859,
+   "heading": 357.6411426845197,
+   "facing": [
+    0.04115819756070847,
+    0.9991526423793081
+   ],
+   "building_id": 176,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_cheaphotel_cf",
+   "target_sector": 100172,
+   "inbound": 1040023,
+   "plan": null,
+   "shift": 2.55,
+   "blueprint_xy": [
+    -177.0,
+    122.93
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -174.444,
+    123.075,
+    177.64
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Chunks",
+   "text_id": 10018,
+   "kind": "portal",
+   "x": -457.92,
+   "y": 624.04,
+   "heading": 273.50041179602863,
+   "facing": [
+    0.9981343596282348,
+    0.061055713324255634
+   ],
+   "building_id": 34,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_tinningplant_cd",
+   "target_sector": 100149,
+   "inbound": 775982,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -457.92,
+    624.04
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -457.67,
+    624.055,
+    93.5
+   ]
+  },
+  {
+   "id": 5,
+   "name": "LeFleur's Flowers",
+   "text_id": 11048,
+   "kind": "portal",
+   "x": 71.68414786432828,
+   "y": 490.74759084733387,
+   "heading": 3.1383719583934635,
+   "facing": [
+    -0.05474753780467095,
+    0.9985002288954801
+   ],
+   "building_id": 74,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_flowershop_cg",
+   "target_sector": 100173,
+   "inbound": 1040341,
+   "plan": null,
+   "shift": 0.96,
+   "blueprint_xy": [
+    72.64,
+    490.8
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    71.67,
+    490.997,
+    183.14
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Smoky's Pipes",
+   "text_id": 10006,
+   "kind": "portal",
+   "x": -916.3,
+   "y": 821.4,
+   "heading": 180.0,
+   "facing": [
+    -1.2246467991473532e-16,
+    -1.0
+   ],
+   "building_id": 5,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pipeshop_cb",
+   "target_sector": 100123,
+   "inbound": 539553,
+   "plan": null,
+   "shift": 1.5,
+   "blueprint_xy": [
+    -917.8,
+    821.4
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -916.3,
+    821.15,
+    0.0
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Market Cinema",
+   "text_id": 11052,
+   "kind": "portal",
+   "x": 7.799999999999999,
+   "y": 322.26,
+   "heading": 267.4848817939403,
+   "facing": [
+    0.9990366772840128,
+    -0.04388299717794143
+   ],
+   "building_id": 146,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cinema_cf",
+   "target_sector": 100180,
+   "inbound": 1230091,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    7.8,
+    322.26
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    8.05,
+    322.249,
+    87.48
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Freight Barge No. 3-960",
+   "text_id": 10024,
+   "kind": "portal",
+   "x": -464.2480962833863,
+   "y": 551.7998890460598,
+   "heading": 96.17021220578329,
+   "facing": [
+    -0.9942069779491309,
+    -0.1074824869327854
+   ],
+   "building_id": 45,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_freightbarge3_cd",
+   "target_sector": 100160,
+   "inbound": 822493,
+   "plan": null,
+   "shift": 0.26,
+   "blueprint_xy": [
+    -464.22,
+    551.54
+   ],
+   "style": "boat",
+   "door_pos": [
+    -464.497,
+    551.773,
+    276.17
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Mr. Rogers' Apartment",
+   "text_id": 11056,
+   "kind": "portal",
+   "x": -222.32114129422976,
+   "y": 178.03319877422598,
+   "heading": 92.08489873987423,
+   "facing": [
+    -0.9993380171299271,
+    -0.03638031773948158
+   ],
+   "building_id": 172,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_apartment1_cf",
+   "target_sector": 100182,
+   "inbound": 1230299,
+   "plan": null,
+   "shift": 1.62,
+   "blueprint_xy": [
+    -222.38,
+    179.65
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -222.571,
+    178.024,
+    272.08
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Casey's Keys",
+   "text_id": 11040,
+   "kind": "portal",
+   "x": -148.96,
+   "y": 226.51,
+   "heading": 89.9269599922323,
+   "facing": [
+    -0.9999991874570956,
+    0.0012747882759550993
+   ],
+   "building_id": 158,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_locksmith_cf",
+   "target_sector": 100147,
+   "inbound": 1040014,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -148.96,
+    226.51
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -149.21,
+    226.51,
+    269.93
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Fine Oak Pipeshop",
+   "text_id": 11050,
+   "kind": "portal",
+   "x": -55.42,
+   "y": 200.72,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 169,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_pipeshop_cf",
+   "target_sector": 100023,
+   "inbound": 1040024,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -55.42,
+    200.72
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -55.42,
+    200.97,
+    180.0
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Croft Flowers Shop",
+   "text_id": 11046,
+   "kind": "portal",
+   "x": -34.36939527869201,
+   "y": 117.93823483563202,
+   "heading": 261.62643202588754,
+   "facing": [
+    0.9893396195730177,
+    -0.14562663610451368
+   ],
+   "building_id": 179,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_flowershop_cf",
+   "target_sector": 100098,
+   "inbound": 1040022,
+   "plan": null,
+   "shift": 0.13,
+   "blueprint_xy": [
+    -34.35,
+    118.07
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -34.122,
+    117.902,
+    81.63
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Market Hotel",
+   "text_id": 11036,
+   "kind": "portal",
+   "x": -179.17750680540286,
+   "y": 387.36781821444276,
+   "heading": 228.81094750611737,
+   "facing": [
+    0.7525407509731551,
+    -0.6585456841592386
+   ],
+   "building_id": 106,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cheaphotel_ce",
+   "target_sector": 100171,
+   "inbound": 1040021,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -179.18,
+    387.37
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -178.989,
+    387.203,
+    48.81
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Covered Market",
+   "text_id": 11034,
+   "kind": "portal",
+   "x": -118.42236967593118,
+   "y": 490.2875160030644,
+   "heading": 194.26540528693974,
+   "facing": [
+    0.24641388413064771,
+    -0.9691646907041381
+   ],
+   "building_id": 78,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_coveredmarket_ce",
+   "target_sector": 100057,
+   "inbound": 1040011,
+   "plan": null,
+   "shift": 1.07,
+   "blueprint_xy": [
+    -117.39,
+    490.55
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -118.361,
+    490.045,
+    14.27
+   ]
+  },
+  {
+   "id": 15,
+   "name": "'Fine Tuned' Music Workshop",
+   "text_id": 11042,
+   "kind": "portal",
+   "x": 118.02994485834122,
+   "y": 406.52331705880584,
+   "heading": 359.5272571557225,
+   "facing": [
+    0.008250825530983398,
+    0.9999659613597142
+   ],
+   "building_id": 116,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_musicworkshop_cg",
+   "target_sector": 100050,
+   "inbound": 1040593,
+   "plan": null,
+   "shift": 0.01,
+   "blueprint_xy": [
+    118.03,
+    406.53
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    118.032,
+    406.773,
+    179.53
+   ]
+  },
+  {
+   "id": 16,
+   "name": "7-7 Corner Store",
+   "text_id": 11054,
+   "kind": "portal",
+   "x": 205.09612336440676,
+   "y": 456.69884000694236,
+   "heading": 176.44720585256164,
+   "facing": [
+    -0.06196822653122297,
+    -0.9980781226440018
+   ],
+   "building_id": 89,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_offlicense_cg",
+   "target_sector": 100179,
+   "inbound": 1230297,
+   "plan": null,
+   "shift": 1.15,
+   "blueprint_xy": [
+    203.95,
+    456.77
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    205.081,
+    456.449,
+    356.45
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Cloverfield Apartment",
+   "text_id": 11058,
+   "kind": "portal",
+   "x": 121.01,
+   "y": 557.57,
+   "heading": 358.7374538469975,
+   "facing": [
+    0.022033804078838315,
+    0.9997572262693656
+   ],
+   "building_id": 48,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_apartment2_cg",
+   "target_sector": 100190,
+   "inbound": 1230298,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    121.01,
+    557.57
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    121.016,
+    557.82,
+    178.74
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Cam's Cornershop",
+   "text_id": 10012,
+   "kind": "portal",
+   "x": -669.7497847730635,
+   "y": 721.0404535291357,
+   "heading": 357.84416074861895,
+   "facing": [
+    0.037617615405488435,
+    0.9992922070201512
+   ],
+   "building_id": 17,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_offlicense_cc",
+   "target_sector": 100146,
+   "inbound": 775979,
+   "plan": null,
+   "shift": 3.2,
+   "blueprint_xy": [
+    -666.55,
+    720.92
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -669.74,
+    721.29,
+    177.84
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Green Man Florists",
+   "text_id": 10002,
+   "kind": "portal",
+   "x": -1098.4865007576393,
+   "y": 812.8473503869786,
+   "heading": 182.069753416043,
+   "facing": [
+    0.03611615569016372,
+    -0.9993475988354422
+   ],
+   "building_id": 0,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_flowershop_ca",
+   "target_sector": 100122,
+   "inbound": 539550,
+   "plan": null,
+   "shift": 1.03,
+   "blueprint_xy": [
+    -1099.52,
+    812.81
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -1098.477,
+    812.598,
+    2.07
+   ]
+  },
+  {
+   "id": 20,
+   "name": "The Press Printworks",
+   "text_id": 10004,
+   "kind": "portal",
+   "x": -1019.93,
+   "y": 766.3,
+   "heading": 358.1885740240797,
+   "facing": [
+    0.031610080950112314,
+    0.9995002765293901
+   ],
+   "building_id": 11,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_printworks_ca",
+   "target_sector": 100018,
+   "inbound": 539551,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -1019.93,
+    766.3
+   ],
+   "style": "factory",
+   "door_pos": [
+    -1019.922,
+    766.55,
+    178.19
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Freight Barge No. 2-531",
+   "text_id": 10020,
+   "kind": "portal",
+   "x": -501.2,
+   "y": 362.78,
+   "heading": 89.04819775624907,
+   "facing": [
+    -0.9998620225225916,
+    0.016611318943193912
+   ],
+   "building_id": 107,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_freightbarge2_cd",
+   "target_sector": 100159,
+   "inbound": 822492,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -501.2,
+    362.78
+   ],
+   "style": "warehouse",
+   "door_pos": [
+    -501.45,
+    362.784,
+    269.05
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Guitar Rockstar Record Store",
+   "text_id": 10010,
+   "kind": "portal",
+   "x": -957.57,
+   "y": 683.46,
+   "heading": 270.0,
+   "facing": [
+    1.0,
+    -1.8369701987210297e-16
+   ],
+   "building_id": 23,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_recordstore_cb",
+   "target_sector": 100145,
+   "inbound": 775980,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -957.57,
+    683.46
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -957.32,
+    683.46,
+    90.0
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Boxing Club",
+   "text_id": 10014,
+   "kind": "portal",
+   "x": -792.9901227218592,
+   "y": 669.0527493348562,
+   "heading": 359.5924026168399,
+   "facing": [
+    0.007113856355525843,
+    0.9999746962037355
+   ],
+   "building_id": 27,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_boxingclub_cc",
+   "target_sector": 100155,
+   "inbound": 822491,
+   "plan": null,
+   "shift": 0.02,
+   "blueprint_xy": [
+    -792.99,
+    669.07
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -792.988,
+    669.303,
+    179.59
+   ]
+  },
+  {
+   "id": 24,
+   "name": "The Restaurant",
+   "text_id": 11102,
+   "kind": "portal",
+   "x": -749.22,
+   "y": 558.87,
+   "heading": 358.02043308927904,
+   "facing": [
+    0.034543087052624995,
+    0.9994032094889803
+   ],
+   "building_id": 42,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_restaurant_cc",
+   "target_sector": 100218,
+   "inbound": 1547871,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -749.22,
+    558.87
+   ],
+   "style": "curam_brick_terrace",
+   "door_pos": [
+    -749.211,
+    559.12,
+    178.02
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Freight Barge No. 1-482",
+   "text_id": 10022,
+   "kind": "portal",
+   "x": -437.98,
+   "y": 453.53,
+   "heading": 181.5427370667762,
+   "facing": [
+    0.026922587882410986,
+    -0.9996375214355021
+   ],
+   "building_id": 92,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "target_freightbarge1_cd",
+   "target_sector": 100148,
+   "inbound": 775981,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -437.98,
+    453.53
+   ],
+   "style": "boat",
+   "door_pos": [
+    -437.973,
+    453.28,
+    1.54
+   ]
+  },
+  {
+   "id": 26,
+   "name": "O'Breedy's",
+   "text_id": 10034,
+   "kind": "pub",
+   "x": -431.4,
+   "y": 402.33,
+   "heading": 179.1031468362487,
+   "facing": [
+    -0.01565240141026858,
+    -0.9998774936611444
+   ],
+   "building_id": 111,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cd",
+   "target_sector": 100170,
+   "inbound": 865074,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -431.4,
+    402.33
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -431.404,
+    402.08,
+    359.1
+   ]
+  },
+  {
+   "id": 27,
+   "name": "'Angel & Harp' Bar",
+   "text_id": 11092,
+   "kind": "pub",
+   "x": -76.57,
+   "y": 280.25,
+   "heading": 359.9269599922323,
+   "facing": [
+    0.0012747882759550611,
+    0.9999991874570956
+   ],
+   "building_id": 158,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "pub_cf",
+   "target_sector": 100178,
+   "inbound": 1060796,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -76.57,
+    280.25
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -76.57,
+    280.5,
+    179.93
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Andy's Tavern",
+   "text_id": 10026,
+   "kind": "pub",
+   "x": -967.0117578665155,
+   "y": 828.7561940400681,
+   "heading": 195.84392438705018,
+   "facing": [
+    0.27301782749543185,
+    -0.9620089739028813
+   ],
+   "building_id": 3,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_ca",
+   "target_sector": 100120,
+   "inbound": 539555,
+   "plan": null,
+   "shift": 0.01,
+   "blueprint_xy": [
+    -967.01,
+    828.75
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -966.944,
+    828.516,
+    15.84
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Market Pub",
+   "text_id": 11088,
+   "kind": "pub",
+   "x": -173.56,
+   "y": 488.42,
+   "heading": 271.6479342692967,
+   "facing": [
+    0.9995864056755348,
+    0.02875791349637733
+   ],
+   "building_id": 76,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_ce",
+   "target_sector": 100176,
+   "inbound": 1060797,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -173.56,
+    488.42
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -173.31,
+    488.427,
+    91.65
+   ]
+  },
+  {
+   "id": 30,
+   "name": "'Full Jug' Pub",
+   "text_id": 11090,
+   "kind": "pub",
+   "x": 135.86,
+   "y": 451.91,
+   "heading": 359.5587679564394,
+   "facing": [
+    0.007700875808604482,
+    0.9999703478162643
+   ],
+   "building_id": 85,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cg",
+   "target_sector": 100177,
+   "inbound": 1060798,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    135.86,
+    451.91
+   ],
+   "style": "curam_pub",
+   "blocked": true,
+   "door_pos": [
+    135.862,
+    452.16,
+    179.56
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Brannigan's",
+   "text_id": 10028,
+   "kind": "pub",
+   "x": -955.09,
+   "y": 745.23,
+   "heading": 0.0,
+   "facing": [
+    -0.0,
+    1.0
+   ],
+   "building_id": 15,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cb",
+   "target_sector": 100121,
+   "inbound": 539554,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -955.09,
+    745.23
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -955.09,
+    745.48,
+    180.0
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Canalside Inn",
+   "text_id": 10030,
+   "kind": "pub",
+   "x": -696.87,
+   "y": 689.06,
+   "heading": 177.84416074861747,
+   "facing": [
+    -0.037617615405514046,
+    -0.9992922070201502
+   ],
+   "building_id": 17,
+   "width": 2.4,
+   "piece": "door_leaf_2p4x5",
+   "target_scene": "pub_cc",
+   "target_sector": 100168,
+   "inbound": 865073,
+   "plan": null,
+   "shift": 0.0,
+   "blueprint_xy": [
+    -696.87,
+    689.06
+   ],
+   "style": "curam_pub",
+   "door_pos": [
+    -696.879,
+    688.81,
+    357.84
+   ]
+  }
+ ]
+}

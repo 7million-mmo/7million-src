@@ -1,0 +1,909 @@
+{
+ "_comment": "Lawford storyline (lawford_casino_royale), chapter 9. Generated from the canonical 2008 quest texts; see docs/expansion/08_story_lawford.md.",
+ "faction": "lawford",
+ "hub": "hub_lawford_q",
+ "quests": [
+  {
+   "quest_id": 2120078,
+   "stable_id": 53123,
+   "_title": "Chrissy's Headquarters",
+   "chain": "lawford_main",
+   "giver": 62200078,
+   "turn_in": 62200074,
+   "skill_required": 10,
+   "next_quest_id": 2120079,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100093
+      },
+      {
+       "type": "talk",
+       "npc": 62200074
+      }
+     ]
+    }
+   ],
+   "cash_reward": 960,
+   "reputation_rewards": [
+    [
+     978,
+     60
+    ]
+   ],
+   "skill_points_reward": 340
+  },
+  {
+   "quest_id": 2120079,
+   "stable_id": 48708,
+   "_title": "The Casino Royale Plan",
+   "chain": "lawford_main",
+   "giver": 62200074,
+   "skill_required": 10,
+   "next_quest_id": 2120080,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -790.9,
+       "y": -1474.5,
+       "radius": 10,
+       "hint": "Casino Royale"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    },
+    {
+     "flag": 41301,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -797.7,
+       "y": -1470.6,
+       "radius": 10,
+       "hint": "Casino Royale"
+      },
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 960,
+   "reputation_rewards": [
+    [
+     978,
+     60
+    ]
+   ],
+   "skill_points_reward": 340
+  },
+  {
+   "quest_id": 2120080,
+   "stable_id": 48711,
+   "_title": "Chrissy",
+   "chain": "lawford_main",
+   "giver": 62200074,
+   "turn_in": 60022100,
+   "skill_required": 10,
+   "next_quest_id": 2120081,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_interior",
+       "sector": 100221
+      },
+      {
+       "type": "talk",
+       "npc": 60022100
+      }
+     ]
+    }
+   ],
+   "cash_reward": 960,
+   "reputation_rewards": [
+    [
+     978,
+     60
+    ]
+   ],
+   "skill_points_reward": 340
+  },
+  {
+   "quest_id": 2120081,
+   "stable_id": 48712,
+   "_title": "Art Lawford's Paintings",
+   "chain": "lawford_main",
+   "giver": 60022100,
+   "turn_in": 62200006,
+   "skill_required": 11,
+   "next_quest_id": 2120082,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1264.1,
+       "y": -356.0,
+       "radius": 10,
+       "hint": "Art Museum"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 50413,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1
+      },
+      {
+       "type": "win_minigame",
+       "count": 2
+      },
+      {
+       "type": "win_minigame",
+       "count": 3
+      },
+      {
+       "type": "win_minigame",
+       "count": 4
+      },
+      {
+       "type": "win_minigame",
+       "count": 5
+      },
+      {
+       "type": "win_minigame",
+       "count": 6
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 370
+  },
+  {
+   "quest_id": 2120082,
+   "stable_id": 48727,
+   "_title": "Spying For Chrissy",
+   "chain": "lawford_main",
+   "giver": 60022100,
+   "skill_required": 11,
+   "next_quest_id": 2120083,
+   "objectives": [
+    {
+     "flag": 50620,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1089.0,
+       "y": -563.2,
+       "radius": 10,
+       "hint": "City Hall"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1089.0,
+       "y": -583.2,
+       "radius": 10,
+       "hint": "City Hall"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 669.3,
+       "y": -173.4,
+       "radius": 10,
+       "hint": "Royal Hotel"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1107.3,
+       "y": -84.5,
+       "radius": 10,
+       "hint": "City Bank"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 370
+  },
+  {
+   "quest_id": 2120083,
+   "stable_id": 48757,
+   "_title": "The Rat Pack",
+   "chain": "lawford_main",
+   "giver": 62200078,
+   "skill_required": 11,
+   "next_quest_id": 2120084,
+   "objectives": [
+    {
+     "flag": 50711,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200079
+      },
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "flag": 50712,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200080
+      },
+      {
+       "type": "win_minigame",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "flag": 50713,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62200081
+      },
+      {
+       "type": "win_minigame",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 370
+  },
+  {
+   "quest_id": 2120084,
+   "stable_id": 48728,
+   "_title": "Chrissy's Revenge",
+   "chain": "lawford_main",
+   "giver": 60022100,
+   "skill_required": 12,
+   "next_quest_id": 2120085,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -801.6,
+       "y": -1469.9,
+       "radius": 10,
+       "hint": "Casino Royale"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "securityhacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    },
+    {
+     "flag": 52985,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 60006601
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1140,
+   "reward_items": [
+    {
+     "stable_id": 12399,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 5,
+     "quest_relevant": true
+    }
+   ],
+   "reputation_rewards": [
+    [
+     978,
+     60
+    ]
+   ],
+   "skill_points_reward": 400
+  },
+  {
+   "quest_id": 2120085,
+   "stable_id": 48729,
+   "_title": "Chrissy's Envoy",
+   "chain": "lawford_main",
+   "giver": 60022100,
+   "turn_in": 62100402,
+   "skill_required": 12,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100107
+      },
+      {
+       "type": "talk",
+       "npc": 62100402
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1140,
+   "reputation_rewards": [
+    [
+     978,
+     80
+    ]
+   ],
+   "skill_points_reward": 400
+  },
+  {
+   "quest_id": 2120086,
+   "stable_id": 48763,
+   "_title": "Watching The Lawyers",
+   "chain": "lawford_george",
+   "giver": 62200075,
+   "skill_required": 10,
+   "prerequisites": [
+    2120078
+   ],
+   "next_quest_id": 2120087,
+   "objectives": [
+    {
+     "flag": 50572,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 669.1,
+       "y": -929.6,
+       "radius": 10,
+       "hint": "Crane & Gable Offices"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 695.9,
+       "y": -939.6,
+       "radius": 10,
+       "hint": "Crane & Gable Offices"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 960,
+   "reputation_rewards": [
+    [
+     978,
+     60
+    ]
+   ],
+   "skill_points_reward": 220
+  },
+  {
+   "quest_id": 2120087,
+   "stable_id": 48764,
+   "_title": "The Firm",
+   "chain": "lawford_george",
+   "giver": 62200075,
+   "skill_required": 11,
+   "next_quest_id": 2120088,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 50152,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 2,
+       "minigame": "interfacehacker"
+      },
+      {
+       "type": "win_minigame",
+       "count": 3,
+       "minigame": "interfacehacker"
+      }
+     ]
+    },
+    {
+     "flag": 50153,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 669.1,
+       "y": -929.8,
+       "radius": 8,
+       "hint": "Crane & Gable Offices"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 669.6,
+       "y": -929.4,
+       "radius": 8,
+       "hint": "Crane & Gable Offices"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 668.7,
+       "y": -929.9,
+       "radius": 8,
+       "hint": "Crane & Gable Offices"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 669.6,
+       "y": -929.6,
+       "radius": 8,
+       "hint": "Crane & Gable Offices"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120088,
+   "stable_id": 48765,
+   "_title": "Intercept The Comms",
+   "chain": "lawford_george",
+   "giver": 62200075,
+   "skill_required": 11,
+   "next_quest_id": 2120089,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 746.1,
+       "y": -938.6,
+       "radius": 10,
+       "hint": "Dice Enterprises Offices"
+      }
+     ]
+    },
+    {
+     "flag": 50575,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "electricity"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120089,
+   "stable_id": 48766,
+   "_title": "A Bounty On George's Head",
+   "chain": "lawford_george",
+   "giver": 62200075,
+   "skill_required": 11,
+   "next_quest_id": 2120090,
+   "objectives": [
+    {
+     "flag": 50603,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -781.5,
+       "y": -1485.2,
+       "radius": 10,
+       "hint": "Casino Royale"
+      },
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -417.2,
+       "y": -1570.5,
+       "radius": 10,
+       "hint": "Chrissy's Headquarters"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 1087.0,
+       "y": -573.2,
+       "radius": 10,
+       "hint": "City Hall"
+      },
+      {
+       "type": "visit",
+       "sector": 100287,
+       "x": 484.7,
+       "y": -896.7,
+       "radius": 10,
+       "hint": "Snake Pit"
+      },
+      {
+       "type": "visit",
+       "sector": 100131,
+       "x": 110.6,
+       "y": -1502.9,
+       "radius": 10,
+       "hint": "Zeus Casino"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120090,
+   "stable_id": 48709,
+   "_title": "Gentleman George's Envoy",
+   "chain": "lawford_george",
+   "giver": 62200074,
+   "turn_in": 62300050,
+   "skill_required": 11,
+   "objectives": [
+    {
+     "flag": 41300,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100259
+      },
+      {
+       "type": "talk",
+       "npc": 62300050
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     40
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120091,
+   "stable_id": 48732,
+   "_title": "Stone Challenges All Warriors",
+   "chain": "lawford_stone",
+   "giver": 62200076,
+   "skill_required": 11,
+   "prerequisites": [
+    2120090
+   ],
+   "objectives": [
+    {
+     "flag": 51737,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "flag": 51738,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "flag": 51739,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "flag": 51740,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 4
+      }
+     ]
+    },
+    {
+     "flag": 51742,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120092,
+   "stable_id": 48733,
+   "_title": "Stone Challenges All Goodfellas",
+   "chain": "lawford_stone",
+   "giver": 62200076,
+   "skill_required": 11,
+   "prerequisites": [
+    2120091
+   ],
+   "objectives": [
+    {
+     "flag": 51717,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "flag": 51718,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "flag": 51719,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "flag": 51720,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 4
+      }
+     ]
+    },
+    {
+     "flag": 51721,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 5
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 240
+  },
+  {
+   "quest_id": 2120093,
+   "stable_id": 53126,
+   "_title": "Get The Passwords",
+   "chain": "lawford_casino_daily",
+   "giver": 60016100,
+   "skill_required": 11,
+   "prerequisites": [
+    2120082
+   ],
+   "is_daily": true,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -790.9,
+       "y": -1474.5,
+       "radius": 10,
+       "hint": "Casino Royale"
+      }
+     ]
+    },
+    {
+     "flag": 53270,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "interfacehacker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 120
+  },
+  {
+   "quest_id": 2120094,
+   "stable_id": 53127,
+   "_title": "Slots Of Kings",
+   "chain": "lawford_casino_daily",
+   "giver": 60016100,
+   "skill_required": 11,
+   "prerequisites": [
+    2120082
+   ],
+   "is_daily": true,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41300,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100093,
+       "x": -797.7,
+       "y": -1470.6,
+       "radius": 10,
+       "hint": "Casino Royale"
+      }
+     ]
+    },
+    {
+     "flag": 53272,
+     "steps": [
+      {
+       "type": "win_minigame",
+       "count": 1,
+       "minigame": "codecracker"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1050,
+   "reputation_rewards": [
+    [
+     978,
+     65
+    ]
+   ],
+   "skill_points_reward": 120
+  }
+ ]
+}

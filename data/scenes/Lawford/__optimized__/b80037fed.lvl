@@ -1,0 +1,7 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80037fed' '' StaticModel 'data/scenes/Lawford/__optimized__/collision_80037fed.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80037fed_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/Lawford/__optimized__/static_80037fed_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}

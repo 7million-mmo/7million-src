@@ -1,0 +1,74 @@
+{
+ "sector": "cc_scene_lawford2",
+ "note": "Canonical-prop dressing (tools/expansion/dress_sectors.py). Positions picked on top-down renders: sidewalks, empty parking bays and park lawns only; >=6 units from portals, clear of NPC spots.",
+ "props": [
+  {
+   "name": "lot_pink_sedan",
+   "model": "kit_canonical/car_sedan_pink",
+   "x": -50.0,
+   "y": 236.2,
+   "h": 90,
+   "note": "empty bay, casino parking lot"
+  },
+  {
+   "name": "lot_red_suv",
+   "model": "kit_canonical/car_suv_red",
+   "x": -118.0,
+   "y": 236.2,
+   "h": 90,
+   "note": "empty bay, west parking lot"
+  },
+  {
+   "name": "motel_lamp_n",
+   "model": "kit_canonical/lamppost_globe",
+   "x": -129.5,
+   "y": 93.0,
+   "h": 0,
+   "note": "motel block east sidewalk, curb side"
+  },
+  {
+   "name": "motel_lamp_s",
+   "model": "kit_canonical/lamppost_globe",
+   "x": -129.5,
+   "y": 62.0,
+   "h": 0
+  },
+  {
+   "name": "motel_n_planter_w",
+   "model": "kit_canonical/planter_round_flowers",
+   "x": -167.0,
+   "y": 95.5,
+   "h": 0,
+   "note": "motel block north sidewalk"
+  },
+  {
+   "name": "motel_n_bench",
+   "model": "indoor/kit_lawford_casino/bench_3x1",
+   "x": -159.0,
+   "y": 95.5,
+   "h": 180
+  },
+  {
+   "name": "motel_n_planter_e",
+   "model": "kit_canonical/planter_round_flowers",
+   "x": -151.0,
+   "y": 95.5,
+   "h": 0
+  },
+  {
+   "name": "west_lamp_s",
+   "model": "kit_canonical/lamppost_globe",
+   "x": -213.0,
+   "y": 50.0,
+   "h": 0,
+   "note": "west avenue sidewalk"
+  },
+  {
+   "name": "west_lamp_n",
+   "model": "kit_canonical/lamppost_globe",
+   "x": -213.0,
+   "y": 85.0,
+   "h": 0
+  }
+ ]
+}

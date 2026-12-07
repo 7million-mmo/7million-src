@@ -1,0 +1,235 @@
+{
+ "_comment": "Stimato main story, chapter 4 'Stitch Streets' - Eastside / Brazza, the blackmarket war (new bridge quest 41600 + canonical 33263...33262). Generated content; see docs/expansion/08_story_stimato.md.",
+ "faction": "stimato",
+ "hub": "hub_curam_stimato_hk",
+ "quests": [
+  {
+   "quest_id": 2130042,
+   "stable_id": 41600,
+   "_title": "Word From Sal",
+   "chain": "stimato_main",
+   "chain_step": 42,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300029,
+   "turn_in": 62300054,
+   "prerequisites": [
+    2100020
+   ],
+   "skill_required": 9,
+   "cash_reward": 562,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     16
+    ]
+   ],
+   "next_quest_id": 2130043
+  },
+  {
+   "quest_id": 2130043,
+   "stable_id": 33263,
+   "_title": "Brazza",
+   "chain": "stimato_main",
+   "chain_step": 43,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300054,
+   "turn_in": 62300055,
+   "skill_required": 9,
+   "cash_reward": 562,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     16
+    ]
+   ],
+   "next_quest_id": 2130044
+  },
+  {
+   "quest_id": 2130044,
+   "stable_id": 33253,
+   "_title": "A Vanload Of Fakes",
+   "chain": "stimato_main",
+   "chain_step": 44,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300056,
+   "skill_required": 9,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 1295.4,
+       "y": 90.5,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ],
+   "next_quest_id": 2130045
+  },
+  {
+   "quest_id": 2130045,
+   "stable_id": 33254,
+   "_title": "Chasing Skirt",
+   "chain": "stimato_main",
+   "chain_step": 45,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300056,
+   "turn_in": 62300057,
+   "skill_required": 9,
+   "cash_reward": 562,
+   "skill_points_reward": 90,
+   "reputation_rewards": [
+    [
+     979,
+     16
+    ]
+   ],
+   "next_quest_id": 2130046
+  },
+  {
+   "quest_id": 2130046,
+   "stable_id": 34661,
+   "_title": "Chasing Skirt Returned",
+   "chain": "stimato_main",
+   "chain_step": 46,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300057,
+   "turn_in": 62300056,
+   "skill_required": 9,
+   "accept_items": [
+    {
+     "stable_id": 34398,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 34398,
+       "npc": 62300056
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1687,
+   "skill_points_reward": 270,
+   "reputation_rewards": [
+    [
+     979,
+     32
+    ]
+   ],
+   "next_quest_id": 2130047
+  },
+  {
+   "quest_id": 2130047,
+   "stable_id": 33265,
+   "_title": "Destroying The Fakes",
+   "chain": "stimato_main",
+   "chain_step": 47,
+   "hub": "hub_curam_stimato_hk",
+   "giver": 62300055,
+   "skill_required": 10,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 462.6,
+       "y": 514.7,
+       "radius": 8.0,
+       "hint": "outside the door of Ironbride Works - Unit 1"
+      },
+      {
+       "type": "visit",
+       "sector": 100273,
+       "x": 486.3,
+       "y": 228.4,
+       "radius": 8.0,
+       "hint": "outside the door of Ironbride Tinning Plant"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ],
+   "next_quest_id": 2130048
+  },
+  {
+   "quest_id": 2130048,
+   "stable_id": 33262,
+   "_title": "The Don's Wife",
+   "chain": "stimato_main",
+   "chain_step": 48,
+   "hub": "hub_curam_lawford_stimato_lmn",
+   "giver": 62300055,
+   "turn_in": 62300062,
+   "skill_required": 10,
+   "accept_items": [
+    {
+     "stable_id": 34920,
+     "item_type": 5,
+     "price": 0,
+     "rarity": 2,
+     "icon_id": 0,
+     "quest_relevant": true
+    }
+   ],
+   "objectives": [
+    {
+     "flag": 41800,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "deliver",
+       "item": 34920,
+       "npc": 62300062
+      }
+     ]
+    }
+   ],
+   "cash_reward": 2000,
+   "skill_points_reward": 300,
+   "reputation_rewards": [
+    [
+     979,
+     35
+    ]
+   ],
+   "next_quest_id": 2130049
+  }
+ ]
+}

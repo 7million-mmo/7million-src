@@ -1,0 +1,138 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "target_penthouse_le",
+ "sector_id": 100207,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60020700,
+   "name": "Donna Generosa SM",
+   "stable_id": 50812,
+   "role": "vendor",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 40.0,
+   "y": 37.9,
+   "h": 0.0,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60020700,
+    "greet": [
+     "Take a look at my wares!",
+     "Step right up!"
+    ]
+   }
+  },
+  {
+   "oid": 60020701,
+   "name": "Donna Generosa SN",
+   "stable_id": 50813,
+   "role": "quest_giver",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 47.5,
+   "y": 35.2,
+   "h": 341.6,
+   "canonical": true,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60020701,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 61170000,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 45.76,
+   "y": 22.53,
+   "h": 245.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 892,
+    "skin": 751,
+    "hair": 461,
+    "beard": 0,
+    "shirt_id": 2051,
+    "legs_id": 2127,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     45.76,
+     22.53
+    ],
+    "roam": 0.0,
+    "seed": 61170000
+   }
+  },
+  {
+   "oid": 61170001,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 59.35,
+   "y": 26.85,
+   "h": 158.4,
+   "appearance": {
+    "body_type": 2,
+    "face": 1010,
+    "skin": 808,
+    "hair": 1139,
+    "beard": 0,
+    "shirt_id": 548,
+    "legs_id": 2136,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     59.35,
+     26.85
+    ],
+    "roam": 0.0,
+    "seed": 61170001
+   }
+  },
+  {
+   "oid": 61170002,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 30.54,
+   "y": 28.98,
+   "h": 39.4,
+   "appearance": {
+    "body_type": 4,
+    "face": 883,
+    "skin": 752,
+    "hair": 505,
+    "beard": 0,
+    "shirt_id": 833,
+    "legs_id": 1351,
+    "shoes_id": 2042
+   },
+   "behavior": {
+    "type": "idler",
+    "home": [
+     30.54,
+     28.98
+    ],
+    "roam": 0.0,
+    "seed": 61170002
+   }
+  }
+ ]
+}

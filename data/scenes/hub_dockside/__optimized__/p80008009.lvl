@@ -1,0 +1,5 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_crates_029' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/crate_stack.ini' 4.511000 786.605000 0.000000 128.970000 {'objectID': 70107029, 'textId': 1322, 'openTime': 2.0, 'minMoney': 0, 'maxMoney': 0}

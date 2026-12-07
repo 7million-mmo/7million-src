@@ -1,5 +1,5 @@
 {
-  "_comment": "Quest line for the dev server. quest_id is the in-game QuestID; stable_id is the localized-text catalog key (eng_quest.csv -> <stable>.title/.description/.objective/.completion). Each NPC in server/world_npcs.py references quest_ids it offers.  next_quest_id chains a quest to the follow-up that is auto-offered on completion.",
+  "_comment": "Legacy starter quest line (objective-less, ready on accept). 106-108/207/307 are retired: the canonical Grand Tournament quests now live in data/expansion/quests/shared_tournament.json. Quest line for the dev server. quest_id is the in-game QuestID; stable_id is the localized-text catalog key (eng_quest.csv -> <stable>.title/.description/.objective/.completion). Each NPC in server/world_npcs.py references quest_ids it offers.  next_quest_id chains a quest to the follow-up that is auto-offered on completion.",
   "quests": [
     {
       "quest_id": 101, "stable_id": 18428, "_title": "Welcome To Paradise City",
@@ -36,14 +36,14 @@
     },
     {
       "quest_id": 105, "stable_id": 1989,  "_title": "Call To Action",
-      "next_quest_id": 106, "faction": "curam",
+      "faction": "curam",
       "cash_reward": 350, "skill_required": 2,
       "reward_items": [
         {"stable_id": 60105, "price": 80, "rarity": 3, "icon_id": 4, "item_type": 5}
       ]
     },
     {
-      "quest_id": 106, "stable_id": 33113, "_title": "A Duel With Eightball",
+      "quest_id": 106, "retired": "superseded by data/expansion/quests/shared_tournament.json", "stable_id": 33113, "_title": "A Duel With Eightball",
       "next_quest_id": 107, "faction": "curam", "is_social": true, "suggested_players": 2,
       "cash_reward": 500, "skill_required": 3,
       "reward_items": [
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "quest_id": 107, "stable_id": 33114, "_title": "The Curam Contest",
+      "quest_id": 107, "retired": "superseded by data/expansion/quests/shared_tournament.json", "stable_id": 33114, "_title": "The Curam Contest",
       "next_quest_id": 108, "faction": "curam",
       "cash_reward": 700, "skill_required": 3,
       "choice_rewards": [
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "quest_id": 108, "stable_id": 33119, "_title": "Enter The Tournament - Curam Challenger!",
+      "quest_id": 108, "retired": "superseded by data/expansion/quests/shared_tournament.json", "stable_id": 33119, "_title": "Enter The Tournament - Curam Challenger!",
       "faction": "curam",
       "cash_reward": 1000, "skill_required": 4,
       "reward_items": [
@@ -111,14 +111,14 @@
     },
     {
       "quest_id": 206, "stable_id": 21247, "_title": "The Kid",
-      "next_quest_id": 207, "faction": "lawford",
+      "faction": "lawford",
       "cash_reward": 650, "skill_required": 3,
       "reward_items": [
         {"stable_id": 60206, "price": 160, "rarity": 4, "icon_id": 5, "item_type": 5}
       ]
     },
     {
-      "quest_id": 207, "stable_id": 33122, "_title": "Go To The Tournament - Lawford Challenger!",
+      "quest_id": 207, "retired": "superseded by data/expansion/quests/shared_tournament.json", "stable_id": 33122, "_title": "Go To The Tournament - Lawford Challenger!",
       "faction": "lawford",
       "cash_reward": 1000, "skill_required": 4,
       "reward_items": [
@@ -169,14 +169,14 @@
     },
     {
       "quest_id": 306, "stable_id": 21246, "_title": "Brannigan Family Affairs",
-      "next_quest_id": 307, "faction": "stimato",
+      "faction": "stimato",
       "cash_reward": 650, "skill_required": 3,
       "reward_items": [
         {"stable_id": 60306, "price": 160, "rarity": 4, "icon_id": 5, "item_type": 5}
       ]
     },
     {
-      "quest_id": 307, "stable_id": 33121, "_title": "Enter The Tournament - Stimato Challenger!",
+      "quest_id": 307, "retired": "superseded by data/expansion/quests/shared_tournament.json", "stable_id": 33121, "_title": "Enter The Tournament - Stimato Challenger!",
       "faction": "stimato",
       "cash_reward": 1000, "skill_required": 4,
       "reward_items": [

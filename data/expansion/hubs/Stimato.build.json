@@ -1,0 +1,32 @@
+{
+ "scene": "Stimato",
+ "sector_id": 100133,
+ "style": "green",
+ "chunks": 199,
+ "tris_total": 673799,
+ "tris_per_chunk_avg": 3386,
+ "tris_per_chunk_max": 11242,
+ "max_chunk": "801d7ffa",
+ "collision_polys": 8741,
+ "buildings": 134,
+ "building_fails": 0,
+ "doors": 30,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 3.36,
+ "props_baked": 1321,
+ "lights": 155,
+ "gates": [],
+ "barriers": 6,
+ "spawn": {
+  "pos": [
+   1573.0,
+   -901.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 42,
+ "stalls": 221,
+ "build_seconds": 29.7
+}

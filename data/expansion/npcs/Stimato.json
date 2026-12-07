@@ -1,0 +1,1849 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "Stimato",
+ "sector_id": 100133,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60013300,
+   "name": "Gia 'Foxy' Volpone",
+   "stable_id": 48692,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1524.5,
+   "y": -922.5,
+   "h": 293.9,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60013300,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 61030000,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1737.15,
+   "y": -545.42,
+   "h": 86.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 855,
+    "skin": 754,
+    "hair": 1444,
+    "beard": 0,
+    "shirt_id": 1105,
+    "legs_id": 2123,
+    "shoes_id": 835
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1738.5,
+     -545.5
+    ],
+    "poi": 222,
+    "seed": 61030000
+   }
+  },
+  {
+   "oid": 61030001,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1738.18,
+   "y": -546.81,
+   "h": 166.1,
+   "appearance": {
+    "body_type": 2,
+    "face": 1005,
+    "skin": 816,
+    "hair": 1135,
+    "beard": 0,
+    "shirt_id": 1761,
+    "legs_id": 1800,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1738.5,
+     -545.5
+    ],
+    "poi": 222,
+    "seed": 61030001
+   }
+  },
+  {
+   "oid": 61030002,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1739.85,
+   "y": -545.54,
+   "h": 268.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 981,
+    "skin": 809,
+    "hair": 1375,
+    "beard": 514,
+    "shirt_id": 1643,
+    "legs_id": 2159,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1738.5,
+     -545.5
+    ],
+    "poi": 222,
+    "seed": 61030002,
+    "barks": [
+     "The Family keeps this piazza safe.",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Paradise City, eh?",
+     "Bella giornata, no?"
+    ]
+   }
+  },
+  {
+   "oid": 61030003,
+   "name": "Resident",
+   "stable_id": 23482,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1738.58,
+   "y": -544.15,
+   "h": 356.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1025,
+    "skin": 809,
+    "hair": 1330,
+    "beard": 0,
+    "shirt_id": 1380,
+    "legs_id": 1432,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     1738.5,
+     -545.5
+    ],
+    "poi": 222,
+    "seed": 61030003,
+    "barks": [
+     "Don't bet against Stimato, friend.",
+     "Paradise City, eh?",
+     "The Family keeps this piazza safe.",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61030004,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1460.78,
+   "y": -642.08,
+   "h": 288.1,
+   "appearance": {
+    "body_type": 2,
+    "face": 1055,
+    "skin": 811,
+    "hair": 1135,
+    "beard": 0,
+    "shirt_id": 1868,
+    "legs_id": 2260,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     1459.5,
+     -642.5
+    ],
+    "poi": 107,
+    "seed": 61030004
+   }
+  },
+  {
+   "oid": 61030005,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1458.86,
+   "y": -641.31,
+   "h": 28.5,
+   "appearance": {
+    "body_type": 5,
+    "face": 941,
+    "skin": 756,
+    "hair": 1318,
+    "beard": 0,
+    "shirt_id": 1611,
+    "legs_id": 1349,
+    "shoes_id": 1342
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     1459.5,
+     -642.5
+    ],
+    "poi": 107,
+    "seed": 61030005
+   }
+  },
+  {
+   "oid": 61030006,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1458.21,
+   "y": -642.88,
+   "h": 106.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 994,
+    "skin": 817,
+    "hair": 1404,
+    "beard": 514,
+    "shirt_id": 1803,
+    "legs_id": 1663,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     1459.5,
+     -642.5
+    ],
+    "poi": 107,
+    "seed": 61030006
+   }
+  },
+  {
+   "oid": 61030007,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1460.2,
+   "y": -643.65,
+   "h": 211.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 970,
+    "skin": 814,
+    "hair": 499,
+    "beard": 0,
+    "shirt_id": 1803,
+    "legs_id": 2132,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     1459.5,
+     -642.5
+    ],
+    "poi": 107,
+    "seed": 61030007
+   }
+  },
+  {
+   "oid": 61030008,
+   "name": "Congregation",
+   "stable_id": 32815,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1446.65,
+   "y": -883.4,
+   "h": 275.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1013,
+    "skin": 811,
+    "hair": 1330,
+    "beard": 0,
+    "shirt_id": 1378,
+    "legs_id": 2156,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     1445.5,
+     -883.5
+    ],
+    "poi": 208,
+    "seed": 61030008
+   }
+  },
+  {
+   "oid": 61030009,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1444.36,
+   "y": -883.35,
+   "h": 82.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 1051,
+    "skin": 808,
+    "hair": 1135,
+    "beard": 526,
+    "shirt_id": 1990,
+    "legs_id": 2212,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     1445.5,
+     -883.5
+    ],
+    "poi": 208,
+    "seed": 61030009
+   }
+  },
+  {
+   "oid": 61030010,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1442.65,
+   "y": -843.36,
+   "h": 352.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1045,
+    "skin": 813,
+    "hair": 1135,
+    "beard": 1185,
+    "shirt_id": 565,
+    "legs_id": 1251,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     1442.5,
+     -844.5
+    ],
+    "poi": 101,
+    "seed": 61030010,
+    "barks": [
+     "Don't bet against Stimato, friend.",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Smell that sea air!",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61030011,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1441.38,
+   "y": -844.75,
+   "h": 102.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 1022,
+    "skin": 807,
+    "hair": 1247,
+    "beard": 0,
+    "shirt_id": 1870,
+    "legs_id": 2140,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     1442.5,
+     -844.5
+    ],
+    "poi": 101,
+    "seed": 61030011
+   }
+  },
+  {
+   "oid": 61030012,
+   "name": "Guest",
+   "stable_id": 15541,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1443.51,
+   "y": -845.05,
+   "h": 241.2,
+   "appearance": {
+    "body_type": 5,
+    "face": 870,
+    "skin": 754,
+    "hair": 1416,
+    "beard": 0,
+    "shirt_id": 1668,
+    "legs_id": 1263,
+    "shoes_id": 1891
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g3",
+    "center": [
+     1442.5,
+     -844.5
+    ],
+    "poi": 101,
+    "seed": 61030012,
+    "barks": [
+     "Nice weather.",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Smell that sea air!",
+     "The Family keeps this piazza safe."
+    ]
+   }
+  },
+  {
+   "oid": 61030013,
+   "name": "Congregation",
+   "stable_id": 32841,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1510.02,
+   "y": 260.78,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1022,
+    "skin": 811,
+    "hair": 488,
+    "beard": 0,
+    "shirt_id": 544,
+    "legs_id": 2184,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 13,
+    "home": [
+     1510.02,
+     260.78
+    ],
+    "roam": 0.49,
+    "seed": 61030013
+   }
+  },
+  {
+   "oid": 61030014,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 2132.85,
+   "y": -115.4,
+   "h": 1.4,
+   "appearance": {
+    "body_type": 0,
+    "face": 1047,
+    "skin": 816,
+    "hair": 1418,
+    "beard": 0,
+    "shirt_id": 1979,
+    "legs_id": 1254,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 69,
+    "home": [
+     2132.85,
+     -115.4
+    ],
+    "roam": 0.41,
+    "seed": 61030014
+   }
+  },
+  {
+   "oid": 61030015,
+   "name": "Congregation",
+   "stable_id": 32829,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1675.48,
+   "y": 21.77,
+   "h": 287.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 958,
+    "skin": 811,
+    "hair": 475,
+    "beard": 0,
+    "shirt_id": 1884,
+    "legs_id": 2261,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 8,
+    "home": [
+     1675.48,
+     21.77
+    ],
+    "roam": 0.22,
+    "seed": 61030015
+   }
+  },
+  {
+   "oid": 61030016,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1981.35,
+   "y": -106.17,
+   "h": 277.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1053,
+    "skin": 807,
+    "hair": 1395,
+    "beard": 0,
+    "shirt_id": 1374,
+    "legs_id": 1934,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 25,
+    "home": [
+     1981.35,
+     -106.17
+    ],
+    "roam": 0.55,
+    "seed": 61030016,
+    "barks": [
+     "The cathedral bells will ring soon.",
+     "Smell that sea air!",
+     "Don't bet against Stimato, friend.",
+     "Ice cream on the boardwalk, then the arcade!"
+    ]
+   }
+  },
+  {
+   "oid": 61030017,
+   "name": "Congregation",
+   "stable_id": 32836,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1695.75,
+   "y": -810.07,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 880,
+    "skin": 760,
+    "hair": 501,
+    "beard": 0,
+    "shirt_id": 557,
+    "legs_id": 598,
+    "shoes_id": 1848
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 1,
+    "home": [
+     1695.75,
+     -810.07
+    ],
+    "roam": 0.47,
+    "seed": 61030017
+   }
+  },
+  {
+   "oid": 61030018,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1461.51,
+   "y": -148.32,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 5,
+    "face": 919,
+    "skin": 756,
+    "hair": 1148,
+    "beard": 0,
+    "shirt_id": 788,
+    "legs_id": 792,
+    "shoes_id": 1910
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 41,
+    "home": [
+     1461.51,
+     -148.32
+    ],
+    "roam": 0.35,
+    "seed": 61030018
+   }
+  },
+  {
+   "oid": 61030019,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1699.65,
+   "y": -822.68,
+   "h": 197.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 984,
+    "skin": 815,
+    "hair": 1311,
+    "beard": 0,
+    "shirt_id": 1646,
+    "legs_id": 1233,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 2,
+    "home": [
+     1699.65,
+     -822.68
+    ],
+    "roam": 0.54,
+    "seed": 61030019
+   }
+  },
+  {
+   "oid": 61030020,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1692.38,
+   "y": -826.8,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1045,
+    "skin": 811,
+    "hair": 495,
+    "beard": 0,
+    "shirt_id": 1990,
+    "legs_id": 730,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 55,
+    "home": [
+     1692.38,
+     -826.8
+    ],
+    "roam": 0.29,
+    "seed": 61030020
+   }
+  },
+  {
+   "oid": 61030021,
+   "name": "Market Visitor",
+   "stable_id": 51149,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1925.7,
+   "y": -106.81,
+   "h": 16.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1069,
+    "skin": 817,
+    "hair": 1418,
+    "beard": 0,
+    "shirt_id": 1871,
+    "legs_id": 1300,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 29,
+    "home": [
+     1925.7,
+     -106.81
+    ],
+    "roam": 0.52,
+    "seed": 61030021
+   }
+  },
+  {
+   "oid": 61030022,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1483.5,
+   "y": 301.5,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 989,
+    "skin": 811,
+    "hair": 519,
+    "beard": 0,
+    "shirt_id": 548,
+    "legs_id": 2193,
+    "shoes_id": 1917
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 86,
+    "home": [
+     1483.5,
+     301.5
+    ],
+    "roam": 0.33,
+    "seed": 61030022,
+    "barks": [
+     "Ice cream on the boardwalk, then the arcade!",
+     "Bella giornata, no?",
+     "Nice weather.",
+     "The cathedral bells will ring soon."
+    ]
+   }
+  },
+  {
+   "oid": 61030023,
+   "name": "Congregation",
+   "stable_id": 32841,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1682.37,
+   "y": -553.48,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 913,
+    "skin": 757,
+    "hair": 468,
+    "beard": 0,
+    "shirt_id": 734,
+    "legs_id": 1751,
+    "shoes_id": 1096
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 47,
+    "home": [
+     1682.37,
+     -553.48
+    ],
+    "roam": 0.53,
+    "seed": 61030023
+   }
+  },
+  {
+   "oid": 61030024,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1634.5,
+   "y": 31.5,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 4,
+    "face": 865,
+    "skin": 752,
+    "hair": 1321,
+    "beard": 0,
+    "shirt_id": 2016,
+    "legs_id": 1863,
+    "shoes_id": 1891
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 94,
+    "home": [
+     1634.5,
+     31.5
+    ],
+    "roam": 0.24,
+    "seed": 61030024,
+    "barks": [
+     "Don't bet against Stimato, friend.",
+     "Nice weather.",
+     "The cathedral bells will ring soon.",
+     "Smell that sea air!"
+    ]
+   }
+  },
+  {
+   "oid": 61030025,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1633.09,
+   "y": -422.07,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 973,
+    "skin": 808,
+    "hair": 1244,
+    "beard": 1188,
+    "shirt_id": 1639,
+    "legs_id": 2254,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 43,
+    "home": [
+     1633.09,
+     -422.07
+    ],
+    "roam": 0.58,
+    "seed": 61030025
+   }
+  },
+  {
+   "oid": 61030026,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1618.5,
+   "y": 31.5,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1010,
+    "skin": 809,
+    "hair": 1315,
+    "beard": 0,
+    "shirt_id": 1737,
+    "legs_id": 2204,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 90,
+    "home": [
+     1618.5,
+     31.5
+    ],
+    "roam": 0.23,
+    "seed": 61030026,
+    "barks": [
+     "The cathedral bells will ring soon.",
+     "The Family keeps this piazza safe.",
+     "Don't bet against Stimato, friend.",
+     "Smell that sea air!"
+    ]
+   }
+  },
+  {
+   "oid": 61030027,
+   "name": "Market Visitor",
+   "stable_id": 51151,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1495.37,
+   "y": 266.37,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 876,
+    "skin": 755,
+    "hair": 1132,
+    "beard": 0,
+    "shirt_id": 1916,
+    "legs_id": 1658,
+    "shoes_id": 784
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 15,
+    "home": [
+     1495.37,
+     266.37
+    ],
+    "roam": 0.22,
+    "seed": 61030027
+   }
+  },
+  {
+   "oid": 61030028,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 2345.5,
+   "y": -365.5,
+   "h": 180.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1012,
+    "skin": 815,
+    "hair": 482,
+    "beard": 0,
+    "shirt_id": 1869,
+    "legs_id": 1907,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 89,
+    "home": [
+     2345.5,
+     -365.5
+    ],
+    "roam": 0.44,
+    "seed": 61030028,
+    "barks": [
+     "Paradise City, eh?",
+     "Smell that sea air!",
+     "The Family keeps this piazza safe.",
+     "Bella giornata, no?"
+    ]
+   }
+  },
+  {
+   "oid": 61030029,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1672.23,
+   "y": 23.48,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 5,
+    "face": 768,
+    "skin": 757,
+    "hair": 1393,
+    "beard": 0,
+    "shirt_id": 2062,
+    "legs_id": 2186,
+    "shoes_id": 2036
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 9,
+    "home": [
+     1672.23,
+     23.48
+    ],
+    "roam": 0.38,
+    "seed": 61030029
+   }
+  },
+  {
+   "oid": 61030030,
+   "name": "Congregation",
+   "stable_id": 32835,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -533.5,
+   "h": 146.1,
+   "appearance": {
+    "body_type": 5,
+    "face": 868,
+    "skin": 754,
+    "hair": 1316,
+    "beard": 0,
+    "shirt_id": 1109,
+    "legs_id": 1605,
+    "shoes_id": 1769
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -533.5
+    ],
+    "leash": 87.7,
+    "speed": 4.05,
+    "node": 702,
+    "seed": 61030030,
+    "barks": [
+     "The cathedral bells will ring soon.",
+     "Don't bet against Stimato, friend.",
+     "Paradise City, eh?",
+     "The Family keeps this piazza safe."
+    ]
+   }
+  },
+  {
+   "oid": 61030031,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1449.5,
+   "y": 268.5,
+   "h": 129.3,
+   "appearance": {
+    "body_type": 2,
+    "face": 1058,
+    "skin": 808,
+    "hair": 1400,
+    "beard": 0,
+    "shirt_id": 1765,
+    "legs_id": 590,
+    "shoes_id": 1112
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1449.5,
+     268.5
+    ],
+    "leash": 71.1,
+    "speed": 4.21,
+    "node": 1500,
+    "seed": 61030031
+   }
+  },
+  {
+   "oid": 61030032,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1714.5,
+   "y": -659.5,
+   "h": 7.5,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 817,
+    "hair": 1403,
+    "beard": 0,
+    "shirt_id": 1873,
+    "legs_id": 2205,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1714.5,
+     -659.5
+    ],
+    "leash": 66.4,
+    "speed": 3.22,
+    "node": 476,
+    "seed": 61030032
+   }
+  },
+  {
+   "oid": 61030033,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -617.5,
+   "h": 12.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1047,
+    "skin": 809,
+    "hair": 1138,
+    "beard": 0,
+    "shirt_id": 1104,
+    "legs_id": 1586,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -617.5
+    ],
+    "leash": 85.5,
+    "speed": 4.26,
+    "node": 578,
+    "seed": 61030033,
+    "barks": [
+     "Don't bet against Stimato, friend.",
+     "Paradise City, eh?",
+     "Bella giornata, no?",
+     "Nice weather."
+    ]
+   }
+  },
+  {
+   "oid": 61030034,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1500.5,
+   "y": -918.5,
+   "h": 301.7,
+   "appearance": {
+    "body_type": 4,
+    "face": 916,
+    "skin": 753,
+    "hair": 1425,
+    "beard": 0,
+    "shirt_id": 731,
+    "legs_id": 1655,
+    "shoes_id": 796
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1500.5,
+     -918.5
+    ],
+    "leash": 109.9,
+    "speed": 4.22,
+    "node": 48,
+    "seed": 61030034,
+    "barks": [
+     "Nice weather.",
+     "Paradise City, eh?",
+     "Don't bet against Stimato, friend.",
+     "Bella giornata, no?"
+    ]
+   }
+  },
+  {
+   "oid": 61030035,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -899.5,
+   "h": 223.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 848,
+    "skin": 760,
+    "hair": 461,
+    "beard": 0,
+    "shirt_id": 2230,
+    "legs_id": 1952,
+    "shoes_id": 1846
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -899.5
+    ],
+    "leash": 90.9,
+    "speed": 3.5,
+    "node": 91,
+    "seed": 61030035
+   }
+  },
+  {
+   "oid": 61030036,
+   "name": "Congregation",
+   "stable_id": 32815,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1710.5,
+   "y": -653.5,
+   "h": 241.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 969,
+    "skin": 814,
+    "hair": 486,
+    "beard": 2418,
+    "shirt_id": 1104,
+    "legs_id": 1986,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1710.5,
+     -653.5
+    ],
+    "leash": 82.0,
+    "speed": 3.31,
+    "node": 486,
+    "seed": 61030036
+   }
+  },
+  {
+   "oid": 61030037,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1452.5,
+   "y": -911.5,
+   "h": 66.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 1046,
+    "skin": 817,
+    "hair": 455,
+    "beard": 0,
+    "shirt_id": 1641,
+    "legs_id": 842,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1452.5,
+     -911.5
+    ],
+    "leash": 68.9,
+    "speed": 3.39,
+    "node": 66,
+    "seed": 61030037
+   }
+  },
+  {
+   "oid": 61030038,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1710.5,
+   "y": -659.5,
+   "h": 187.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1005,
+    "skin": 811,
+    "hair": 1138,
+    "beard": 1188,
+    "shirt_id": 1277,
+    "legs_id": 732,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1710.5,
+     -659.5
+    ],
+    "leash": 81.7,
+    "speed": 3.91,
+    "node": 475,
+    "seed": 61030038
+   }
+  },
+  {
+   "oid": 61030039,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1722.5,
+   "y": 14.5,
+   "h": 337.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1071,
+    "skin": 816,
+    "hair": 527,
+    "beard": 0,
+    "shirt_id": 1379,
+    "legs_id": 1622,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1722.5,
+     14.5
+    ],
+    "leash": 94.7,
+    "speed": 3.74,
+    "node": 1367,
+    "seed": 61030039
+   }
+  },
+  {
+   "oid": 61030040,
+   "name": "Congregation",
+   "stable_id": 32819,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -605.5,
+   "h": 162.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 976,
+    "skin": 809,
+    "hair": 1398,
+    "beard": 0,
+    "shirt_id": 424,
+    "legs_id": 732,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -605.5
+    ],
+    "leash": 107.3,
+    "speed": 3.26,
+    "node": 596,
+    "seed": 61030040
+   }
+  },
+  {
+   "oid": 61030041,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1437.5,
+   "y": -53.5,
+   "h": 272.5,
+   "appearance": {
+    "body_type": 3,
+    "face": 848,
+    "skin": 758,
+    "hair": 473,
+    "beard": 0,
+    "shirt_id": 1111,
+    "legs_id": 2163,
+    "shoes_id": 1094
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1437.5,
+     -53.5
+    ],
+    "leash": 58.9,
+    "speed": 4.25,
+    "node": 1302,
+    "seed": 61030041
+   }
+  },
+  {
+   "oid": 61030042,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -563.5,
+   "h": 284.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1020,
+    "skin": 812,
+    "hair": 1375,
+    "beard": 0,
+    "shirt_id": 1639,
+    "legs_id": 2258,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -563.5
+    ],
+    "leash": 109.1,
+    "speed": 3.78,
+    "node": 639,
+    "seed": 61030042
+   }
+  },
+  {
+   "oid": 61030043,
+   "name": "Resident",
+   "stable_id": 23482,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -89.5,
+   "h": 283.8,
+   "appearance": {
+    "body_type": 0,
+    "face": 1038,
+    "skin": 817,
+    "hair": 1421,
+    "beard": 0,
+    "shirt_id": 543,
+    "legs_id": 746,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -89.5
+    ],
+    "leash": 87.1,
+    "speed": 4.39,
+    "node": 1213,
+    "seed": 61030043
+   }
+  },
+  {
+   "oid": 61030044,
+   "name": "Guest",
+   "stable_id": 15541,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1706.5,
+   "y": -887.5,
+   "h": 47.2,
+   "appearance": {
+    "body_type": 5,
+    "face": 891,
+    "skin": 757,
+    "hair": 1422,
+    "beard": 0,
+    "shirt_id": 2067,
+    "legs_id": 1433,
+    "shoes_id": 1092
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1706.5,
+     -887.5
+    ],
+    "leash": 92.9,
+    "speed": 4.18,
+    "node": 134,
+    "seed": 61030044
+   }
+  },
+  {
+   "oid": 61030045,
+   "name": "Priest",
+   "stable_id": 25133,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1709.5,
+   "y": -917.5,
+   "h": 316.7,
+   "appearance": {
+    "body_type": 2,
+    "face": 965,
+    "skin": 814,
+    "hair": 1328,
+    "beard": 0,
+    "shirt_id": 1167,
+    "legs_id": 2147,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1709.5,
+     -917.5
+    ],
+    "leash": 108.5,
+    "speed": 3.38,
+    "node": 60,
+    "seed": 61030045
+   }
+  },
+  {
+   "oid": 61030046,
+   "name": "Guest",
+   "stable_id": 18065,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1605.5,
+   "y": -307.5,
+   "h": 90.7,
+   "appearance": {
+    "body_type": 4,
+    "face": 913,
+    "skin": 758,
+    "hair": 504,
+    "beard": 0,
+    "shirt_id": 2062,
+    "legs_id": 1433,
+    "shoes_id": 2045
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1605.5,
+     -307.5
+    ],
+    "leash": 60.2,
+    "speed": 3.46,
+    "node": 960,
+    "seed": 61030046
+   }
+  },
+  {
+   "oid": 61030047,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1443.5,
+   "y": -377.5,
+   "h": 251.6,
+   "appearance": {
+    "body_type": 4,
+    "face": 848,
+    "skin": 758,
+    "hair": 1321,
+    "beard": 0,
+    "shirt_id": 2074,
+    "legs_id": 2127,
+    "shoes_id": 1771
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1443.5,
+     -377.5
+    ],
+    "leash": 101.1,
+    "speed": 3.63,
+    "node": 878,
+    "seed": 61030047
+   }
+  },
+  {
+   "oid": 61030048,
+   "name": "Market Visitor",
+   "stable_id": 51148,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1440.5,
+   "y": -431.5,
+   "h": 95.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1012,
+    "skin": 809,
+    "hair": 1400,
+    "beard": 0,
+    "shirt_id": 2079,
+    "legs_id": 584,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1440.5,
+     -431.5
+    ],
+    "leash": 78.1,
+    "speed": 3.84,
+    "node": 758,
+    "seed": 61030048
+   }
+  },
+  {
+   "oid": 61030049,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1446.5,
+   "y": -227.5,
+   "h": 310.1,
+   "appearance": {
+    "body_type": 5,
+    "face": 922,
+    "skin": 758,
+    "hair": 461,
+    "beard": 0,
+    "shirt_id": 570,
+    "legs_id": 2188,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1446.5,
+     -227.5
+    ],
+    "leash": 66.7,
+    "speed": 4.12,
+    "node": 998,
+    "seed": 61030049,
+    "barks": [
+     "Bella giornata, no?",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Smell that sea air!",
+     "The cathedral bells will ring soon."
+    ]
+   }
+  },
+  {
+   "oid": 61030050,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1447.5,
+   "y": -917.5,
+   "h": 224.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 960,
+    "skin": 814,
+    "hair": 453,
+    "beard": 0,
+    "shirt_id": 545,
+    "legs_id": 1233,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1447.5,
+     -917.5
+    ],
+    "leash": 99.1,
+    "speed": 4.4,
+    "node": 39,
+    "seed": 61030050
+   }
+  },
+  {
+   "oid": 61030051,
+   "name": "Congregation",
+   "stable_id": 32829,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1455.5,
+   "y": 274.5,
+   "h": 24.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 1073,
+    "skin": 809,
+    "hair": 1403,
+    "beard": 0,
+    "shirt_id": 2218,
+    "legs_id": 2136,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1455.5,
+     274.5
+    ],
+    "leash": 85.6,
+    "speed": 3.31,
+    "node": 1523,
+    "seed": 61030051
+   }
+  },
+  {
+   "oid": 61030052,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1440.5,
+   "y": -59.5,
+   "h": 182.5,
+   "appearance": {
+    "body_type": 1,
+    "face": 1027,
+    "skin": 807,
+    "hair": 1331,
+    "beard": 1185,
+    "shirt_id": 1764,
+    "legs_id": 1908,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1440.5,
+     -59.5
+    ],
+    "leash": 55.1,
+    "speed": 3.99,
+    "node": 1293,
+    "seed": 61030052,
+    "barks": [
+     "Nice weather.",
+     "The cathedral bells will ring soon.",
+     "Bella giornata, no?",
+     "Ice cream on the boardwalk, then the arcade!"
+    ]
+   }
+  },
+  {
+   "oid": 61030053,
+   "name": "Market Visitor",
+   "stable_id": 51152,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1437.5,
+   "y": -236.5,
+   "h": 25.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1020,
+    "skin": 808,
+    "hair": 1397,
+    "beard": 532,
+    "shirt_id": 1821,
+    "legs_id": 840,
+    "shoes_id": 2278
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1437.5,
+     -236.5
+    ],
+    "leash": 73.6,
+    "speed": 3.25,
+    "node": 990,
+    "seed": 61030053
+   }
+  },
+  {
+   "oid": 61030054,
+   "name": "Priest",
+   "stable_id": 25133,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1710.5,
+   "y": -641.5,
+   "h": 30.5,
+   "appearance": {
+    "body_type": 1,
+    "face": 1027,
+    "skin": 817,
+    "hair": 1244,
+    "beard": 0,
+    "shirt_id": 2011,
+    "legs_id": 1906,
+    "shoes_id": 1077
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1710.5,
+     -641.5
+    ],
+    "leash": 102.4,
+    "speed": 3.63,
+    "node": 532,
+    "seed": 61030054,
+    "barks": [
+     "Don't bet against Stimato, friend.",
+     "Paradise City, eh?",
+     "Smell that sea air!",
+     "Bella giornata, no?"
+    ]
+   }
+  }
+ ]
+}

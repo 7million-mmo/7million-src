@@ -1,0 +1,9 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_80017ffd' '' StaticModel 'data/scenes/hub_curam_lawford_ij/__optimized__/collision_80017ffd.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/hub_curam_lawford_ij/__optimized__/static_80017ffd_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/hub_curam_lawford_ij/__optimized__/static_80017ffd_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/hub_curam_lawford_ij/__optimized__/static_80017ffd_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/hub_curam_lawford_ij/__optimized__/static_80017ffd_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}

@@ -1,0 +1,6 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Container <wos> 'wo_news_004' 'data/gameobjects/Container.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/hit_newspaper_boxes_3.ini' 200.619000 -405.997000 0.000000 270.410000 {'objectID': 70102004, 'textId': 42002, 'openTime': 1.5, 'minMoney': 0, 'maxMoney': 0}
+Sign <wos> 'wo_sign_071' 'data/gameobjects/Sign.ini' StaticModel 'data/models/world/outdoor/kit_world_objects/street_sign.ini' 201.000000 -419.000000 0.000000 240.000000 {'objectID': 70102071, 'textId': 1288}

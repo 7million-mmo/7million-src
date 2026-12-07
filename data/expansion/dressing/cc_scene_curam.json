@@ -1,0 +1,13 @@
+{
+ "sector": "cc_scene_curam",
+ "note": "Canonical-prop dressing (tools/expansion/dress_sectors.py). Curam's single paved square; props kept to its paving, clear of the fountain NPCs.",
+ "props": [
+  {"name": "square_lamp_w", "model": "kit_canonical/lamppost_lantern", "x": -9.0, "y": -3.0, "h": 30},
+  {"name": "square_lamp_e", "model": "kit_canonical/lamppost_lantern", "x": 5.0, "y": 1.5, "h": 30},
+  {"name": "square_bench", "model": "indoor/kit_lawford_casino/bench_3x1", "x": -2.0, "y": -5.0, "h": 30},
+  {"name": "lane_pots", "model": "kit_canonical/potted_plant_pair", "x": -15.0, "y": 36.0, "h": 120},
+  {"name": "lane_cafe_table", "model": "kit_canonical/cafe_table", "x": -3.0, "y": 41.0, "h": 30},
+  {"name": "lane_cafe_chair_a", "model": "kit_canonical/cafe_chair", "x": -4.4, "y": 41.8, "h": 60},
+  {"name": "lane_cafe_chair_b", "model": "kit_canonical/cafe_chair", "x": -1.6, "y": 40.2, "h": 240}
+ ]
+}

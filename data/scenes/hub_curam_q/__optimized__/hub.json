@@ -1,0 +1,65 @@
+{
+ "scene": "hub_curam_q",
+ "sector_id": 100304,
+ "style": "green",
+ "chunks": 99,
+ "tris_total": 187771,
+ "tris_per_chunk_avg": 1897,
+ "tris_per_chunk_max": 11040,
+ "max_chunk": "800e800e",
+ "collision_polys": 2717,
+ "buildings": 1,
+ "building_fails": 0,
+ "doors": 1,
+ "doors_wired": [],
+ "door_notes": [],
+ "door_shift_max": 0.03,
+ "props_baked": 534,
+ "lights": 4,
+ "gates": [],
+ "barriers": 0,
+ "spawn": {
+  "pos": [
+   737.0,
+   1189.0,
+   0.0
+  ],
+  "h": 0.0
+ },
+ "crossings": 0,
+ "stalls": 0,
+ "build_seconds": 8.2,
+ "doors_detail": [
+  {
+   "id": 0,
+   "name": "City Prison",
+   "text_id": 20124,
+   "kind": "portal",
+   "x": 868.9198242202735,
+   "y": 1279.313829992745,
+   "heading": 180.2977046399597,
+   "facing": [
+    0.005195902786160904,
+    -0.9999865012060096
+   ],
+   "building_id": 0,
+   "width": 4.0,
+   "piece": "door_leaf_double_4x5",
+   "target_scene": "target_cityprison",
+   "target_sector": 100125,
+   "inbound": 310415,
+   "plan": null,
+   "shift": 0.03,
+   "blueprint_xy": [
+    868.92,
+    1279.28
+   ],
+   "style": "prison",
+   "door_pos": [
+    868.921,
+    1279.064,
+    0.3
+   ]
+  }
+ ]
+}

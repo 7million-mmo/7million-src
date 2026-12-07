@@ -1,0 +1,462 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_curam_p",
+ "sector_id": 100107,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60010700,
+   "name": "Peter 'Junior' McClusky Operah",
+   "stable_id": 49542,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 613.5,
+   "y": 834.5,
+   "h": 88.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60010700,
+    "greet": [
+     "Hey, you! Got a minute?",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 60010701,
+   "name": "Barkeeper CL",
+   "stable_id": 50733,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 615.31,
+   "y": 836.9,
+   "h": 323.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60010701,
+    "greet": [
+     "Step right up!",
+     "Take a look at my wares!"
+    ]
+   }
+  },
+  {
+   "oid": 60010702,
+   "name": "Barkeeper CM",
+   "stable_id": 50734,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 612.67,
+   "y": 837.38,
+   "h": 16.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60010702,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 61040000,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 659.62,
+   "y": 894.24,
+   "h": 49.6,
+   "appearance": {
+    "body_type": 1,
+    "face": 1020,
+    "skin": 807,
+    "hair": 1429,
+    "beard": 0,
+    "shirt_id": 1853,
+    "legs_id": 1270,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     660.5,
+     893.5
+    ],
+    "poi": 9,
+    "seed": 61040000
+   }
+  },
+  {
+   "oid": 61040001,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 661.52,
+   "y": 892.97,
+   "h": 242.3,
+   "appearance": {
+    "body_type": 1,
+    "face": 957,
+    "skin": 811,
+    "hair": 1311,
+    "beard": 0,
+    "shirt_id": 545,
+    "legs_id": 842,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     660.5,
+     893.5
+    ],
+    "poi": 9,
+    "seed": 61040001
+   }
+  },
+  {
+   "oid": 61040002,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 690.42,
+   "y": 910.42,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1002,
+    "skin": 808,
+    "hair": 1448,
+    "beard": 0,
+    "shirt_id": 1640,
+    "legs_id": 2207,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 2,
+    "home": [
+     690.42,
+     910.42
+    ],
+    "roam": 0.22,
+    "seed": 61040002
+   }
+  },
+  {
+   "oid": 61040003,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 709.42,
+   "y": 900.35,
+   "h": 107.2,
+   "appearance": {
+    "body_type": 4,
+    "face": 858,
+    "skin": 754,
+    "hair": 465,
+    "beard": 0,
+    "shirt_id": 1108,
+    "legs_id": 1595,
+    "shoes_id": 1095
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 0,
+    "home": [
+     709.42,
+     900.35
+    ],
+    "roam": 0.38,
+    "seed": 61040003
+   }
+  },
+  {
+   "oid": 61040004,
+   "name": "Guest",
+   "stable_id": 18061,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 597.33,
+   "y": 799.6,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1060,
+    "skin": 816,
+    "hair": 455,
+    "beard": 0,
+    "shirt_id": 1274,
+    "legs_id": 2214,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 4,
+    "home": [
+     597.33,
+     799.6
+    ],
+    "roam": 0.46,
+    "seed": 61040004,
+    "barks": [
+     "Nice weather.",
+     "Nice and quiet round here. Just how I like it.",
+     "Lovely day for a stroll.",
+     "The dog races are on tonight!"
+    ]
+   }
+  },
+  {
+   "oid": 61040005,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 664.5,
+   "y": 900.5,
+   "h": 278.0,
+   "appearance": {
+    "body_type": 1,
+    "face": 1067,
+    "skin": 817,
+    "hair": 1244,
+    "beard": 0,
+    "shirt_id": 1074,
+    "legs_id": 1613,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     664.5,
+     900.5
+    ],
+    "leash": 75.9,
+    "speed": 3.53,
+    "node": 433,
+    "seed": 61040005
+   }
+  },
+  {
+   "oid": 61040006,
+   "name": "Resident",
+   "stable_id": 16589,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 640.5,
+   "y": 917.5,
+   "h": 14.9,
+   "appearance": {
+    "body_type": 1,
+    "face": 1021,
+    "skin": 809,
+    "hair": 1330,
+    "beard": 0,
+    "shirt_id": 1380,
+    "legs_id": 2174,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     640.5,
+     917.5
+    ],
+    "leash": 106.7,
+    "speed": 3.69,
+    "node": 490,
+    "seed": 61040006
+   }
+  },
+  {
+   "oid": 61040007,
+   "name": "Guest",
+   "stable_id": 18064,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 610.5,
+   "y": 774.5,
+   "h": 288.8,
+   "appearance": {
+    "body_type": 3,
+    "face": 928,
+    "skin": 758,
+    "hair": 469,
+    "beard": 0,
+    "shirt_id": 2064,
+    "legs_id": 2189,
+    "shoes_id": 1983
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     610.5,
+     774.5
+    ],
+    "leash": 98.1,
+    "speed": 4.2,
+    "node": 140,
+    "seed": 61040007,
+    "barks": [
+     "Have you seen my cat?",
+     "Lovely day for a stroll.",
+     "Paradise City, eh?",
+     "The dog races are on tonight!"
+    ]
+   }
+  },
+  {
+   "oid": 61040008,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 698.5,
+   "y": 885.5,
+   "h": 353.8,
+   "appearance": {
+    "body_type": 2,
+    "face": 1003,
+    "skin": 813,
+    "hair": 1245,
+    "beard": 0,
+    "shirt_id": 1274,
+    "legs_id": 2256,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     698.5,
+     885.5
+    ],
+    "leash": 82.6,
+    "speed": 3.73,
+    "node": 375,
+    "seed": 61040008
+   }
+  },
+  {
+   "oid": 61040009,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 634.5,
+   "y": 885.5,
+   "h": 92.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 970,
+    "skin": 816,
+    "hair": 1431,
+    "beard": 0,
+    "shirt_id": 565,
+    "legs_id": 2157,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     634.5,
+     885.5
+    ],
+    "leash": 87.9,
+    "speed": 3.79,
+    "node": 364,
+    "seed": 61040009
+   }
+  },
+  {
+   "oid": 61040010,
+   "name": "Guest",
+   "stable_id": 8873,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 614.5,
+   "y": 744.5,
+   "h": 157.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 1051,
+    "skin": 812,
+    "hair": 1430,
+    "beard": 1184,
+    "shirt_id": 565,
+    "legs_id": 2441,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     614.5,
+     744.5
+    ],
+    "leash": 90.8,
+    "speed": 3.89,
+    "node": 63,
+    "seed": 61040010
+   }
+  },
+  {
+   "oid": 61040011,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 610.5,
+   "y": 750.5,
+   "h": 21.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1014,
+    "skin": 807,
+    "hair": 516,
+    "beard": 0,
+    "shirt_id": 1868,
+    "legs_id": 1301,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     610.5,
+     750.5
+    ],
+    "leash": 60.8,
+    "speed": 3.75,
+    "node": 76,
+    "seed": 61040011
+   }
+  }
+ ]
+}

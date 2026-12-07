@@ -1,0 +1,435 @@
+{
+ "_comment": "Curam chapter 4: The Bluff (McKensie's HQ) and The Bluff: Island (City Prison) finale.",
+ "faction": "curam",
+ "hub": "hub_curam_p",
+ "quests": [
+  {
+   "quest_id": 2110201,
+   "stable_id": 53125,
+   "_title": "McKensie's Headquarters",
+   "hub": "hub_curam_p",
+   "chain": "curam_main",
+   "chain_step": 28,
+   "giver": 62100046,
+   "turn_in": 62100401,
+   "next_quest_id": 2110202,
+   "prerequisites": [
+    2110111
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100107
+      },
+      {
+       "type": "visit",
+       "sector": 100107,
+       "x": 711.7,
+       "y": 954.8,
+       "radius": 6.0,
+       "hint": "door \"McKensie's Headquarters\""
+      },
+      {
+       "type": "talk",
+       "npc": 62100401
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110202,
+   "stable_id": 48751,
+   "_title": "Chief Kelly's Test",
+   "hub": "hub_curam_q",
+   "chain": "curam_main",
+   "chain_step": 29,
+   "giver": 62100401,
+   "next_quest_id": 2110203,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100304
+      },
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 869.4,
+       "y": 1275.3,
+       "radius": 6.0,
+       "hint": "door \"City Prison\""
+      }
+     ]
+    },
+    {
+     "flag": 41002,
+     "ordered": false,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 793.4,
+       "y": 1423.3,
+       "radius": 6.0,
+       "hint": "north yard = Wing 1",
+       "give": [
+        {
+         "stable_id": 52072,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 52074,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 52075,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      },
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 800.2,
+       "y": 1142.1,
+       "radius": 6.0,
+       "hint": "south gate = Wing 2",
+       "give": [
+        {
+         "stable_id": 52076,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        },
+        {
+         "stable_id": 52077,
+         "item_type": 5,
+         "price": 0,
+         "rarity": 2,
+         "icon_id": 0,
+         "quest_relevant": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "collect": [
+    {
+     "item": 52072,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52074,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52075,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52076,
+     "count": 1,
+     "take": true
+    },
+    {
+     "item": 52077,
+     "count": 1,
+     "take": true
+    }
+   ],
+   "cash_reward": 800,
+   "reputation_rewards": [
+    [
+     977,
+     40
+    ]
+   ],
+   "skill_points_reward": 90
+  },
+  {
+   "quest_id": 2110203,
+   "stable_id": 48705,
+   "_title": "The' McKensie",
+   "hub": "hub_curam_p",
+   "chain": "curam_main",
+   "chain_step": 30,
+   "giver": 62100401,
+   "turn_in": 62100402,
+   "next_quest_id": 2110207,
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "talk",
+       "npc": 62100402
+      }
+     ]
+    }
+   ],
+   "cash_reward": 500,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 60
+  },
+  {
+   "quest_id": 2110204,
+   "stable_id": 53121,
+   "_title": "Scare The Snitch",
+   "hub": "hub_curam_q",
+   "giver": 62100403,
+   "prerequisites": [
+    2110201
+   ],
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 53278,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 785.3,
+       "y": 1417.9,
+       "radius": 6.0,
+       "hint": "Wing 1 saferoom"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 600,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 70
+  },
+  {
+   "quest_id": 2110205,
+   "stable_id": 53122,
+   "_title": "Shutdown The Power",
+   "hub": "hub_curam_q",
+   "giver": 62100403,
+   "prerequisites": [
+    2110204
+   ],
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 53269,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 721.7,
+       "y": 1173.2,
+       "radius": 6.0,
+       "hint": "Wing 2 generator"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 650,
+   "reputation_rewards": [
+    [
+     977,
+     30
+    ]
+   ],
+   "skill_points_reward": 75
+  },
+  {
+   "quest_id": 2110206,
+   "stable_id": 48756,
+   "_title": "City Prison Perimeter",
+   "hub": "hub_curam_q",
+   "giver": 62100451,
+   "prerequisites": [
+    2110201
+   ],
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 2,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 705.5,
+       "y": 1435.4,
+       "radius": 6.0,
+       "hint": "security post (NW yard)"
+      }
+     ]
+    }
+   ],
+   "cash_reward": 400,
+   "reputation_rewards": [
+    [
+     977,
+     20
+    ]
+   ],
+   "skill_points_reward": 50
+  },
+  {
+   "quest_id": 2110207,
+   "stable_id": 48749,
+   "_title": "The Cauldron",
+   "hub": "hub_curam_q",
+   "chain": "curam_main",
+   "chain_step": 31,
+   "giver": 62100402,
+   "skill_required": 1,
+   "is_social": true,
+   "suggested_players": 3,
+   "objectives": [
+    {
+     "flag": 41001,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "enter_sector",
+       "sector": 100304
+      },
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 873.4,
+       "y": 1275.8,
+       "radius": 6.0,
+       "hint": "door \"City Prison\""
+      },
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 880.0,
+       "y": 1235.4,
+       "radius": 6.0,
+       "hint": "floor motif (lair)"
+      },
+      {
+       "type": "visit",
+       "sector": 100304,
+       "x": 854.3,
+       "y": 1101.6,
+       "radius": 6.0,
+       "hint": "cauldron chamber, south jetty",
+       "give": {
+        "stable_id": 52978,
+        "item_type": 5,
+        "price": 0,
+        "rarity": 2,
+        "icon_id": 0,
+        "quest_relevant": true
+       }
+      },
+      {
+       "type": "deliver",
+       "item": 52978,
+       "npc": 62100402
+      }
+     ]
+    }
+   ],
+   "cash_reward": 1500,
+   "reputation_rewards": [
+    [
+     977,
+     80
+    ]
+   ],
+   "skill_points_reward": 200
+  },
+  {
+   "quest_id": 2110208,
+   "stable_id": 48752,
+   "_title": "Prison Break",
+   "hub": "hub_curam_q",
+   "giver": 62100401,
+   "prerequisites": [
+    2110207
+   ],
+   "skill_required": 1,
+   "objectives": [
+    {
+     "flag": 52975,
+     "ordered": true,
+     "steps": [
+      {
+       "type": "escort",
+       "npc": 62100452,
+       "sector": 100304,
+       "x": 693.3,
+       "y": 1430.0,
+       "radius": 8.0
+      }
+     ]
+    }
+   ],
+   "cash_reward": 900,
+   "reputation_rewards": [
+    [
+     977,
+     40
+    ]
+   ],
+   "skill_points_reward": 100
+  }
+ ]
+}

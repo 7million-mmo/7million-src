@@ -1,0 +1,10 @@
+Layer <env> False
+Layer <env_t> False
+Layer <collision> False
+Layer <wos> False
+Entity <collision> 'collision_7ffd7fed' '' StaticModel 'data/scenes/Lawford/__optimized__/collision_7ffd7fed.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_NoBlend' '' StaticModel 'data/scenes/Lawford/__optimized__/static_7ffd7fed_NoBlend.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Alpha' '' StaticModel 'data/scenes/Lawford/__optimized__/static_7ffd7fed_Alpha.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Plant' '' StaticModel 'data/scenes/Lawford/__optimized__/static_7ffd7fed_Plant.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Entity <env> 'static_Mask' '' StaticModel 'data/scenes/Lawford/__optimized__/static_7ffd7fed_Mask.ini' 0.000000 0.000000 0.000000 0.000000 {}
+Portal <wos> 'gate_hub_lawford_q_5' 'data/gameobjects/Portal.ini' StaticModel 'data/models/world/outdoor/hub_gates/gate_road_12.ini' -235.000000 -1510.000000 0.000000 90.000000 {'objectID': 92131015, 'textId': 40317, 'destinationPortal': 0, 'spawnPos': Vec(0.0, 0.0, 0.0), 'spawnH': 0.0}

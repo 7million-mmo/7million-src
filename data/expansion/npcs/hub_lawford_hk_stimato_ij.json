@@ -1,0 +1,1373 @@
+{
+ "schema": "7m.npcs/1",
+ "scene": "hub_lawford_hk_stimato_ij",
+ "sector_id": 100274,
+ "generator": "tools/npc_population.py",
+ "npcs": [
+  {
+   "oid": 60027400,
+   "name": "Tournament Semi-Final's Referee",
+   "stable_id": 30545,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1104.5,
+   "y": -1179.5,
+   "h": 356.1,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027400,
+    "greet": [
+     "Psst - over here. I could use a hand.",
+     "You look like someone who gets things done."
+    ]
+   }
+  },
+  {
+   "oid": 60027401,
+   "name": "Twitchy' Joe Salerno",
+   "stable_id": 30546,
+   "role": "quest_giver",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1107.42,
+   "y": -1178.83,
+   "h": 283.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027401,
+    "greet": [
+     "You look like someone who gets things done.",
+     "Psst - over here. I could use a hand."
+    ]
+   }
+  },
+  {
+   "oid": 60027402,
+   "name": "Dream Triplet Cindy",
+   "stable_id": 30558,
+   "role": "vendor",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1102.74,
+   "y": -1177.07,
+   "h": 36.0,
+   "canonical": true,
+   "near_door": null,
+   "behavior": {
+    "type": "stationary",
+    "seed": 60027402,
+    "greet": [
+     "Take a look at my wares!",
+     "Step right up!"
+    ]
+   }
+  },
+  {
+   "oid": 61100000,
+   "name": "Patron",
+   "stable_id": 53180,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 664.57,
+   "y": -1409.82,
+   "h": 53.7,
+   "appearance": {
+    "body_type": 0,
+    "face": 963,
+    "skin": 816,
+    "hair": 525,
+    "beard": 0,
+    "shirt_id": 1762,
+    "legs_id": 1153,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     665.5,
+     -1410.5
+    ],
+    "poi": 319,
+    "seed": 61100000
+   }
+  },
+  {
+   "oid": 61100001,
+   "name": "Patron",
+   "stable_id": 53183,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 666.37,
+   "y": -1411.25,
+   "h": 229.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 880,
+    "skin": 754,
+    "hair": 1423,
+    "beard": 0,
+    "shirt_id": 573,
+    "legs_id": 1757,
+    "shoes_id": 799
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g0",
+    "center": [
+     665.5,
+     -1410.5
+    ],
+    "poi": 319,
+    "seed": 61100001
+   }
+  },
+  {
+   "oid": 61100002,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 934.94,
+   "y": -1603.78,
+   "h": 200.4,
+   "appearance": {
+    "body_type": 1,
+    "face": 978,
+    "skin": 817,
+    "hair": 498,
+    "beard": 0,
+    "shirt_id": 560,
+    "legs_id": 2144,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     934.54,
+     -1602.7
+    ],
+    "poi": 5,
+    "seed": 61100002
+   }
+  },
+  {
+   "oid": 61100003,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 934.03,
+   "y": -1601.67,
+   "h": 26.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1047,
+    "skin": 814,
+    "hair": 1419,
+    "beard": 0,
+    "shirt_id": 1868,
+    "legs_id": 2160,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g1",
+    "center": [
+     934.54,
+     -1602.7
+    ],
+    "poi": 5,
+    "seed": 61100003
+   }
+  },
+  {
+   "oid": 61100004,
+   "name": "Patron",
+   "stable_id": 53191,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 856.75,
+   "y": -1590.01,
+   "h": 248.0,
+   "appearance": {
+    "body_type": 4,
+    "face": 767,
+    "skin": 757,
+    "hair": 1127,
+    "beard": 0,
+    "shirt_id": 1877,
+    "legs_id": 1637,
+    "shoes_id": 1910
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     855.5,
+     -1589.5
+    ],
+    "poi": 432,
+    "seed": 61100004,
+    "barks": [
+     "Paradise City, eh?",
+     "Feeling lucky tonight!",
+     "One more hand, then I'm going home. Probably.",
+     "Don't bet against Stimato, friend."
+    ]
+   }
+  },
+  {
+   "oid": 61100005,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 855.47,
+   "y": -1588.15,
+   "h": 1.3,
+   "appearance": {
+    "body_type": 1,
+    "face": 1008,
+    "skin": 807,
+    "hair": 1442,
+    "beard": 0,
+    "shirt_id": 1378,
+    "legs_id": 2205,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     855.5,
+     -1589.5
+    ],
+    "poi": 432,
+    "seed": 61100005
+   }
+  },
+  {
+   "oid": 61100006,
+   "name": "Patron",
+   "stable_id": 53184,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 854.2,
+   "y": -1589.13,
+   "h": 74.1,
+   "appearance": {
+    "body_type": 4,
+    "face": 852,
+    "skin": 757,
+    "hair": 504,
+    "beard": 0,
+    "shirt_id": 541,
+    "legs_id": 1599,
+    "shoes_id": 2034
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     855.5,
+     -1589.5
+    ],
+    "poi": 432,
+    "seed": 61100006
+   }
+  },
+  {
+   "oid": 61100007,
+   "name": "Guest",
+   "stable_id": 15541,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 855.1,
+   "y": -1590.79,
+   "h": 162.7,
+   "appearance": {
+    "body_type": 2,
+    "face": 1028,
+    "skin": 811,
+    "hair": 496,
+    "beard": 526,
+    "shirt_id": 1643,
+    "legs_id": 840,
+    "shoes_id": 2280
+   },
+   "behavior": {
+    "type": "group",
+    "group": "g2",
+    "center": [
+     855.5,
+     -1589.5
+    ],
+    "poi": 432,
+    "seed": 61100007
+   }
+  },
+  {
+   "oid": 61100008,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1001.5,
+   "y": -1278.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 4,
+    "face": 912,
+    "skin": 753,
+    "hair": 501,
+    "beard": 0,
+    "shirt_id": 788,
+    "legs_id": 594,
+    "shoes_id": 2044
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 152,
+    "home": [
+     1001.5,
+     -1278.5
+    ],
+    "roam": 0.24,
+    "seed": 61100008
+   }
+  },
+  {
+   "oid": 61100009,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1165.9,
+   "y": -1366.69,
+   "h": 197.2,
+   "appearance": {
+    "body_type": 1,
+    "face": 1064,
+    "skin": 812,
+    "hair": 484,
+    "beard": 0,
+    "shirt_id": 543,
+    "legs_id": 2211,
+    "shoes_id": 629
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 15,
+    "home": [
+     1165.9,
+     -1366.69
+    ],
+    "roam": 0.2,
+    "seed": 61100009
+   }
+  },
+  {
+   "oid": 61100010,
+   "name": "Pub Guest",
+   "stable_id": 18660,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1020.5,
+   "y": -996.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 809,
+    "hair": 1375,
+    "beard": 514,
+    "shirt_id": 1640,
+    "legs_id": 2261,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 104,
+    "home": [
+     1020.5,
+     -996.5
+    ],
+    "roam": 0.31,
+    "seed": 61100010
+   }
+  },
+  {
+   "oid": 61100011,
+   "name": "Patron",
+   "stable_id": 53184,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1146.86,
+   "y": -1189.43,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 3,
+    "face": 861,
+    "skin": 759,
+    "hair": 1410,
+    "beard": 0,
+    "shirt_id": 2229,
+    "legs_id": 1332,
+    "shoes_id": 1158
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 586,
+    "home": [
+     1146.86,
+     -1189.43
+    ],
+    "roam": 0.53,
+    "seed": 61100011
+   }
+  },
+  {
+   "oid": 61100012,
+   "name": "Resident",
+   "stable_id": 5418,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1295.5,
+   "y": -1624.5,
+   "h": 85.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 954,
+    "skin": 760,
+    "hair": 1413,
+    "beard": 0,
+    "shirt_id": 579,
+    "legs_id": 2167,
+    "shoes_id": 1096
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 105,
+    "home": [
+     1295.5,
+     -1624.5
+    ],
+    "roam": 0.32,
+    "seed": 61100012
+   }
+  },
+  {
+   "oid": 61100013,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1020.5,
+   "y": -981.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1048,
+    "skin": 816,
+    "hair": 516,
+    "beard": 0,
+    "shirt_id": 1276,
+    "legs_id": 736,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 167,
+    "home": [
+     1020.5,
+     -981.5
+    ],
+    "roam": 0.43,
+    "seed": 61100013
+   }
+  },
+  {
+   "oid": 61100014,
+   "name": "Patron",
+   "stable_id": 53191,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1018.23,
+   "y": -1284.52,
+   "h": 17.2,
+   "appearance": {
+    "body_type": 3,
+    "face": 913,
+    "skin": 756,
+    "hair": 1320,
+    "beard": 0,
+    "shirt_id": 2051,
+    "legs_id": 600,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 21,
+    "home": [
+     1018.23,
+     -1284.52
+    ],
+    "roam": 0.49,
+    "seed": 61100014
+   }
+  },
+  {
+   "oid": 61100015,
+   "name": "Guest",
+   "stable_id": 15540,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1135.45,
+   "y": -1414.31,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 996,
+    "skin": 811,
+    "hair": 1135,
+    "beard": 0,
+    "shirt_id": 1374,
+    "legs_id": 1433,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 62,
+    "home": [
+     1135.45,
+     -1414.31
+    ],
+    "roam": 0.34,
+    "seed": 61100015,
+    "barks": [
+     "They say the house always wins. Not tonight!",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Have you seen the lights over the Zeus Casino?",
+     "Bella giornata, no?"
+    ]
+   }
+  },
+  {
+   "oid": 61100016,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1020.5,
+   "y": -1089.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 987,
+    "skin": 813,
+    "hair": 1427,
+    "beard": 0,
+    "shirt_id": 1874,
+    "legs_id": 2254,
+    "shoes_id": 628
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 144,
+    "home": [
+     1020.5,
+     -1089.5
+    ],
+    "roam": 0.43,
+    "seed": 61100016,
+    "barks": [
+     "Have you seen the lights over the Zeus Casino?",
+     "Ice cream on the boardwalk, then the arcade!",
+     "Nice weather.",
+     "Bella giornata, no?"
+    ]
+   }
+  },
+  {
+   "oid": 61100017,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1020.5,
+   "y": -967.5,
+   "h": 270.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 996,
+    "skin": 807,
+    "hair": 477,
+    "beard": 0,
+    "shirt_id": 1875,
+    "legs_id": 776,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 147,
+    "home": [
+     1020.5,
+     -967.5
+    ],
+    "roam": 0.57,
+    "seed": 61100017
+   }
+  },
+  {
+   "oid": 61100018,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1644.5,
+   "y": -1721.5,
+   "h": 0.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 1044,
+    "skin": 809,
+    "hair": 1375,
+    "beard": 0,
+    "shirt_id": 1874,
+    "legs_id": 2192,
+    "shoes_id": 1288
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 111,
+    "home": [
+     1644.5,
+     -1721.5
+    ],
+    "roam": 0.34,
+    "seed": 61100018
+   }
+  },
+  {
+   "oid": 61100019,
+   "name": "Patron",
+   "stable_id": 53184,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1009.5,
+   "y": -1305.5,
+   "h": 295.4,
+   "appearance": {
+    "body_type": 3,
+    "face": 942,
+    "skin": 753,
+    "hair": 1127,
+    "beard": 0,
+    "shirt_id": 1850,
+    "legs_id": 1228,
+    "shoes_id": 1091
+   },
+   "behavior": {
+    "type": "idler",
+    "poi": 101,
+    "home": [
+     1009.5,
+     -1305.5
+    ],
+    "roam": 0.2,
+    "seed": 61100019
+   }
+  },
+  {
+   "oid": 61100020,
+   "name": "Guest",
+   "stable_id": 15541,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1267.25,
+   "y": -1373.39,
+   "h": 305.7,
+   "appearance": {
+    "body_type": 1,
+    "face": 967,
+    "skin": 814,
+    "hair": 1421,
+    "beard": 0,
+    "shirt_id": 2251,
+    "legs_id": 1802,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1267.25,
+     -1373.39
+    ],
+    "leash": 100.9,
+    "speed": 3.42,
+    "node": 4866,
+    "seed": 61100020
+   }
+  },
+  {
+   "oid": 61100021,
+   "name": "Guest",
+   "stable_id": 18063,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1344.5,
+   "y": -947.5,
+   "h": 71.3,
+   "appearance": {
+    "body_type": 3,
+    "face": 859,
+    "skin": 759,
+    "hair": 1424,
+    "beard": 0,
+    "shirt_id": 1816,
+    "legs_id": 2190,
+    "shoes_id": 1094
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1344.5,
+     -947.5
+    ],
+    "leash": 64.5,
+    "speed": 3.43,
+    "node": 4553,
+    "seed": 61100021,
+    "barks": [
+     "Lost my shirt at the craps table. Again.",
+     "Don't bet against Stimato, friend.",
+     "Smell that sea air!",
+     "Paradise City, eh?"
+    ]
+   }
+  },
+  {
+   "oid": 61100022,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1061.5,
+   "y": -1449.5,
+   "h": 50.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 1008,
+    "skin": 809,
+    "hair": 521,
+    "beard": 0,
+    "shirt_id": 1869,
+    "legs_id": 1623,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1061.5,
+     -1449.5
+    ],
+    "leash": 98.3,
+    "speed": 4.25,
+    "node": 1706,
+    "seed": 61100022
+   }
+  },
+  {
+   "oid": 61100023,
+   "name": "Guest",
+   "stable_id": 18060,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1290.5,
+   "y": -1659.5,
+   "h": 71.1,
+   "appearance": {
+    "body_type": 1,
+    "face": 975,
+    "skin": 811,
+    "hair": 1315,
+    "beard": 0,
+    "shirt_id": 560,
+    "legs_id": 2112,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1290.5,
+     -1659.5
+    ],
+    "leash": 97.5,
+    "speed": 3.52,
+    "node": 603,
+    "seed": 61100023
+   }
+  },
+  {
+   "oid": 61100024,
+   "name": "Resident",
+   "stable_id": 5417,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1368.5,
+   "y": -1425.5,
+   "h": 285.3,
+   "appearance": {
+    "body_type": 1,
+    "face": 981,
+    "skin": 815,
+    "hair": 1135,
+    "beard": 0,
+    "shirt_id": 1804,
+    "legs_id": 2535,
+    "shoes_id": 2279
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1368.5,
+     -1425.5
+    ],
+    "leash": 55.4,
+    "speed": 4.25,
+    "node": 1970,
+    "seed": 61100024,
+    "barks": [
+     "One more hand, then I'm going home. Probably.",
+     "Don't bet against Stimato, friend.",
+     "This town eats money for breakfast.",
+     "Ice cream on the boardwalk, then the arcade!"
+    ]
+   }
+  },
+  {
+   "oid": 61100025,
+   "name": "Patron",
+   "stable_id": 53181,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 579.5,
+   "y": -1581.5,
+   "h": 136.6,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 815,
+    "hair": 1244,
+    "beard": 0,
+    "shirt_id": 2228,
+    "legs_id": 1862,
+    "shoes_id": 1081
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     579.5,
+     -1581.5
+    ],
+    "leash": 74.1,
+    "speed": 3.61,
+    "node": 927,
+    "seed": 61100025
+   }
+  },
+  {
+   "oid": 61100026,
+   "name": "Guest",
+   "stable_id": 8872,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 611.5,
+   "y": -1407.5,
+   "h": 210.0,
+   "appearance": {
+    "body_type": 2,
+    "face": 1015,
+    "skin": 817,
+    "hair": 1397,
+    "beard": 0,
+    "shirt_id": 1294,
+    "legs_id": 1372,
+    "shoes_id": 1918
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     611.5,
+     -1407.5
+    ],
+    "leash": 86.3,
+    "speed": 3.77,
+    "node": 2181,
+    "seed": 61100026
+   }
+  },
+  {
+   "oid": 61100027,
+   "name": "Resident",
+   "stable_id": 8607,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1356.5,
+   "y": -1361.5,
+   "h": 111.2,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 811,
+    "hair": 1443,
+    "beard": 481,
+    "shirt_id": 565,
+    "legs_id": 2211,
+    "shoes_id": 1385
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1356.5,
+     -1361.5
+    ],
+    "leash": 108.5,
+    "speed": 3.47,
+    "node": 2652,
+    "seed": 61100027
+   }
+  },
+  {
+   "oid": 61100028,
+   "name": "Pub Guest",
+   "stable_id": 18662,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 749.5,
+   "y": -1639.5,
+   "h": 224.1,
+   "appearance": {
+    "body_type": 5,
+    "face": 929,
+    "skin": 753,
+    "hair": 1416,
+    "beard": 0,
+    "shirt_id": 2222,
+    "legs_id": 1603,
+    "shoes_id": 1343
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     749.5,
+     -1639.5
+    ],
+    "leash": 72.1,
+    "speed": 4.0,
+    "node": 646,
+    "seed": 61100028
+   }
+  },
+  {
+   "oid": 61100029,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 888.5,
+   "y": -1677.5,
+   "h": 143.0,
+   "appearance": {
+    "body_type": 0,
+    "face": 970,
+    "skin": 817,
+    "hair": 1398,
+    "beard": 0,
+    "shirt_id": 2083,
+    "legs_id": 1233,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     888.5,
+     -1677.5
+    ],
+    "leash": 92.4,
+    "speed": 3.28,
+    "node": 453,
+    "seed": 61100029
+   }
+  },
+  {
+   "oid": 61100030,
+   "name": "Resident",
+   "stable_id": 16590,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1194.5,
+   "y": -1402.5,
+   "h": 226.8,
+   "appearance": {
+    "body_type": 5,
+    "face": 950,
+    "skin": 758,
+    "hair": 473,
+    "beard": 0,
+    "shirt_id": 1766,
+    "legs_id": 2181,
+    "shoes_id": 796
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1194.5,
+     -1402.5
+    ],
+    "leash": 66.6,
+    "speed": 3.48,
+    "node": 2271,
+    "seed": 61100030
+   }
+  },
+  {
+   "oid": 61100031,
+   "name": "Guest",
+   "stable_id": 18063,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 920.5,
+   "y": -1641.5,
+   "h": 263.3,
+   "appearance": {
+    "body_type": 5,
+    "face": 915,
+    "skin": 758,
+    "hair": 501,
+    "beard": 0,
+    "shirt_id": 788,
+    "legs_id": 2192,
+    "shoes_id": 2046
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     920.5,
+     -1641.5
+    ],
+    "leash": 63.8,
+    "speed": 3.44,
+    "node": 671,
+    "seed": 61100031
+   }
+  },
+  {
+   "oid": 61100032,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1434.5,
+   "y": -1365.5,
+   "h": 109.3,
+   "appearance": {
+    "body_type": 0,
+    "face": 1056,
+    "skin": 817,
+    "hair": 1404,
+    "beard": 0,
+    "shirt_id": 2251,
+    "legs_id": 2255,
+    "shoes_id": 1078
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1434.5,
+     -1365.5
+    ],
+    "leash": 63.2,
+    "speed": 3.77,
+    "node": 2579,
+    "seed": 61100032,
+    "barks": [
+     "Lost my shirt at the craps table. Again.",
+     "The Family keeps this piazza safe.",
+     "The cathedral bells will ring soon.",
+     "The slots at Coconuts are running hot, I swear."
+    ]
+   }
+  },
+  {
+   "oid": 61100033,
+   "name": "Patron",
+   "stable_id": 53180,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 690.5,
+   "y": -1185.5,
+   "h": 117.1,
+   "appearance": {
+    "body_type": 1,
+    "face": 1067,
+    "skin": 807,
+    "hair": 477,
+    "beard": 0,
+    "shirt_id": 2010,
+    "legs_id": 1802,
+    "shoes_id": 2277
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     690.5,
+     -1185.5
+    ],
+    "leash": 59.3,
+    "speed": 3.55,
+    "node": 3551,
+    "seed": 61100033
+   }
+  },
+  {
+   "oid": 61100034,
+   "name": "Pub Guest",
+   "stable_id": 18664,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 708.5,
+   "y": -1669.5,
+   "h": 226.7,
+   "appearance": {
+    "body_type": 3,
+    "face": 916,
+    "skin": 754,
+    "hair": 1127,
+    "beard": 0,
+    "shirt_id": 581,
+    "legs_id": 2198,
+    "shoes_id": 1984
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     708.5,
+     -1669.5
+    ],
+    "leash": 106.2,
+    "speed": 3.31,
+    "node": 489,
+    "seed": 61100034
+   }
+  },
+  {
+   "oid": 61100035,
+   "name": "Patron",
+   "stable_id": 53191,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1290.5,
+   "y": -1701.5,
+   "h": 286.4,
+   "appearance": {
+    "body_type": 5,
+    "face": 951,
+    "skin": 751,
+    "hair": 1425,
+    "beard": 0,
+    "shirt_id": 2229,
+    "legs_id": 1634,
+    "shoes_id": 1092
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1290.5,
+     -1701.5
+    ],
+    "leash": 90.3,
+    "speed": 3.49,
+    "node": 387,
+    "seed": 61100035
+   }
+  },
+  {
+   "oid": 61100036,
+   "name": "Resident",
+   "stable_id": 4390,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 846.5,
+   "y": -1236.5,
+   "h": 293.3,
+   "appearance": {
+    "body_type": 3,
+    "face": 929,
+    "skin": 760,
+    "hair": 1423,
+    "beard": 0,
+    "shirt_id": 2230,
+    "legs_id": 2127,
+    "shoes_id": 1983
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     846.5,
+     -1236.5
+    ],
+    "leash": 63.6,
+    "speed": 4.39,
+    "node": 3278,
+    "seed": 61100036,
+    "barks": [
+     "Nice weather.",
+     "The slots at Coconuts are running hot, I swear.",
+     "One more hand, then I'm going home. Probably.",
+     "The cathedral bells will ring soon."
+    ]
+   }
+  },
+  {
+   "oid": 61100037,
+   "name": "Resident",
+   "stable_id": 31766,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1117.5,
+   "y": -1523.5,
+   "h": 350.9,
+   "appearance": {
+    "body_type": 5,
+    "face": 907,
+    "skin": 758,
+    "hair": 1324,
+    "beard": 0,
+    "shirt_id": 2230,
+    "legs_id": 1758,
+    "shoes_id": 1984
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1117.5,
+     -1523.5
+    ],
+    "leash": 69.7,
+    "speed": 3.69,
+    "node": 1248,
+    "seed": 61100037
+   }
+  },
+  {
+   "oid": 61100038,
+   "name": "Resident",
+   "stable_id": 8606,
+   "role": "ambient",
+   "gender": "F",
+   "quest_ids": [],
+   "x": 1110.5,
+   "y": -1311.5,
+   "h": 193.9,
+   "appearance": {
+    "body_type": 5,
+    "face": 872,
+    "skin": 758,
+    "hair": 1130,
+    "beard": 0,
+    "shirt_id": 1766,
+    "legs_id": 1743,
+    "shoes_id": 2046
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1110.5,
+     -1311.5
+    ],
+    "leash": 99.1,
+    "speed": 3.44,
+    "node": 2903,
+    "seed": 61100038
+   }
+  },
+  {
+   "oid": 61100039,
+   "name": "Guest",
+   "stable_id": 18062,
+   "role": "ambient",
+   "gender": "M",
+   "quest_ids": [],
+   "x": 1105.5,
+   "y": -1422.5,
+   "h": 27.1,
+   "appearance": {
+    "body_type": 0,
+    "face": 968,
+    "skin": 811,
+    "hair": 1375,
+    "beard": 2416,
+    "shirt_id": 1821,
+    "legs_id": 2148,
+    "shoes_id": 1101
+   },
+   "behavior": {
+    "type": "walker",
+    "home": [
+     1105.5,
+     -1422.5
+    ],
+    "leash": 103.0,
+    "speed": 3.32,
+    "node": 1951,
+    "seed": 61100039
+   }
+  }
+ ]
+}
